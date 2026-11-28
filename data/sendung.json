@@ -1,6 +1,215 @@
 {
 "episodes": [
 {
+"id": "2026-11-28-w",
+"kind": "woche",
+"date": "2026-11-28",
+"title": "Wochenrückblick, Samstag, achtundzwanzigsten November",
+"generated_at": "2026-11-28T15:58:28Z",
+"writer": "Gemini (Gratis-Kontingent) 10 Firmen, Rest Vorlage",
+"chapters": [
+{
+"name": "Begrüssung",
+"say": "Willkommen zum Wochenrückblick vom Aktien-Radar, heute Samstag, achtundzwanzigsten November. Wir gehen deine Aktien einzeln durch: Kurs der Woche in Dollar, neue Bewertungen von Banken und die wichtigsten Firmen-Meldungen. Danach der Kalender der Quartalszahlen für nächste Woche und ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
+"audio": {
+"file": "sendung/2026-11-28-w_00.mp3",
+"hash": "9ee0f8bebe078450",
+"dur": 30.8
+}
+},
+{
+"name": "Nvidia",
+"sym": "NVDA",
+"say": "Zur Aktie Nvidia. Nvidia verzeichnete Berichte über eine Chip-Razzia im US-Kongress sowie einen Skandal um Jensen Huang. Gleichzeitig gibt es eine hohe Nachfrage nach Nvidia in China, wo Chips teuer verkauft werden. Die Nvidia-Infrastruktur steht wegen der Nachfrage nach Rechenzentren im Fokus. Zur Aktie Nvidia gibt es ausserdem Meldungen zu neuen Interessenkonflikten und Short-Wetten. Der Kurs von Nvidia veränderte sich in den letzten fünf Handelstagen um plus null Komma acht Prozent auf einhundertfünfzig Dollar und neunundvierzig Cent. Diese Woche gab es zu Nvidia keine neuen Bewertungen von Banken in den Daten. Das war Nvidia.",
+"audio": {
+"file": "sendung/2026-11-28-w_01.mp3",
+"hash": "91b02adbb5d3e305",
+"dur": 46.7
+}
+},
+{
+"name": "Amazon",
+"sym": "AMZN",
+"say": "Zur Aktie Amazon. Amazon kauft Decarts KI-Optimierungstechnologie ein, um Chip- und Modellinnovationen voranzutreiben. Zudem treibt Amazon die Einführung eines britischen Automarktplatzes voran. Der AWS-Gewinn von Amazon stieg um fünfundfünfzig Prozent. Zur Aktie Amazon wird auch die Investitionsrechnung und das Trainium-Edge-Modell diskutiert. Der Kurs von Amazon veränderte sich in den letzten fünf Handelstagen um plus drei Komma neun Prozent auf zweihundertvierundfünfzig Dollar und zwölf Cent. Diese Woche gab es zu Amazon keine neuen Bewertungen von Banken in den Daten. Meine Einordnung aus diesen Meldungen: Sie könnten Amazon eher stärken. Das war Amazon.",
+"audio": {
+"file": "sendung/2026-11-28-w_02.mp3",
+"hash": "46773941632bda75",
+"dur": 51.0
+}
+},
+{
+"name": "Meta",
+"sym": "META",
+"say": "Zur Aktie Meta. Meta bringt Instagram fürs Fernsehen nach Indien, um neue Möglichkeiten zum gemeinsamen Anschauen von Filmen zu bieten. In Grossbritannien stellt Meta seinen persönlichen KI-Agenten namens Muse vor. Ausserdem nutzen Forscher die offenen KI-Modelle von Meta, um die Medizin zu verändern. Zur Aktie Meta zeigen diese Produkte und Modelle wichtige neue Anwendungsbereiche. Der Kurs von Meta veränderte sich in den letzten fünf Handelstagen um plus drei Komma eins Prozent auf sechshundertachtundzwanzig Dollar und sechsundneunzig Cent. Diese Woche gab es zu Meta keine neuen Bewertungen von Banken in den Daten. Meine Einordnung aus diesen Meldungen: Sie könnten Meta eher stärken. Das war Meta.",
+"audio": {
+"file": "sendung/2026-11-28-w_03.mp3",
+"hash": "2a0a55fac10f5c10",
+"dur": 53.0
+}
+},
+{
+"name": "Palantir",
+"sym": "PLTR",
+"say": "Zur Aktie Palantir. Palantir hat eine Vereinbarung über Verteidigungssoftware für Polen unterzeichnet. Dieser militärische KI-Deal hat einen Umfang von dreihundert Millionen Dollar. Die Nachfrage nach Palantir in Europa wächst durch diesen grossen Verteidigungsvertrag deutlich. Der Kurs von Palantir veränderte sich in den letzten fünf Handelstagen um plus fünf Komma zwei Prozent auf einhundertzweiundsiebzig Dollar und siebzehn Cent. Diese Woche gab es zu Palantir keine neuen Bewertungen von Banken in den Daten. Meine Einordnung aus diesen Meldungen: Sie könnten Palantir eher stärken. Das war Palantir.",
+"audio": {
+"file": "sendung/2026-11-28-w_04.mp3",
+"hash": "8413d5c667889627",
+"dur": 45.4
+}
+},
+{
+"name": "Microsoft",
+"sym": "MSFT",
+"say": "Zur Aktie Microsoft. Bei den Microsoft Switzerland Partner Excellence Awards 2026 wurde EPAM zum Country Partner of the Year gekürt. Microsoft taucht zudem in einem Marktbericht für KI-gestützte Supply-Chain-Planungssoftware auf. Zur Aktie Microsoft wird dabei auf das Marktwachstum bis 2030 verwiesen. Der Kurs von Microsoft veränderte sich in den letzten fünf Handelstagen um plus null Komma sechs Prozent auf vierhundertzweiundneunzig Dollar und fünfundachtzig Cent. Diese Woche gab es zu Microsoft keine neuen Bewertungen von Banken in den Daten. Meine Einordnung aus diesen Meldungen: Sie könnten Microsoft eher stärken. Das war Microsoft.",
+"audio": {
+"file": "sendung/2026-11-28-w_05.mp3",
+"hash": "bfdcbe002d3112f1",
+"dur": 51.5
+}
+},
+{
+"name": "Micron",
+"sym": "MU",
+"say": "Zur Aktie Micron. Micron plant höhere Investitionsausgaben im Geschäftsjahr siebenundzwanzig für die Versorgungssicherheit. Die Chip-Erholung bei Micron trifft auf ein knappes Speicherangebot im Jahr 2027. Micron führt zusammen mit anderen Unternehmen die Rallye bei KI-Chip-Aktien an. Der Kurs von Micron veränderte sich in den letzten fünf Handelstagen um plus sieben Komma sechs Prozent auf sechshundertsechsundvierzig Dollar und fünfundneunzig Cent. Diese Woche gab es to Micron keine neuen Bewertungen von Banken in den Daten. Meine Einordnung aus diesen Meldungen: Sie könnten Micron eher stärken. Das war Micron.",
+"audio": {
+"file": "sendung/2026-11-28-w_06.mp3",
+"hash": "ce9ad9b09f0ccc1a",
+"dur": 46.8
+}
+},
+{
+"name": "UBS",
+"sym": "UBSG.SW",
+"say": "Zur Aktie UBS. Die UBS hat zwei britische Hausbauer hervorgehoben und ein neues Rating zur adidas-Aktie abgegeben. Die UBS stuft zudem die Aktie von Swatch in Zürich nicht mehr zum Verkauf ein. Schliesslich hat die UBS Group AG einen Anteil von fünf Komma zwei Prozent am Bergbaugiganten Sibanye-Stillwater erworben. Der Kurs von UBS veränderte sich in den letzten fünf Handelstagen um plus zwei Komma neun Prozent auf fünfundvierzig Dollar und neunundfünfzig Cent. Diese Woche gab es zu UBS keine neuen Bewertungen von Banken in den Daten. Das durchschnittliche Kursziel für UBS liegt bei vierundfünfzig Dollar und neunundvierzig Cent. Meine Einordnung aus diesen Meldungen: Sie könnten UBS eher stärken. Das war UBS.",
+"audio": {
+"file": "sendung/2026-11-28-w_07.mp3",
+"hash": "c9a5606028f23bbf",
+"dur": 54.8
+}
+},
+{
+"name": "Broadcom",
+"sym": "AVGO",
+"say": "Zur Aktie Broadcom. Broadcom hat eine Google-Chip-Orderkürzung erlebt, was für Aktionäre von Bedeutung ist. Gleichzeitig gilt Broadcom als möglicher Grösster Gewinner der Umstellung auf benutzerdefinierte KI-Chips. Zur Aktie Broadcom wird zudem auf einen steigenden Umsatz mit KI-Chips verwiesen. Der Kurs von Broadcom veränderte sich in den letzten fünf Handelstagen um minus drei Komma zwei Prozent auf dreihundertzwölf Dollar und vierunddreissig Cent. Diese Woche gab es zu Broadcom keine neuen Bewertungen von Banken in den Daten. Das durchschnittliche Kursziel für Broadcom liegt bei fünfhundertdreiundzwanzig Dollar und achtundzwanzig Cent. Ob das Broadcom stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Broadcom.",
+"audio": {
+"file": "sendung/2026-11-28-w_08.mp3",
+"hash": "8bb360ef79fe3df5",
+"dur": 54.4
+}
+},
+{
+"name": "SK Hynix",
+"sym": "HY9H.MU",
+"say": "Zur Aktie SK Hynix. SK Hynix hat gerade die nächste Generation von DRAM vorgestellt. Trotz einer TrendForce-DRAM-Warnung konnten die Aktien von SK Hynix zulegen. Die Produktvorstellung der nächsten DRAM-Generation steht im Zentrum des neuen Speicher-Superzyklus für SK Hynix. Der Kurs von SK Hynix veränderte sich in den letzten fünf Handelstagen um plus eins Komma eins Prozent auf achthundertzehn Dollar und zweiundachtzig Cent. Diese Woche gab es zu SK Hynix keine neuen Bewertungen von Banken in den Daten. Meine Einordnung aus diesen Meldungen: Sie könnten SK Hynix eher stärken. Das war SK Hynix.",
+"audio": {
+"file": "sendung/2026-11-28-w_09.mp3",
+"hash": "4a26ceb3acb9fcae",
+"dur": 47.8
+}
+},
+{
+"name": "Intel",
+"sym": "INTC",
+"say": "Zur Aktie Intel. Die Intel Corporation nimmt an kommenden Investorenkonferenzen teil. Die Aktie von Intel konnte im Zuge einer breiten Chiphersteller-Rallye zulegen. Zur Aktie Intel gibt es ansonsten keine weiteren Produkt- oder Auftragsmeldungen. Der Kurs von Intel veränderte sich in den letzten fünf Handelstagen um plus vier Komma sieben Prozent auf siebenundfünfzig Dollar und vierzig Cent. Diese Woche gab es zu Intel keine neuen Bewertungen von Banken in den Daten. Das durchschnittliche Kursziel für Intel liegt bei neunundachtzig Dollar und einundneunzig Cent. Meine Einordnung aus diesen Meldungen: Sie könnten Intel eher stärken. Das war Intel.",
+"audio": {
+"file": "sendung/2026-11-28-w_10.mp3",
+"hash": "2e1beb87d7d3edd7",
+"dur": 48.6
+}
+},
+{
+"name": "Quartalszahlen nächste Woche",
+"say": "Quartalszahlen nächste Woche. Diese Firmen aus deiner Liste melden ihre Quartalszahlen. Zur Aktie Marvell: Zahlen Dienstag, am ersten Dezember. Die Analysten erwarten im Schnitt einen Gewinn je Aktie von ein Dollar und zehn Cent. Beim Umsatz erwarten sie rund drei Komma zwei Milliarden Dollar.",
+"audio": {
+"file": "sendung/2026-11-28-w_11.mp3",
+"hash": "32571694b4a26cf2",
+"dur": 23.8
+}
+},
+{
+"name": "Begriff: Marge",
+"say": "Zum Lernen, der Begriff des Tages: Marge. Die Marge sagt, wie viel vom Umsatz als Gewinn übrig bleibt. Eine Marge von zwanzig Prozent heisst: von hundert Dollar Umsatz bleiben zwanzig Dollar Gewinn. Steigende Margen gelten als gutes Zeichen.",
+"audio": {
+"file": "sendung/2026-11-28-w_12.mp3",
+"hash": "8df4969c29cf4a63",
+"dur": 19.3
+}
+},
+{
+"name": "Schluss",
+"say": "Das war der Wochenrückblick vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis nächste Woche.",
+"audio": {
+"file": "sendung/2026-11-28-w_13.mp3",
+"hash": "a47779957ec83468",
+"dur": 12.4
+}
+}
+],
+"dur": 586.3,
+"full": {
+"file": "sendung/2026-11-28-w_full.mp3",
+"dur": 586.2,
+"marks": [
+[
+0,
+0.0
+],
+[
+1,
+30.8
+],
+[
+2,
+77.5
+],
+[
+3,
+128.5
+],
+[
+4,
+181.5
+],
+[
+5,
+226.9
+],
+[
+6,
+278.4
+],
+[
+7,
+325.2
+],
+[
+8,
+380.0
+],
+[
+9,
+434.4
+],
+[
+10,
+482.2
+],
+[
+11,
+530.8
+],
+[
+12,
+554.6
+],
+[
+13,
+573.9
+]
+]
+}
+},
+{
 "id": "2026-11-27-t",
 "kind": "tag",
 "date": "2026-11-27",
@@ -2551,204 +2760,10 @@
 ]
 ]
 }
-},
-{
-"id": "2026-11-12-t",
-"kind": "tag",
-"date": "2026-11-12",
-"title": "Morgen-Sendung, Donnerstag, zwölften November",
-"generated_at": "2026-11-12T13:04:45Z",
-"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
-"chapters": [
-{
-"name": "Begrüssung",
-"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Donnerstag, zwölften November. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
-"audio": {
-"file": "sendung/2026-11-12-t_00.mp3",
-"hash": "8b2cb7a20ce795a6",
-"dur": 29.8
-}
-},
-{
-"name": "Markt kurz",
-"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei plus eins Komma drei Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Bloom Energy mit plus dreizehn Prozent, Arm mit plus zwölf Komma eins Prozent, Micron mit plus elf Komma neun Prozent. Am schwächsten: Hyliion mit minus sieben Prozent, SK Hynix mit minus vier Komma fünf Prozent. Zum Thema Schweizer Börse meldet Cash: Börsen-Ticker: Das aktuelle Marktgeschehen im Überblick. Zum Thema SNB meldet Bloomberg.com: Der Carry-Trade-Squeeze des Schweizer Franken verleiht der Haven-Rallye Treibstoff.",
-"audio": {
-"file": "sendung/2026-11-12-t_01.mp3",
-"hash": "95a019039d12c4e5",
-"dur": 48.7
-}
-},
-{
-"name": "Nvidia",
-"sym": "NVDA",
-"say": "Zur Aktie Nvidia. Das Unternehmen sucht derzeit mit Hilfe einer externen Firma nach einem Nachfolger für CEO Jensen Huang. Investoren beobachten diese Suche nach einem neuen Chef bei Nvidia sehr genau. Zudem gibt es Sorgen, dass die Affäre um Huang zu strengeren Exportregeln für Chips führen könnte. Nvidia steht damit vor einer Phase der Unsicherheit. Meine Einordnung aus diesen Meldungen: Sie könnten Nvidia eher schwächen. Das war Nvidia.",
-"audio": {
-"file": "sendung/2026-11-12-t_02.mp3",
-"hash": "869bbfc3e3c519ea",
-"dur": 33.6
-}
-},
-{
-"name": "Microsoft",
-"sym": "MSFT",
-"say": "Zur Aktie Microsoft. Das Unternehmen SHI wurde als Microsoft Americas Regional Device Partner of the Year 2026 ausgezeichnet. Zudem ist das Unternehmen Ema als Finalist bei den Microsoft Partner of the Year Awards 2026 gelistet. Microsoft plant zudem, seine Rechenzentren ohne Subventionen oder Mehrkosten für Dritte zu betreiben. Microsoft sieht sich jedoch zunehmender Konkurrenz durch Anthropic im Bereich der Bürosoftware gegenüber. Ob das Microsoft stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Microsoft.",
-"audio": {
-"file": "sendung/2026-11-12-t_03.mp3",
-"hash": "9692ab9f63c8bd2a",
-"dur": 44.9
-}
-},
-{
-"name": "Siemens Energy",
-"sym": "SMEGF",
-"say": "Zur Aktie Siemens Energy. Das Unternehmen meldete für das vierte Quartal 2026 ein Rekordergebnis. Siemens Energy strebt bis zum Jahr 2030 ein Margenziel von zwanzig bis zweiundzwanzig Prozent an. Die starken Zahlen von Siemens Energy sorgten an der Börse für ein Kursfeuerwerk. Meine Einordnung aus diesen Meldungen: Sie könnten Siemens Energy eher stärken. Das war Siemens Energy.",
-"audio": {
-"file": "sendung/2026-11-12-t_04.mp3",
-"hash": "1b8e451bd7741716",
-"dur": 32.1
-}
-},
-{
-"name": "Intel",
-"sym": "INTC",
-"say": "Zur Aktie Intel. Die Aktie von Intel erholte sich zuletzt um fünfundzwanzig Prozent, was durch gute Ergebnisse von CoreWeave befeuert wurde. Allerdings steht Intel vor einem Risiko durch siebenundachtzig Millionen Aktien, die nach einem SoftBank-Deal im Umlauf sind. Die allgemeine Nachfrage nach KI-Infrastruktur stützt die Halbleiterbranche, wovon auch Intel profitiert. Ob das Intel stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Intel.",
-"audio": {
-"file": "sendung/2026-11-12-t_05.mp3",
-"hash": "4716cc847d589003",
-"dur": 34.8
-}
-},
-{
-"name": "UBS",
-"sym": "UBSG.SW",
-"say": "Zur Aktie UBS. Die UBS hat neue Analysen zu Brenntag, Infineon und Merck veröffentlicht, die jeweils mit Neutral bewertet wurden. Im asiatisch-pazifischen Raum hat die UBS zudem ein neues Unternehmen in ihre Key-Call-Liste für Verteidigungsaktien aufgenommen. Die UBS erwartet zudem, dass sich die wirtschaftliche Erholung in Kanada in den Jahren 2027 bis 2028 verstärken wird. Das war UBS.",
-"audio": {
-"file": "sendung/2026-11-12-t_06.mp3",
-"hash": "85be5f00c39051fd",
-"dur": 33.8
-}
-},
-{
-"name": "Meta",
-"sym": "META",
-"say": "Zur Aktie Meta. Das Unternehmen Meta Critical Minerals hat eine LiDAR-Untersuchung an seinem Silikatprojekt in British Columbia abgeschlossen. Zudem erweitert Meta die Partnerschaft mit Nevoya durch fünfundzwanzig neue Elektro-Lkw auf dem I-zehn-Korridor. Eine weitere Vereinbarung mit Sublime Systems soll die Produktion von kohlenstoffarmem Zement in den USA ausweiten. Investoren sehen in Meta einen klaren Nutzniesser der KI-Integration. Meine Einordnung aus diesen Meldungen: Sie könnten Meta eher stärken. Das war Meta.",
-"audio": {
-"file": "sendung/2026-11-12-t_07.mp3",
-"hash": "cd7dd4e21435d339",
-"dur": 41.3
-}
-},
-{
-"name": "Taiwan Semiconductor",
-"sym": "TSM",
-"say": "Zur Aktie Taiwan Semiconductor. Das Unternehmen hat Investitionen von bis zu eins Milliarde Dollar in Anthropic und OpenAI genehmigt. Diese Investitionen sollen die Zukunft von Taiwan Semiconductor langfristig sichern. Gleichzeitig stieg der Umsatz von Taiwan Semiconductor im Oktober um sechzig Prozent. Meine Einordnung aus diesen Meldungen: Sie könnten Taiwan Semiconductor eher stärken. Das war Taiwan Semiconductor.",
-"audio": {
-"file": "sendung/2026-11-12-t_08.mp3",
-"hash": "acd51f935e95db1d",
-"dur": 34.0
-}
-},
-{
-"name": "Rolls-Royce",
-"sym": "RYCEY",
-"say": "Zur Aktie Rolls-Royce. Das Unternehmen startet ein beschleunigtes Aktienrückkaufprogramm im Wert von bis zu eins Komma fünf Milliarden britischen Pfund. Rolls-Royce begründet diesen Schritt mit einem starken Auftragswachstum und einer positiven Entwicklung in der zweiten Jahreshälfte. Der starke Auftragsbestand untermauert dabei den Ausblick für das Geschäftsjahr. Das war Rolls-Royce.",
-"audio": {
-"file": "sendung/2026-11-12-t_09.mp3",
-"hash": "5d0f87bce681bd18",
-"dur": 28.0
-}
-},
-{
-"name": "Quartalszahlen diese Woche",
-"say": "Quartalszahlen diese Woche. Diese Firmen aus deiner Liste melden ihre Quartalszahlen. Zur Aktie Applied Materials: Zahlen Donnerstag, am zwölften November. Die Analysten erwarten im Schnitt einen Gewinn je Aktie von vier Dollar und fünf Cent. Beim Umsatz erwarten sie rund zehn Komma drei Milliarden Dollar.",
-"audio": {
-"file": "sendung/2026-11-12-t_10.mp3",
-"hash": "bdfe01864d6e1081",
-"dur": 24.7
-}
-},
-{
-"name": "Begriff: Dividende",
-"say": "Zum Lernen, der Begriff des Tages: Dividende. Eine Dividende ist ein Teil des Gewinns, den die Firma an ihre Aktionäre auszahlt, meist pro Quartal oder einmal im Jahr. Wachstumsfirmen zahlen oft keine Dividende, weil sie das Geld wieder investieren.",
-"audio": {
-"file": "sendung/2026-11-12-t_11.mp3",
-"hash": "854a0edfb5548d56",
-"dur": 18.9
-}
-},
-{
-"name": "Schluss",
-"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
-"audio": {
-"file": "sendung/2026-11-12-t_12.mp3",
-"hash": "cc4bc23e3e69d9dd",
-"dur": 11.5
-}
 }
 ],
-"dur": 416.1,
-"full": {
-"file": "sendung/2026-11-12-t_full.mp3",
-"dur": 416.1,
-"marks": [
-[
-0,
-0.0
-],
-[
-1,
-29.8
-],
-[
-2,
-78.5
-],
-[
-3,
-112.1
-],
-[
-4,
-157.0
-],
-[
-5,
-189.1
-],
-[
-6,
-223.9
-],
-[
-7,
-257.7
-],
-[
-8,
-299.0
-],
-[
-9,
-333.0
-],
-[
-10,
-361.0
-],
-[
-11,
-385.7
-],
-[
-12,
-404.6
-]
-]
-}
-}
-],
-"generated_at": "2026-11-27T14:08:57Z",
+"generated_at": "2026-11-28T15:58:28Z",
 "voice": "de-CH-LeniNeural",
 "source": "Yahoo Finance, SEC EDGAR, Schlagzeilen (Google News u.a.); Text: Gemini Gratis-Kontingent oder Vorlage",
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@683c2dfa80f4bb7e85b5748a138e5dd5f1b7a3ef/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@047c6fff457259f68019870353aa2f14e150e75f/data/audio/"
 }
