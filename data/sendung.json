@@ -1,6 +1,200 @@
 {
 "episodes": [
 {
+"id": "2026-11-30-t",
+"kind": "tag",
+"date": "2026-11-30",
+"title": "Morgen-Sendung, Montag, dreissigsten November",
+"generated_at": "2026-11-30T15:58:19Z",
+"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
+"chapters": [
+{
+"name": "Begrüssung",
+"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Montag, dreissigsten November. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
+"audio": {
+"file": "sendung/2026-11-30-t_00.mp3",
+"hash": "9dd42c1dfce39ccd",
+"dur": 29.8
+}
+},
+{
+"name": "Markt kurz",
+"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei plus eins Komma sechs Prozent gegenüber dem Vortag. In deiner Liste am stärksten: SK Hynix mit plus vierzehn Komma sechs Prozent, Seagate Technology mit plus sieben Komma neun Prozent, Micron mit plus sieben Komma sechs Prozent. Am schwächsten: BioNTech mit minus zwei Prozent, JD.com mit minus eins Komma zwei Prozent. Zum Thema Exportkontrollen meldet Bloomberg.com: Die USA erwägen strengere Chipbeschränkungen im Vorfeld der Aussage von Huang von Nvidia. Zum Thema Schweizer Börse meldet Cash: Börse im Live-Ticker: Schweizer Aktienmarkt und Wall Street im Blick.",
+"audio": {
+"file": "sendung/2026-11-30-t_01.mp3",
+"hash": "29eaa781ecd0fd11",
+"dur": 54.1
+}
+},
+{
+"name": "Nvidia",
+"sym": "NVDA",
+"say": "Zur Aktie Nvidia. Nvidia hat Berichte ueber neuen Ärger und Probleme mit verbotenen KI-Chips in China im Zusammenhang mit Gigabyte erhalten. Bei Nvidia fliesst weiter Kapital von Anlegern im November ein, während auch Konkurrenten wie Amazon mit Trainium in den Markt drängen. Nvidia bleibt ein zentraler Name im Technologiebereich, auch wenn das Unternehmen in China und durch den Wettbewerb Gegenwind spürt. Nvidia muss sich diesen neuen Herausforderungen stellen. Meine Einordnung aus diesen Meldungen: Sie könnten Nvidia eher schwächen. Das war Nvidia.",
+"audio": {
+"file": "sendung/2026-11-30-t_02.mp3",
+"hash": "8ecbb5a60192f209",
+"dur": 40.6
+}
+},
+{
+"name": "Amazon",
+"sym": "AMZN",
+"say": "Zur Aktie Amazon. Amazon bereitet sich darauf vor, seine KI-Chips der Trainium-Reihe an externe Kunden zu verkaufen und nimmt dabei unter anderem Nvidia ins Visier. Im Bereich der KI-Spezialisten wurde zudem SoftwareONE von Amazon ausgezeichnet. Bei Amazon gibt es zudem Diskussionen über mögliche Lizenzgebühren für Abonnenten in Grossbritannien. Amazon zeigt mit seinen ambitionierten Chip-Plänen starke Aktivitäten im KI-Sektor. Die Meldungen zu den neuen Chip-Geschäften und Auszeichnungen könnten stärken. Das war Amazon.",
+"audio": {
+"file": "sendung/2026-11-30-t_03.mp3",
+"hash": "3ea5c528d3cbd0ba",
+"dur": 40.9
+}
+},
+{
+"name": "Palantir",
+"sym": "PLTR",
+"say": "Zur Aktie Palantir. Polen hat offiziell einen Vertrag mit Palantir unterzeichnet, um dessen KI-Software im gesamten Militär einzusetzen. Palantir liefert damit wichtige Verteidigungssoftware an europäische Partner. Diese Vereinbarung unterstreicht die Rolle von Palantir im Bereich der militärischen Künstlichen Intelligenz. Für Palantir ist dieser Grossauftrag aus Polen ein bedeutender Schritt. Die Meldungen über den neuen Militärvertrag könnten stärken. Das war Palantir.",
+"audio": {
+"file": "sendung/2026-11-30-t_04.mp3",
+"hash": "b174097209a69844",
+"dur": 37.2
+}
+},
+{
+"name": "Microsoft",
+"sym": "MSFT",
+"say": "Zur Aktie Microsoft. Microsoft wird in Berichten im Zusammenhang mit Investitionen und Portfoliostrukturierungen von Anlegern erwähnt. Zudem hat Microsoft Cyber Monday-Angebote mitgeteilt. Operativ verweist ein Bericht auf hohe Mittelzuflüsse bei Microsoft. Konkrete neue Produktankündigungen oder Aufträge gibt es in den aktuellen Schlagzeilen für Microsoft jedoch kaum. Die vorliegenden Meldungen sind zu dünn, um einen klaren Trend abzuleiten. Ob das Microsoft stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Microsoft.",
+"audio": {
+"file": "sendung/2026-11-30-t_05.mp3",
+"hash": "02147b3a9b03570f",
+"dur": 42.7
+}
+},
+{
+"name": "Meta",
+"sym": "META",
+"say": "Zur Aktie Meta. Meta plant möglicherweise, mit einem Projekt namens Muse eine neue Einnahmequelle zu erschliessen. Zudem wird Meta in Berichten über Investorenaktivitäten und Handelsaktivitäten von Einzelhändlern genannt. Meta veranstaltet ausserdem Kreativ-Events im House of Instagram. Die Aussicht auf eine neue Einnahmequelle durch Muse könnte Meta zusätzliche Impulse geben. Die Meldung über Muse könnte staerken. Meine Einordnung aus diesen Meldungen: Sie könnten Meta eher stärken. Das war Meta.",
+"audio": {
+"file": "sendung/2026-11-30-t_06.mp3",
+"hash": "8222741bffc1ecdb",
+"dur": 40.3
+}
+},
+{
+"name": "Siemens Energy",
+"sym": "SMEGF",
+"say": "Zur Aktie Siemens Energy. Siemens Energy verzeichnet eine starke Auftragspipeline sowie optimistische Aussichten für die Kapazitätserweiterung. Gestützt wird dies durch starke Q4-Ergebnisse und positive Brokerage-Analysen für Siemens Energy India. Auch der Übertragungsinvestitionszyklus wird im Zusammenhang mit Siemens Energy genannt. Die robusten Aussichten und die starke Auftragspipeline untermauern das Wachstum. Diese positiven operativen Nachrichten könnten staerken. Meine Einordnung aus diesen Meldungen: Sie könnten Siemens Energy eher stärken. Das war Siemens Energy.",
+"audio": {
+"file": "sendung/2026-11-30-t_07.mp3",
+"hash": "8d3013fa9c3c11fc",
+"dur": 44.1
+}
+},
+{
+"name": "Marvell",
+"sym": "MRVL",
+"say": "Zur Aktie Marvell. Marvell steht im Fokus von Investoren im Vorfeld der Veröffentlichung der Quartalsergebnisse zum abgelaufenen Jahresviertel. Zu Marvell wurden zudem neue Kaufempfehlungen und Analysen veröffentlicht. Marvell wird in Marktberichten zur aktuellen Jahresendrallye genannt. Konkrete neue Produkte oder Aufträge nennen die Schlagzeilen jedoch nicht im Detail. Die vorliegenden Meldungen sind daher etwas zu duenn für eine klare Tendenz. Ob das Marvell staerkt oder schwaecht, ist aus den Meldungen noch unklar. Das war Marvell.",
+"audio": {
+"file": "sendung/2026-11-30-t_08.mp3",
+"hash": "8033c4fa87c2c03b",
+"dur": 42.4
+}
+},
+{
+"name": "Broadcom",
+"sym": "AVGO",
+"say": "Zur Aktie Broadcom. Broadcom treibt das Wachstum im Bereich der KI-Chips weiter an und erweitert seine Wachstumsaussichten. Gleichzeitig gab es Berichte ueber eine Kuerzung bei Google-Chip-Orders fuer Broadcom. Dennoch fuehrt Broadcom laut Marktberichten das Wachstum bei Halbleitern an. Die Erweiterung der Aussichten zeigt die Staerke von Broadcom im Chip-Segment. Meine Einordnung aus diesen Meldungen lautet, dass dies Broadcom trotz einzelner Kuerzungen eher staerken koennte. Das war Broadcom.",
+"audio": {
+"file": "sendung/2026-11-30-t_09.mp3",
+"hash": "56f0a66114f5482a",
+"dur": 36.9
+}
+},
+{
+"name": "Quartalszahlen diese Woche",
+"say": "Quartalszahlen diese Woche. Diese Firmen aus deiner Liste melden ihre Quartalszahlen. Zur Aktie Marvell: Zahlen Dienstag, am ersten Dezember. Die Analysten erwarten im Schnitt einen Gewinn je Aktie von ein Dollar und zehn Cent. Beim Umsatz erwarten sie rund drei Komma zwei Milliarden Dollar.",
+"audio": {
+"file": "sendung/2026-11-30-t_10.mp3",
+"hash": "4fa5a8034fb78b09",
+"dur": 23.6
+}
+},
+{
+"name": "Begriff: Freier Cashflow",
+"say": "Zum Lernen, der Begriff des Tages: Freier Cashflow. Der freie Cashflow ist das Geld, das nach allen Ausgaben und Investitionen wirklich übrig bleibt. Damit kann eine Firma Schulden abbauen, Aktien zurückkaufen oder Dividenden zahlen.",
+"audio": {
+"file": "sendung/2026-11-30-t_11.mp3",
+"hash": "362fff8fc4ef59e0",
+"dur": 17.9
+}
+},
+{
+"name": "Schluss",
+"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
+"audio": {
+"file": "sendung/2026-11-30-t_12.mp3",
+"hash": "cc4bc23e3e69d9dd",
+"dur": 11.5
+}
+}
+],
+"dur": 462.0,
+"full": {
+"file": "sendung/2026-11-30-t_full.mp3",
+"dur": 461.9,
+"marks": [
+[
+0,
+0.0
+],
+[
+1,
+29.8
+],
+[
+2,
+83.9
+],
+[
+3,
+124.5
+],
+[
+4,
+165.4
+],
+[
+5,
+202.6
+],
+[
+6,
+245.3
+],
+[
+7,
+285.6
+],
+[
+8,
+329.7
+],
+[
+9,
+372.1
+],
+[
+10,
+409.0
+],
+[
+11,
+432.6
+],
+[
+12,
+450.5
+]
+]
+}
+},
+{
 "id": "2026-11-28-w",
 "kind": "woche",
 "date": "2026-11-28",
@@ -2566,204 +2760,10 @@
 ]
 ]
 }
-},
-{
-"id": "2026-11-13-t",
-"kind": "tag",
-"date": "2026-11-13",
-"title": "Morgen-Sendung, Freitag, dreizehnten November",
-"generated_at": "2026-11-13T12:29:52Z",
-"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
-"chapters": [
-{
-"name": "Begrüssung",
-"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Freitag, dreizehnten November. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
-"audio": {
-"file": "sendung/2026-11-13-t_00.mp3",
-"hash": "7718db85b65cea2b",
-"dur": 29.9
-}
-},
-{
-"name": "Markt kurz",
-"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei minus null Komma vier Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Broadcom mit plus fünf Komma fünf Prozent, GE Vernova mit plus eins Komma drei Prozent, BKW mit plus eins Prozent. Am schwächsten: SoftBank mit minus fünf Komma sechs Prozent, Oklo mit minus fünf Komma fünf Prozent. Zum Thema Zölle meldet The Globe and Mail: Die Amerikaner haben gesprochen, und Trumps Handelskrieg gegen Kanada könnte Geschichte sein. Zum Thema Exportkontrollen meldet CNBC: Der Nvidia-Skandal lockt Handelsminister Lutnick an, der sich Berichten zufolge bereit erklärt, über Chipverkäufe in China auszusagen.",
-"audio": {
-"file": "sendung/2026-11-13-t_01.mp3",
-"hash": "aa99ed731ee9a2a0",
-"dur": 55.5
-}
-},
-{
-"name": "Nvidia",
-"sym": "NVDA",
-"say": "Zur Aktie Nvidia. Anleger wägen aktuell den Abgang von CEO Jensen Huang ab. Dennoch verzeichnete Nvidia Rekordkäufe zur Eröffnungsstunde, da Investoren den Rückgang kaufen. Die Nvidia Aktie bewegte sich nach den Nachrichten kaum. Nvidia bewältigt damit die Nachfolgefrage. Ob das Nvidia stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Nvidia.",
-"audio": {
-"file": "sendung/2026-11-13-t_02.mp3",
-"hash": "7177c9879fc5a31c",
-"dur": 29.5
-}
-},
-{
-"name": "Microsoft",
-"sym": "MSFT",
-"say": "Zur Aktie Microsoft. Das Unternehmen arbeitet mit einem neuen KI-Modell daran, dass Schotter den Klimawandel bekämpfen könnte. Zudem gibt es eine neue Partnerschaft mit Cerebras, um über OpenAI hinaus zu diversifizieren. Microsoft kooperiert ausserdem mit FPT, welche als Gewinner des Microsoft Malaysia Partner of the Year 2026 ausgezeichnet wurden. Meine Einordnung aus diesen Meldungen: Sie könnten Microsoft eher stärken. Das war Microsoft.",
-"audio": {
-"file": "sendung/2026-11-13-t_03.mp3",
-"hash": "2e23f5cb0858dfe8",
-"dur": 36.5
-}
-},
-{
-"name": "Applied Materials",
-"sym": "AMAT",
-"say": "Zur Aktie Applied Materials. Das Unternehmen prognostiziert aufgrund der starken Nachfrage nach KI-Chips einen über den Schätzungen liegenden Quartalsumsatz. Applied Materials übertraf zudem die Ziele für das vierte Quartal des Geschäftsjahres aufgrund starker Chip-Gear-Verkäufe. Applied Materials plant ausserdem, die Produktion bis 2028 zu verdoppeln. Meine Einordnung aus diesen Meldungen: Sie könnten Applied Materials eher stärken. Das war Applied Materials.",
-"audio": {
-"file": "sendung/2026-11-13-t_04.mp3",
-"hash": "b2a6c6516744c816",
-"dur": 37.5
-}
-},
-{
-"name": "Broadcom",
-"sym": "AVGO",
-"say": "Zur Aktie Broadcom. Die Broadcom Aktien steigen, da kundenspezifische KI-Chips nach einer Nvidia Umstellung an Attraktivität gewinnen. Broadcom erhält nach dem Ausscheiden eines rivalisierenden CEO eine neue KI-Eröffnung. Analyst Tom Lee sieht die Broadcom Aktien an der Spitze einer Chip-Rallye. Meine Einordnung aus diesen Meldungen: Sie könnten Broadcom eher stärken. Das war Broadcom.",
-"audio": {
-"file": "sendung/2026-11-13-t_05.mp3",
-"hash": "6504cdb2b331ac9d",
-"dur": 29.7
-}
-},
-{
-"name": "Rolls-Royce",
-"sym": "RYCEY",
-"say": "Zur Aktie Rolls-Royce. Die Neunmonatsbestellungen für Rolls-Royce sind gestiegen und das Unternehmen bestätigt die Prognose für das Geschäftsjahr sechsundzwanzig. Rolls-Royce startet zudem ein beschleunigtes Aktienrückkaufprogramm im Wert von bis zu rund zwei Milliarden Dollar. Die Triebwerksbestellungen bei Rolls-Royce sind stark angestiegen. Meine Einordnung aus diesen Meldungen: Sie könnten Rolls-Royce eher stärken. Das war Rolls-Royce.",
-"audio": {
-"file": "sendung/2026-11-13-t_06.mp3",
-"hash": "e9878b9a8ad6fa69",
-"dur": 32.5
-}
-},
-{
-"name": "Intel",
-"sym": "INTC",
-"say": "Zur Aktie Intel. Intel und RadixArk arbeiten zusammen, um offene KI-Inferenz auf Intel Plattformen voranzutreiben. Intel trat zudem dem SGLang-Konsortium von LMSYS Org bei, um Open-Source-KI-Inferenz voranzutreiben. Intel verzeichnete im Handel Kursrückgänge, während der CEO-Abgang eines Konkurrenten für Unruhe sorgte. Ob das Intel stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Intel.",
-"audio": {
-"file": "sendung/2026-11-13-t_07.mp3",
-"hash": "2d6bd6066fffb1f1",
-"dur": 34.3
-}
-},
-{
-"name": "Meta",
-"sym": "META",
-"say": "Zur Aktie Meta gibt es neue Meldungen. Die neuen Vereinbarungen von Meta bringen saubere Fertigung in die Lieferketten von Rechenzentren. Meta schloss sich zudem dem SGLang-Konsortium an, um Open-Source-KI-Inferenz voranzutreiben. Diskutiert wird im Markt ausserdem ein ausserbilanzieller KI-Deal von Meta im Wert von siebenundzwanzig Milliarden Dollar. Diese Entwicklungen sind für die Aktie von Bedeutung, da sie die strategische Ausrichtung und die Partnerschaften des Unternehmens betreffen. Das war Meta.",
-"audio": {
-"file": "sendung/2026-11-13-t_08.mp3",
-"hash": "0315dbdd2c7db5b6",
-"dur": 37.1
-}
-},
-{
-"name": "Siemens Energy",
-"sym": "SMEGF",
-"say": "Zur Aktie von Siemens Energy gibt es ebenfalls Neuigkeiten. Die Siemens Energy Aktie kann Rekordzahlen vorweisen und zahlt eine Dividende. Ausserdem gibt es bei Siemens Energy einen neuen Namen. Der Handelsstart zeigte sich mit einem leichten Plus. Solche Nachrichten können für die Einschätzung der wirtschaftlichen Verfassung des Unternehmens wichtig sein. Das war Siemens Energy.",
-"audio": {
-"file": "sendung/2026-11-13-t_09.mp3",
-"hash": "0334750d439fa7b5",
-"dur": 27.8
-}
-},
-{
-"name": "Quartalszahlen diese Woche",
-"say": "Kommen wir zu den Quartalszahlen dieser Woche. In diesem Zeitraum sind für deine Aktien keine Quartalszahlen angekündigt.",
-"audio": {
-"file": "sendung/2026-11-13-t_10.mp3",
-"hash": "bbc2dd8fc222fb2b",
-"dur": 9.4
-}
-},
-{
-"name": "Begriff: Volatilität",
-"say": "Zum Lernen, der Begriff des Tages: Volatilität. Volatilität beschreibt, wie stark ein Kurs schwankt. Eine volatile Aktie kann an einem Tag zehn Prozent steigen oder fallen. Mehr Schwankung heisst mehr Chance, aber auch mehr Risiko.",
-"audio": {
-"file": "sendung/2026-11-13-t_11.mp3",
-"hash": "0bd2337a80eb5ce4",
-"dur": 19.2
-}
-},
-{
-"name": "Schluss",
-"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
-"audio": {
-"file": "sendung/2026-11-13-t_12.mp3",
-"hash": "cc4bc23e3e69d9dd",
-"dur": 11.5
-}
 }
 ],
-"dur": 390.4,
-"full": {
-"file": "sendung/2026-11-13-t_full.mp3",
-"dur": 390.3,
-"marks": [
-[
-0,
-0.0
-],
-[
-1,
-29.9
-],
-[
-2,
-85.4
-],
-[
-3,
-114.9
-],
-[
-4,
-151.4
-],
-[
-5,
-188.9
-],
-[
-6,
-218.6
-],
-[
-7,
-251.1
-],
-[
-8,
-285.4
-],
-[
-9,
-322.5
-],
-[
-10,
-350.3
-],
-[
-11,
-359.7
-],
-[
-12,
-378.9
-]
-]
-}
-}
-],
-"generated_at": "2026-11-28T15:58:28Z",
+"generated_at": "2026-11-30T15:58:19Z",
 "voice": "de-CH-LeniNeural",
 "source": "Yahoo Finance, SEC EDGAR, Schlagzeilen (Google News u.a.); Text: Gemini Gratis-Kontingent oder Vorlage",
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@fd6431b3a69af3420487b3b501c2990fed61347b/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@28655d3db8191da92ba6314545b996e8a08c6809/data/audio/"
 }
