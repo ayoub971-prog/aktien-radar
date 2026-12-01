@@ -1,6 +1,200 @@
 {
 "episodes": [
 {
+"id": "2026-12-01-t",
+"kind": "tag",
+"date": "2026-12-01",
+"title": "Morgen-Sendung, Dienstag, ersten Dezember",
+"generated_at": "2026-12-01T22:57:50Z",
+"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
+"chapters": [
+{
+"name": "Begrüssung",
+"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Dienstag, ersten Dezember. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
+"audio": {
+"file": "sendung/2026-12-01-t_00.mp3",
+"hash": "2f0bbe2d66d90d5a",
+"dur": 29.6
+}
+},
+{
+"name": "Markt kurz",
+"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei plus null Komma sechs Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Bloom Energy mit plus achtzehn Prozent, Seagate Technology mit plus zehn Komma sechs Prozent, Hyliion mit plus sechs Komma sieben Prozent. Am schwächsten: JD.com mit minus zwei Komma acht Prozent, ServiceNow mit minus zwei Komma drei Prozent. Zum Thema Exportkontrollen meldet The Globe and Mail: Jensen Huang von Nvidia muss sich dem Kongress stellen, während die Ermittlungen wegen einer Affäre mit einem mutmasslichen chinesischen Spion beginnen. Zum Thema Exportkontrollen meldet Handelsblatt: Nvidia-Chips und Nvidia-Affäre. Dokumente werfen Fragen zu Exportkontrollen auf.",
+"audio": {
+"file": "sendung/2026-12-01-t_01.mp3",
+"hash": "357edfeb61324073",
+"dur": 58.5
+}
+},
+{
+"name": "Bloom Energy",
+"sym": "BE",
+"say": "Zur Aktie Bloom Energy. Das Unternehmen profitiert von einem grossen SpaceX-Deal, bei dem SpaceX Brennstoffzellen für ein KI-Rechenzentrum in Texas einsetzt. Bloom Energy treibt dieses Grossprojekt für eine gigantische Strominstallation mit SpaceX voran. Die Bloom Energy-Aktie verzeichnet im Zuge dieses SpaceX-Deals starke Kursbewegungen. Meine Einordnung aus diesen Meldungen: Sie könnten Bloom Energy eher stärken. Das war Bloom Energy.",
+"audio": {
+"file": "sendung/2026-12-01-t_02.mp3",
+"hash": "65a49c0a7e2b1993",
+"dur": 33.9
+}
+},
+{
+"name": "Nvidia",
+"sym": "NVDA",
+"say": "Zur Aktie Nvidia. Nvidia hat eine mehrjährige KI-Inferenz-Partnerschaft mit Cerebras und erweitert zudem die Zusammenarbeit mit CrowdStrike für Falcon Guardian. Ausserdem startet Nvidia gemeinsam mit SpaceX die Weltraum-Computing-Plattform Vera Rubin. Die Nvidia-Aktie wird in diesem Zusammenhang bei neuen technologischen Projekten und Partnerschaften eingesetzt. Meine Einordnung aus diesen Meldungen: Sie könnten Nvidia eher stärken. Das war Nvidia.",
+"audio": {
+"file": "sendung/2026-12-01-t_03.mp3",
+"hash": "d5fb9d315c1692eb",
+"dur": 34.3
+}
+},
+{
+"name": "Marvell",
+"sym": "MRVL",
+"say": "Zur Aktie Marvell. Die Nachrichten zu Marvell drehen sich vor allem um anstehende Q3-Ergebnisse und Bedenken von Anlegern bezueglich Übernahmen und Aktienverkäufen. Marvell steht im Fokus von Investoren, während eine milliardenschwere Lumentum-Wette im Raum steht. Marvell bereitet sich auf die Veröffentlichung der Quartalsergebnisse vor. Ob das Marvell stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Marvell.",
+"audio": {
+"file": "sendung/2026-12-01-t_04.mp3",
+"hash": "43197eba25b8d035",
+"dur": 33.3
+}
+},
+{
+"name": "Amazon",
+"sym": "AMZN",
+"say": "Zur Aktie Amazon. Amazon hat mit AWS auf einer Jahreskonferenz einen neuen Software-Bugfinder vorgestellt und testet Quick Docs. Ausserdem bereitet Amazon vor, KI-Chips an externe Kunden zu verkaufen, womit AWS eine neue KI-Herausforderung startet. Amazon baut damit seine Produktpalette im Bereich Software und KI aus. Meine Einordnung aus diesen Meldungen: Sie könnten Amazon eher stärken. Das war Amazon.",
+"audio": {
+"file": "sendung/2026-12-01-t_05.mp3",
+"hash": "77366b6b31c4becc",
+"dur": 34.2
+}
+},
+{
+"name": "Broadcom",
+"sym": "AVGO",
+"say": "Zur Aktie Broadcom. Zu Broadcom gibt es aktuell keine konkreten Produkt- oder Projektmeldungen in den Schlagzeilen, sondern vor allem Analystenwechsel als Top-Chip-Wahl. Die Schlagzeilen zu Broadcom sind in Bezug auf eigene operative Produkte daher recht duenn. Broadcom verzeichnet vor anstehenden Ergebnissen vor allem Aufmerksamkeit an der Börse. Ob das Broadcom stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Broadcom.",
+"audio": {
+"file": "sendung/2026-12-01-t_06.mp3",
+"hash": "eb5a3ab07d025f42",
+"dur": 33.8
+}
+},
+{
+"name": "SK Hynix",
+"sym": "HY9H.MU",
+"say": "Zur Aktie SK Hynix. SK Hynix plant eine erste Fabrik in den USA und baut seine Präsenz bei Speicherchips aus. Berichte über ein Speicherchip-Werk in Ohio zeugen von neuen Investitionsprojekten bei SK Hynix. SK Hynix treibt damit den Ausbau der Produktion voran. Meine Einordnung aus diesen Meldungen: Sie könnten SK Hynix eher stärken. Das war SK Hynix.",
+"audio": {
+"file": "sendung/2026-12-01-t_07.mp3",
+"hash": "6f31554cac288ede",
+"dur": 30.7
+}
+},
+{
+"name": "BioNTech",
+"sym": "BNTX",
+"say": "Zur Aktie BioNTech. Bei BioNTech findet ein Führungswechsel statt, bei dem unter anderem die Gründer ausgeschieden sind. Zu neuen Produkten, Aufträgen oder Partnern enthält die Nachricht kaum konkrete Details, weshalb die Meldungen zu BioNTech recht duenn ausfallen. BioNTech stellt sich nach dem Weggang der Führung neu auf. Ob das BioNTech stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war BioNTech.",
+"audio": {
+"file": "sendung/2026-12-01-t_08.mp3",
+"hash": "9c1b4715c52ba286",
+"dur": 32.0
+}
+},
+{
+"name": "Microsoft",
+"sym": "MSFT",
+"say": "Zur Aktie Microsoft. Microsoft profitiert von einer Integration mit Persistent Foundry fur ein neues Engineering-Programm zur Beschleunigung von Enterprise Agentic AI. Gleichzeitig nutzt Microsoft KI, um Afrikas Landwirten und Regierungen bei der Klimaunsicherheit zu helfen. Microsoft bekommt zudem Konkurrenz durch AWS im Bereich Microsoft Office. Meine Einordnung aus diesen Meldungen: Sie koennen Microsoft eher staerken. Das war Microsoft.",
+"audio": {
+"file": "sendung/2026-12-01-t_09.mp3",
+"hash": "1a2c820e711b77d7",
+"dur": 36.0
+}
+},
+{
+"name": "Quartalszahlen diese Woche",
+"say": "Quartalszahlen diese Woche. Diese Firmen aus deiner Liste melden ihre Quartalszahlen. Zur Aktie Marvell: Zahlen Dienstag, am ersten Dezember. Die Analysten erwarten im Schnitt einen Gewinn je Aktie von ein Dollar und zehn Cent. Beim Umsatz erwarten sie rund drei Komma zwei Milliarden Dollar.",
+"audio": {
+"file": "sendung/2026-12-01-t_10.mp3",
+"hash": "4fa5a8034fb78b09",
+"dur": 23.6
+}
+},
+{
+"name": "Begriff: Aktienrückkauf",
+"say": "Zum Lernen, der Begriff des Tages: Aktienrückkauf. Bei einem Aktienrückkauf kauft die Firma eigene Aktien an der Börse zurück. Dadurch gibt es weniger Aktien, und der Gewinn verteilt sich auf weniger Stücke. Das stützt oft den Kurs.",
+"audio": {
+"file": "sendung/2026-12-01-t_11.mp3",
+"hash": "f90c52b498b72857",
+"dur": 17.7
+}
+},
+{
+"name": "Schluss",
+"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
+"audio": {
+"file": "sendung/2026-12-01-t_12.mp3",
+"hash": "cc4bc23e3e69d9dd",
+"dur": 11.5
+}
+}
+],
+"dur": 409.1,
+"full": {
+"file": "sendung/2026-12-01-t_full.mp3",
+"dur": 409.1,
+"marks": [
+[
+0,
+0.0
+],
+[
+1,
+29.6
+],
+[
+2,
+88.1
+],
+[
+3,
+122.0
+],
+[
+4,
+156.3
+],
+[
+5,
+189.6
+],
+[
+6,
+223.8
+],
+[
+7,
+257.6
+],
+[
+8,
+288.3
+],
+[
+9,
+320.3
+],
+[
+10,
+356.3
+],
+[
+11,
+379.9
+],
+[
+12,
+397.6
+]
+]
+}
+},
+{
 "id": "2026-11-30-t",
 "kind": "tag",
 "date": "2026-11-30",
@@ -2551,219 +2745,10 @@
 ]
 ]
 }
-},
-{
-"id": "2026-11-14-w",
-"kind": "woche",
-"date": "2026-11-14",
-"title": "Wochenrückblick, Samstag, vierzehnten November",
-"generated_at": "2026-11-14T07:53:41Z",
-"writer": "Gemini (Gratis-Kontingent) 9 Firmen, Rest Vorlage",
-"chapters": [
-{
-"name": "Begrüssung",
-"say": "Willkommen zum Wochenrückblick vom Aktien-Radar, heute Samstag, vierzehnten November. Wir gehen deine Aktien einzeln durch: Kurs der Woche in Dollar, neue Bewertungen von Banken und die wichtigsten Firmen-Meldungen. Danach der Kalender der Quartalszahlen für nächste Woche und ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
-"audio": {
-"file": "sendung/2026-11-14-w_00.mp3",
-"hash": "7194bb0fc45edb34",
-"dur": 30.6
-}
-},
-{
-"name": "Nvidia",
-"sym": "NVDA",
-"say": "Zur Aktie Nvidia. Nvidia bereitet sich auf den ersten Bericht des KI-Chipherstellers ohne Jensen Huang vor, da Jensen Huang gerade von Nvidia zurückgetreten ist. Der Rücktritt von Jensen Huang beschäftigt die Anleger und wirft Fragen über die Zukunft von Nvidia auf. Zudem steht eine enge Verbindung zwischen Nvidia und einer Firma von Lutnicks Söhnen im Fokus von Fragen zu einem Spionageskandal. Die Nvidia-Aktie steigt nur wenige Zentimeter, da die Anleger weiterhin den Abgang von Jensen Huang abwägen. Dies könnte schwächen, da der unvorhergesehene Abgang des Chefs und Fragen to Skandalen Unsicherheit bringen. Der Kurs von Nvidia veränderte sich in den letzten fünf Handelstagen um minus zwei Komma null Prozent auf einhundertzweiundsechzig Dollar und fünfundachtzig Cent. Das war Nvidia.",
-"audio": {
-"file": "sendung/2026-11-14-w_01.mp3",
-"hash": "5fb6713eee533f1b",
-"dur": 56.8
-}
-},
-{
-"name": "Microsoft",
-"sym": "MSFT",
-"say": "Zur Aktie Microsoft. Ein neuer Ausfall des Microsoft-Dienstes hat dem Software-Riesen Microsoft ein blaues Auge verpasst. Ausserdem gibt es eine neue Microsoft-Partnerschaft mit Cerebras und eine fünfjährige strategische Partnerschaft zwischen der Ohio State University und Microsoft. Diese Partnerschaft soll Innovationen in den Bereichen klinische Versorgung, Bildung und Forschung beschleunigen. Microsoft muss sich zusätzlich neuer Konkurrenz durch Anthropic bei Bürosoftware stellen. Dies könnte stärken, da neue Partnerschaften und Innovationen die Geschäfte antreiben, auch wenn Dienstausfälle stören. Der Kurs von Microsoft veränderte sich in den letzten fünf Handelstagen um plus null Komma zwei Prozent auf fünfhundertdreiundzwanzig Dollar und achtundachtzig Cent. Diese Woche gab es zu Microsoft keine neuen Bewertungen von Banken in den Daten. Das war Microsoft.",
-"audio": {
-"file": "sendung/2026-11-14-w_02.mp3",
-"hash": "8decb8242248532f",
-"dur": 63.5
-}
-},
-{
-"name": "Applied Materials",
-"sym": "AMAT",
-"say": "Zur Aktie Applied Materials. Applied Materials übertraf die Ziele für das vierte Quartal des Geschäftsjahres aufgrund starker Chip-Gear-Verkäufe. Ausserdem prognostiziert Applied Materials aufgrund der starken Nachfrage nach KI-Chips einen über den Schätzungen liegenden Quartalsumsatz. Die Aktie von Applied Materials rutscht zwar nach Rekordergebnissen im vierten Quartal ab, wird aber durch die starke Nachfrage nach Speicherchips und Advanced Packaging unterstützt. Dies könnte stärken, da Rekordergebnisse und starke Nachfrage nach Chips wichtige Geschäftstreiber sind. Der Kurs von Applied Materials veränderte sich in den letzten fünf Handelstagen um minus zwei Komma sieben Prozent auf dreihundertsiebzig Dollar und fünfzig Cent. Das war Applied Materials.",
-"audio": {
-"file": "sendung/2026-11-14-w_03.mp3",
-"hash": "f0bb3b177ac48369",
-"dur": 56.0
-}
-},
-{
-"name": "Broadcom",
-"sym": "AVGO",
-"say": "Zur Aktie Broadcom. Broadcom trägt zum VM API Open Source-Projekt zur Cloud Native Computing Foundation bei. Anthropic liefert grossartige Neuigkeiten für Investoren von Broadcom, während Anleger auf Broadcom reagieren können, wenn Nvidia-Konkurrenten an Aufmerksamkeit gewinnen. Aktien von Broadcom und anderen stehen möglicherweise vor neuen US-Prüfungen. Zudem wurde Broadcom von Redburn aufgrund begrenzten Neubewertungspotenzials auf Neutral herabgestuft. Dies könnte unklar sein, da positive Open Source-Beiträge und KI-Themen auf Gegenwind durch Herabstufungen und Prüfungen treffen. Der Kurs von Broadcom veränderte sich in den letzten fünf Handelstagen um minus vier Komma acht Prozent auf dreihundertsiebenundvierzig Dollar und ein Cent. Das war Broadcom.",
-"audio": {
-"file": "sendung/2026-11-14-w_04.mp3",
-"hash": "3fc375a180ae713c",
-"dur": 58.6
-}
-},
-{
-"name": "Meta",
-"sym": "META",
-"say": "Zur Aktie Meta. Die neuen Vereinbarungen von Meta bringen saubere Fertigung in die Lieferketten von Rechenzentren. Meta testet zudem eine Prognosemarkt-App für Mitarbeiter, und die Aktie von Meta Platforms verzeichnet Kursbewegungen. Form Energy holt die Meta-Veteranen Lori Goler und Jon McNeill in den Vorstand, während Oklo und Centrus die Kraftstoffversorgung für das Aurora-Kraftwerk in Ohio sichern. Dies könnte stärken, da saubere Energievereinbarungen für Rechenzentren und neue Mitarbeiter wichtige Impulse für Meta liefern. Der Kurs von Meta veränderte sich in den letzten fünf Handelstagen um plus zwei Komma neun Prozent auf sechshunderteinundvierzig Dollar und neunundsechzig Cent. Diese Woche gab es zu Meta keine neuen Bewertungen von Banken in den Daten. Das war Meta.",
-"audio": {
-"file": "sendung/2026-11-14-w_05.mp3",
-"hash": "05979f49feee9ed8",
-"dur": 58.2
-}
-},
-{
-"name": "Intel",
-"sym": "INTC",
-"say": "Zur Aktie Intel. Intel und RadixArk arbeiten zusammen, um offene KI-Inferenz auf Intel-Plattformen voranzutreiben. Intel steigt auf einer breiteren Chip-Rallye, da die Nachfrage nach KI-Infrastruktur die Halbleiteraktien ankurbelt. Die Warnung des Intel-CEOs bietet zudem ein Signal fuer Investoren im Jahr 2027. Gleichzeitig machen moegliche Branchenentwicklungen wie der Ausstieg von Chef Huang Chip-Aktien nervoes, wovon auch Intel betroffen ist. Dies koennte staerken, da neue Kooperationen bei offener KI und die Nachfrage nach KI-Infrastruktur Intel unterstuetzen. Der Kurs von Intel veränderte sich in den letzten fünf Handelstagen um minus zwei Komma fünf Prozent auf neunundfünfzig Dollar und sechsundsechzig Cent. Meine Einordnung aus diesen Meldungen: Sie könnten Intel eher stärken. Das war Intel.",
-"audio": {
-"file": "sendung/2026-11-14-w_06.mp3",
-"hash": "9aedb3112b3a7459",
-"dur": 62.2
-}
-},
-{
-"name": "Siemens Energy",
-"sym": "SMEGF",
-"say": "Zur Aktie Siemens Energy. Siemens Energy meldet ein Rekordjahr und strebt bis 2030 eine Marge von zwanzig bis zweiundzwanzig Prozent an. Die Siemens Energy AG verzeichnete im vierten Quartal Rekordergebnisse. Dies fuehrte zu einem Kursfeuerwerk bei Siemens Energy und der Feier von Deutschlands neuem Energie-Giganten. Siemens Energy rutscht zwar im Geschaeftsjahr 2026 bei einigen Metriken ab, bleibt aber auf Kurs. Dies koennte staerken, da Rekordergebnisse und ambitionierte Margenziele die Finanzkraft von Siemens Energy untermauern. Der Kurs von Siemens Energy veränderte sich in den letzten fünf Handelstagen um minus zwei Komma Kult Prozent auf einhundertsiebenundvierzig Dollar und fünfundsechzig Cent. Diese Woche gab es zu Siemens Energy keine neuen Bewertungen von Banken in den Daten. Meine Einordnung aus diesen Meldungen: Sie könnten Siemens Energy eher stärken. Das war Siemens Energy.",
-"audio": {
-"file": "sendung/2026-11-14-w_07.mp3",
-"hash": "a92754c5b5767a19",
-"dur": 68.3
-}
-},
-{
-"name": "Taiwan Semiconductor",
-"sym": "TSM",
-"say": "Zur Aktie Taiwan Semiconductor. Der Kurs von Taiwan Semiconductor veränderte sich in den letzten fünf Handelstagen um minus eins Komma sieben Prozent auf dreihundertachtundneunzig Dollar und dreiundsiebzig Cent. Diese Woche gab es zu Taiwan Semiconductor keine neuen Bewertungen von Banken in den Daten. Yahoo Finance meldet am dreizehnten November: TSMC steht vor grossen Sicherheitsrisiken, da Hacker Bitcoin fordern. Seeking Alpha meldet am dreizehnten November: TSMC: Anleger sind vor möglichen Schocks gut geschützt. Yahoo Finance meldet am elften November: Lohnt es sich angesichts der bullischen Ansichten der Wall Street, in TSMC (TSM) zu investieren?. Ob diese Meldungen Taiwan Semiconductor stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Taiwan Semiconductor.",
-"audio": {
-"file": "sendung/2026-11-14-w_08.mp3",
-"hash": "2253cc6e827ba064",
-"dur": 62.8
-}
-},
-{
-"name": "Samsung Electronics",
-"sym": "005930.KS",
-"say": "Zur Aktie Samsung Electronics. Samsung strebt die Uebernahme des Rechenzentrumslieferanten Modine an, wobei Samsung ueber die Uebernahme des Rechenzentrumskühlungsunternehmens Modine verhandelt. Modine ist ein Anbieter von Rechenzentrumskuehlung, dessen Aktienkurs nach den Samsung-Gespraechen stark anstieg. Modine ist als Lieferant wichtig, weil Samsung seine Praesenz im Bereich Rechenzentren und Kuehlung ausbauen moechte. Dies koennte staerken, da eine solche strategische Uebernahme Samsung im wichtigen Rechenzentrumsmarkt staerken kann. Der Kurs von Samsung Electronics veränderte sich in den letzten fünf Handelstagen um minus ein Komma null Prozent auf einhundertvierundfünfzig Dollar und sechs Cent. Diese Woche gab es zu Samsung Electronics keine neuen Bewertungen von Banken in den Daten. Meine Einordnung aus diesen Meldungen: Sie könnten Samsung Electronics eher stärken. Das war Samsung Electronics.",
-"audio": {
-"file": "sendung/2026-11-14-w_09.mp3",
-"hash": "4f0b17e8f48e8488",
-"dur": 64.9
-}
-},
-{
-"name": "Berkshire Hathaway",
-"sym": "BRK-B",
-"say": "Zur Aktie Berkshire Hathaway. Warren Buffetts Nachfolger Greg Abel hat ueber fünfunddreissig Prozent des dreihundertneunundfünfzig Milliarden Dollar schweren Portfolios von Berkshire Hathaway in nur zwei unbestreitbare Gewinner investiert. Greg Abels Berkshire Hathaway besitzt zudem siebenunddreissig Prozent eines Unternehmens, weshalb die Aktie auch fuer Privatanleger ein Kauf ist. Berkshire Hathaway veroeffentlichte ausserdem eine Pressemitteilung, und es gibt Vergleiche zur Performance von Nvidia ueber fünfzehn Jahre. Dies koennte staerken, da die Konzentration auf Top-Gewinner durch das Management die Werthaltigkeit von Berkshire Hathaway untermauert. Der Kurs von Berkshire Hathaway veränderte sich in den letzten fünf Handelstagen um plus null Komma fünf Prozent auf fünfhundertzweiundneunzig Dollar und vierundneunzig Cent. Diese Woche gab es zu Berkshire Hathaway keine neuen Bewertungen von Banken in den Daten. Meine Einordnung aus diesen Meldungen: Sie könnten Berkshire Hathaway eher stärken. Das war Berkshire Hathaway.",
-"audio": {
-"file": "sendung/2026-11-14-w_10.mp3",
-"hash": "ae2dc72864b00e0b",
-"dur": 73.2
-}
-},
-{
-"name": "Quartalszahlen nächste Woche",
-"say": "Quartalszahlen nächste Woche. Diese Firmen aus deiner Liste melden ihre Quartalszahlen. Zur Aktie JD.com: Zahlen Dienstag, am siebzehnten November. Beim Umsatz erwarten sie rund dreihundertzweiundvierzig Komma vier Milliarden Dollar. Zur Aktie Nvidia: Zahlen Dienstag, am siebzehnten November. Die Analysten erwarten im Schnitt einen Gewinn je Aktie von zwei Dollar und siebenundvierzig Cent. Beim Umsatz erwarten sie rund einhundertacht Komma sieben Milliarden Dollar.",
-"audio": {
-"file": "sendung/2026-11-14-w_11.mp3",
-"hash": "3f31bb1edfa7beb8",
-"dur": 37.7
-}
-},
-{
-"name": "Begriff: Marge",
-"say": "Zum Lernen, der Begriff des Tages: Marge. Die Marge sagt, wie viel vom Umsatz als Gewinn übrig bleibt. Eine Marge von zwanzig Prozent heisst: von hundert Dollar Umsatz bleiben zwanzig Dollar Gewinn. Steigende Margen gelten als gutes Zeichen.",
-"audio": {
-"file": "sendung/2026-11-14-w_12.mp3",
-"hash": "8df4969c29cf4a63",
-"dur": 19.3
-}
-},
-{
-"name": "Schluss",
-"say": "Das war der Wochenrückblick vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis nächste Woche.",
-"audio": {
-"file": "sendung/2026-11-14-w_13.mp3",
-"hash": "a47779957ec83468",
-"dur": 12.4
-}
 }
 ],
-"dur": 724.5,
-"full": {
-"file": "sendung/2026-11-14-w_full.mp3",
-"dur": 724.6,
-"marks": [
-[
-0,
-0.0
-],
-[
-1,
-30.6
-],
-[
-2,
-87.4
-],
-[
-3,
-150.9
-],
-[
-4,
-206.9
-],
-[
-5,
-265.5
-],
-[
-6,
-323.7
-],
-[
-7,
-385.9
-],
-[
-8,
-454.2
-],
-[
-9,
-517.0
-],
-[
-10,
-581.9
-],
-[
-11,
-655.1
-],
-[
-12,
-692.8
-],
-[
-13,
-712.1
-]
-]
-}
-}
-],
-"generated_at": "2026-11-30T15:58:19Z",
+"generated_at": "2026-12-01T22:57:50Z",
 "voice": "de-CH-LeniNeural",
 "source": "Yahoo Finance, SEC EDGAR, Schlagzeilen (Google News u.a.); Text: Gemini Gratis-Kontingent oder Vorlage",
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@0463a9136240b976aae4400b730a0d9938ff5439/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@d458fb2495f93ab21fd9a555855165dfab64c772/data/audio/"
 }
