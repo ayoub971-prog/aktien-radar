@@ -520,7 +520,7 @@
  "status": "ok",
  "checked_at": "2026-12-03T22:17:39Z",
  "quota_until": 1795927976.606162,
- "base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@02015a69a316c428a97fc187f98bf15fa9a14c7a/data/audio/",
+ "base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@ceb6d209a8bc9729335a007409b62a89c5029024/data/audio/",
  "extra": {
   "intro": {
    "file": "_intro.mp3",
