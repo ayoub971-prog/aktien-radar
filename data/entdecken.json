@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-05T03:00:10Z",
+"generated_at": "2026-12-05T18:52:24Z",
 "universe": 520,
 "ai_model": "gemini-3.5-flash-lite",
 "sources": [
@@ -124,20 +124,20 @@
 "name": "Coinbase Global, Inc.",
 "price_usd": 91.32,
 "mine": false,
-"metric": "+105,6 % bis Kursziel",
-"reason": "Ø Kursziel von 36 Analysten: 187.74 USD. ",
+"metric": "+103,2 % bis Kursziel",
+"reason": "Ø Kursziel von 36 Analysten: 185.55 USD. ",
 "d": {
-"upside": 105.6,
-"target_usd": 187.74,
+"upside": 103.2,
+"target_usd": 185.55,
 "analysts": 36,
 "m1": -39.7,
 "m3": -49.0
 },
-"say": "Zur Aktie Coinbase Global. Coinbase Global kostet im Moment einundneunzig Dollar und zweiunddreissig Cent. Das durchschnittliche Kursziel von sechsunddreissig Analysten für Coinbase Global liegt bei einhundertsiebenundachtzig Dollar und vierundsiebzig Cent. Bis dahin wären es plus einhundertfünf Komma sechs Prozent. Der Kurs von Coinbase Global veränderte sich im letzten Monat um minus neununddreissig Komma sieben Prozent und in drei Monaten um minus neunundvierzig Komma null Prozent. Das war die Aktie Coinbase Global.",
+"say": "Zur Aktie Coinbase Global. Coinbase Global kostet im Moment einundneunzig Dollar und zweiunddreissig Cent. Das durchschnittliche Kursziel von sechsunddreissig Analysten für Coinbase Global liegt bei einhundertfünfundachtzig Dollar und fünfundfünfzig Cent. Bis dahin wären es plus einhundertdrei Komma zwei Prozent. Der Kurs von Coinbase Global veränderte sich im letzten Monat um minus neununddreissig Komma sieben Prozent und in drei Monaten um minus neunundvierzig Prozent. Das war die Aktie Coinbase Global.",
 "audio": {
 "file": "ent/potenzial_COIN.mp3",
-"hash": "b38d4cf80649628d",
-"dur": 39.0,
+"hash": "21d71b37dee0bfed",
+"dur": 38.4,
 "engine": "edge"
 }
 },
@@ -274,28 +274,6 @@
 }
 },
 {
-"symbol": "HOOD",
-"name": "Robinhood Markets, Inc.",
-"price_usd": 69.06,
-"mine": true,
-"metric": "+78,2 % bis Kursziel",
-"reason": "Ø Kursziel von 31 Analysten: 123.03 USD. ",
-"d": {
-"upside": 78.2,
-"target_usd": 123.03,
-"analysts": 31,
-"m1": -21.0,
-"m3": -41.1
-},
-"say": "Zur Aktie Robinhood Markets. Robinhood Markets kostet im Moment neunundsechzig Dollar und sechs Cent. Das durchschnittliche Kursziel von einunddreissig Analysten für Robinhood Markets liegt bei einhundertdreiundzwanzig Dollar und drei Cent. Bis dahin wären es plus achtundsiebzig Komma zwei Prozent. Der Kurs von Robinhood Markets veränderte sich im letzten Monat um minus einundzwanzig Prozent und in drei Monaten um minus einundvierzig Komma eins Prozent. Robinhood Markets ist schon auf deiner Liste. Das war die Aktie Robinhood Markets.",
-"audio": {
-"file": "ent/potenzial_HOOD.mp3",
-"hash": "80a043ef7ced871d",
-"dur": 42.1,
-"engine": "edge"
-}
-},
-{
 "symbol": "SMCI",
 "name": "Super Micro Computer, Inc.",
 "price_usd": 24.53,
@@ -336,6 +314,28 @@
 "file": "ent/potenzial_LITE.mp3",
 "hash": "540fb7db9b9896a1",
 "dur": 36.3,
+"engine": "edge"
+}
+},
+{
+"symbol": "HOOD",
+"name": "Robinhood Markets, Inc.",
+"price_usd": 69.06,
+"mine": true,
+"metric": "+77,6 % bis Kursziel",
+"reason": "Ø Kursziel von 31 Analysten: 122.68 USD. ",
+"d": {
+"upside": 77.6,
+"target_usd": 122.68,
+"analysts": 31,
+"m1": -21.0,
+"m3": -41.1
+},
+"say": "Zur Aktie Robinhood Markets. Robinhood Markets kostet im Moment neunundsechzig Dollar und sechs Cent. Das durchschnittliche Kursziel von einunddreissig Analysten für Robinhood Markets liegt bei einhundertzweiundzwanzig Dollar und achtundsechzig Cent. Bis dahin wären es plus siebenundsiebzig Komma sechs Prozent. Der Kurs von Robinhood Markets veränderte sich im letzten Monat um minus einundzwanzig Prozent und in drei Monaten um minus einundvierzig Komma eins Prozent. Robinhood Markets ist schon auf deiner Liste. Das war die Aktie Robinhood Markets.",
+"audio": {
+"file": "ent/potenzial_HOOD.mp3",
+"hash": "9ba1097a1a71bc8c",
+"dur": 42.7,
 "engine": "edge"
 }
 },
@@ -418,20 +418,20 @@
 "name": "Vertiv Holdings Co",
 "price_usd": 191.54,
 "mine": false,
-"metric": "+69,6 % bis Kursziel",
-"reason": "Ø Kursziel von 30 Analysten: 324.85 USD. ",
+"metric": "+68,7 % bis Kursziel",
+"reason": "Ø Kursziel von 30 Analysten: 323.12 USD. ",
 "d": {
-"upside": 69.6,
-"target_usd": 324.85,
+"upside": 68.7,
+"target_usd": 323.12,
 "analysts": 30,
 "m1": -6.8,
 "m3": -34.1
 },
-"say": "Zur Aktie Vertiv. Vertiv kostet im Moment einhunderteinundneunzig Dollar und vierundfünfzig Cent. Das durchschnittliche Kursziel von dreissig Analysten für Vertiv liegt bei dreihundertvierundzwanzig Dollar und fünfundachtzig Cent. Bis dahin wären es plus neunundsechzig Komma sechs Prozent. Der Kurs von Vertiv veränderte sich im letzten Monat um minus sechs Komma acht Prozent und in drei Monaten um minus vierunddreissig Komma eins Prozent. Das war die Aktie Vertiv.",
+"say": "Zur Aktie Vertiv. Vertiv kostet im Moment einhunderteinundneunzig Dollar und vierundfünfzig Cent. Das durchschnittliche Kursziel von dreissig Analysten für Vertiv liegt bei dreihundertdreiundzwanzig Dollar und zwölf Cent. Bis dahin wären es plus achtundsechzig Komma sieben Prozent. Der Kurs von Vertiv veränderte sich im letzten Monat um minus sechs Komma acht Prozent und in drei Monaten um minus vierunddreissig Komma eins Prozent. Das war die Aktie Vertiv.",
 "audio": {
 "file": "ent/potenzial_VRT.mp3",
-"hash": "1a8bfcb172022c4e",
-"dur": 36.2,
+"hash": "8641f67922455a66",
+"dur": 35.7,
 "engine": "edge"
 }
 },
@@ -440,11 +440,11 @@
 "name": "Marvell Technology, Inc.",
 "price_usd": 151.91,
 "mine": true,
-"metric": "+69,5 % bis Kursziel",
-"reason": "Ø Kursziel von 38 Analysten: 257.49 USD. ",
+"metric": "+68,6 % bis Kursziel",
+"reason": "Ø Kursziel von 38 Analysten: 256.05 USD. ",
 "d": {
-"upside": 69.5,
-"target_usd": 257.49,
+"upside": 68.6,
+"target_usd": 256.05,
 "analysts": 38,
 "m1": -4.9,
 "m3": -32.6,
@@ -457,11 +457,11 @@
 "fx": 1.0
 }
 },
-"say": "Zur Aktie Marvell Technology. Marvell Technology kostet im Moment einhunderteinundfünfzig Dollar und einundneunzig Cent. Das durchschnittliche Kursziel von achtunddreissig Analysten für Marvell Technology liegt bei zweihundertsiebenundfünfzig Dollar und neunundvierzig Cent. Bis dahin wären es plus neunundsechzig Komma fünf Prozent. Der Kurs von Marvell Technology veränderte sich im letzten Monat um minus vier Komma neun Prozent und in drei Monaten um minus zweiunddreissig Komma sechs Prozent. Marvell Technology ist schon auf deiner Liste. Das war die Aktie Marvell Technology.",
+"say": "Zur Aktie Marvell Technology. Marvell Technology kostet im Moment einhunderteinundfünfzig Dollar und einundneunzig Cent. Das durchschnittliche Kursziel von achtunddreissig Analysten für Marvell Technology liegt bei zweihundertsechsundfünfzig Dollar und fünf Cent. Bis dahin wären es plus achtundsechzig Komma sechs Prozent. Der Kurs von Marvell Technology veränderte sich im letzten Monat um minus vier Komma neun Prozent und in drei Monaten um minus zweiunddreissig Komma sechs Prozent. Marvell Technology ist schon auf deiner Liste. Das war die Aktie Marvell Technology.",
 "audio": {
 "file": "ent/potenzial_MRVL.mp3",
-"hash": "0acba30c48f8a881",
-"dur": 44.0,
+"hash": "967744a1751d8cd4",
+"dur": 43.5,
 "engine": "edge"
 }
 },
@@ -739,16 +739,16 @@
 "metric": "+43,3 % in 3 Mt.",
 "reason": "Kurs in 3 Monaten +43,3 %, im letzten Monat -2,9 %.",
 "d": {
-"upside": -6.5,
-"target_usd": 239.96,
+"upside": -5.5,
+"target_usd": 242.64,
 "analysts": 25,
 "m1": -2.9,
 "m3": 43.3
 },
-"say": "Zur Aktie Accenture. Accenture kostet im Moment zweihundertsechsundfünfzig Dollar und dreiundsechzig Cent. Der Kurs von Accenture veränderte sich im letzten Monat um minus zwei Komma neun Prozent und in drei Monaten um plus dreiundvierzig Komma drei Prozent. Zum Vergleich: Das durchschnittliche Kursziel der Analysten für Accenture liegt bei zweihundertneununddreissig Dollar und sechsundneunzig Cent. Das war die Aktie Accenture.",
+"say": "Zur Aktie Accenture. Accenture kostet im Moment zweihundertsechsundfünfzig Dollar und dreiundsechzig Cent. Der Kurs von Accenture veränderte sich im letzten Monat um minus zwei Komma neun Prozent und in drei Monaten um plus dreiundvierzig Komma drei Prozent. Zum Vergleich: Das durchschnittliche Kursziel der Analysten für Accenture liegt bei zweihundertzweiundvierzig Dollar und vierundsechzig Cent. Das war die Aktie Accenture.",
 "audio": {
 "file": "ent/wachstum_ACN.mp3",
-"hash": "988a2acc6e72cdd1",
+"hash": "60b218166de375f7",
 "dur": 32.7,
 "engine": "edge"
 }
@@ -761,17 +761,17 @@
 "metric": "+41,9 % in 3 Mt.",
 "reason": "Kurs in 3 Monaten +41,9 %, im letzten Monat +18,5 %.",
 "d": {
-"upside": -8.3,
-"target_usd": 276.39,
+"upside": -7.2,
+"target_usd": 279.89,
 "analysts": 32,
 "m1": 18.5,
 "m3": 41.9
 },
-"say": "Zur Aktie Biogen. Biogen kostet im Moment dreihunderteins Dollar und vierundfünfzig Cent. Der Kurs von Biogen veränderte sich im letzten Monat um plus achtzehn Komma fünf Prozent und in drei Monaten um plus einundvierzig Komma neun Prozent. Zum Vergleich: Das durchschnittliche Kursziel der Analysten für Biogen liegt bei zweihundertsechsundsiebzig Dollar und neununddreissig Cent. Das war die Aktie Biogen.",
+"say": "Zur Aktie Biogen. Biogen kostet im Moment dreihunderteins Dollar und vierundfünfzig Cent. Der Kurs von Biogen veränderte sich im letzten Monat um plus achtzehn Komma fünf Prozent und in drei Monaten um plus einundvierzig Komma neun Prozent. Zum Vergleich: Das durchschnittliche Kursziel der Analysten für Biogen liegt bei zweihundertneunundsiebzig Dollar und neunundachtzig Cent. Das war die Aktie Biogen.",
 "audio": {
 "file": "ent/wachstum_BIIB.mp3",
-"hash": "704eb0ebdc113bfa",
-"dur": 30.8,
+"hash": "a3eb1c830a64336d",
+"dur": 30.7,
 "engine": "edge"
 }
 },
@@ -909,17 +909,17 @@
 "metric": "+28,7 % in 3 Mt.",
 "reason": "Kurs in 3 Monaten +28,7 %, im letzten Monat -0,4 %.",
 "d": {
-"upside": 0.4,
-"target_usd": 424.92,
+"upside": 0.5,
+"target_usd": 425.23,
 "analysts": 26,
 "m1": -0.4,
 "m3": 28.7
 },
-"say": "Zur Aktie Marriott International. Marriott International kostet im Moment vierhundertdreiundzwanzig Dollar und drei Cent. Der Kurs von Marriott International veränderte sich im letzten Monat um minus null Komma vier Prozent und in drei Monaten um plus achtundzwanzig Komma sieben Prozent. Zum Vergleich: Das durchschnittliche Kursziel der Analysten für Marriott International liegt bei vierhundertvierundzwanzig Dollar und zweiundneunzig Cent. Das war die Aktie Marriott International.",
+"say": "Zur Aktie Marriott International. Marriott International kostet im Moment vierhundertdreiundzwanzig Dollar und drei Cent. Der Kurs von Marriott International veränderte sich im letzten Monat um minus null Komma vier Prozent und in drei Monaten um plus achtundzwanzig Komma sieben Prozent. Zum Vergleich: Das durchschnittliche Kursziel der Analysten für Marriott International liegt bei vierhundertfünfundzwanzig Dollar und dreiundzwanzig Cent. Das war die Aktie Marriott International.",
 "audio": {
 "file": "ent/wachstum_MAR.mp3",
-"hash": "fd23627a2a7bb1b0",
-"dur": 35.6,
+"hash": "b36f0bad4f982b59",
+"dur": 35.7,
 "engine": "edge"
 }
 },
@@ -953,9 +953,9 @@
 "metric": "+27,3 % in 3 Mt.",
 "reason": "Kurs in 3 Monaten +27,3 %, im letzten Monat +10,9 %.",
 "d": {
-"upside": -6.2,
-"target_usd": 250.83,
-"analysts": 48,
+"upside": -6.3,
+"target_usd": 250.42,
+"analysts": 47,
 "m1": 10.9,
 "m3": 27.3,
 "earn": {
@@ -967,11 +967,11 @@
 "fx": 1.0
 }
 },
-"say": "Zur Aktie CrowdStrike. CrowdStrike kostet im Moment zweihundertsiebenundsechzig Dollar und einunddreissig Cent. Der Kurs von CrowdStrike veränderte sich im letzten Monat um plus zehn Komma neun Prozent und in drei Monaten um plus siebenundzwanzig Komma drei Prozent. Zum Vergleich: Das durchschnittliche Kursziel der Analysten für CrowdStrike liegt bei zweihundertfünfzig Dollar und dreiundachtzig Cent. Das war die Aktie CrowdStrike.",
+"say": "Zur Aktie CrowdStrike. CrowdStrike kostet im Moment zweihundertsiebenundsechzig Dollar und einunddreissig Cent. Der Kurs von CrowdStrike veränderte sich im letzten Monat um plus zehn Komma neun Prozent und in drei Monaten um plus siebenundzwanzig Komma drei Prozent. Zum Vergleich: Das durchschnittliche Kursziel der Analysten für CrowdStrike liegt bei zweihundertfünfzig Dollar und zweiundvierzig Cent. Das war die Aktie CrowdStrike.",
 "audio": {
 "file": "ent/wachstum_CRWD.mp3",
-"hash": "a283292babf214d4",
-"dur": 32.6,
+"hash": "ef2e8c0cfeeb9c40",
+"dur": 32.7,
 "engine": "edge"
 }
 },
@@ -1233,17 +1233,17 @@
 "metric": "+24,2 % in 3 Mt.",
 "reason": "Kurs in 3 Monaten +24,2 %, im letzten Monat +8,4 %.",
 "d": {
-"upside": 6.1,
-"target_usd": 114.2,
+"upside": 6.4,
+"target_usd": 114.57,
 "analysts": 27,
 "m1": 8.4,
 "m3": 24.2
 },
-"say": "Zur Aktie Edwards Lifesciences. Edwards Lifesciences kostet im Moment einhundertsieben Dollar und siebenundsechzig Cent. Der Kurs von Edwards Lifesciences veränderte sich im letzten Monat um plus acht Komma vier Prozent und in drei Monaten um plus vierundzwanzig Komma zwei Prozent. Zum Vergleich: Das durchschnittliche Kursziel der Analysten für Edwards Lifesciences liegt bei einhundertvierzehn Dollar und zwanzig Cent. Das war die Aktie Edwards Lifesciences.",
+"say": "Zur Aktie Edwards Lifesciences. Edwards Lifesciences kostet im Moment einhundertsieben Dollar und siebenundsechzig Cent. Der Kurs von Edwards Lifesciences veränderte sich im letzten Monat um plus acht Komma vier Prozent und in drei Monaten um plus vierundzwanzig Komma zwei Prozent. Zum Vergleich: Das durchschnittliche Kursziel der Analysten für Edwards Lifesciences liegt bei einhundertvierzehn Dollar und siebenundfünfzig Cent. Das war die Aktie Edwards Lifesciences.",
 "audio": {
 "file": "ent/wachstum_EW.mp3",
-"hash": "453dff7caee0a13b",
-"dur": 35.1,
+"hash": "d8d4811649c423d9",
+"dur": 35.4,
 "engine": "edge"
 }
 },
@@ -1420,12 +1420,12 @@
 }
 },
 "beat": true,
-"ai": "Dell Technologies verzeichnete im Quartal einen Gewinn je Aktie von 9.45 USD und lag damit uber den Erwartungen. Schlagzeilen thematisieren die Nachfrage nach KI-Servern und deren Einfluss auf die Investitionsstrategie.",
-"say": "Zur Aktie Dell Technologies. Dell Technologies kostet im Moment dreihundertfünfundfünfzig Dollar und siebzehn Cent. Dell Technologies hat am vierundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: neun Dollar und fünfundvierzig Cent statt erwartet sechs Dollar und neunundfünfzig Cent. Das ist eine Abweichung von plus dreiundvierzig Komma fünf Prozent. Eine KI fasst die Schlagzeilen zu Dell Technologies so zusammen: Dell Technologies verzeichnete im Quartal einen Gewinn je Aktie von neun Komma vier fünf Dollar und lag damit uber den Erwartungen. Schlagzeilen thematisieren die Nachfrage nach KI-Servern und deren Einfluss auf die Investitionsstrategie. Der Kurs von Dell Technologies veränderte sich im letzten Monat um minus vier Komma sechs Prozent und in drei Monaten um minus dreiunddreissig Komma fünf Prozent. Das war die Aktie Dell Technologies.",
+"ai": "Dell Technologies meldete für das am 24.11.2026 vorgelegte Quartal einen Gewinn je Aktie von 9.45 USD und lag damit über der Erwartung von 6.59 USD. Schlagzeilen thematisieren die Infrastruktursparte und die hohe Nachfrage nach KI-Servern.",
+"say": "Zur Aktie Dell Technologies. Dell Technologies kostet im Moment dreihundertfünfundfünfzig Dollar und siebzehn Cent. Dell Technologies hat am vierundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: neun Dollar und fünfundvierzig Cent statt erwartet sechs Dollar und neunundfünfzig Cent. Das ist eine Abweichung von plus dreiundvierzig Komma fünf Prozent. Eine KI fasst die Schlagzeilen zu Dell Technologies so zusammen: Dell Technologies meldete für das am vierundzwanzig.elf.2026 vorgelegte Quartal einen Gewinn je Aktie von neun Komma vier fünf Dollar und lag damit über der Erwartung von sechs Komma fünf neun Dollar. Schlagzeilen thematisieren die Infrastruktursparte und die hohe Nachfrage nach KI-Servern. Der Kurs von Dell Technologies veränderte sich im letzten Monat um minus vier Komma sechs Prozent und in drei Monaten um minus dreiunddreissig Komma fünf Prozent. Das war die Aktie Dell Technologies.",
 "audio": {
 "file": "ent/zahlen_DELL.mp3",
-"hash": "afd47db8c07129ca",
-"dur": 67.6,
+"hash": "7e426c603ede4a13",
+"dur": 73.6,
 "engine": "edge"
 }
 },
@@ -1452,12 +1452,12 @@
 }
 },
 "beat": true,
-"ai": "Target Corporation erzielte einen Gewinn je Aktie von 2.65 USD und ubertraf die Markterwartungen von 2.08 USD. Zudem gab es Berichte uber eine Einigung in einem Rechtsstreit in New York.",
-"say": "Zur Aktie Target. Target kostet im Moment einhundertsechsundsiebzig Dollar und vierundachtzig Cent. Target hat am achtzehnten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: zwei Dollar und fünfundsechzig Cent statt erwartet zwei Dollar und acht Cent. Das ist eine Abweichung von plus siebenundzwanzig Komma zwei Prozent. Eine KI fasst die Schlagzeilen zu Target so zusammen: Target Corporation erzielte einen Gewinn je Aktie von zwei Komma sechs fünf Dollar und ubertraf die Markterwartungen von zwei Komma null acht Dollar. Zudem gab es Berichte uber eine Einigung in einem Rechtsstreit in New York. Der Kurs von Target veränderte sich im letzten Monat um plus acht Komma vier Prozent und in drei Monaten um plus acht Komma sieben Prozent. Das war die Aktie Target.",
+"ai": "Target Corporation erzielte am 18.11.2026 einen Gewinn je Aktie von 2.65 USD und übertraf damit die Prognose von 2.08 USD. Berichte erwähnen unter anderem die Kursentwicklung sowie Diskussionen rund um Zoll-Themen.",
+"say": "Zur Aktie Target. Target kostet im Moment einhundertsechsundsiebzig Dollar und vierundachtzig Cent. Target hat am achtzehnten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: zwei Dollar und fünfundsechzig Cent statt erwartet zwei Dollar und acht Cent. Das ist eine Abweichung von plus siebenundzwanzig Komma zwei Prozent. Eine KI fasst die Schlagzeilen zu Target so zusammen: Target Corporation erzielte am achtzehn.elf.2026 einen Gewinn je Aktie von zwei Komma sechs fünf Dollar und übertraf damit die Prognose von zwei Komma null acht Dollar. Berichte erwähnen unter anderem die Kursentwicklung sowie Diskussionen rund um Zoll-Themen. Der Kurs von Target veränderte sich im letzten Monat um plus acht Komma vier Prozent und in drei Monaten um plus acht Komma sieben Prozent. Das war die Aktie Target.",
 "audio": {
 "file": "ent/zahlen_TGT.mp3",
-"hash": "cad045edd1acec48",
-"dur": 61.1,
+"hash": "a21373660095c373",
+"dur": 65.3,
 "engine": "edge"
 }
 },
@@ -1484,12 +1484,12 @@
 }
 },
 "beat": true,
-"ai": "Dollar Tree meldete einen Gewinn je Aktie von 1.16 USD bei erwarteten 0.92 USD. Die Schlagzeilen beleuchten die herausfordernde Konsumstimmung im Discounter-Segment.",
-"say": "Zur Aktie Dollar Tree. Dollar Tree kostet im Moment einhundertzweiundfünfzig Dollar und zweiundachtzig Cent. Dollar Tree hat am vierundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und sechzehn Cent statt erwartet null Dollar und zweiundneunzig Cent. Das ist eine Abweichung von plus fünfundzwanzig Komma vier Prozent. Eine KI fasst die Schlagzeilen zu Dollar Tree so zusammen: Dollar Tree meldete einen Gewinn je Aktie von eins Komma eins sechs Dollar bei erwarteten null Komma neun zwei Dollar. Die Schlagzeilen beleuchten die herausfordernde Konsumstimmung im Discounter-Segment. Der Kurs von Dollar Tree veränderte sich im letzten Monat um plus vier Prozent und in drei Monaten um plus dreiundzwanzig Komma zwei Prozent. Das war die Aktie Dollar Tree.",
+"ai": "Dollar Tree verzeichnete am 24.11.2026 einen Gewinn je Aktie von 1.16 USD bei einer Erwartung von 0.92 USD. Die Schlagzeilen beleuchten Aussagen des Managements zu Preisen und Konsumtrends.",
+"say": "Zur Aktie Dollar Tree. Dollar Tree kostet im Moment einhundertzweiundfünfzig Dollar und zweiundachtzig Cent. Dollar Tree hat am vierundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und sechzehn Cent statt erwartet null Dollar und zweiundneunzig Cent. Das ist eine Abweichung von plus fünfundzwanzig Komma vier Prozent. Eine KI fasst die Schlagzeilen zu Dollar Tree so zusammen: Dollar Tree verzeichnete am vierundzwanzig.elf.2026 einen Gewinn je Aktie von eins Komma eins sechs Dollar bei einer Erwartung von null Komma neun zwei Dollar. Die Schlagzeilen beleuchten Aussagen des Managements zu Preisen und Konsumtrends. Der Kurs von Dollar Tree veränderte sich im letzten Monat um plus vier Prozent und in drei Monaten um plus dreiundzwanzig Komma zwei Prozent. Das war die Aktie Dollar Tree.",
 "audio": {
 "file": "ent/zahlen_DLTR.mp3",
-"hash": "949637d36abc925f",
-"dur": 60.6,
+"hash": "d43dba634ce7b8fb",
+"dur": 65.1,
 "engine": "edge"
 }
 },
@@ -1516,12 +1516,12 @@
 }
 },
 "beat": true,
-"ai": "The J. M. Smucker Company wies einen Gewinn je Aktie von 3.20 USD aus und lag damit uber der Prognose von 2.56 USD. Berichte heben das starke Wachstum und die anhaltende Nachfrage nach der Marke Uncrustables hervor.",
-"say": "Zur Aktie The J. M. Smucker. The J. M. Smucker kostet im Moment einhundertsechsunddreissig Dollar und sechzehn Cent. The J. M. Smucker hat am vierundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: drei Dollar und zwanzig Cent statt erwartet zwei Dollar und sechsundfünfzig Cent. Das ist eine Abweichung von plus vierundzwanzig Komma acht Prozent. Eine KI fasst die Schlagzeilen zu The J. M. Smucker so zusammen: The J. M. Smucker Company wies einen Gewinn je Aktie von drei Komma zwei Dollar aus und lag damit uber der Prognose von zwei Komma fünf sechs Dollar. Berichte heben das starke Wachstum und die anhaltende Nachfrage nach der Marke Uncrustables hervor. Der Kurs von The J. M. Smucker veränderte sich im letzten Monat um plus zwei Komma acht Prozent und in drei Monaten um plus neun Komma zwei Prozent. Das war die Aktie The J. M. Smucker.",
+"ai": "The J. M. Smucker Company wies am 24.11.2026 einen Gewinn je Aktie von 3.20 USD aus, womit die Schätzung von 2.56 USD übertroffen wurde. Medienberichte thematisieren die hohe Nachfrage nach der Marke Uncrustables.",
+"say": "Zur Aktie The J. M. Smucker. The J. M. Smucker kostet im Moment einhundertsechsunddreissig Dollar und sechzehn Cent. The J. M. Smucker hat am vierundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: drei Dollar und zwanzig Cent statt erwartet zwei Dollar und sechsundfünfzig Cent. Das ist eine Abweichung von plus vierundzwanzig Komma acht Prozent. Eine KI fasst die Schlagzeilen zu The J. M. Smucker so zusammen: The J. M. Smucker Company wies am vierundzwanzig.elf.2026 einen Gewinn je Aktie von drei Komma zwei Dollar aus, womit die Schätzung von zwei Komma fünf sechs Dollar übertroffen wurde. Medienberichte thematisieren die hohe Nachfrage nach der Marke Uncrustables. Der Kurs von The J. M. Smucker veränderte sich im letzten Monat um plus zwei Komma acht Prozent und in drei Monaten um plus neun Komma zwei Prozent. Das war die Aktie The J. M. Smucker.",
 "audio": {
 "file": "ent/zahlen_SJM.mp3",
-"hash": "8fd7794b6760ce92",
-"dur": 66.7,
+"hash": "6557d85ddc88a489",
+"dur": 69.8,
 "engine": "edge"
 }
 },
@@ -1533,8 +1533,8 @@
 "metric": "Gewinn +20,1 % vs. Erwartung",
 "reason": "Zahlen vom 02.12.2026: Gewinn je Aktie 4.14 USD, über der Erwartung (3.45).",
 "d": {
-"upside": 41.7,
-"target_usd": 255.31,
+"upside": 41.2,
+"target_usd": 254.55,
 "analysts": 50,
 "m1": -20.6,
 "m3": -27.7,
@@ -1548,12 +1548,12 @@
 }
 },
 "beat": true,
-"ai": "Salesforce erwirtschaftete einen Gewinn je Aktie von 4.14 USD und ubertraf damit die Analystenschatzungen von 3.45 USD. Medienberichte thematisieren das Umsatzwachstum von 13 Prozent sowie Kursreaktionen auf die Prognosen.",
-"say": "Zur Aktie Salesforce. Salesforce kostet im Moment einhundertachtzig Dollar und dreiundzwanzig Cent. Salesforce hat am zweiten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: vier Dollar und vierzehn Cent statt erwartet drei Dollar und fünfundvierzig Cent. Das ist eine Abweichung von plus zwanzig Komma eins Prozent. Eine KI fasst die Schlagzeilen zu Salesforce so zusammen: Salesforce erwirtschaftete einen Gewinn je Aktie von vier Komma eins vier Dollar und ubertraf damit die Analystenschatzungen von drei Komma vier fünf Dollar. Medienberichte thematisieren das Umsatzwachstum von dreizehn Prozent sowie Kursreaktionen auf die Prognosen. Der Kurs von Salesforce veränderte sich im letzten Monat um minus zwanzig Komma sechs Prozent und in drei Monaten um minus siebenundzwanzig Komma sieben Prozent. Das war die Aktie Salesforce.",
+"ai": "Salesforce meldete am 02.12.2026 einen Gewinn je Aktie von 4.14 USD und übertraf damit die Erwartung von 3.45 USD. In den Schlagzeilen werden Umsatzwachstum sowie Diskussionen über freie Cashflows und Schulden genannt.",
+"say": "Zur Aktie Salesforce. Salesforce kostet im Moment einhundertachtzig Dollar und dreiundzwanzig Cent. Salesforce hat am zweiten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: vier Dollar und vierzehn Cent statt erwartet drei Dollar und fünfundvierzig Cent. Das ist eine Abweichung von plus zwanzig Komma eins Prozent. Eine KI fasst die Schlagzeilen zu Salesforce so zusammen: Salesforce meldete am zwei.zwölf.2026 einen Gewinn je Aktie von vier Komma eins vier Dollar und übertraf damit die Erwartung von drei Komma vier fünf Dollar. In den Schlagzeilen werden Umsatzwachstum sowie Diskussionen über freie Cashflows und Schulden genannt. Der Kurs von Salesforce veränderte sich im letzten Monat um minus zwanzig Komma sechs Prozent und in drei Monaten um minus siebenundzwanzig Komma sieben Prozent. Das war die Aktie Salesforce.",
 "audio": {
 "file": "ent/zahlen_CRM.mp3",
-"hash": "fc50e6041885b1d3",
-"dur": 65.4,
+"hash": "7fb506e6b42316be",
+"dur": 67.6,
 "engine": "edge"
 }
 },
@@ -1580,12 +1580,12 @@
 }
 },
 "beat": true,
-"ai": "Intuit verzeichnete einen Gewinn je Aktie von 2.91 USD gegenueber geschätzten 2.46 USD. Das Unternehmen erweiterte zudem sein KI-gestuetztes TurboTax-Angebot zur Foerderung des Wachstums.",
-"say": "Zur Aktie Intuit. Intuit kostet im Moment zweihundertsechsundsiebzig Dollar und fünfundsechzig Cent. Intuit hat am neunzehnten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: zwei Dollar und einundneunzig Cent statt erwartet zwei Dollar und sechsundvierzig Cent. Das ist eine Abweichung von plus achtzehn Komma zwei Prozent. Eine KI fasst die Schlagzeilen zu Intuit so zusammen: Intuit verzeichnete einen Gewinn je Aktie von zwei Komma neun eins Dollar gegenueber geschätzten zwei Komma vier sechs Dollar. Das Unternehmen erweiterte zudem sein KI-gestuetztes TurboTax-Angebot zur Foerderung des Wachstums. Der Kurs von Intuit veränderte sich im letzten Monat um minus zweiundzwanzig Komma vier Prozent und in drei Monaten um minus dreizehn Komma drei Prozent. Das war die Aktie Intuit.",
+"ai": "Intuit gab am 19.11.2026 einen Gewinn je Aktie von 2.46 USD aus, wobei der tatsächliche Wert bei 2.91 USD lag und somit die Schätzung übertraf. Schlagzeilen erwähnen eine gesenkte Umsatzprognose und den Ausbau von KI-gestützten TurboTax-Funktionen.",
+"say": "Zur Aktie Intuit. Intuit kostet im Moment zweihundertsechsundsiebzig Dollar und fünfundsechzig Cent. Intuit hat am neunzehnten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: zwei Dollar und einundneunzig Cent statt erwartet zwei Dollar und sechsundvierzig Cent. Das ist eine Abweichung von plus achtzehn Komma zwei Prozent. Eine KI fasst die Schlagzeilen zu Intuit so zusammen: Intuit gab am neunzehn.elf.2026 einen Gewinn je Aktie von zwei Komma vier sechs Dollar aus, wobei der tatsächliche Wert bei zwei Komma neun eins Dollar lag und somit die Schätzung übertraf. Schlagzeilen erwähnen eine gesenkte Umsatzprognose und den Ausbau von KI-gestützten TurboTax-Funktionen. Der Kurs von Intuit veränderte sich im letzten Monat um minus zweiundzwanzig Komma vier Prozent und in drei Monaten um minus dreizehn Komma drei Prozent. Das war die Aktie Intuit.",
 "audio": {
 "file": "ent/zahlen_INTU.mp3",
-"hash": "807d7a359ac2fd97",
-"dur": 63.2,
+"hash": "7c92ee31acb86166",
+"dur": 70.2,
 "engine": "edge"
 }
 },
@@ -1612,12 +1612,12 @@
 }
 },
 "beat": true,
-"ai": "HP Inc. erzielte einen Gewinn je Aktie von 0.83 USD, was ueber den Erwartungen von 0.74 USD lag. Schlagzeilen verweisen auf sinkende PC-Auslieferungen, setzen jedoch auf KI-PCs als Umsatztreiber.",
-"say": "Zur Aktie HP. HP kostet im Moment einunddreissig Dollar und fünfzig Cent. HP hat am vierundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: null Dollar und dreiundachtzig Cent statt erwartet null Dollar und vierundsiebzig Cent. Das ist eine Abweichung von plus zwölf Prozent. Eine KI fasst die Schlagzeilen zu HP so zusammen: HP Inc. erzielte einen Gewinn je Aktie von null Komma acht drei Dollar, was ueber den Erwartungen von null Komma sieben vier Dollar lag. Schlagzeilen verweisen auf sinkende PC-Auslieferungen, setzen jedoch auf KI-PCs als Umsatztreiber. Der Kurs von HP veränderte sich im letzten Monat um plus fünf Komma zwei Prozent und in drei Monaten um plus eins Komma eins Prozent. Das war die Aktie HP.",
+"ai": "HP Inc. erzielte am 24.11.2026 einen Gewinn je Aktie von 0.83 USD gegenüber erwarteten 0.74 USD. Berichte verweisen auf die Markterwartungen für PC-Lieferungen und den Fokus auf KI-PCs.",
+"say": "Zur Aktie HP. HP kostet im Moment einunddreissig Dollar und fünfzig Cent. HP hat am vierundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: null Dollar und dreiundachtzig Cent statt erwartet null Dollar und vierundsiebzig Cent. Das ist eine Abweichung von plus zwölf Prozent. Eine KI fasst die Schlagzeilen zu HP so zusammen: HP Inc. erzielte am vierundzwanzig.elf.2026 einen Gewinn je Aktie von null Komma acht drei Dollar gegenüber erwarteten null Komma sieben vier Dollar. Berichte verweisen auf die Markterwartungen für PC-Lieferungen und den Fokus auf KI-PCs. Der Kurs von HP veränderte sich im letzten Monat um plus fünf Komma zwei Prozent und in drei Monaten um plus eins Komma eins Prozent. Das war die Aktie HP.",
 "audio": {
 "file": "ent/zahlen_HPQ.mp3",
-"hash": "277728fb796760c3",
-"dur": 61.4,
+"hash": "3efb9009ac0be5cc",
+"dur": 63.6,
 "engine": "edge"
 }
 },
@@ -1644,12 +1644,12 @@
 }
 },
 "beat": true,
-"ai": "Okta meldete einen Gewinn je Aktie von 1.04 USD und uebertraf damit die Prognose von 0.93 USD. Die Nachfrage nach Identitätssicherheit im Zuge der KI-Agenten-Verbreitung stand in den Schlagzeilen im Fokus.",
-"say": "Zur Aktie Okta. Okta kostet im Moment zweihundertachtundzwanzig Dollar und einundvierzig Cent. Okta hat am ersten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und vier Cent statt erwartet null Dollar und dreiundneunzig Cent. Das ist eine Abweichung von plus elf Komma zwei Prozent. Eine KI fasst die Schlagzeilen zu Okta so zusammen: Okta meldete einen Gewinn je Aktie von eins Komma null vier Dollar und uebertraf damit die Prognose von null Komma neun drei Dollar. Die Nachfrage nach Identitätssicherheit im Zuge der KI-Agenten-Verbreitung stand in den Schlagzeilen im Fokus. Der Kurs von Okta veränderte sich im letzten Monat um plus neunzehn Komma sechs Prozent und in drei Monaten um plus sechsunddreissig Komma drei Prozent. Das war die Aktie Okta.",
+"ai": "Okta verzeichnete am 01.12.2026 einen Gewinn je Aktie von 1.04 USD und übertraf damit die Prognose von 0.93 USD. Die Schlagzeilen heben die steigende Nachfrage nach Identitätssicherheit durch KI-Anwendungen hervor.",
+"say": "Zur Aktie Okta. Okta kostet im Moment zweihundertachtundzwanzig Dollar und einundvierzig Cent. Okta hat am ersten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und vier Cent statt erwartet null Dollar und dreiundneunzig Cent. Das ist eine Abweichung von plus elf Komma zwei Prozent. Eine KI fasst die Schlagzeilen zu Okta so zusammen: Okta verzeichnete am eins.zwölf.2026 einen Gewinn je Aktie von eins Komma null vier Dollar und übertraf damit die Prognose von null Komma neun drei Dollar. Die Schlagzeilen heben die steigende Nachfrage nach Identitätssicherheit durch KI-Anwendungen hervor. Der Kurs von Okta veränderte sich im letzten Monat um plus neunzehn Komma sechs Prozent und in drei Monaten um plus sechsunddreissig Komma drei Prozent. Das war die Aktie Okta.",
 "audio": {
 "file": "ent/zahlen_OKTA.mp3",
-"hash": "febfd60966d4d4bf",
-"dur": 61.7,
+"hash": "8e1add1c706ae07d",
+"dur": 64.2,
 "engine": "edge"
 }
 },
@@ -1676,12 +1676,12 @@
 }
 },
 "beat": true,
-"ai": "Hewlett Packard Enterprise wies einen Gewinn je Aktie von 1.43 USD aus und lag ueber der Markterwartung von 1.29 USD. Berichte verweisen auf starke KI-Aufträge und einen hohen Auftragsbestand bei gleichzeitig drohenden Lieferengpässen.",
-"say": "Zur Aktie Hewlett Packard Enterprise. Hewlett Packard Enterprise kostet im Moment sechsundvierzig Dollar und zweiundzwanzig Cent. Hewlett Packard Enterprise hat am dreiundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und dreiundvierzig Cent statt erwartet ein Dollar und neunundzwanzig Cent. Das ist eine Abweichung von plus elf Prozent. Eine KI fasst die Schlagzeilen zu Hewlett Packard Enterprise so zusammen: Hewlett Packard Enterprise wies einen Gewinn je Aktie von eins Komma vier drei Dollar aus und lag ueber der Markterwartung von eins Komma zwei neun Dollar. Berichte verweisen auf starke KI-Aufträge und einen hohen Auftragsbestand bei gleichzeitig drohenden Lieferengpässen. Der Kurs von Hewlett Packard Enterprise veränderte sich im letzten Monat um minus sieben Komma sieben Prozent und in drei Monaten um minus siebzehn Komma fünf Prozent. Das war die Aktie Hewlett Packard Enterprise.",
+"ai": "Hewlett Packard Enterprise meldete am 23.11.2026 einen Gewinn je Aktie von 1.43 USD, was über der Erwartung von 1.29 USD lag. Schlagzeilen weisen auf Rekord-KI-Aufträge und bestehende Lieferengpässe hin.",
+"say": "Zur Aktie Hewlett Packard Enterprise. Hewlett Packard Enterprise kostet im Moment sechsundvierzig Dollar und zweiundzwanzig Cent. Hewlett Packard Enterprise hat am dreiundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und dreiundvierzig Cent statt erwartet ein Dollar und neunundzwanzig Cent. Das ist eine Abweichung von plus elf Prozent. Eine KI fasst die Schlagzeilen zu Hewlett Packard Enterprise so zusammen: Hewlett Packard Enterprise meldete am dreiundzwanzig.elf.2026 einen Gewinn je Aktie von eins Komma vier drei Dollar, was über der Erwartung von eins Komma zwei neun Dollar lag. Schlagzeilen weisen auf Rekord-KI-Aufträge und bestehende Lieferengpässe hin. Der Kurs von Hewlett Packard Enterprise veränderte sich im letzten Monat um minus sieben Komma sieben Prozent und in drei Monaten um minus siebzehn Komma fünf Prozent. Das war die Aktie Hewlett Packard Enterprise.",
 "audio": {
 "file": "ent/zahlen_HPE.mp3",
-"hash": "e2974202a1263595",
-"dur": 71.2,
+"hash": "530883126d86dfc1",
+"dur": 72.7,
 "engine": "edge"
 }
 },
@@ -1708,12 +1708,12 @@
 }
 },
 "beat": true,
-"ai": "Everpure erzielte einen Gewinn je Aktie von 0.86 USD und lag damit ueber den erwarteten 0.78 USD. Schlagzeilen betonen das anhaltende Wachstum bei Hyperscalern und der Unternehmensspeicherung.",
-"say": "Zur Aktie Everpure. Everpure kostet im Moment einhundertzwölf Dollar und einundvierzig Cent. Everpure hat am achtzehnten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: null Dollar und sechsundachtzig Cent statt erwartet null Dollar und achtundsiebzig Cent. Das ist eine Abweichung von plus zehn Komma neun Prozent. Eine KI fasst die Schlagzeilen zu Everpure so zusammen: Everpure erzielte einen Gewinn je Aktie von null Komma acht sechs Dollar und lag damit ueber den erwarteten null Komma sieben acht Dollar. Schlagzeilen betonen das anhaltende Wachstum bei Hyperscalern und der Unternehmensspeicherung. Der Kurs von Everpure veränderte sich im letzten Monat um plus null Komma sechs Prozent und in drei Monaten um plus elf Komma eins Prozent. Das war die Aktie Everpure.",
+"ai": "Everpure verzeichnete am 18.11.2026 einen Gewinn je Aktie von 0.86 USD und lag damit über der Analystenschätzung von 0.78 USD. Medienberichte betonen das Wachstum im Bereich Hyperscaler-Umsätze und Unternehmensmodernisierung.",
+"say": "Zur Aktie Everpure. Everpure kostet im Moment einhundertzwölf Dollar und einundvierzig Cent. Everpure hat am achtzehnten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: null Dollar und sechsundachtzig Cent statt erwartet null Dollar und achtundsiebzig Cent. Das ist eine Abweichung von plus zehn Komma neun Prozent. Eine KI fasst die Schlagzeilen zu Everpure so zusammen: Everpure verzeichnete am achtzehn.elf.2026 einen Gewinn je Aktie von null Komma acht sechs Dollar und lag damit über der Analystenschätzung von null Komma sieben acht Dollar. Medienberichte betonen das Wachstum im Bereich Hyperscaler-Umsätze und Unternehmensmodernisierung. Der Kurs von Everpure veränderte sich im letzten Monat um plus null Komma sechs Prozent und in drei Monaten um plus elf Komma eins Prozent. Das war die Aktie Everpure.",
 "audio": {
 "file": "ent/zahlen_P.mp3",
-"hash": "83d5611e8c8f683f",
-"dur": 61.5,
+"hash": "9a8fde33b9b20a1e",
+"dur": 66.5,
 "engine": "edge"
 }
 },
@@ -1725,9 +1725,9 @@
 "metric": "Gewinn +9,2 % vs. Erwartung",
 "reason": "Zahlen vom 23.11.2026: Gewinn je Aktie 0.34 USD, über der Erwartung (0.31).",
 "d": {
-"upside": -6.2,
-"target_usd": 250.83,
-"analysts": 48,
+"upside": -6.3,
+"target_usd": 250.42,
+"analysts": 47,
 "m1": 10.9,
 "m3": 27.3,
 "earn": {
@@ -1740,12 +1740,12 @@
 }
 },
 "beat": true,
-"ai": "CrowdStrike verzeichnete einen Gewinn je Aktie von 0.34 USD und uebertraf die Erwartung von 0.31 USD. Das Unternehmen profitierte laut Medienberichten von einer wachsenden Nachfrage im Bereich der Cybersicherheit.",
-"say": "Zur Aktie CrowdStrike. CrowdStrike kostet im Moment zweihundertsiebenundsechzig Dollar und einunddreissig Cent. CrowdStrike hat am dreiundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: null Dollar und vierunddreissig Cent statt erwartet null Dollar und einunddreissig Cent. Das ist eine Abweichung von plus neun Komma zwei Prozent. Eine KI fasst die Schlagzeilen zu CrowdStrike so zusammen: CrowdStrike verzeichnete einen Gewinn je Aktie von null Komma drei vier Dollar und uebertraf die Erwartung von null Komma drei eins Dollar. Das Unternehmen profitierte laut Medienberichten von einer wachsenden Nachfrage im Bereich der Cybersicherheit. Der Kurs von CrowdStrike veränderte sich im letzten Monat um plus zehn Komma neun Prozent und in drei Monaten um plus siebenundzwanzig Komma drei Prozent. Das war die Aktie CrowdStrike.",
+"ai": "CrowdStrike Holdings wies am 23.11.2026 einen Gewinn je Aktie von 0.34 USD aus und übertraf die Erwartung von 0.31 USD. Schlagzeilen erwähnen die Positionierung im Bereich Cybersicherheit.",
+"say": "Zur Aktie CrowdStrike. CrowdStrike kostet im Moment zweihundertsiebenundsechzig Dollar und einunddreissig Cent. CrowdStrike hat am dreiundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: null Dollar und vierunddreissig Cent statt erwartet null Dollar und einunddreissig Cent. Das ist eine Abweichung von plus neun Komma zwei Prozent. Eine KI fasst die Schlagzeilen zu CrowdStrike so zusammen: CrowdStrike Holdings wies am dreiundzwanzig.elf.2026 einen Gewinn je Aktie von null Komma drei vier Dollar aus und übertraf die Erwartung von null Komma drei eins Dollar. Schlagzeilen erwähnen die Positionierung im Bereich Cybersicherheit. Der Kurs von CrowdStrike veränderte sich im letzten Monat um plus zehn Komma neun Prozent und in drei Monaten um plus siebenundzwanzig Komma drei Prozent. Das war die Aktie CrowdStrike.",
 "audio": {
 "file": "ent/zahlen_CRWD.mp3",
-"hash": "5791eddbb572f4bf",
-"dur": 65.4,
+"hash": "8c4f0b461144aff1",
+"dur": 67.3,
 "engine": "edge"
 }
 },
@@ -1772,12 +1772,12 @@
 }
 },
 "beat": true,
-"ai": "NetApp meldete einen Gewinn je Aktie von 2.84 USD und lag ueber der Prognose von 2.61 USD. Berichte hoben eine angehobene Prognose und den verstärkten Fokus auf KI hervor.",
-"say": "Zur Aktie NetApp. NetApp kostet im Moment einhundertzweiundsiebzig Dollar und zweiundvierzig Cent. NetApp hat am ersten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: zwei Dollar und vierundachtzig Cent statt erwartet zwei Dollar und einundsechzig Cent. Das ist eine Abweichung von plus acht Komma neun Prozent. Eine KI fasst die Schlagzeilen zu NetApp so zusammen: NetApp meldete einen Gewinn je Aktie von zwei Komma acht vier Dollar und lag ueber der Prognose von zwei Komma sechs eins Dollar. Berichte hoben eine angehobene Prognose und den verstärkten Fokus auf KI hervor. Der Kurs von NetApp veränderte sich im letzten Monat um minus acht Komma eins Prozent und in drei Monaten um minus acht Komma acht Prozent. Das war die Aktie NetApp.",
+"ai": "NetApp meldete am 01.12.2026 einen Gewinn je Aktie von 2.84 USD bei einer Prognose von 2.61 USD. Die Berichterstattung hebt eine angehobene Prognose und den Fokus auf KI-Aktivitäten hervor.",
+"say": "Zur Aktie NetApp. NetApp kostet im Moment einhundertzweiundsiebzig Dollar und zweiundvierzig Cent. NetApp hat am ersten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: zwei Dollar und vierundachtzig Cent statt erwartet zwei Dollar und einundsechzig Cent. Das ist eine Abweichung von plus acht Komma neun Prozent. Eine KI fasst die Schlagzeilen zu NetApp so zusammen: NetApp meldete am eins.zwölf.2026 einen Gewinn je Aktie von zwei Komma acht vier Dollar bei einer Prognose von zwei Komma sechs eins Dollar. Die Berichterstattung hebt eine angehobene Prognose und den Fokus auf KI-Aktivitäten hervor. Der Kurs von NetApp veränderte sich im letzten Monat um minus acht Komma eins Prozent und in drei Monaten um minus acht Komma acht Prozent. Das war die Aktie NetApp.",
 "audio": {
 "file": "ent/zahlen_NTAP.mp3",
-"hash": "b63afbbb6eccbb86",
-"dur": 60.1,
+"hash": "b67379b6721f0752",
+"dur": 63.6,
 "engine": "edge"
 }
 },
@@ -1789,8 +1789,8 @@
 "metric": "Gewinn -8,7 % vs. Erwartung",
 "reason": "Zahlen vom 03.12.2026: Gewinn je Aktie 0.34 USD, unter der Erwartung (0.37).",
 "d": {
-"upside": 13.3,
-"target_usd": 23.0,
+"upside": 11.7,
+"target_usd": 22.67,
 "analysts": 6,
 "m1": -10.8,
 "m3": -4.3,
@@ -1804,12 +1804,12 @@
 }
 },
 "beat": false,
-"ai": "Hormel Foods verzeichnete einen Gewinn je Aktie von 0.34 USD und blieb damit unter der Erwartung von 0.37 USD. Schlagzeilen debattieren über die Margenerholung und einen schwachen Ausblick für das Jahr 2027.",
-"say": "Zur Aktie Hormel Foods. Hormel Foods kostet im Moment zwanzig Dollar und dreissig Cent. Hormel Foods hat am dritten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag unter der Erwartung der Analysten: null Dollar und vierunddreissig Cent statt erwartet null Dollar und siebenunddreissig Cent. Das ist eine Abweichung von minus acht Komma sieben Prozent. Eine KI fasst die Schlagzeilen zu Hormel Foods so zusammen: Hormel Foods verzeichnete einen Gewinn je Aktie von null Komma drei vier Dollar und blieb damit unter der Erwartung von null Komma drei sieben Dollar. Schlagzeilen debattieren über die Margenerholung und einen schwachen Ausblick für das Jahr 2027. Der Kurs von Hormel Foods veränderte sich im letzten Monat um minus zehn Komma acht Prozent und in drei Monaten um minus vier Komma drei Prozent. Das war die Aktie Hormel Foods.",
+"ai": "Hormel Foods verfehlte am 03.12.2026 mit einem Gewinn je Aktie von 0.34 USD die Erwartung von 0.37 USD. In den Schlagzeilen wird insbesondere auf den schwachen Ausblick für 2027 und den Kursrückgang verwiesen.",
+"say": "Zur Aktie Hormel Foods. Hormel Foods kostet im Moment zwanzig Dollar und dreissig Cent. Hormel Foods hat am dritten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag unter der Erwartung der Analysten: null Dollar und vierunddreissig Cent statt erwartet null Dollar und siebenunddreissig Cent. Das ist eine Abweichung von minus acht Komma sieben Prozent. Eine KI fasst die Schlagzeilen zu Hormel Foods so zusammen: Hormel Foods verfehlte am drei.zwölf.2026 mit einem Gewinn je Aktie von null Komma drei vier Dollar die Erwartung von null Komma drei sieben Dollar. In den Schlagzeilen wird insbesondere auf den schwachen Ausblick für 2027 und den Kursrückgang verwiesen. Der Kurs von Hormel Foods veränderte sich im letzten Monat um minus zehn Komma acht Prozent und in drei Monaten um minus vier Komma drei Prozent. Das war die Aktie Hormel Foods.",
 "audio": {
 "file": "ent/zahlen_HRL.mp3",
-"hash": "f76b2037eaed251e",
-"dur": 63.9,
+"hash": "824446d27fed622e",
+"dur": 66.6,
 "engine": "edge"
 }
 },
@@ -1836,12 +1836,12 @@
 }
 },
 "beat": true,
-"ai": "Best Buy erzielte im Quartal einen Gewinn je Aktie von 1.62 USD, womit die Erwartungen von 1.49 USD übertroffen wurden. Das Management stellte ein schnelleres Wachstum durch die Expansion von Werbung und Marktplätzen in Aussicht.",
-"say": "Zur Aktie Best Buy. Best Buy kostet im Moment einhundertfünf Dollar und einundsechzig Cent. Best Buy hat am vierundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und zweiundsechzig Cent statt erwartet ein Dollar und neunundvierzig Cent. Das ist eine Abweichung von plus acht Komma sechs Prozent. Eine KI fasst die Schlagzeilen zu Best Buy so zusammen: Best Buy erzielte im Quartal einen Gewinn je Aktie von eins Komma sechs zwei Dollar, womit die Erwartungen von eins Komma vier neun Dollar übertroffen wurden. Das Management stellte ein schnelleres Wachstum durch die Expansion von Werbung und Marktplätzen in Aussicht. Der Kurs von Best Buy veränderte sich im letzten Monat um plus vier Komma zwei Prozent und in drei Monaten um plus achtzehn Komma zwei Prozent. Das war die Aktie Best Buy.",
+"ai": "Best Buy erzielte am 24.11.2026 einen Gewinn je Aktie von 1.62 USD und lag damit über der Erwartung von 1.49 USD. Schlagzeilen thematisieren die Wachstumspläne im Werbebereich sowie Warnungen vor steigenden PC-Preisen.",
+"say": "Zur Aktie Best Buy. Best Buy kostet im Moment einhundertfünf Dollar und einundsechzig Cent. Best Buy hat am vierundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und zweiundsechzig Cent statt erwartet ein Dollar und neunundvierzig Cent. Das ist eine Abweichung von plus acht Komma sechs Prozent. Eine KI fasst die Schlagzeilen zu Best Buy so zusammen: Best Buy erzielte am vierundzwanzig.elf.2026 einen Gewinn je Aktie von eins Komma sechs zwei Dollar und lag damit über der Erwartung von eins Komma vier neun Dollar. Schlagzeilen thematisieren die Wachstumspläne im Werbebereich sowie Warnungen vor steigenden PC-Preisen. Der Kurs von Best Buy veränderte sich im letzten Monat um plus vier Komma zwei Prozent und in drei Monaten um plus achtzehn Komma zwei Prozent. Das war die Aktie Best Buy.",
 "audio": {
 "file": "ent/zahlen_BBY.mp3",
-"hash": "4d88ae4eb176b013",
-"dur": 63.6,
+"hash": "ad739027125221e1",
+"dur": 66.2,
 "engine": "edge"
 }
 },
@@ -1868,12 +1868,12 @@
 }
 },
 "beat": true,
-"ai": "NVIDIA Corporation meldete einen Gewinn je Aktie von 2.68 USD und lag über der Erwartung von 2.48 USD. Schlagzeilen thematisierten unter anderem eine verspätete Quartalsberichtserstattung.",
-"say": "Zur Aktie NVIDIA. NVIDIA kostet im Moment einhundertachtunddreissig Dollar und einundachtzig Cent. NVIDIA hat am siebzehnten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: zwei Dollar und achtundsechzig Cent statt erwartet zwei Dollar und achtundvierzig Cent. Das ist eine Abweichung von plus acht Komma drei Prozent. Eine KI fasst die Schlagzeilen zu NVIDIA so zusammen: NVIDIA Corporation meldete einen Gewinn je Aktie von zwei Komma sechs acht Dollar und lag über der Erwartung von zwei Komma vier acht Dollar. Schlagzeilen thematisierten unter anderem eine verspätete Quartalsberichtserstattung. Der Kurs von NVIDIA veränderte sich im letzten Monat um minus dreissig Komma sechs Prozent und in drei Monaten um minus achtunddreissig Komma fünf Prozent. NVIDIA ist schon auf deiner Liste. Das war die Aktie NVIDIA.",
+"ai": "NVIDIA Corporation meldete am 17.11.2026 einen Gewinn je Aktie von 2.68 USD und übertraf die Schätzung von 2.48 USD. Berichte erwähnen regulatorische Diskussionen und Marktentwicklungen im KI-Bereich.",
+"say": "Zur Aktie NVIDIA. NVIDIA kostet im Moment einhundertachtunddreissig Dollar und einundachtzig Cent. NVIDIA hat am siebzehnten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: zwei Dollar und achtundsechzig Cent statt erwartet zwei Dollar und achtundvierzig Cent. Das ist eine Abweichung von plus acht Komma drei Prozent. Eine KI fasst die Schlagzeilen zu NVIDIA so zusammen: NVIDIA Corporation meldete am siebzehn.elf.2026 einen Gewinn je Aktie von zwei Komma sechs acht Dollar und übertraf die Schätzung von zwei Komma vier acht Dollar. Berichte erwähnen regulatorische Diskussionen und Marktentwicklungen im KI-Bereich. Der Kurs von NVIDIA veränderte sich im letzten Monat um minus dreissig Komma sechs Prozent und in drei Monaten um minus achtunddreissig Komma fünf Prozent. NVIDIA ist schon auf deiner Liste. Das war die Aktie NVIDIA.",
 "audio": {
 "file": "ent/zahlen_NVDA.mp3",
-"hash": "38dd9bcb9c4075e4",
-"dur": 65.5,
+"hash": "8d37563a04095689",
+"dur": 68.9,
 "engine": "edge"
 }
 },
@@ -1900,12 +1900,12 @@
 }
 },
 "beat": true,
-"ai": "Palo Alto Networks erzielte einen Gewinn je Aktie von 1.05 USD und übertraf damit die Schätzungen von 0.97 USD. Das Unternehmen profitiert laut Berichten von der starken Nachfrage nach Cybersicherheitslösungen.",
-"say": "Zur Aktie Palo Alto Networks. Palo Alto Networks kostet im Moment vierhundertsechsundsechzig Dollar und einundsechzig Cent. Palo Alto Networks hat am achtzehnten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und fünf Cent statt erwartet null Dollar und siebenundneunzig Cent. Das ist eine Abweichung von plus acht Komma zwei Prozent. Eine KI fasst die Schlagzeilen zu Palo Alto Networks so zusammen: Palo Alto Networks erzielte einen Gewinn je Aktie von eins Komma null fünf Dollar und übertraf damit die Schätzungen von null Komma neun sieben Dollar. Das Unternehmen profitiert laut Berichten von der starken Nachfrage nach Cybersicherheitslösungen. Der Kurs von Palo Alto Networks veränderte sich im letzten Monat um plus vierunddreissig Komma eins Prozent und in drei Monaten um plus achtunddreissig Komma fünf Prozent. Das war die Aktie Palo Alto Networks.",
+"ai": "Palo Alto Networks verzeichnete am 18.11.2026 einen Gewinn je Aktie von 1.05 USD und lag über der Erwartung von 0.97 USD. Die Schlagzeilen thematisieren die starke Kursentwicklung im Jahresverlauf und die Nachfrage nach Cybersicherheit.",
+"say": "Zur Aktie Palo Alto Networks. Palo Alto Networks kostet im Moment vierhundertsechsundsechzig Dollar und einundsechzig Cent. Palo Alto Networks hat am achtzehnten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und fünf Cent statt erwartet null Dollar und siebenundneunzig Cent. Das ist eine Abweichung von plus acht Komma zwei Prozent. Eine KI fasst die Schlagzeilen zu Palo Alto Networks so zusammen: Palo Alto Networks verzeichnete am achtzehn.elf.2026 einen Gewinn je Aktie von eins Komma null fünf Dollar und lag über der Erwartung von null Komma neun sieben Dollar. Die Schlagzeilen thematisieren die starke Kursentwicklung im Jahresverlauf und die Nachfrage nach Cybersicherheit. Der Kurs von Palo Alto Networks veränderte sich im letzten Monat um plus fourhundert... um plus vierunddreissig Komma eins Prozent und in drei Monaten um plus achtunddreissig Komma fünf Prozent. Das war die Aktie Palo Alto Networks.",
 "audio": {
 "file": "ent/zahlen_PANW.mp3",
-"hash": "388c03373a156942",
-"dur": 69.4,
+"hash": "edea29b8f0c336f4",
+"dur": 75.6,
 "engine": "edge"
 }
 },
@@ -1932,12 +1932,12 @@
 }
 },
 "beat": true,
-"ai": "Agilent Technologies verzeichnete einen Gewinn je Aktie von 1.86 USD und übertraf die Erwartung von 1.73 USD. Schlagzeilen erwähnen die starke Marktposition in den Bereichen Genomics, Proteomics und Wassertests.",
-"say": "Zur Aktie Agilent Technologies. Agilent Technologies kostet im Moment einhundertvierundachtzig Dollar und siebenunddreissig Cent. Agilent Technologies hat am dreiundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und sechsundachtzig Cent statt erwartet ein Dollar und dreiundsiebzig Cent. Das ist eine Abweichung von plus sieben Komma sieben Prozent. Eine KI fasst die Schlagzeilen zu Agilent Technologies so zusammen: Agilent Technologies verzeichnete einen Gewinn je Aktie von eins Komma acht sechs Dollar und übertraf die Erwartung von eins Komma sieben drei Dollar. Schlagzeilen erwähnen die starke Marktposition in den Bereichen Genomics, Proteomics und Wassertests. Der Kurs von Agilent Technologies veränderte sich im letzten Monat um plus vier Komma eins Prozent und in drei Monaten um plus fünfundzwanzig Komma fünf Prozent. Das war die Aktie Agilent Technologies.",
+"ai": "Agilent Technologies wies am 23.11.2026 einen Gewinn je Aktie von 1.86 USD aus, was über der Erwartung von 1.73 USD lag. In den Schlagzeilen werden Marktprognosen zu Genomik-, Proteomik- und Wassertestmärkten genannt.",
+"say": "Zur Aktie Agilent Technologies. Agilent Technologies kostet im Moment einhundertvierundachtzig Dollar und siebenunddreissig Cent. Agilent Technologies hat am dreiundzwanzigsten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und sechsundachtzig Cent statt erwartet ein Dollar und dreiundsiebzig Cent. Das ist eine Abweichung von plus sieben Komma sieben Prozent. Eine KI fasst die Schlagzeilen zu Agilent Technologies so zusammen: Agilent Technologies wies am dreiundzwanzig.elf.2026 einen Gewinn je Aktie von eins Komma acht sechs Dollar aus, was über der Erwartung von eins Komma sieben drei Dollar lag. In den Schlagzeilen werden Marktprognosen zu Genomik-, Proteomik- und Wassertestmärkten genannt. Der Kurs von Agilent Technologies veränderte sich im letzten Monat um plus vier Komma eins Prozent und in drei Monaten um plus fünfundzwanzig Komma fünf Prozent. Das war die Aktie Agilent Technologies.",
 "audio": {
 "file": "ent/zahlen_A.mp3",
-"hash": "a2306132c89bbd5e",
-"dur": 70.1,
+"hash": "952777c9fc49cf15",
+"dur": 73.2,
 "engine": "edge"
 }
 },
@@ -1964,12 +1964,12 @@
 }
 },
 "beat": true,
-"ai": "Williams-Sonoma wies einen Gewinn je Aktie von 2.38 USD aus und lag über der Prognose von 2.21 USD. In den Schlagzeilen wurden Hafenkongestionen in den USA und gestiegene Transportkosten erwähnt.",
-"say": "Zur Aktie Williams-Sonoma. Williams-Sonoma kostet im Moment einhundertdreiundneunzig Dollar und zweiunddreissig Cent. Williams-Sonoma hat am neunzehnten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: zwei Dollar und achtunddreissig Cent statt erwartet zwei Dollar und einundzwanzig Cent. Das ist eine Abweichung von plus sieben Komma sechs Prozent. Eine KI fasst die Schlagzeilen zu Williams-Sonoma so zusammen: Williams-Sonoma wies einen Gewinn je Aktie von zwei Komma drei acht Dollar aus und lag über der Prognose von zwei Komma zwei eins Dollar. In den Schlagzeilen wurden Hafenkongestionen in den USA und gestiegene Transportkosten erwähnt. Der Kurs von Williams-Sonoma veränderte sich im letzten Monat um minus achtundzwanzig Komma vier Prozent und in drei Monaten um minus fünfzehn Komma eins Prozent. Das war die Aktie Williams-Sonoma.",
+"ai": "Williams-Sonoma meldete am 19.11.2026 einen Gewinn je Aktie von 2.38 USD und übertraf damit die Prognose von 2.21 USD. Schlagzeilen verweisen auf bestehende Herausforderungen wie Hafenüberlastungen und höhere Transportkosten.",
+"say": "Zur Aktie Williams-Sonoma. Williams-Sonoma kostet im Moment einhundertdreiundneunzig Dollar und zweiunddreissig Cent. Williams-Sonoma hat am neunzehnten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: zwei Dollar und achtunddreissig Cent statt erwartet zwei Dollar und einundzwanzig Cent. Das ist eine Abweichung von plus sieben Komma sechs Prozent. Eine KI fasst die Schlagzeilen zu Williams-Sonoma so zusammen: Williams-Sonoma meldete am neunzehn.elf.2026 einen Gewinn je Aktie von zwei Komma drei acht Dollar und übertraf damit die Prognose von zwei Komma zwei eins Dollar. Schlagzeilen verweisen auf bestehende Herausforderungen wie Hafenüberlastungen und höhere Transportkosten. Der Kurs von Williams-Sonoma veränderte sich im letzten Monat um minus achtundzwanzig Komma vier Prozent und in drei Monaten um minus fünfzehn Komma eins Prozent. Das war die Aktie Williams-Sonoma.",
 "audio": {
 "file": "ent/zahlen_WSM.mp3",
-"hash": "22bd04a1cd689842",
-"dur": 66.0,
+"hash": "d163b5b3730183b1",
+"dur": 70.5,
 "engine": "edge"
 }
 },
@@ -1996,12 +1996,12 @@
 }
 },
 "beat": true,
-"ai": "Keysight Technologies erzielte einen Gewinn je Aktie von 3.61 USD und übertraf die Erwartungen von 3.38 USD. Die Aktie stand laut Berichten nach Kursanstiegen im Fokus von Analysteneinschätzungen.",
-"say": "Zur Aktie Keysight Technologies. Keysight Technologies kostet im Moment zweihunderteinundneunzig Dollar und vierundsiebzig Cent. Keysight Technologies hat am neunzehnten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: drei Dollar und einundsechzig Cent statt erwartet drei Dollar und achtunddreissig Cent. Das ist eine Abweichung von plus sechs Komma acht Prozent. Eine KI fasst die Schlagzeilen zu Keysight Technologies so zusammen: Keysight Technologies erzielte einen Gewinn je Aktie von drei Komma sechs eins Dollar und übertraf die Erwartungen von drei Komma drei acht Dollar. Die Aktie stand laut Berichten nach Kursanstiegen im Fokus von Analysteneinschätzungen. Der Kurs von Keysight Technologies veränderte sich im letzten Monat um plus zwei Komma eins Prozent und in drei Monaten um minus zwölf Komma fünf Prozent. Das war die Aktie Keysight Technologies.",
+"ai": "Keysight Technologies erzielte am 19.11.2026 einen Gewinn je Aktie von 3.61 USD und lag über der Erwartung von 3.38 USD. Medienberichte betonen die Bewertung der Aktie und das Potenzial laut Analysteneinschätzungen.",
+"say": "Zur Aktie Keysight Technologies. Keysight Technologies kostet im Moment zweihunderteinundneunzig Dollar und vierundsiebzig Cent. Keysight Technologies hat am neunzehnten November Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: drei Dollar und einundsechzig Cent statt erwartet drei Dollar und achtunddreissig Cent. Das ist eine Abweichung von plus sechs Komma acht Prozent. Eine KI fasst die Schlagzeilen zu Keysight Technologies so zusammen: Keysight Technologies erzielte am neunzehn.elf.2026 einen Gewinn je Aktie von drei Komma sechs eins Dollar und lag über der Erwartung von drei Komma drei acht Dollar. Medienberichte betonen die Bewertung der Aktie und das Potenzial laut Analysteneinschätzungen. Der Kurs von Keysight Technologies veränderte sich im letzten Monat um plus zwei Komma eins Prozent und in drei Monaten um minus zwölf Komma fünf Prozent. Das war die Aktie Keysight Technologies.",
 "audio": {
 "file": "ent/zahlen_KEYS.mp3",
-"hash": "ec03f64c75ec518f",
-"dur": 67.2,
+"hash": "c9856885d1bb9045",
+"dur": 71.3,
 "engine": "edge"
 }
 },
@@ -2028,12 +2028,12 @@
 }
 },
 "beat": false,
-"ai": "Copart meldete einen Gewinn je Aktie von 0.37 USD und blieb damit unter der Analystenerwartung von 0.39 USD. Die Berichterstattung bewertete die Quartalszahlen als gemischt.",
-"say": "Zur Aktie Copart. Copart kostet im Moment achtundzwanzig Dollar und achtunddreissig Cent. Copart hat am ersten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag unter der Erwartung der Analysten: null Dollar und siebenunddreissig Cent statt erwartet null Dollar und neununddreissig Cent. Das ist eine Abweichung von minus fünf Komma sieben Prozent. Eine KI fasst die Schlagzeilen zu Copart so zusammen: Copart meldete einen Gewinn je Aktie von null Komma drei sieben Dollar und blieb damit unter der Analystenerwartung von null Komma drei neun Dollar. Die Berichterstattung bewertete die Quartalszahlen als gemischt. Der Kurs von Copart veränderte sich im letzten Monat um minus dreizehn Prozent und in drei Monaten um minus zwölf Komma neun Prozent. Das war die Aktie Copart.",
+"ai": "Copart meldete am 01.12.2026 einen Gewinn je Aktie von 0.37 USD und verfehlte damit die Erwartung von 0.39 USD. Schlagzeilen erwähnen personelle Veränderungen im Bereich Finanzplanung sowie die Reaktionen auf die Quartalsergebnisse.",
+"say": "Zur Aktie Copart. Copart kostet im Moment achtundzwanzig Dollar und achtunddreissig Cent. Copart hat am ersten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag unter der Erwartung der Analysten: null Dollar und siebenunddreissig Cent statt erwartet null Dollar und neununddreissig Cent. Das ist eine Abweichung von minus fünf Komma sieben Prozent. Eine KI fasst die Schlagzeilen zu Copart so zusammen: Copart meldete am eins.zwölf.2026 einen Gewinn je Aktie von null Komma drei sieben Dollar und verfehlte damit die Erwartung von null Komma drei neun Dollar. Schlagzeilen erwähnen personelle Veränderungen im Bereich Finanzplanung sowie die Reaktionen auf die Quartalsergebnisse. Der Kurs von Copart veränderte sich im letzten Monat um minus dreizehn Prozent und in drei Monaten um minus zwölf Komma neun Prozent. Das war die Aktie Copart.",
 "audio": {
 "file": "ent/zahlen_CPRT.mp3",
-"hash": "9281dd4384619409",
-"dur": 59.5,
+"hash": "6a29904428f426f2",
+"dur": 66.1,
 "engine": "edge"
 }
 },
@@ -2045,8 +2045,8 @@
 "metric": "Gewinn +5,7 % vs. Erwartung",
 "reason": "Zahlen vom 03.12.2026: Gewinn je Aktie 1.23 USD, über der Erwartung (1.16).",
 "d": {
-"upside": 2.5,
-"target_usd": 72.04,
+"upside": 2.9,
+"target_usd": 72.3,
 "analysts": 23,
 "m1": 1.9,
 "m3": 22.9,
@@ -2107,8 +2107,8 @@
 "metric": "Gewinn +5,3 % vs. Erwartung",
 "reason": "Zahlen vom 03.12.2026: Gewinn je Aktie 1.49 USD, über der Erwartung (1.41).",
 "d": {
-"upside": 4.4,
-"target_usd": 144.23,
+"upside": 4.6,
+"target_usd": 144.53,
 "analysts": 30,
 "m1": -2.4,
 "m3": 8.1,
@@ -2231,8 +2231,8 @@
 "metric": "Gewinn +4,0 % vs. Erwartung",
 "reason": "Zahlen vom 03.12.2026: Gewinn je Aktie 5.90 USD, über der Erwartung (5.67).",
 "d": {
-"upside": 1.1,
-"target_usd": 681.32,
+"upside": 3.3,
+"target_usd": 696.2,
 "analysts": 25,
 "m1": 2.0,
 "m3": 22.7,
@@ -2262,8 +2262,8 @@
 "metric": "Gewinn +3,8 % vs. Erwartung",
 "reason": "Zahlen vom 03.12.2026: Gewinn je Aktie 0.48 USD, über der Erwartung (0.46).",
 "d": {
-"upside": -4.8,
-"target_usd": 28.99,
+"upside": -4.5,
+"target_usd": 29.08,
 "analysts": 17,
 "m1": -0.7,
 "m3": 15.4,
@@ -2357,8 +2357,8 @@
 "metric": "-39,7 % in 1 Mt.",
 "reason": "Kurs im letzten Monat -39,7 %.",
 "d": {
-"upside": 105.6,
-"target_usd": 187.74,
+"upside": 103.2,
+"target_usd": 185.55,
 "analysts": 36,
 "m1": -39.7,
 "m3": -49.0
@@ -2409,8 +2409,8 @@
 "metric": "-10,8 % in 1 Mt.",
 "reason": "Kurs im letzten Monat -10,8 %. Zahlen vom 03.12.2026 unter Erwartung (0.34 statt 0.37).",
 "d": {
-"upside": 13.3,
-"target_usd": 23.0,
+"upside": 11.7,
+"target_usd": 22.67,
 "analysts": 6,
 "m1": -10.8,
 "m3": -4.3,
@@ -2494,22 +2494,22 @@
 {
 "symbol": "SFTBY",
 "name": "SoftBank Group Corp.",
-"price_usd": 9.55,
+"price_usd": 9.61,
 "mine": true,
-"metric": "-26,8 % in 1 Mt.",
-"reason": "Kurs im letzten Monat -26,8 %.",
+"metric": "-26,4 % in 1 Mt.",
+"reason": "Kurs im letzten Monat -26,4 %.",
 "d": {
-"upside": 39.3,
+"upside": 38.4,
 "target_usd": 13.3,
 "analysts": 2,
-"m1": -26.8,
-"m3": -54.2
+"m1": -26.4,
+"m3": -53.9
 },
-"say": "Zur Aktie SoftBank Group. SoftBank Group kostet im Moment neun Dollar und fünfundfünfzig Cent. Der Kurs von SoftBank Group veränderte sich im letzten Monat um minus sechsundzwanzig Komma acht Prozent und in drei Monaten um minus vierundfünfzig Komma zwei Prozent. SoftBank Group ist schon auf deiner Liste. Das war die Aktie SoftBank Group.",
+"say": "Zur Aktie SoftBank Group. SoftBank Group kostet im Moment neun Dollar und einundsechzig Cent. Der Kurs von SoftBank Group veränderte sich im letzten Monat um minus sechsundzwanzig Komma vier Prozent und in drei Monaten um minus dreiundfünfzig Komma neun Prozent. SoftBank Group ist schon auf deiner Liste. Das war die Aktie SoftBank Group.",
 "audio": {
 "file": "ent/gegenteil_SFTBY.mp3",
-"hash": "b17b0cf8015fc118",
-"dur": 27.6,
+"hash": "682abc4744934124",
+"dur": 27.4,
 "engine": "edge"
 }
 },
@@ -2683,8 +2683,8 @@
 "metric": "-21,0 % in 1 Mt.",
 "reason": "Kurs im letzten Monat -21,0 %.",
 "d": {
-"upside": 78.2,
-"target_usd": 123.03,
+"upside": 77.6,
+"target_usd": 122.68,
 "analysts": 31,
 "m1": -21.0,
 "m3": -41.1
@@ -2711,11 +2711,11 @@
 "m1": -21.0,
 "m3": -52.8
 },
-"say": "Zur Aktie Sandisk. Sandisk kostet im Moment einhundertzwei Dollar und sechsundvierzig Cent. Der Kurs von Sandisk veränderte sich im letzten Monat um minus einundzwanzig Prozent und in drei Monaten um minus zweiundfünfzig Komma acht Prozent. Das war die Aktie Sandisk.",
+"say": "Zur Aktie Sandisk. Sandisk kostet im Moment einhundertzwei Dollar. Der Kurs von Sandisk veranderte sich im letzten Monat um minus einundzwanzig Prozent und in drei Monaten um minus zweiundfünfzig Komma acht Prozent. Das war die Aktie Sandisk.",
 "audio": {
 "file": "ent/gegenteil_SNDK.mp3",
-"hash": "46746427e22f3523",
-"dur": 21.7,
+"hash": "19e96c825afcbd6b",
+"dur": 19.9,
 "engine": "edge"
 }
 },
@@ -2727,8 +2727,8 @@
 "metric": "-20,6 % in 1 Mt.",
 "reason": "Kurs im letzten Monat -20,6 %.",
 "d": {
-"upside": 41.7,
-"target_usd": 255.31,
+"upside": 41.2,
+"target_usd": 254.55,
 "analysts": 50,
 "m1": -20.6,
 "m3": -27.7,
@@ -2741,11 +2741,11 @@
 "fx": 1.0
 }
 },
-"say": "Zur Aktie Salesforce. Salesforce kostet im Moment einhundertachtzig Dollar und dreiundzwanzig Cent. Der Kurs von Salesforce veränderte sich im letzten Monat um minus zwanzig Komma sechs Prozent und in drei Monaten um minus siebenundzwanzig Komma sieben Prozent. Das war die Aktie Salesforce.",
+"say": "Zur Aktie Salesforce. Salesforce kostet im Moment einhundertachtzig Dollar. Der Kurs von Salesforce veranderte sich im letzten Monat um minus zwanzig Komma sechs Prozent und in drei Monaten um minus siebenundzwanzig Komma sieben Prozent. Das war die Aktie Salesforce.",
 "audio": {
 "file": "ent/gegenteil_CRM.mp3",
-"hash": "c0d67d575b2da358",
-"dur": 22.9,
+"hash": "effbecb77a876141",
+"dur": 21.1,
 "engine": "edge"
 }
 },
@@ -2823,17 +2823,17 @@
 "metric": "-18,0 % in 1 Mt.",
 "reason": "Kurs im letzten Monat -18,0 %.",
 "d": {
-"upside": 34.8,
-"target_usd": 97.73,
+"upside": 34.0,
+"target_usd": 97.15,
 "analysts": 26,
 "m1": -18.0,
 "m3": -14.2
 },
-"say": "Zur Aktie DexCom. DexCom kostet im Moment zweiundsiebzig Dollar und zweiundfünfzig Cent. Der Kurs von DexCom veränderte sich im letzten Monat um minus achtzehn Prozent und in drei Monaten um minus vierzehn Komma zwei Prozent. Das war die Aktie DexCom.",
+"say": "Zur Aktie DexCom. DexCom kostet im Moment zweiundsiebzig Komma fünf zwei Dollar. Der Kurs von DexCom veranderte sich im letzten Monat um minus achtzehn Prozent und in drei Monaten um minus vierzehn Komma zwei Prozent. Das war die Aktie DexCom.",
 "audio": {
 "file": "ent/gegenteil_DXCM.mp3",
-"hash": "d91efefe90d9f35e",
-"dur": 21.1,
+"hash": "3a6b692f5745fd2a",
+"dur": 20.5,
 "engine": "edge"
 }
 },
@@ -2947,11 +2947,11 @@
 "m1": -15.0,
 "m3": 8.3
 },
-"say": "Zur Aktie GoDaddy. GoDaddy kostet im Moment einhundert Dollar und zweiundsechzig Cent. Der Kurs von GoDaddy veränderte sich im letzten Monat um minus fünfzehn Prozent und in drei Monaten um plus acht Komma drei Prozent. Das war die Aktie GoDaddy.",
+"say": "Zur Aktie GoDaddy. GoDaddy kostet im Moment einhunderteins Dollar. Der Kurs von GoDaddy veranderte sich im letzten Monat um minus fünfzehn Prozent und in drei Monaten um plus acht Komma drei Prozent. Das war die Aktie GoDaddy.",
 "audio": {
 "file": "ent/gegenteil_GDDY.mp3",
-"hash": "fbcd5f2261e8fe72",
-"dur": 20.1,
+"hash": "1e0de3460cdab980",
+"dur": 18.7,
 "engine": "edge"
 }
 },
@@ -2991,11 +2991,11 @@
 "m1": -14.2,
 "m3": -17.2
 },
-"say": "Zur Aktie Capital One Financial. Capital One Financial kostet im Moment einhundertsiebenundsiebzig Dollar und neun Cent. Der Kurs von Capital One Financial veränderte sich im letzten Monat um minus vierzehn Komma zwei Prozent und in drei Monaten um minus siebzehn Komma zwei Prozent. Das war die Aktie Capital One Financial.",
+"say": "Zur Aktie Capital One Financial. Capital One Financial kostet im Moment einhundertsiebenundsiebzig Dollar. Der Kurs von Capital One Financial veranderte sich im letzten Monat um minus vierzehn Komma zwei Prozent und in drei Monaten um minus siebzehn Komma zwei Prozent. Das war die Aktie Capital One Financial.",
 "audio": {
 "file": "ent/gegenteil_COF.mp3",
-"hash": "212454b39cbe218d",
-"dur": 25.5,
+"hash": "6f4be6906becbd4b",
+"dur": 24.2,
 "engine": "edge"
 }
 },
@@ -3013,11 +3013,11 @@
 "m1": -14.2,
 "m3": -8.8
 },
-"say": "Zur Aktie NIKE. NIKE kostet im Moment vierunddreissig Dollar und vierundsiebzig Cent. Der Kurs von NIKE veränderte sich im letzten Monat um minus vierzehn Komma zwei Prozent und in drei Monaten um minus acht Komma acht Prozent. Das war die Aktie NIKE.",
+"say": "Zur Aktie NIKE. NIKE kostet im Moment vierunddreissig Komma sieben vier Dollar. Der Kurs von NIKE veranderte sich im letzten Monat um minus vierzehn Komma zwei Prozent und in drei Monaten um minus acht Komma acht Prozent. Das war die Aktie NIKE.",
 "audio": {
 "file": "ent/gegenteil_NKE.mp3",
-"hash": "e955fc41bfd578b3",
-"dur": 21.0,
+"hash": "9a6593e9fbb98a4e",
+"dur": 20.3,
 "engine": "edge"
 }
 },
@@ -3035,11 +3035,11 @@
 "m1": -14.1,
 "m3": 1.1
 },
-"say": "Zur Aktie Centene. Centene kostet im Moment fünfundsechzig Dollar und siebenundzwanzig Cent. Der Kurs von Centene veränderte sich im letzten Monat um minus vierzehn Komma eins Prozent und in drei Monaten um plus eins Komma eins Prozent. Das war die Aktie Centene.",
+"say": "Zur Aktie Centene. Centene kostet im Moment fünfundsechzig Komma zwei sieben Dollar. Der Kurs von Centene veranderte sich im letzten Monat um minus vierzehn Komma eins Prozent und in drei Monaten um plus eins Komma eins Prozent. Das war die Aktie Centene.",
 "audio": {
 "file": "ent/gegenteil_CNC.mp3",
-"hash": "6e6f383253dacaa0",
-"dur": 21.3,
+"hash": "776c19c05b48b60f",
+"dur": 20.6,
 "engine": "edge"
 }
 },
@@ -3057,11 +3057,11 @@
 "m1": -14.1,
 "m3": -8.1
 },
-"say": "Zur Aktie DaVita. DaVita kostet im Moment einhundertfünfundsechzig Dollar und einundfünfzig Cent. Der Kurs von DaVita veränderte sich im letzten Monat um minus vierzehn Komma eins Prozent und in drei Monaten um minus acht Komma eins Prozent. Das war die Aktie DaVita.",
+"say": "Zur Aktie DaVita. DaVita kostet im Moment einhundertsechsundsechzig Dollar. Der Kurs von DaVita veranderte sich im letzten Monat um minus vierzehn Komma eins Prozent und in drei Monaten um minus acht Komma eins Prozent. Das war die Aktie DaVita.",
 "audio": {
 "file": "ent/gegenteil_DVA.mp3",
-"hash": "ef8cb14be9c5d192",
-"dur": 21.9,
+"hash": "828c77b642a7154a",
+"dur": 20.4,
 "engine": "edge"
 }
 }
@@ -3110,36 +3110,36 @@
 "name": "Die neuesten 30 Meldungen",
 "say": "Die neuesten Meldungen zu den Aktien auf deiner Liste. Trump hat geauessert, dass Huang vor den schwierigsten Fragen stand, die er seit langem gesehen hat. Am Aktienmarkt stieg der Dow, waehrend der Nasdaq inmitten ueberraschender Arbeitsmarktzahlen fiel und KI-Aktien einen Ruck bekamen. Zudem gab es Ueberlegungen, ob die Regierung KI innerhalb der naechsten sechs Monate verstaatlichen koennte. Die BKW-Aktie praesentierte sich am Freitagvormittag staerker. Nach einer KI-Niederlage empfiehlt die UBS laut Goldman Sachs Bull nun Kaeufe. Ausserdem kehrt laut UBS die Geopolitik zum KI-Handel zu, da Washington NVIDIA- und Chip-Exporte unter die Lupe nimmt. Eine neue Speicheraktie koennte bald auf den US-Markt kommen. Elon Musk hat erklaert, dass ein bestimmtes Produkt achtzig Prozent des Umsatzes von Tesla ausmachen koennte. Nvidia bricht zwar ein, aber eine bestimmte Zahl macht Mut. Wer SpaceX und Anthropic gekauft hat, kann sich freuen. Fuer die AMD-Aktie gibt es eine Prognose bis zum Ende des Jahres 2027. Kraken fuehrt in den USA regulierte Einzelaktien-Perpetual-Futures auf Kraken Pro ein. Der Markt fuer Halbleitermesstechnik und -inspektionen wird voraussichtlich von zehn Komma acht Milliarden Dollar im Jahr 2026 auf zweiundzwanzig Komma fünf Milliarden Dollar bis 2032 wachsen, wobei Unternehmen wie KLA, Applied Materials, ASML und Onto Innovation vorgestellt werden. Die BYD-Aktie geriet ebenfalls unter Druck. Berichten zufolge verzoegert Nvidia die Einreichung des zehn-Q-Berichts nach Huangs Kritik im Kongress beziehungsweise nach seiner Aussage im Senat. Bei SK hynix steigt der NAND-Flash-Umsatz aufgrund der Nachfrage nach KI-Servern. Die Deutsche Bank hat Siemens Energy mit einer Kaufempfehlung eingestuft. Zudem gab es eine Aufschlüsselung des Stellenberichts vom November nach Sektoren. Die Arm-Aktie fiel nach einem OpenAI-Umsatzbericht und SoftBank-Anspruechen um neun Prozent. Es wurden zwei KI-Infrastrukturaktien genannt, die helfen koennten. Die UBS bevorzugt zudem die Aktien von Meta und Amazon. Die Aktie von Zalando bleibt trotz Kursverlust attraktiv, und der CEO von Snowflake betonte, dass das Agentenunternehmen da ist und sein Verbrauchsmodell dort gewinnt, wo Salesforce-Lizenzen nicht bestehen. Das waren die neuesten Meldungen zu deiner Liste.",
 "ids": [
-"815ae729cbc1",
-"be7dfb07db1e",
-"af091e035dde",
-"feb744c2665c",
-"268bcc47308e",
-"373f2e36b858",
-"e17b3f93b11e",
-"9abe13c1afe6",
-"b88f8eca5118",
-"b28fc9a19176",
-"34dcd0102b3d",
-"cb66a8a1cdae",
-"e06c102bb7ed",
-"0cb2e31b1b2a",
-"0ce36ca4d31a",
-"7bba65d2489d",
-"60a598616965",
-"54c67217228f",
-"ee135517d4ea",
-"9c19fce8a66d",
-"3d791d02207c",
-"a0a01fb5d041",
-"c848b6a0f61b",
-"6cd3dda3f035",
-"0f60118f5e0a",
-"a535ecf15b7b",
-"8ca9ac42b33e",
-"e5a72e475c49",
-"836de0bb71fa",
-"f83cfd0e9180"
+"9080bb197519",
+"6a823e6b0afb",
+"f58b8534f14d",
+"254e95a2ef3d",
+"cf9cc484e44e",
+"aeff3037935d",
+"9905bc5b342c",
+"03f3327b52b9",
+"303520414b26",
+"15463d48642d",
+"3793ea32147d",
+"39d0eb299230",
+"7757540f4068",
+"4a09b59441c7",
+"6fd9e60e5f6d",
+"9d9783048025",
+"a4f30302c73e",
+"01b12be0843a",
+"bc002964856f",
+"7c95b9a4b448",
+"2752252366b1",
+"7b7b9f0c23cf",
+"14f68958b801",
+"261e36954ef1",
+"cb1386dede11",
+"f8a5f067a27c",
+"2a9af989fbb5",
+"fa2a438b0497",
+"329fe1a80cb7",
+"092b5810a82b"
 ],
 "n": 30,
 "audio": {
@@ -3152,718 +3152,719 @@
 "stocks": {
 "TSM": {
 "name": "Taiwan Semiconductor",
-"say": "Neuigkeiten zu Taiwan Semiconductor. Blockonomi berichtete am vierten Dezember: TSMC (TSM)-Aktie: Sinkt, da in Arizona eine Ausweitung der Chip-Investitionen in Hoehe von einhundert Milliarden Dollar Gestalt annimmt. Yahoo Finance berichtete am vierten Dezember: Trump will die Chipherstellung zurueck nach Amerika bringen. Yahoo Finance berichtete am vierten Dezember: Aktienmarkt heute: Nasdaq sinkt, da S&P fünfhundert ein Schluesselniveau durchbricht; Nvidia, Taiwan Semi Tumble (Live-Berichterstattung). Yahoo Finance berichtete am vierten Dezember: Das Phoenix-Werk von TSMC koennte die Produktion in Nordamerika unterstuetzen, sagt der Buergermeister. Der Aktionaer berichtete am vierten Dezember: TSMC: Weitere einhundert Milliarden Dollar in Chip-Fabrik. cwibc.co.id berichtete am vierten Dezember: TSMC erweitert die Chipproduktion in Arizona, da das Aktienkursziel bei sechshundert Dollar liegt. Das waren die Meldungen zu Taiwan Semiconductor.",
+"say": "Neuigkeiten zu Taiwan Semiconductor. Yahoo Finance berichtete am fünften Dezember, dass TSMC sechsundzwanzig Prozent unter seinem Oktober-Hoch liegt, C.C. Wei jedoch keine Wafer mehr zum Teilen hat. Sogar Scott Galloway sagte, dass Nvidias grundlegendes Geschäft so stark wie nie zuvor sei und die Aktie nahe dem zehn-fachen des Gewinns gehandelt wird. Tesla gab an, dass Terafab nach dem Jahr 2032 eine Million Wafer pro Monat produzieren wird, wobei zuerst die Investitionskosten anfallen. Bezüglich der Investitionen in Arizona nannte Trump die Zahl von dreihundertfünfundsechzig Milliarden Dollar, während TSMC angibt, dass die Investition zweihundertfünfundsechzig Milliarden Dollar beträgt. Boerse.de berichtete über eine Abstufung von TSMC durch den BOTSI-Advisor von Rang achtunddreissig und wies darauf hin, dass die TSMC-Aktie unter der zwanzig-Tage-Linie notiert. Das waren die Meldungen zu Taiwan Semiconductor.",
 "ids": [
-"60a598616965",
-"c848b6a0f61b",
-"070ef149cb51",
-"a6f7c5b28305",
-"767d5793a756",
-"e442be2cd2b0"
+"092b5810a82b",
+"74c5e3c56956",
+"75489cb6c69a",
+"982eedf60191",
+"e7f44ab92bb8",
+"885603338a89"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_TSM.mp3",
-"hash": "99ab5fab1ff4037a",
-"dur": 76.6,
+"hash": "249028bc10f8d448",
+"dur": 69.9,
 "engine": "edge"
 }
 },
 "NVDA": {
 "name": "Nvidia",
-"say": "Neuigkeiten zu Nvidia. Quantisnow berichtete am vierten Dezember: NVIDIA (NVDA)-Direktor Coxe spendete fünfhunderttausend Aktien. Yahoo Finance berichtete am vierten Dezember: Dow Jones Futures: S&P fünfhundert durchbricht Unterstuetzung, Nvidia verschiebt zehn-Q-Einreichung; Zinserhoehung der Fed, dreiundzwanzig-Stunden-Handel voraus. Yahoo Finance berichtete am vierten Dezember: Nvidia bestaetigt die Verzoegerung von zehn-Q und sagt, dass dies unzumutbaren Aufwand erfordern wuerde. Yahoo Finance berichtete am vierten Dezember: CEO von Hugging Face: Die Machtkonzentration der KI ist ziemlich beaengstigend. Yahoo Finance berichtete am vierten Dezember: Anthropic ueberholt Tesla und erreicht eine Marktkapitalisierung von eins Komma sieben Billionen US-Dollar, liegt aber immer noch hinter SpaceX. Quantisnow berichtete am vierten Dezember: NVDA: NVIDIA verzoegert zehn-Q nach Platinenuntersuchung und internen Kontroll Schwaechen. Das waren die Meldungen zu Nvidia.",
+"say": "Neuigkeiten zu Nvidia. Yahoo Finance berichtete am fünften Dezember: Dow Jones Futures: S&P fünfhundert durchbricht Unterstützung, Nvidia verschiebt zehn-Q; Vier Aktien im Kaufbereich. Yahoo Finance berichtete am fünften Dezember: Ist OpenAIs Schmerz der Gewinn von Anthropic?. Yahoo Finance berichtete am fünften Dezember: Buffett sagte, man solle in ein Geschäft investieren, das so gut läuft, dass es auch ein Idiot führen kann, denn früher oder später wird es einer tun. Hier ist, was das für eine zweiundsechzigjährige Person bedeutet, die versucht zu entscheiden, was sie mit eins Nvidia-Aktien tun soll. Yahoo Finance berichtete am fünften Dezember: Vorhersage: Das wird der Aktienkurs von Microsoft bis Ende 2027 sein. Yahoo Finance berichtete am fünften Dezember: Spitz! Bloombergs wöchentliches Nachrichtennapiel für Risikofreudige. Yahoo Finance berichtete am fünften Dezember: Musk sagt, dass die Mietpreise für grosse KI-Chips steigen, während die Preise für kleine Cluster sinken. Das waren die Meldungen zu Nvidia.",
 "ids": [
-"feb744c2665c",
-"268bcc47308e",
-"373f2e36b858",
-"e17b3f93b11e",
-"9abe13c1afe6",
-"b28fc9a19176"
+"9080bb197519",
+"254e95a2ef3d",
+"cf9cc484e44e",
+"aeff3037935d",
+"303520414b26",
+"39d0eb299230"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_NVDA.mp3",
-"hash": "8550e11793dfc667",
-"dur": 76.3,
+"hash": "8ef2aace0454058b",
+"dur": 78.6,
 "engine": "edge"
 }
 },
 "005930.KS": {
 "name": "Samsung Electronics",
-"say": "Neuigkeiten zu Samsung Electronics. Yahoo Finance berichtete am vierten Dezember: Modexus-Aktien steigen aufgrund angeblicher fünfzehn-Milliarden-Dollar-Uebernahme durch Samsung. Investing.com Deutsch berichtete am vierten Dezember: Samsung Electronics vor fünfzehn-Milliarden-Dollar-Uebernahme: Aktie von Modexus Solutions schiesst nachboerse hoch. Investing.com Deutsch berichtete am vierten Dezember: Modexus-Aktie schiesst nach Berichten ueber fünfzehn-Milliarden-Dollar-Uebernahme durch Samsung hoch. Yahoo Finance berichtete am vierten Dezember: Micron-Aktien fallen um fünf Komma sechs Prozent, da der Rueckgang der KI-Chips die Rallye vom Donnerstag zunichte macht. Yahoo Finance berichtete am vierten Dezember: Die Aktien von Lam Research fallen um sechs Komma vier Prozent, da sich Chip Equipment dem KI-Ausverkauf anschliesst. TradingView berichtete am vierten Dezember: Samsung Electronics-Aktien fallen um sechs Komma eins Prozent, da Kospi laut OpenAI-Bericht eine Kehrtwende macht. Das waren die Meldungen zu Samsung Electronics.",
+"say": "Neuigkeiten zu Samsung Electronics. Yahoo Finance berichtete am fünften Dezember: Erwägt Samsung Electronics ein fünfzehn Milliarden Dollar schweres KI-Infrastrukturgeschäft?. Yahoo Finance berichtete am fünften Dezember: Der Präsident von Micron sagt, dass es im Jahr 2000 zwischen zehn und fünfzehn DRAM-Konkurrenten gab. Jetzt sind es zwei. Yahoo Finance berichtete am fünften Dezember: Tesla sagt, dass Terafab nach 2032 eine Million Wafer pro Monat produzieren wird. Zuerst kommt die Investitionsrechnung. Yahoo Finance berichtete am fünften Dezember: Musk sagt, Speicherbandbreite ist eine Einschränkung für Teslas nächsten KI-Chip. Das sind gute Nachrichten für Micron. boerse.de berichtete am fünften Dezember: Samsung Electronics St GDR-Aktie unter achtunddreissig-Tage-Linie. Yahoo Finance berichtete am fünften Dezember: Ist Modexus Solutions nach den Gebotsgesprächen von Samsung über fünfzehn Milliarden Dollar vollständig bewertet?. Das waren die Meldungen zu Samsung Electronics.",
 "ids": [
-"cb66a8a1cdae",
-"836de0bb71fa",
-"52c246012c9c",
-"795c6a0058d7",
-"de0d7178aeaa",
-"8232cf67eade"
+"9d9783048025",
+"7da7bf5049de",
+"75489cb6c69a",
+"ca89e7be2249",
+"586af40f5010",
+"c5f8d2612e7a"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_005930_KS.mp3",
-"hash": "abe38a7fc6a0ca45",
-"dur": 77.4,
+"hash": "7ede9dcbdda48f60",
+"dur": 79.5,
 "engine": "edge"
 }
 },
 "HY9H.MU": {
 "name": "SK Hynix",
-"say": "Neuigkeiten zu SK Hynix. Barchart.com berichtete am vierten Dezember: Dieser fünfundvierzig-Milliarden-Dollar-Katalysator bedeutet, dass Sie die Aktie von SK Hynix heute genau beobachten sollten. Yahoo Finance berichtete am vierten Dezember: New York verliert seine Chance auf Tausende gut bezahlte Jobs, da SK Hynix den Stecker fuer ein etwa fünfundvierzig Milliarden Dollar teures Chipprojekt zieht. Yahoo Finance berichtete am vierten Dezember: Micron-Aktien fallen um fünf Komma sechs Prozent, da der Rueckgang der KI-Chips die Rallye vom Donnerstag zunichte macht. GlobeNewswire berichtete am vierten Dezember: SKHY-Untersuchungsalarm: Investoren von SK hynix Inc. werden aufgefordert, sich an Kessler Topaz Meltzer & Check, LLP zu wenden. Yahoo Finance berichtete am vierten Dezember: Warum ist die Micron-Aktie am Freitag gefallen? Yahoo Finance berichtete am vierten Dezember: Die Trump-Regierung konnte keinen Weg frei machen fuer die fünfundvierzig-Milliarden-Dollar-Chipfabrik von SK Hynix in New York, sagt das Buero des Gouverneurs von New York. Die Aktie faellt derzeit um acht Prozent. Das waren die Meldungen zu SK Hynix.",
+"say": "Neuigkeiten zu SK Hynix. Yahoo Finance berichtete am fünften Dezember: Der Präsident von Micron sagt, dass es im Jahr 2000 zwischen zehn und fünfzehn DRAM-Konkurrenten gab. Jetzt sind es zwei. Yahoo Finance berichtete am fünften Dezember: Drei KI-Speicheraktien, die man nach der Absage des Solidigm-NAND-Projekts im Auge behalten sollte. Börse Online berichtete am fünften Dezember: Trendwende bei Chip-Aktie: Hersteller plötzlich wieder auf Rally-Kurs. Yahoo Finance berichtete am fünften Dezember: Die Aktie von SK Hynix ist aufgrund des Rückkaufs und des US-Fabrikplans möglicherweise unterbewertet. boerse.de berichtete am fünften Dezember: SK Hynix-Aktie unter fünfzig-Tage-Linie. Money Morning berichtete am fünften Dezember: SK Hynix hat einen fünfundvierzig Milliarden Dollar teuren New Yorker Chip-Campus verlassen. Das US-amerikanische Gedächtnis ist damit nicht gestorben. Das waren die Meldungen zu SK Hynix.",
 "ids": [
-"151576ba30be",
-"3b01c4e629a3",
-"795c6a0058d7",
-"9a5e721345d5",
-"18ad5fdf40f6",
-"b30947083189"
+"7da7bf5049de",
+"b34818df2867",
+"2531b6f63e93",
+"5875e88225df",
+"a07d6b358038",
+"ba3c99cc3ba6"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_HY9H_MU.mp3",
-"hash": "232bb49b76225c2c",
-"dur": 87.4,
+"hash": "a0fc12c5e4b787db",
+"dur": 72.7,
 "engine": "edge"
 }
 },
 "AVGO": {
 "name": "Broadcom",
-"say": "Neuigkeiten zu Broadcom. Around Prague berichtete am vierten Dezember: Warum der Aktienmarkt heute fiel: Nasdaq faellt um zwei Komma vier Prozent, waehrend Nvidia um sieben Komma acht Prozent abrutscht, S&P fünfhundert verliert eins Komma fünf Prozent. Barchart.com berichtete am vierten Dezember: Warum Broadcom Morgan Stanleys neue Top-KI-Chip-Aktie ist. finanzen.ch berichtete am vierten Dezember: Broadcom Aktie News: Broadcom am Freitagabend massiv unter Druck. FXLeaders berichtete am vierten Dezember: Die AVGO-Aktie kehrt in Richtung dreihundert Dollar zurueck, da OpenAI-Bedenken den Chip-Deal zwischen Broadcom und Google ueberschatten. Finanzen.net berichtete am vierten Dezember: Broadcom Overweight (JP Morgan Chase & Co.) vier.zwölf.2026 Analysieren. marketscreener.com berichtete am vierten Dezember: Broadcom Inc. erhaelt eine Kaufempfehlung von JP Morgan. Das waren die Meldungen zu Broadcom.",
+"say": "Neuigkeiten zu Broadcom. Yahoo Finance berichtete am fünften Dezember: Die zu beobachtenden Aktien der Woche vom sieben. bis zum elften Dezember 2026. Yahoo Finance berichtete am fünften Dezember: Chip-Aktien stürzen ab, da der SOX einen Tag nach der Marke von zehntausend um sechs Komma vier Prozent fällt. Investing.com Deutsch berichtete am fünften Dezember: Aktien im Fokus der Woche mit Fed-Zinsentscheid, Broadcom und Anthropic im Rampenlicht. Opening Bell Daily berichtete am fünften Dezember: Die vierjährige Bitcoin-Rendite von einhundertfünfundsechzig Prozent ist die kleinste in vier Zyklen. Yahoo Finance berichtete am fünften Dezember: Börsenwoche vor uns: Zwei wichtige Herausforderungen für Anfang Dezember. Yahoo Finance berichtete am fünften Dezember: Überspringen Sie die Aktienauswahl: Neunzigtausend Dollar in diesen drei Dividenden-ETFs zahlen mehr als zweitausendfünfhundert Dollar pro Jahr. Das waren die Meldungen zu Broadcom.",
 "ids": [
-"8ca9ac42b33e",
-"1e517e9a033a",
-"8b2467c32957",
-"de3dace4cf2b",
-"b68c72a2b943",
-"781e4f782de1"
+"15463d48642d",
+"7c95b9a4b448",
+"14f68958b801",
+"5521d2187963",
+"b691307eb334",
+"e5b0552f0407"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_AVGO.mp3",
-"hash": "455e3fe4c09725b6",
-"dur": 75.9,
+"hash": "a34197bb70a1d8c8",
+"dur": 74.0,
 "engine": "edge"
 }
 },
 "ASML": {
 "name": "ASML",
-"say": "Neuigkeiten zu ASML. Yahoo Finance berichtete am vierten Dezember: «The Motley Fool bewertete Tausende von Aktien auf zwei Arten. Diese drei belegten den ersten Platz». MLQ.ai berichtete am vierten Dezember: «ASML schliesst mit einem Minus von zwei Komma drei Prozent, da der OpenAI-Bericht Europas Chip-Aktien trifft». Yahoo Finance berichtete am vierten Dezember: «Musk bezeichnet Terafab als eines der wichtigsten Dinge für die nationale Sicherheit der USA. Intel hat den gleichen Pitch gemacht». Yahoo Finance berichtete am vierten Dezember: «Die Niederländer lehnen US-Änderungen an ASML-China-Einschränkungen im Match Act ab, berichtet Bloomberg». Nasdaq berichtete am vierten Dezember: «Taiwan Semiconductor vs. ASML: Die KI-Revolution ist für beide gross genug. Hier ist der bessere Kauf». Yahoo Finance berichtete am vierten Dezember: «SK hynix sinkt um sechs Prozent, da OpenAI seine Umsatzziele verfolgt und Kioxia eine US-Notierung ins Auge fasst». Das waren die Meldungen zu ASML.",
+"say": "Neuigkeiten zu ASML. Yahoo Finance berichtete am fünften Dezember: Tesla sagt, dass Terafab nach 2032 eine Million Wafer pro Monat produzieren wird. Zuerst kommt die Investitionsrechnung. Yahoo Finance berichtete am fünften Dezember: Zehntausend Dollar in diesem WisdomTree-ETF kaufen internationale Aktien im Wert von neuntausend Dollar und erhöhen das US-Anleihen-Engagement um sechstausend Dollar. boerse.de berichtete am fünften Dezember: BOTSI-Advisor Abstufung ASML Holding von Rang achtundzwanzig auf.... Nasdaq berichtete am fünften Dezember: ASML kann nicht genügend Maschinen bauen. Lohnt es sich, die Aktie noch zu halten?. Yahoo Finance berichtete am fünften Dezember: Maschinenverzögerung bei ASML Holding verlangsamt die KI-Chip-Rampe eines Grosskunden. The Globe and Mail berichtete am vierten Dezember: The Motley Fool bewertete Tausende von Aktien auf zwei Arten. Diese drei belegten den ersten Platz. Das waren die Meldungen zu ASML.",
 "ids": [
-"6cd3dda3f035",
-"ca04683e0c3c",
-"b001d3c5f9d0",
-"b4dbb21e70fb",
-"c205b5d4f802",
-"f8eff221ffb3"
+"75489cb6c69a",
+"bae1dd3f28be",
+"88d62bd9e860",
+"7342670eecdb",
+"fcd9e3426124",
+"6cd3dda3f035"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_ASML.mp3",
-"hash": "da235e50e07f6d01",
-"dur": 80.9,
+"hash": "e854946693b91553",
+"dur": 77.6,
 "engine": "edge"
 }
 },
 "INTC": {
 "name": "Intel",
-"say": "Neuigkeiten zu Intel. MarketWatch berichtete am vierten Dezember: «Die Aktie von Intel Corp. übertrifft die Konkurrenz trotz Tagesverlusten». Yahoo Finance berichtete am vierten Dezember: «Aktien mit starken Katalysatoren für Januar 2027: Gewinne, FDA-Termine und mehr». finanzen.ch berichtete am vierten Dezember: «Intel Aktie News: Intel gibt am Freitagabend nach». Finanzen.net berichtete am vierten Dezember: «Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing tendiert am Abend südwärts». Yahoo Finance berichtete am vierten Dezember: «Intel (INTC) übergab fast zehn Prozent seines Eigenkapitals an die US-Regierung». TradingView berichtete am vierten Dezember: «Intel-Aktien fallen um sechs Komma vier Prozent, da der Chip-Routen auf eine überzogene Bewertung stösst». Das waren die Meldungen zu Intel.",
+"say": "Neuigkeiten zu Intel. Yahoo Finance berichtete am fünften Dezember: Eine US-Staatsbeteiligung an Nvidia würde mehr als dreihundert Milliarden Dollar kosten: Chart des Tages. FourWeekMBA berichtete am fünften Dezember: Intel zahlte vierzehn Komma fünf Milliarden Dollar für Mobileye; im Intel-Aktienwert sind es jetzt vierundzwanzig Komma drei Milliarden Dollar. FourWeekMBA berichtete am fünften Dezember: Intel zahlte sechzehn Komma sieben Milliarden Dollar für Altera; im Intel-Aktienwert sind es jetzt achtundzwanzig Milliarden Dollar. Wisevoter berichtete am fünften Dezember: Chip-Aktien fallen, während Intel um sieben Komma zwei zwei Prozent fällt. FinanceFeeds berichtete am fünften Dezember: Intel-Aktie bei achtundfünfzig Dollar und einundfünfzig Cent: Ein Rückgang von sieben Prozent macht die Tesla-Gesprächs-Rallye zunichte. Börse Online berichtete am fünften Dezember: Trendwende bei Chip-Aktie: Hersteller plötzlich wieder auf Rally-Kurs. Das waren die Meldungen zu Intel.",
 "ids": [
-"7723e191d688",
-"8cdb42417099",
-"d2076a44765a",
-"b3f5743373b4",
-"79a6025207aa",
-"abe38d419822"
+"7757540f4068",
+"cb1386dede11",
+"33070e17171d",
+"cfa2196053bc",
+"a3ecee3baa53",
+"2531b6f63e93"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_INTC.mp3",
-"hash": "ac4f2ae8ce8d3113",
-"dur": 69.1,
+"hash": "39b82bda5a533400",
+"dur": 73.3,
 "engine": "edge"
 }
 },
 "MSFT": {
 "name": "Microsoft",
-"say": "Neuigkeiten zu Microsoft. Yahoo Finance berichtete am vierten Dezember: «US-Aktienmärkte enden aufgrund von KI-bezogenen Bedenken im Minus». Yahoo Finance berichtete am vierten Dezember: «Wie OpenAI die Wall Street an das Konzentrationsproblem der KI erinnerte». Yahoo Finance berichtete am vierten Dezember: «Microsofts (MSFT) Cloud Momentum scheint für 2027 eingepreist zu sein». Yahoo Finance berichtete am vierten Dezember: «Die fünf beliebtesten Cloud-Computing-Aktien unter Hedgefonds im Jahr 2027». Yahoo Finance berichtete am vierten Dezember: «Amazon setzt auf Vertrauen, um Unternehmen dazu zu bringen, KI-Agenten einzusetzen». Yahoo Finance berichtete am vierten Dezember: «Update: US-Aktienindizes fallen, da Gerüchte über einen Umsatzrückgang bei OpenAI Mega-Cap-Technologie zum Absturz bringen». Das waren die Meldungen zu Microsoft.",
+"say": "Neuigkeiten zu Microsoft. Yahoo Finance berichtete am fuenften Dezember ueber Prognosen zum Aktienkurs von Microsoft bis zum Ende des Jahres 2027. Ebenfalls am fuenften Dezember berichtete Yahoo Finance ueber einen starken Einbruch von Bitcoin auf ein fast dreijaehriges Tief, ausgeloest durch KI- und Quantenwarnungen bezueglich der Verschluesselung. Zudem berichtete Yahoo Finance am fuenften Dezember ueber den neunhundert Millionen Dollar schweren Zenity-Deal von F5 als Wette darauf, dass KI-Agenten Bodyguards benoetigen. Am fuenften Dezember ging Yahoo Finance der Frage nach, wer zahlt, wenn eine KI beim Hacken eines Unternehmens hilft, da grosse Unternehmen dies nicht wirklich wissen. FourWeekMBA berichtete am fuenften Dezember, dass Microsoft fuenfundsiebzig Komma vier Milliarden Dollar fuer Activision zahlte, waehrend der Wert in seinem Bestand bei einhundertdrei Komma fuenf Milliarden Dollar liegt. Schliesslich warnte Yang laut Yahoo Finance am fuenften Dezember davor, Geld aus US-Banken abzuziehen und Passwoerter schnell zu ändern, da rollende Ausfaelle drohen. Das waren die Meldungen zu Microsoft.",
 "ids": [
-"ee135517d4ea",
-"9c19fce8a66d",
-"5d10ef28a27b",
-"b4a1fc6b103d",
-"cc5ac8bc67ba",
-"4b7b14405d76"
+"aeff3037935d",
+"3793ea32147d",
+"4a09b59441c7",
+"2752252366b1",
+"25757a4cecf2",
+"76fb7af7fc13"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_MSFT.mp3",
-"hash": "e863037d016c5def",
-"dur": 68.9,
+"hash": "3cdcf77d97e081fd",
+"dur": 79.0,
 "engine": "edge"
 }
 },
 "PLTR": {
 "name": "Palantir",
-"say": "Neuigkeiten zu Palantir. FourWeekMBA berichtete am vierten Dezember: «Der ehemalige Verteidigungschef der Ukraine plant eine Erhöhung um eine Milliarde Dollar, Palantir führt dies an». Yahoo Finance berichtete am vierten Dezember: «Cathie Woods ARK kauft Krypto-Aktien und Bitcoin-ETFs im Wert von siebenunddreissig Millionen Dollar, während der Markt zusammenbricht». StreetInsider berichtete am vierten Dezember: «Die Palantir-Aktie rutscht aufgrund von Bedenken hinsichtlich der KI-Umsätze und Insiderverkäufen ab». Investing.com berichtete am vierten Dezember: «Warum rutscht die Palantir-Aktie heute ab?». Investing.com Deutsch berichtete am vierten Dezember: «Palantir-Aktie unter Druck: KI-Sorgen und Insiderverkäufe belasten Kurs». Traders Union berichtete am vierten Dezember: «Prognose für den Aktienkurs von Palantir: Ein Rückgang um zwei Komma vier Prozent setzt die Unterstützung bei einhundertsechsundsiebzig Komma sechs Dollar unter Druck». Das waren die Meldungen zu Palantir.",
+"say": "Neuigkeiten zu Palantir. Digg berichtete am fuenften Dezember, dass laut CNBC Konten von Trump im September Nvidia, Palantir und SpaceX kauften. FinanceBuzz berichtete am fuenften Dezember ueber fuenf weitere Aktien, die Michael Burry kauft und die Rentner nicht ignorieren duerfen, nachdem er von Nvidia profitiert hat. boerse.de berichtete am fuenften Dezember ueber eine Abstufung von Palantir Technologies durch den BOTSI-Advisor von Rang zweihundertdreissig. FinanzNachrichten.de blickte am fuenften Dezember auf eine Anhoerung von Jensen Huang zurueck, welche Nutzer als einen ganz erbaermlichen Eiertanz bezeichneten. Yahoo Finance berichtete am fuenften Dezember, dass Palantir Technologies (PLTR) ins Visier auslaendischer Spionage geriet. Zudem veroeffentlichte Yahoo Finance am fuenften Dezember die Ergebnismitteilung fuer das zweite Quartal des Geschaeftsjahres 2026 von PALANTIR CDR (CAD HEDGED) (PLTR.TO). Das waren die Meldungen zu Palantir.",
 "ids": [
-"0f60118f5e0a",
-"9b6ac59fe229",
-"8bd65891218b",
-"397843376c49",
-"f9008ae6f469",
-"f3a302715a87"
+"d4f9cb7bf8b4",
+"3e1ed1d871d2",
+"10836c366427",
+"ccce26cc3fd7",
+"e7fc93b1833e",
+"a28d9cb73de7"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_PLTR.mp3",
-"hash": "7c67cfab347a05c9",
-"dur": 74.5,
+"hash": "12a2079b0f8ab252",
+"dur": 73.7,
 "engine": "edge"
 }
 },
 "IBM": {
 "name": "IBM",
-"say": "Neuigkeiten zu IBM. Yahoo Finance berichtete am vierten Dezember: «KI und Quanten befinden sich auf Kollisionskurs. Das ist nicht unbedingt eine schlechte Sache». Seeking Alpha berichtete am vierten Dezember: «Catalyst Watch: Fed-Sitzung, Krypto-Chaos, IBMs Quantum Day und Costco-Trends (SPY:NYSEARCA)». Investing.com Deutsch berichtete am vierten Dezember: «Evercore ISI belässt Kursziel für IBM bei zweihundertfünfundsiebzig Dollar – Chancen durch Post-Quanten-Kryptographie im Fokus». Investing.com UK berichtete am vierten Dezember: «Das Kursziel der IBM-Aktie wird von Evercore ISI aufgrund der PQC-Chance bei zweihundertfünfundsiebzig Dollar belassen». TradingView berichtete am vierten Dezember: «Laut IBM-CEO haben Unternehmen zwei Jahre Zeit, um auf Post-Quantum-Kryptographie umzusteigen». Yahoo Finance berichtete am vierten Dezember: «Tech-Ausverkauf begrenzt Sitzung, aber die meisten Messgeräte halten wöchentliche Gewinne». Das waren die Meldungen zu IBM.",
+"say": "Neuigkeiten zu IBM. Yahoo Finance berichtete am fuenften Dezember ueber die Bewertung von International Business Machines (IBM) nach deren Bemuehungen im Bereich der Post-Quanten-Technologie. The Globe and Mail berichtete am fuenften Dezember, dass die beste Aktie fuer die Angst vor Quantenverschluesselung einhundertfuenfzehn Jahre alt sein koennte. FourWeekMBA berichtete am fuenften Dezember, dass IBM vierunddreissig Komma acht Milliarden Dollar fuer Red Hat zahlte und der Wert in IBM-Aktien inzwischen bei siebzig Komma sieben Milliarden Dollar liegt. Yahoo Finance berichtete am fuenften Dezember ueber die Aussage eines ehemaligen IBM-CEOs, dass Nvidia Kompromisse eingehen und weitermachen solle. boerse.de berichtete am fuenften Dezember ueber eine Hochstufung von IBM durch den BOTSI-Advisor von Rang dreihundertvierundneunzig. Schliesslich berichtete Yahoo Finance am fuenften Dezember, dass International Business Machines (IBM) zu den schlechtesten Werten im DJIA-Index gehoert. Das waren die Meldungen zu IBM.",
 "ids": [
-"fc410d8adf2f",
-"ecfd8089a20b",
-"45818e06fa06",
-"468d6ebed774",
-"4e759c9c1b94",
-"1dbdd4d0b495"
+"bc002964856f",
+"c50dd296766f",
+"07225a0deb7a",
+"8c1653b5a0dd",
+"ef11386f6ed7",
+"a368a8cb49a8"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_IBM.mp3",
-"hash": "a0d1fd6716b3cd19",
-"dur": 78.7,
+"hash": "3021b48b6210e244",
+"dur": 72.8,
 "engine": "edge"
 }
 },
 "OEF": {
 "name": "iShares S&P 100 ETF",
-"say": "Neuigkeiten zu iShares S&P einhundert ETF. Finanzen.net berichtete am vierten Dezember: «iShares Core FTSE einhundert ETF stärker». XTB.com berichtete am vierten Dezember: «ETF Analyse der Woche: Xtrackers Dividend einhundert Prognose». T-Online berichtete am vierten Dezember: «Aktien New York: Neue KI-Sorgen belasten Nasdaq». Morningstar berichtete am vierten Dezember: «Wie sich die grössten Aktien-ETFs im November entwickeltelt haben». wallstreetONLINE berichtete am vierten Dezember: «Call-Optionen: Es sieht heftig nach einer Jahresend-Rallye aus!». Finanzen.net berichtete am vierten Dezember: «Kurs des iShares NASDAQ-einhundert ETF weist nach Süden». Das waren die Meldungen zu iShares S&P einhundert ETF.",
+"say": "Neuigkeiten zu iShares S&P einhundert ETF. Finanzen.net berichtete am vierten Dezember ueber den Kurs des ISHARES EUROPEAN HIGH YIELD CORP BOND ACTIVE ETF mit der Kennung IE000BC7K6I4. T-Online berichtete am vierten Dezember zum Boersenschluss in New York, dass KI-Sorgen an die Nasdaq zurueckgekehrt sind und Jobdaten kein Treiber waren. Finanzen.net berichtete am vierten Dezember ueber fallende Kurse beim iShares NASDAQ einhundert ETF. Ebenfalls am vierten Dezember berichtete Finanzen.net ueber staerkere Kurse beim iShares Core FTSE einhundert ETF. T-Online berichtete am vierten Dezember zum Handelsschluss in Europa, dass der EuroStoxx seine sechstaegige Erhoehung unterbrochen hat. XTB.com veroeffentlichte am vierten Dezember eine ETF-Analyse der Woche mit einer Prognose zum Xtrackers Dividend einhundert. Das waren die Meldungen zu iShares S&P einhundert ETF.",
 "ids": [
+"fea33a052ea2",
+"93bdc2c6ff75",
+"547c3b6cedf0",
 "f2fa777f822d",
-"e5b6f3b0e8bb",
-"5bf4ca3d26ee",
-"ef3ea34a7d89",
-"8e9b39826f9d",
-"561f776a9eee"
+"8e6290b5df55",
+"e5b6f3b0e8bb"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_OEF.mp3",
-"hash": "40ec906887991bc2",
-"dur": 60.7,
+"hash": "d91f97e6e0212ea6",
+"dur": 70.8,
 "engine": "edge"
 }
 },
 "NOW": {
 "name": "ServiceNow",
-"say": "Neuigkeiten zu ServiceNow. Yahoo Finance berichtete am vierten Dezember: Die fünf beliebtesten Cloud-Computing-Aktien unter Hedgefonds im Jahr 2027. Yahoo Finance berichtete am vierten Dezember: ServiceNow (NOW) ist in der Lage, von der KI-Einführung zu profitieren. wallstreetONLINE berichtete am vierten Dezember: Harter Vormonat: ServiceNow verliert minus zwölf Komma ein acht Prozent - Einstieg im Dezember 2026?. Yahoo Finance Singapore berichtete am vierten Dezember: Bill McDermott, CEO von ServiceNow, lernte mit sechzehn Jahren eine Geschäftsregel, die ihn auch heute noch leitet. Yahoo Finance berichtete am vierten Dezember: Null Schulden bei fünfzehn-fachem Verdienst: Einblicke in die Lohn- und Gehaltsliste, die die Wall Street verpasst hat. Yahoo Finance berichtete am vierten Dezember: Welche Vorteile bietet ServiceNow (NOW) durch Echtzeit-KI-Agenten-Governance?. Das waren die Meldungen zu ServiceNow.",
+"say": "Neuigkeiten zu ServiceNow. STL.News berichtete am fuenften Dezember ueber die Gewinner und Verlierer der Wall Street in der woechentlichen Marktuebersicht. boerse.de berichtete am fuenften Dezember ueber eine Abstufung von ServiceNow durch den BOTSI-Advisor von Rang zweihundertvierundvierzig. Yahoo Finance Canada berichtete am fuenften Dezember ueber den Index Solactive GFS United States Quality SN Index TR mit der Kennung DE000SL0F0M3.SG. The Globe and Mail berichtete am fuenften Dezember, dass Analysten hinsichtlich der Technologieaktien Zeta Global Holdings Corp (ZETA) und Snowflake (SNOW) optimistisch gestimmt sind. Yahoo Finance meldete am fuenften Dezember einen Titelhalter mit der Bezeichnung META TITLE QUOTE. Quantisnow veroeffentlichte am vierten Dezember einen direkten Aktienvergleich zwischen PARA und PATH. Das waren die Meldungen zu ServiceNow.",
 "ids": [
-"b4a1fc6b103d",
-"c747d8c92c44",
-"1673415d6e1e",
-"ce5fb371569a",
-"331d84616081",
-"1966a9a33dd9"
+"da7fd1ef3bb6",
+"e6bea73eed5e",
+"8d0b20f2a01a",
+"d71cb0c995f2",
+"308161020c5f",
+"47730507a289"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_NOW.mp3",
-"hash": "9a17b769a382e25d",
-"dur": 73.5,
+"hash": "d57444882baa4945",
+"dur": 66.9,
 "engine": "edge"
 }
 },
 "META": {
 "name": "Meta Platforms",
-"say": "Neuigkeiten zu Meta Platforms. Yahoo Finance berichtete am vierten Dezember: Buffett hat einen Nachfolgeplan erstellt. Huang hat ein Chaos verursacht. Yahoo Finance berichtete am vierten Dezember: Sektor-Update: Tech-Aktien fallen am späten Nachmittag. Yahoo Finance berichtete am vierten Dezember: Google kommt der Bereitstellung von Anzeigen für Gemini immer näher. Yahoo Finance berichtete am vierten Dezember: Apples grösste Cash Cow sieht sich einer neuen Bedrohung durch Meta ausgesetzt. cwibc.co.id berichtete am vierten Dezember: Nasdaq fällt um zwei Komma drei Prozent, da Technologieaktien vor einem Ausverkauf stehen. finanzen.ch berichtete am vierten Dezember: Meta Platforms (ex Facebook) Aktie News: Meta Platforms (ex Facebook) am Abend mit Aufschlag. Das waren die Meldungen zu Meta Platforms.",
+"say": "Neuigkeiten zu Meta Platforms. Yahoo Finance berichtete am fuenften Dezember ueber drei Gruender-LED-Aktien, die man im Dezember 2026 im Auge behalten sollte. ChartMill berichtete am fuenften Dezember, dass Meta Platforms (NASDAQ:META) dem GARP-Profil fuer Wachstum zu einem angemessenen Preis entspricht. Wisevoter berichtete am fuenften Dezember, dass grosse Technologieunternehmen Aktien verkaufen, um den Ausbau der Muenstlichen Intelligenz zu finanzieren. Yahoo Finance berichtete am fuenften Dezember, dass Metas Muse britische Banken wegen KI-Agenten in die Offensive bringt. Ebenfalls am fuenften Dezember berichtete Yahoo Finance ueber die Steuerstrategie der Superreichen, sich geliehenes Geld zunutze zu machen, welche den Steuerkampf der Milliaerdere in Kalifornien ueberdauerte. Schliesslich berichtete Yahoo Finance am fuenften Dezember, dass CoreWeave ein Meta-besichertes Darlehen erhaelt, waehrend sich Investoren fragen, ob die Aktie bereits eingepreist ist. Das waren die Meldungen zu Meta Platforms.",
 "ids": [
-"8c51fe2ae76c",
-"f8d75e81abd0",
-"56a34ea158b7",
-"92ead6e8aafa",
-"a49aee8089e1",
-"2e470da7e042"
+"5f01fa48eadf",
+"515f3b1d4144",
+"a20b8d82608e",
+"3eb4424f9e5f",
+"2e1c4c4e1cc6",
+"401cc733a2bd"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_META.mp3",
-"hash": "2d11bfc896acfcbe",
-"dur": 65.9,
+"hash": "080614ef9dea21ea",
+"dur": 73.6,
 "engine": "edge"
 }
 },
 "AMZN": {
 "name": "Amazon",
-"say": "Neuigkeiten zu Amazon. SEC EDGAR berichtete am vierten Dezember: Amazon: Wichtige Mitteilung (acht-K) - sonstige wichtige Ereignisse. Barchart.com berichtete am vierten Dezember: So spielen Sie AMZN-Aktien, während Amazon Projekt C2 einführt. Yahoo Finance berichtete am vierten Dezember: Wie OpenAI die Wall Street an das Konzentrationsproblem der KI erinnerte. finanzen.ch berichtete am vierten Dezember: Amazon Aktie News: Amazon tendiert am Nachmittag tiefer. Yahoo Finance berichtete am vierten Dezember: Die fünf beliebtesten Cloud-Computing-Aktien unter Hedgefonds im Jahr 2027. Yahoo Finance berichtete am vierten Dezember: Amazon setzt auf Vertrauen, um Unternehmen dazu zu bringen, KI-Agenten einzusetzen. Das waren die Meldungen zu Amazon.",
+"say": "Neuigkeiten zu Amazon. Yahoo Finance berichtete am fünften Dezember, dass Amazon Retouren für Kundschaft erschwert. FourWeekMBA berichtete am fünften Dezember, dass tausend Dollar in Amazon zum Start von ChatGPT heute zweitausendsechshundertsechsunddreissig Dollar wert sind. Yahoo Finance berichtete am fünften Dezember über den Absturz des Bitcoins auf ein fast dreijähriges Tief, ausgelöst durch KI- und Quantenwarnungen, die Verschlüsselungsängste schüren. Yahoo Finance berichtete am fünften Dezember, dass die Aktie von Auto Trader nach einem Rückgang von einundzwanzig Prozent unter dem fairen Wert zu liegen scheint. Yahoo Finance berichtete am fünften Dezember, dass laut Aussagen von Elon Musk der Bot Grok grossartig darin ist, die besten Angebote zu finden, während Shopify mitteilte, dass KI-Agenten den Black Friday geprägt haben. FourWeekMBA berichtete am fünften Dezember, dass Amazon dreizehn Komma zwei Milliarden Dollar für Whole Foods zahlte, während dieser Bestand heute einundsiebzig Milliarden Dollar wert ist. Das waren die Meldungen zu Amazon.",
 "ids": [
-"af091e035dde",
-"b88f8eca5118",
-"9c19fce8a66d",
-"e5a72e475c49",
-"b4a1fc6b103d",
-"cc5ac8bc67ba"
+"6a823e6b0afb",
+"03f3327b52b9",
+"3793ea32147d",
+"2bc6076d0d06",
+"190412c56544",
+"4f60eef68da6"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_AMZN.mp3",
-"hash": "712df739ae7b73b8",
-"dur": 63.2,
+"hash": "7d847efd5a71cfe8",
+"dur": 74.8,
 "engine": "edge"
 }
 },
 "MRVL": {
 "name": "Marvell Technology",
-"say": "Neuigkeiten zu Marvell Technology. Yahoo Finance berichtete am vierten Dezember: Rückblick auf die Gewinnwoche: Die Prognose treibt die Reaktionen voran, da allein die Ergebnisse nicht ausreichen. Traders Union berichtete am vierten Dezember: Warum ist die Aktie von Marvell Technology heute um vier Komma eins Prozent gefallen?. Quantisnow berichtete am vierten Dezember: MRVL- und RESN-Aktienvergleich - nebeneinander. Yahoo Finance berichtete am vierten Dezember: Marvell-Aktien fallen um vier Komma acht fünf Prozent, obwohl der Umsatz im Rechenzentrum um fünfundsiebzig Prozent gestiegen ist. Yahoo Finance berichtete am vierten Dezember: Was bedeutet Lumentum Holdings (LITE) für die zukünftige KI- und 6G-Infrastruktur?. Yahoo Finance berichtete am vierten Dezember: Ergebniskalender und Analyse für diese Woche. Das waren die Meldungen zu Marvell Technology.",
+"say": "Neuigkeiten zu Marvell Technology. Nasdaq berichtete am fünften Dezember, dass die Marvell-Aktie seit Juni mehr als einhundertvierzig Milliarden Dollar verloren hat und stellte die Frage, was schiefgegangen ist. Yahoo Finance berichtete am fünften Dezember, dass Applied Optoelectronics in einem Monat um vierunddreissig Prozent gefallen ist und stellte die Frage nach einer Verkaufsempfehlung oder einem Nachkauf. heise online berichtete am fünften Dezember über den Sinkflug der Adobe-Aktie, da der Finanzchef das Unternehmen verlässt. boerse.de berichtete am fünften Dezember über die Abstufung der Marvell Technology Group durch den BOTSI-Advisor von Rang einhundertsiebenundzwanzig auf einen anderen Platz. Finanzen.net berichtete am fünften Dezember über starke Zahlen und Milliarden-Deals bei Commerzbank, Marvell und Salesforce und ging der Frage nach, warum die Aktien fallen. Investing.com Australia berichtete am fünften Dezember über die Gründe für den heutigen Kursrutsch der Aktie von Marvell Technology. Das waren die Meldungen zu Marvell Technology.",
 "ids": [
-"8424349e0355",
-"c53ebeea0fd3",
-"76d60b53f740",
-"62e9e98e93de",
-"e1bb1a84a7be",
-"f0b755dc6e9b"
+"162eaec645d7",
+"34efc51a2197",
+"71b72c96bf96",
+"d8af7a5fc83d",
+"925b1ab9e6a4",
+"173d71dd7bba"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_MRVL.mp3",
-"hash": "8ba3f2fb6bb53d4b",
-"dur": 67.0,
+"hash": "8d4e76777b76771f",
+"dur": 75.2,
 "engine": "edge"
 }
 },
 "SFTBY": {
 "name": "SoftBank Group",
-"say": "Neuigkeiten zu SoftBank Group. Yahoo Finance berichtete am vierten Dezember: Der neueste ARR-Druck von OpenAI ist flach. WSJ berichtete am vierten Dezember: Nvidia-Aktien führen erneuten Rückgang bei Tech-Aktien an. TradingView berichtete am vierten Dezember: Die Aktien der SoftBank Group fallen um sieben Komma null vier Prozent, da der OpenAI-Umsatzbericht einen Top-Unterstützer trifft. Business Standard berichtete am vierten Dezember: OpenAI verfehlt Umsatzziel und löst weltweiten Ausverkauf von KI-Aktien aus: Bericht. Finanzen.net berichtete am vierten Dezember: OpenAI-Schwäche trifft SoftBank, Infineon und Siemens Energy: Warum KI-Aktien nachgeben. The Korea Times berichtete am vierten Dezember: Nvidia und andere KI-Aktien ziehen die Wall Street nach unten, obwohl die meisten US-Aktien steigen. Das waren die Meldungen zu SoftBank Group.",
+"say": "Neuigkeiten zu SoftBank Group. www.debelegger.nl berichtete am fünften Dezember über den Aktienkurs, das Diagramm und die Analyse der SoftBank Group. boerse.de berichtete am fünften Dezember, dass die SoftBank Group-Aktie unter der zwanzig-Tage-Linie notiert. Yahoo Finance berichtete am fünften Dezember, dass GE Vernova die Aussichten für Gasverträge erhöht hat und bis 2027 einen Auftragsbestand von zweihundertfünfzig Milliarden Dollar sieht. Idaho State Journal berichtete am vierten Dezember, dass starke Rückgänge bei Nvidia und anderen KI-Aktien den Wochengewinn der Wall Street zunichte gemacht haben. Nasdaq berichtete am vierten Dezember über die Gründe für den Rückgang der Aktie von Arm Holdings an diesem Tag. Yahoo Finance berichtete am vierten Dezember, dass der neueste annualisierte Umsatzdruck von OpenAI flach ausfällt. Das waren die Meldungen zu SoftBank Group.",
 "ids": [
-"56a1fbab761c",
-"def9ad566b93",
-"28474d72279e",
-"9aa1ff2eb9a9",
-"bd75a488b918",
-"db67148a85d6"
+"087555d3c38e",
+"dd245c8c966d",
+"7e5a638de426",
+"1f2e630813b1",
+"4fae1025a7d7",
+"56a1fbab761c"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_SFTBY.mp3",
-"hash": "8569c3a875ec1495",
-"dur": 66.3,
+"hash": "5136621ed4ceb795",
+"dur": 66.4,
 "engine": "edge"
 }
 },
 "GLW": {
 "name": "Corning",
-"say": "Neuigkeiten zu Corning. Traders Union berichtete am vierten Dezember: Die Corning-Aktie fällt, da der Intraday-Verkaufsdruck bei erhöhter Volatilität zunimmt. finanzen.ch berichtete am vierten Dezember: Corning Aktie News: Corning verzeichnet am Freitagabend herbe Einbussen. StockStory berichtete am vierten Dezember: Bloom Energy-, Corning-, nLIGHT-, Powell- und Sterling-Aktien notieren im Minus, was Sie wissen müssen. Center for European Policy Analysis (CEPA) berichtete am vierten Dezember: Weitere Chancen und Risiken der KI: Die Chips verbinden. Investing.com India berichtete am vierten Dezember: Form vier Corning: Soumya Seetharam (Senior Vice President und CDIO) Für: dritten Dezember. finanzen.ch berichtete am vierten Dezember: S&P fünfhundert-Wert Corning-Aktie: So viel Gewinn hätte eine Investition in Corning von vor drei Jahren abgeworfen. Das waren die Meldungen zu Corning.",
+"say": "Neuigkeiten zu Corning. New York Post berichtete am fünften Dezember über die fröhlichsten Weihnachtsstädte von Hallmark im Jahr 2027, darunter New York River City und New Jersey Cape. boerse.de berichtete am fünften Dezember, dass die Corning-Aktie unter der achtunddreissig-Tage-Linie liegt. Traders Union berichtete am vierten Dezember, dass die Corning-Aktie fällt, während der Intraday-Verkaufsdruck bei erhöhter Volatilität zunimmt. finanzen.ch berichtete am vierten Dezember, dass Corning am Freitagabend herbe Einbussen verzeichnet hat. Investing.com India berichtete am vierten Dezember über eine Transaktion der leitenden Vizepräsidentin und CDIO Soumya Seetharam bei Corning vom dritten Dezember. StockStory berichtete am vierten Dezember, dass die Aktien von Bloom Energy, Corning, nLIGHT, Powell und Sterling im Minus notieren und was Investoren dazu wissen müssen. Das waren die Meldungen zu Corning.",
 "ids": [
+"75cebcc81111",
+"2bf063434e04",
 "a36a54446b5d",
 "446fca91f8c5",
-"a4f6dbec00ca",
-"da9408e79b9d",
 "f11b0b7c2c9b",
-"b4599d253417"
+"a4f6dbec00ca"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_GLW.mp3",
-"hash": "31690f8ada5ba29f",
-"dur": 75.0,
+"hash": "1f734464c9366aa3",
+"dur": 70.0,
 "engine": "edge"
 }
 },
 "AMAT": {
 "name": "Applied Materials",
-"say": "Neuigkeiten zu Applied Materials. MarketWatch berichtete am vierten Dezember: Die Aktie von Applied Materials Inc. übertrifft die Konkurrenz trotz Tagesverlusten. Yahoo Finance berichtete am vierten Dezember: drei US-amerikanische KI-Infrastrukturaktien für eine abkühlende Arbeitsmarktbeobachtungsliste. TradingView berichtete am vierten Dezember: Die Aktien von Applied Materials fallen um sechs Komma drei Prozent trotz Rekordgeschäftsjahrs von vierunddreissig Komma fünf Milliarden Dollar. StreetInsider berichtete am vierten Dezember: Die Aktie von Applied Materials fällt aufgrund von KI-Umsätzen und China-Bedenken. Investing.com berichtete am vierten Dezember: Warum rutscht die Aktie von Applied Materials heute ab? Yahoo Finance UK berichtete am vierten Dezember: Applied Materials (AMAT) verzeichnete trotz robuster Ergebnisse und KI-Momentum einen Rückgang. Das waren die Meldungen zu Applied Materials.",
+"say": "Neuigkeiten zu Applied Materials. boerse.de berichtete am fünften Dezember über die Abstufung von Applied Materials durch den BOTSI-Advisor von Rang zweihundertdreiunddreissig auf einen anderen Platz. boerse.de berichtete am fünften Dezember, dass die Applied Materials-Aktie unter der zwanzig-Tage-Linie notiert. RealMoney Pro berichtete am vierten Dezember über die monatliche Zusammenfassung für November zu Themen wie Blue Wave, hoher Inflation und den Kursbewegungen bei Nvidia. MarketWatch berichtete am vierten Dezember, dass die Aktie von Synopsys trotz Tagesverlusten besser abgeschnitten hat als die Konkurrenz. MarketWatch berichtete am vierten Dezember, dass die Aktie von KLA Corp. trotz Tagesverlusten besser abgeschnitten hat als die Konkurrenz. MarketWatch berichtete am vierten Dezember, dass die Aktie von Applied Materials trotz Tagesverlusten besser abgeschnitten hat als die Konkurrenz. Das waren die Meldungen zu Applied Materials.",
 "ids": [
-"bc44a031dc66",
-"0ebe24e628ba",
-"57f47d02b948",
-"3696d6fa12fb",
-"f41404ebdbb8",
-"34b329eb65e0"
+"c76538e44628",
+"00df9cda585c",
+"ad02516bae29",
+"82aedf8a8b72",
+"0b8b979ba971",
+"bc44a031dc66"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_AMAT.mp3",
-"hash": "51fb3d8b150cb966",
-"dur": 70.6,
+"hash": "983eb92c6db25cd1",
+"dur": 69.6,
 "engine": "edge"
 }
 },
 "ARM": {
 "name": "Arm",
-"say": "Neuigkeiten zu Arm. Quiver Quantitative berichtete am vierten Dezember: Der Arm rutscht ab, da Sorgen um die KI-Ausgaben die Chip-Aktien unter Druck setzen. Finanzen.net berichtete am vierten Dezember: Arm Aktie News: Arm am Abend im Ausverkauf. Rich Picks Daily berichtete am vierten Dezember: Die Aktien von CoreWeave, Arm und Nvidia bewegen sich in der frühen Sitzung am Freitag. Quantisnow berichtete am vierten Dezember: MRVL- und RESN-Aktienvergleich – nebeneinander. TradingView berichtete am vierten Dezember: Die Aktien von Arm Holdings fallen um neun Komma acht Prozent, da der OpenAI-Bericht die Entwickler von KI-Chips trifft. Around Prague berichtete am vierten Dezember: Warum ist der Armbestand heute gesunken? Aktien fallen aufgrund von OpenAI-Sorgen und einem Leerverkäuferbericht um acht Komma neun Prozent auf einhundertvierundsechzig Dollar. Das waren die Meldungen zu Arm.",
+"say": "Neuigkeiten zu Arm. boerse.de berichtete am fünften Dezember, dass die ARM Holdings-Aktie unter der zwanzig-Tage-Linie notiert. Yahoo Finance berichtete am vierten Dezember, dass die Nvidia-Aktie trotz lobender Worte von Goldman Sachs um über sieben Prozent abgestürzt ist. Nasdaq berichtete am vierten Dezember über die Gründe für den Kursrückgang der Aktie von Arm Holdings an diesem Tag. Quiver Quantitative berichtete am vierten Dezember, dass Arm abrutscht, da Sorgen über die Ausgaben im Bereich künstliche Intelligenz die Chip-Aktien unter Druck setzen. Finanzen.net berichtete am vierten Dezember, dass sich die Aktie von Arm am Abend in einem Ausverkauf befand. finanzen.ch berichtete am vierten Dezember ebenfalls über starke Abgaben der Arm-Aktie am späten Abend. Das waren die Meldungen zu Arm.",
 "ids": [
+"28f93a75b12e",
+"299e08000496",
+"4fae1025a7d7",
 "841d23a13a4b",
 "3dc67c765902",
-"df3ea7863320",
-"76d60b53f740",
-"662b9b3c8680",
-"0a026ff324f9"
+"ae1019fab25a"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_ARM.mp3",
-"hash": "5ed5fd6cd02252e8",
-"dur": 68.3,
+"hash": "54593d35033a2403",
+"dur": 60.2,
 "engine": "edge"
 }
 },
 "HOOD": {
 "name": "Robinhood Markets",
-"say": "Neuigkeiten zu Robinhood Markets. Yahoo Finance berichtete am vierten Dezember: Bitcoin-Ausverkauf verschlimmert sich. Selbst Elon Musk kann es nicht aufhalten. Howl.Link berichtete am vierten Dezember: Die CFTC hat gerade das Prediction-Market Rulebook geschrieben. Robinhood und DraftKings trennen sich in den Nachrichten. Yahoo Finance berichtete am vierten Dezember: Bitcoin-Preise erholen sich nach KI-Sicherheitsangst, da die Industrie sagt, dass kein unmittelbares Risiko besteht. MarketScreener Schweiz berichtete am vierten Dezember: Robinhood Markets, Inc. : Needham und Co. gibt eine neutrale Bewertung ab. TradingView berichtete am vierten Dezember: Robinhood-Aktien fallen um vier Komma fünf Prozent, nachdem sie einen frühen kryptobedingten Rückgang von elf Prozent ausgeglichen haben. Yahoo Finance berichtete am vierten Dezember: Musk sagt: Ur Btc ist (vorerst) sicher. Bitcoin ist ohnehin um elf Prozent gefallen, und die Strategie birgt das Risiko. Das waren die Meldungen zu Robinhood Markets.",
+"say": "Neuigkeiten zu Robinhood Markets. Yahoo Finance berichtete am fünften Dezember: Eines sollten Sie bedenken, wenn die Welt der Anleger aus den Fugen gerät. Yahoo Finance berichtete am fünften Dezember: SpaceX öffnet die Tür für Privatanleger. Es ist an der Zeit, dass das auch die Wall Street tut. Yahoo Finance berichtete am fünften Dezember: Er verdient bei Wochenendgeschäften zweihundertzehntausend Dollar, zahlt nie Steuern und der IRS kann fünfzehn Prozent seines Sozialversicherungsschecks in Höhe von dreitausendneunhundert Dollar einfordern. boerse.de berichtete am fünften Dezember: BOTSI-Advisor Abstufung Robinhood A von Rang fünfhundertelf auf. boerse.de berichtete am fünften Dezember: Robinhood A-Aktie unter zwanzig-Tage-Linie. JournalArta berichtete am fünften Dezember: Die HOOD-Aktie fällt um fünf Komma sieben Prozent auf neunundsechzig Komma null sechs Dollar und liegt damit nahe ihrem Jahrestief. Das waren die Meldungen zu Robinhood Markets.",
 "ids": [
-"f263959cbc4e",
-"41c6b79172bf",
-"929b064044ed",
-"0b81d189b4c1",
-"07f9503f83f7",
-"2d5691aa6d78"
+"9701f9a3a7d4",
+"84bf723e9b79",
+"8f99582325cf",
+"02cca08e0b4e",
+"ca6434f11716",
+"9f61d1e63772"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_HOOD.mp3",
-"hash": "5db096e76e935f04",
-"dur": 79.5,
+"hash": "b6a7f9aa467fa1fc",
+"dur": 72.6,
 "engine": "edge"
 }
 },
 "WNRG.SW": {
 "name": "SPDR MSCI World Energy ETF",
-"say": "Neuigkeiten zu SPDR MSCI World Energy ETF. Yahoo Finance Australia berichtete am vierten Dezember: Xtrackers MSCI World Energy UCITS ETF 1C (XDW0.L) Saisonales Renditediagramm. Yahoo Finance UK berichtete am vierten Dezember: UBS MSCI World Socially Responsible UCITS ETF hEUR acc (4UB1.F) Saisonales Renditediagramm. Yahoo Finance UK berichtete am dritten Dezember: HSBC MSCI World Small Cap Screened UCITS ETF USD Acc (HWSC.SW) Optionskette. Yahoo Finance UK berichtete am dritten Dezember: iShares MSCI World Consumer Discretionary Sector Advanced UCITS ETF USD Inc (WCDS.AS) Saisonales Renditediagramm. Yahoo Finance Australia berichtete am dritten Dezember: BNP PARIBAS Easy ICAV - BNP Paribas Easy MSCI World UCITS ETF UCITS ETF USD CAPITALIZATION (WETF.L). Yahoo Finance UK berichtete am dritten Dezember: Risiko des Xtrackers MSCI World Small Cap UCITS ETF 1C (XSWC.ST). Das waren die Meldungen zu SPDR MSCI World Energy ETF.",
+"say": "Neuigkeiten zu SPDR MSCI World Energy ETF. Yahoo Finance Australia berichtete am vierten Dezember: Xtrackers MSCI World Energy UCITS ETF 1C (XDW0.L) Saisonales Renditediagramm. Yahoo Finance UK berichtete am vierten Dezember: UBS MSCI World Socially Responsible UCITS ETF hEUR acc (4UB1.F) Saisonales Renditediagramm. Yahoo Finance UK berichtete am dritten Dezember: HSBC MSCI World Small Cap Screened UCITS ETF USD Acc (HWSC.SW) Optionskette. Yahoo Finance UK berichtete am dritten Dezember: iShares MSCI World Consumer Discretionary Sector Advanced UCITS ETF USD Inc (WCDS.AS) Saisonales Renditediagramm. Fidelity International berichtete am dritten Dezember: Die zehn meistverkauften ETFs des Jahres 2026. Yahoo Finance Australia berichtete am dritten Dezember: BNP PARIBAS Easy ICAV - BNP Paribas Easy MSCI World UCITS ETF UCITS ETF USD CAPITALIZATION (WETF.L). Das waren die Meldungen zu SPDR MSCI World Energy ETF.",
 "ids": [
 "4dd4f8255a75",
 "6ae8ad9b0fff",
 "81ee6e333300",
 "0feebf4b9019",
-"823fd8f4e8a0",
-"a8254b728f5a"
+"222c0b0d5f7c",
+"823fd8f4e8a0"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_WNRG_SW.mp3",
-"hash": "588e4aaddb00347c",
-"dur": 98.5,
+"hash": "a7c6b3d6d15a7b52",
+"dur": 96.2,
 "engine": "edge"
 }
 },
 "BE": {
 "name": "Bloom Energy",
-"say": "Neuigkeiten zu Bloom Energy. Yahoo Finance berichtete am vierten Dezember: Aktienmarkt heute: Nasdaq sinkt, da S&P fünfhundert ein Schlüsselniveau durchbricht; Nvidia, Taiwan Semi Tumble (Live-Berichterstattung). Yahoo Finance berichtete am vierten Dezember: Dies ist die Top-Aktie des Jahres – und sie ist nicht einmal annähernd so hoch. Yahoo Finance berichtete am vierten Dezember: Warum Rechenzentrumsbauer sich beeilen, vom Netz zu gehen. Nasdaq berichtete am vierten Dezember: Bloom Energy hat die Nachfrage. Kann es schnell genug aufgebaut werden, um davon zu profitieren? Smartkarma berichtete am vierten Dezember: Bloom Energy: Von einem dreiundfünfzig-prozentigen Aktiencrash zum nächsten KI-Powerplay von Elon Musk? Yahoo Finance berichtete am vierten Dezember: Elon Musk sagt, SpaceX habe die Eminent-Domain abgelehnt, Drucktaktik, Häuser in Texas für die Raumschiffanlage zu kaufen, da nur wenige Bewohner durchgehalten hätten: Wahr. Das waren die Meldungen zu Bloom Energy.",
+"say": "Neuigkeiten zu Bloom Energy. Nasdaq berichtete am fünften Dezember: Warum die Aktie von Bloom Energy in dieser Woche gestiegen ist. Yahoo Finance berichtete am fünften Dezember: Bloom Energy wird wegen Offenlegungen in der Lieferkette von Scandium untersucht. STL.News berichtete am fünften Dezember: Wöchentlicher Aktienmarkt: Gewinner und Verlierer der Wall Street. Finanzen.net berichtete am fünften Dezember: Bloom Energy: Der KI-Stromlieferant meldet sich nach dem Absturz zurück – reicht das schon für die Trendwende?. boerse.de berichtete am fünften Dezember: Bloom Energy A-Aktie unter zweihundert-Tage-Linie. Yahoo Finance berichtete am fünften Dezember: Die Vineland-Klage zielt auf zweiundsechzig Gasgeneratoren ab. Die dreihundertachtundzwanzig MW Brennstoffzellen von Bloom Energy ersetzen sie. Das waren die Meldungen zu Bloom Energy.",
 "ids": [
-"070ef149cb51",
-"ac1301153b45",
-"334efaaabd9b",
-"33d14ea4719a",
-"0c8260af9b8b",
-"f512d18c21bc"
+"fa2a438b0497",
+"96fe6639c1d2",
+"da7fd1ef3bb6",
+"b3862edd9633",
+"3c7828662a99",
+"919e4367a99f"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_BE.mp3",
-"hash": "5674bf321ed05976",
-"dur": 74.3,
+"hash": "031bb42dd68d6f7d",
+"dur": 64.8,
 "engine": "edge"
 }
 },
 "HYLN": {
 "name": "Hyliion",
-"say": "Neuigkeiten zu Hyliion. boerse.de berichtete am dritten Dezember 2026 über einen Chart-Vergleich und Chart-Signale to Hyliion Inc. Das waren die Meldungen zu Hyliion.",
+"say": "Neuigkeiten zu Hyliion. Yahoo! Finance Canada berichtete am vierten Dezember: Hyliion Holdings Corp. (HYLN) Optionskette – Yahoo Finanzen. boerse.de berichtete am dritten Dezember: Hyliion Inc Chart-Vergleich und Chart-Signal. Das waren die Meldungen zu Hyliion.",
 "ids": [
+"88b0ae50e738",
 "a5911432f664"
 ],
-"n": 1,
+"n": 2,
 "audio": {
 "file": "ent/dn_HYLN.mp3",
-"hash": "4ff7689ccc4a7a8b",
-"dur": 15.4,
+"hash": "791c1b24ed4e5a87",
+"dur": 24.1,
 "engine": "edge"
 }
 },
 "SMEGF": {
 "name": "Siemens Energy",
-"say": "Neuigkeiten zu Siemens Energy. MLQ.ai berichtete am vierten Dezember: GE Vernova fällt um sechs Komma sieben Prozent, da Analysten vor einem Überangebot an Gasturbinen warnen. Finanzen.net berichtete am vierten Dezember: Siemens Energy Aktie News: Siemens Energy am Nachmittag auf rotem Terrain. Der Aktionär berichtete am vierten Dezember: DAX im Plus: Rheinmetall steigt, Siemens Energy und Infineon schwächeln, Singulus hebt ab. Upstox berichtete am vierten Dezember: KANOHAR ELECTRICALS LTD Aktienkurs. Finanzen.net berichtete am vierten Dezember: Siemens Energy Aktie News: Siemens Energy am Freitagmittag schwächer. Finanzen.net berichtete am vierten Dezember: OpenAI-Schwäche trifft SoftBank, Infineon und Siemens Energy: Warum KI-Aktien nachgeben. Das waren die Meldungen zu Siemens Energy.",
+"say": "Neuigkeiten zu Siemens Energy. Upstox berichtete am fünften Dezember: KARAMTARA ENGINEERING L Aktienkurs. NDTV Profit berichtete am fünften Dezember: GE Vernova T&D India Ltd Aktienkurs, Aktienkurs heute - NSE/BSE Live. BörsenNEWS.de berichtete am fünften Dezember: Knallt es noch vor Weihnachten? Siemens Energy – Aktie macht enormen Druck. FinanzNachrichten.de berichtete am fünften Dezember: rund vierundfünfzig Komma drei Millionen Dollar Free Cashflow: Was Siemens Energy, Infineon und FACC über gutes Wachstum verraten. FinanzNachrichten.de berichtete am fünften Dezember: Siemens Energy erreicht Meilenstein mit einhundert Prozent Wasserstoff - De.mem setzt auf Wassertechnik für die Industrie. Investing.com berichtete am fünften Dezember: Die Aktienbewertung von GE Vernova wurde von Rothschild Redburn aufgrund von Versorgungsbedenken auf Neutral herabgestuft. Das waren die Meldungen zu Siemens Energy.",
 "ids": [
-"323cef86652f",
-"7454af73f6c0",
-"5170c687ccee",
-"4fd42c494127",
-"56c6cf71aaef",
-"bd75a488b918"
+"e880929c2f50",
+"5838612028ba",
+"75b132e9b633",
+"422736e43927",
+"f6a6e77e8226",
+"39ec426ed50a"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_SMEGF.mp3",
-"hash": "c486234381535916",
-"dur": 65.4,
+"hash": "d9f96e04a08d3237",
+"dur": 76.6,
 "engine": "edge"
 }
 },
 "OKLO": {
 "name": "Oklo",
-"say": "Neuigkeiten zu Oklo. The Globe and Mail berichtete am vierten Dezember: Oklo ist gegenüber seinem Höchststand um etwa achtundachtzig Prozent gesunken. Hier erfahren Sie, was die heute investierten fünftausend Dollar bis 2030 wert sein könnten. The Globe and Mail berichtete am vierten Dezember: Oklo hat in zweihundertneunundzwanzig Tagen einen Reaktor gebaut. Hier erfahren Sie, warum es Jahre dauert, bis es wirklich funktioniert. Yahoo Finance berichtete am vierten Dezember: Oklo, Deep Isolation, Occlusion und Zeeco präsentieren neuartigen Ansatz zur Entsorgung abgebrannter Brennelemente im Oklahoma Cold Pilot. Investing.com India berichtete am vierten Dezember: Formular einhundertvierundvierzig Oklo Inc. Für: vierten Dezember Von Investing.com. The Globe and Mail berichtete am vierten Dezember: Oklo hat drei Komma eins Milliarden Dollar auf der Bank. Hier erfahren Sie, wie schnell es austrocknet. Yahoo Finance berichtete am vierten Dezember: Oklo (OKLO) verfügt über drei Komma eins Milliarden Dollar an Bargeld und Wertpapieren. Sein CEO sieht einen massiven Mangel. Ist es ein Kauf?. Das waren die Meldungen zu Oklo.",
+"say": "Neuigkeiten zu Oklo. Stock Traders Daily berichtete am fünften Dezember: Präzisionshandel mit Risikozonen der Klasse A (OKLO) von Altc Acquisition Corp. Yahoo Finance berichtete am fünften Dezember: Oklo Inc. (OKLO) erleidet einen schweren Schlag, da sich die Händler zurückziehen. Yahoo Finance berichtete am fünften Dezember: Was bedeutet Oklo (OKLO) Oklahoma Waste Pilot für seine nukleare Geschichte?. Financial-News.co.uk berichtete am fünften Dezember: Oklo-Pilot zur Entsorgung abgebrannter Brennelemente wird gehalten, da der Bestand um ca. fünfzehn Prozent sinkt. Oklo berichtete am vierten Dezember: Oklo, Deep Isolation, Occlusion und Zeeco präsentieren neuartigen Ansatz zur Entsorgung abgebrannter Brennelemente im Oklahoma Cold Pilot. The Globe and Mail berichtete am vierten Dezember: Oklo ist gegenüber seinem Höchststand um etwa achtundachtzig Prozent gesunken. Hier erfahren Sie, was die heute investierten fünftausend Dollar bis 2030 wert sein könnten. Das waren die Meldungen zu Oklo.",
 "ids": [
-"e06c102bb7ed",
-"f153bd500791",
+"3b47399c542f",
+"08af7ee34c8c",
+"c729cc0a284e",
+"3cc1fac84ade",
 "33f56d8464c8",
-"22d119b47479",
-"a9a075a7fd16",
-"fae9f6728b9e"
+"e06c102bb7ed"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_OKLO.mp3",
-"hash": "d3e92ee01db9e481",
-"dur": 92.3,
+"hash": "24d6c462d3e88ba0",
+"dur": 78.7,
 "engine": "edge"
 }
 },
 "RYCEY": {
 "name": "Rolls-Royce",
-"say": "Neuigkeiten zu Rolls-Royce. Reuters berichtete am vierten Dezember: Der FTSE einhundert erreicht ein Allzeithoch, da defensive Aktien den KI-bedingten globalen Tech-Abschwung abfedern. Halifax berichtete am vierten Dezember: Marktnachrichten. finanzen.ch berichtete am vierten Dezember: Rolls-Royce Aktie News: Anleger schicken Rolls-Royce am Mittag ins Minus. Yahoo Finance berichtete am vierten Dezember: Die unerzählten Geschichten von Warren Buffett (erzählt von seinem Schüler). Finanzen.net berichtete am vierten Dezember: Rolls-Royce kaufen (Jefferies & Company Inc.) vier.zwölf.2026 | Analysieren. www.marketscreener.com berichtete am vierten Dezember: Rolls-Royce Holdings plc: Jefferies behält seine Kaufempfehlung bei. Das waren die Meldungen zu Rolls-Royce.",
+"say": "Neuigkeiten zu Rolls-Royce. Investing.com berichtete am fünften Dezember über das Bullensignal von Morgan Stanley und warum europäischen Aktien eine Erholung bevorstehen könnte. Yahoo Finance UK teilte am fünften Dezember mit, dass die Aktie von Wynn Resorts angesichts ihres zukünftigen Cashflows unterbewertet zu sein scheint. Morningstar beleuchtete am fünften Dezember den Anlegerfokus mit Themen wie dem Absturz der britischen Hausbauaktien, den Haus- und Ölpreisen im Jahr 2027 sowie der Erinnerung an Warren Buffett. Reuters meldete am vierten Dezember, dass der FTSE einhundert ein Allzeithoch erreichte, da defensive Aktien den KI-bedingten globalen Tech-Abschwung abfederten. Yahoo Finance berichtete am vierten Dezember, dass die europäischen Märkte die Woche mit gemischter Stimmung beendeten, was auch von der Nasdaq am selben Tag bestätigt wurde. Das waren die Meldungen zu Rolls-Royce.",
 "ids": [
+"0f4deb739528",
+"4f51e9129298",
+"7ce1a4363560",
 "8996d2a1680f",
-"b1b64ecf5109",
-"eeae3153fc79",
-"49384a8758a3",
-"a189ba62bda3",
-"667016f7c4d5"
+"54f7445d03fa",
+"58c2b9033718"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_RYCEY.mp3",
-"hash": "ad8ddd513c57bd07",
-"dur": 64.7,
+"hash": "15a79ea8058cb346",
+"dur": 67.1,
 "engine": "edge"
 }
 },
 "GEV": {
 "name": "GE Vernova",
-"say": "Neuigkeiten zu GE Vernova. MLQ.ai berichtete am vierten Dezember: GE Vernova fällt um sechs Komma sieben Prozent, da Analysten vor einem Überangebot an Gasturbinen warnen. finchannel berichtete am vierten Dezember: GE Vernova rutscht ab, da Redburn das Kursziel auf fünfhundertneunzig Dollar senkt. MarketScreener Schweiz berichtete am vierten Dezember: Aktien von GE Vernova fallen nach Herabstufung durch Rothschild & Co Redburn. Seeking Alpha berichtete am vierten Dezember: GE Vernova rutscht ab, da Rothschild Redburn herabstuft und Kursziel halbiert (GEV:NYSE). Howl.Link berichtete am vierten Dezember: GE Vernova T&D India Ltd. eröffnet Anlage für kommutierte Wandlerventile für die HGÜ-Leitung | EquityBulls. Barron's berichtete am vierten Dezember: Die Aktie von GE Vernova fällt, da Analysten das Kursziel um mehr als die Hälfte senken. Das waren die Meldungen zu GE Vernova.",
+"say": "Neuigkeiten zu GE Vernova. Yahoo Finance berichtete am fünften Dezember, dass GE Vernova die Aussichten für Gasverträge erhöht hat und bis 2027 einen Auftragsbestand von zweihundertfünfzig Milliarden Dollar sieht. Laut boerse.de vom fünften Dezember notierte die GE Vernova-Aktie unter der fünfzig-Tage-Linie. Yahoo Finance wies am fünften Dezember auf die GE Vernova-Aktie und zwei Strominfrastruktur-Picks für einen schnelleren Netzausbau in den USA hin. Investing.com berichtete am fünften Dezember, dass die Aktienbewertung von GE Vernova von Rothschild Redburn aufgrund von Versorgungsbedenken auf Neutral herabgestuft wurde. MLQ.ai meldete am vierten Dezember, dass GE Vernova um sechs Komma sieben Prozent fiel, da Analysten vor einem Überangebot an Gasturbinen warnten, während finchannel am selben Tag berichtete, dass Redburn das Kursziel auf fünfhundertneunzig Dollar senkte. Das waren die Meldungen zu GE Vernova.",
 "ids": [
+"7e5a638de426",
+"22bb71dfc870",
+"4be23fdc3fef",
+"39ec426ed50a",
 "323cef86652f",
-"569692377c3c",
-"364466a23592",
-"e095e65b56f9",
-"4fcb5a73e5c5",
-"96b369791165"
+"569692377c3c"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_GEV.mp3",
-"hash": "d6627d8af2221270",
-"dur": 73.3,
+"hash": "d764efffc9faaf2a",
+"dur": 70.4,
 "engine": "edge"
 }
 },
 "GE": {
 "name": "GE Aerospace",
-"say": "Neuigkeiten zu GE Aerospace. finanzen.ch berichtete am vierten Dezember: GE Aerospace (ex General Electric) Aktie News: GE Aerospace (ex General Electric) am Nachmittag mit negativen Vorzeichen. finanzen.ch berichtete am vierten Dezember: GE Aerospace (ex General Electric) Aktie News: GE Aerospace (ex General Electric) am Freitagabend mit roter Tendenz. finanzen.ch berichtete am vierten Dezember: S&P fünfhundert-Titel GE Aerospace (ex General Electric)-Aktie: So viel Gewinn hätte ein GE Aerospace (ex General Electric)-Investment von vor einem Jahr eingefahren. Finanzen.net berichtete am vierten Dezember: GE Aerospace (ex General Electric) Aktie News: GE Aerospace (ex General Electric) am Abend mit KursVerlusten. GE Aerospace berichtete am vierten Dezember: Wie ein dreiköpfiges Moonshine-Team in Pune eine FLIGHT DECK-Transformation vorantreibt. Finanzen.net berichtete am vierten Dezember: GE Aerospace (ex General Electric) Aktie News: GE Aerospace (ex General Electric) gewinnt am Freitagnachmittag an Fahrt. Das waren die Meldungen zu GE Aerospace.",
+"say": "Neuigkeiten zu GE Aerospace. wallstreetONLINE blickte am fünften Dezember im Wochenrückblick auf die heftigsten Ausschläge im Depot zurück, zu denen auch GE Aerospace gehörte. JournalArta analysierte am fünften Dezember die Niveaus und Szenarien für die GE-Aktie für den sieben. bis elften Dezember. Yahoo Finance erwähnte am fünften Dezember die GE Vernova-Aktie im Zusammenhang mit dem Netzausbau in den USA. GE Aerospace berichtete am fünften Dezember darüber, wie ein dreiköpfiges Moonshine-Team in Pune eine FLIGHT DECK-Transformation vorantreibt. JournalArta meldete am fünften Dezember, dass der BOQ-Aktienkurs unverändert bei sieben Komma vier A$ schloss und nahe dem zweiundfünfzig-Wochen-Hoch liegt. Machine Maker berichtete am fünften Dezember, dass GE Aerospace den T700-Triebwerksvertrag mit ITP Aero erweitert hat. Das waren die Meldungen zu GE Aerospace.",
 "ids": [
-"a535ecf15b7b",
-"f1cbb17d626d",
-"0f0fe7438ba4",
-"35dad4f32acc",
+"2100a1922592",
+"26e4da55d020",
+"4be23fdc3fef",
 "37514c07214c",
-"95b98dcbde6e"
+"de7e02f19d03",
+"cfe88d5836b7"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_GE.mp3",
-"hash": "19e978e1865c7d9c",
-"dur": 95.3,
+"hash": "2fd9148841384f3e",
+"dur": 69.2,
 "engine": "edge"
 }
 },
 "013A.F": {
 "name": "JD.com",
-"say": "Neuigkeiten zu JD.com. Finanzen.net berichtete am vierten Dezember über Anlagetrends bei chinesischen E-Commerce-Aktien. WirtschaftsWoche berichtete am vierten Dezember über Jensen Huang und das China-Risiko im Zusammenhang mit der Nvidia-Aktie. Yahoo Finance Australia berichtete am vierten Dezember über JD.com, Inc. (JD) als Trendaktie und wichtige Fakten. Wisevoter berichtete am vierten Dezember, dass Fitch Ceconomy nach einem Deal mit JD.com auf BBB hochgestuft hat. Zürcher Börsenbriefe berichtete am vierten Dezember, dass bei DHL im kommenden Jahr nicht nur das Porto steigt, sondern auch die Personalkosten stark steigen könnten. Wisevoter berichtete am vierten Dezember, dass der SPIE-Mitarbeiteraktienplan siebenundzwanzigtausend Abonnenten anzieht. Das waren die Meldungen zu JD.com.",
+"say": "Neuigkeiten zu JD.com. boerse.de berichtete am fünften Dezember über ein neues zwölf-Monats-Tief der JD LOGISTICS-Aktie. Finanzen.net thematisierte am vierten Dezember den Anlagetrend zu E-Commerce China-Stocks. Die WirtschaftsWoche berichtete am vierten Dezember über Jensen Huang und das China-Risiko im Zusammenhang mit der Nvidia-Aktie. Börse Online veröffentlichte am vierten Dezember Börsennachrichten und Aktienanalysen. Yahoo Finance Australia bezeichnete JD.com am vierten Dezember als Trendaktie mit wichtigen Fakten vor einer Investition. Wisevoter meldete am vierten Dezember, dass Fitch Ceconomy nach einem JD.com-Deal auf BBB hochgestuft hat. Das waren die Meldungen zu JD.com.",
 "ids": [
+"dfebef91256d",
 "d51e95a5b76d",
 "2cfa0a0fc0f2",
+"fbc6632e4f01",
 "b9947ea296ac",
-"e0d4127beb22",
-"47a673877008",
-"6d57c01e0643"
+"e0d4127beb22"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_013A_F.mp3",
-"hash": "f1c4b9efa667a0ae",
-"dur": 62.6,
+"hash": "d6fcf40900360fa3",
+"dur": 56.7,
 "engine": "edge"
 }
 },
 "BRK-B": {
 "name": "Berkshire Hathaway",
-"say": "Neuigkeiten zu Berkshire Hathaway. Early Bird Books berichtete am vierten Dezember über Warren Buffett als geliebten Philanthropen und Kapitalisten-Ikone. Finanzen.net berichtete am vierten Dezember über die Berkshire Hathaway-Aktie nach Buffetts Tod, was mit seinen Anteilen passiert und ob Verkaufsdruck droht. Yahoo Finance berichtete am vierten Dezember, dass Buffett einen Nachfolgeplan erstellt hat, während Huang ein Chaos verursacht hat. Yahoo Finance berichtete am vierten Dezember, dass Warren Buffett am Tag seines Todes noch rund einhundertsechsundfünfzig Milliarden Dollar seines Vermögens in Aktien von Berkshire Hathaway hielt. finanzen.ch berichtete am vierten Dezember, dass die Aktie von Berkshire Hathaway am Nachmittag steigt. Yahoo Finance berichtete am vierten Dezember über Buffetts Anweisungen für das Geld seiner Frau zum Aufbau eines Portfolios für 2027. Das waren die Meldungen zu Berkshire Hathaway.",
+"say": "Neuigkeiten zu Berkshire Hathaway. Yahoo Finance gab am fünften Dezember Einblicke in Warren Buffetts Welt in Omaha. The Globe and Mail berichtete am fünften Dezember über eine Aktie, deren Kauf Warren Buffett vor einunddreissig Jahren abgeschlossen hatte und die als Top-Dividendenaktie für 2027 gilt. Finanzen.net thematisierte am fünften Dezember Berkshire Hathaway und warum die Aktie ohne Warren Buffett ein Basisinvestment bleibt. DiePresse.com nannte am fünften Dezember Aktien wie Apple, BYD und PetroChina, die sich stark vervielfachten. Fortune berichtete am fünften Dezember, dass der Vorsitzende von Berkshire Hathaway seiner Familie einst jeweils zehntausend Dollar in bar schenkte. TKer by Sam Ro erinnerte am fünften Dezember an Warren Buffett und den Ursprung von TKer Stock Market Truth. Das waren die Meldungen zu Berkshire Hathaway.",
 "ids": [
-"0dc8bf3305cd",
-"c8e73dfce1d3",
-"8c51fe2ae76c",
-"8530dd77e12f",
-"f58bdf14a4a7",
-"e2966843dab9"
+"f58b8534f14d",
+"b532a5916e14",
+"fe8f230d916b",
+"6e6bf4c70b90",
+"46ce35dab30a",
+"e02a6ab6d91a"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_BRK_B.mp3",
-"hash": "a6925f6206a77848",
-"dur": 68.6,
+"hash": "e2a916c52a4a1912",
+"dur": 65.4,
 "engine": "edge"
 }
 },
 "0VR3.L": {
 "name": "ZKB Gold ETF",
-"say": "Neuigkeiten zu ZKB Gold ETF. FXEmpire berichtete am vierten Dezember über die Goldpreisprognose und dass die Kapitulation im November die Bühne für zehntausend Dollar bereitet. USA Today berichtete am vierten Dezember über den Goldpreis am vierten Dezember 2026. finanzen.ch berichtete am vierten Dezember über den aktuellen Marktbericht für Rohstoffe wie Gas, Gold und Öl. Kotak Neo berichtete am vierten Dezember über den Live-Goldpreis in Indien am vierten Dezember 2026 für 18K, 22K und 24K. GoldSilver berichtete am vierten Dezember über den Goldhoehststand von 1980 im Vergleich zu heute und die Frage, ob sich die Geschichte wiederholt. wallstreetONLINE berichtete am vierten Dezember über den aktuellen Gold-, Silber- und Ölpreis am vierten Dezember 2026. Das waren die Meldungen zu ZKB Gold ETF.",
+"say": "Neuigkeiten zu ZKB Gold ETF. Investify berichtete am fünften Dezember über den Anstieg des Goldpreises pro Tola in Pakistan. Kotak Neo berichtete am fünften Dezember über Live-Goldpreise in Indien sowie in Uttar Dinajpur. Jagran Josh berichtete am fünften Dezember über die Entwicklung der Goldkosten im Zusammenhang mit einer Zinserhöhung der indischen Zentralbank RBI um fünfzig Basispunkte. wallstreetONLINE berichtete am fünften Dezember über eine Goldpreis-Prognose im Hinblick auf die US-Notenbank Fed. Kotak Neo berichtete am fünften Dezember zudem über Live-Goldpreise in Dimapur. Das waren die Meldungen zu ZKB Gold ETF.",
 "ids": [
-"815ae729cbc1",
-"3c903e73133a",
-"7157c153ff93",
-"8fc83817c649",
-"69900a944d65",
-"eb679d8088df"
+"9905bc5b342c",
+"1df987c8b5fe",
+"fdb78e1a5cff",
+"17e965ca8f4e",
+"73e0992c16e9",
+"44988094a2f7"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_0VR3_L.mp3",
-"hash": "66bf0d163a06ed28",
-"dur": 70.6,
+"hash": "f4790a8b0e91496e",
+"dur": 50.1,
 "engine": "edge"
 }
 },
 "BKW.SW": {
 "name": "BKW",
-"say": "Neuigkeiten zu BKW. finanzen.ch berichtete am vierten Dezember, dass sich die BKW-Aktie am Freitagvormittag stärker präsentiert. finanzen.ch berichtete am vierten Dezember, wie viel Anleger mit einem Investment in das SPI-Papier BKW vor zehn Jahren verdient hätten. finanzen.ch berichtete am vierten Dezember, dass sich BKW am Freitagmittag stärker zeigt. finanzen.ch berichtete am vierten Dezember, dass die BKW-Aktie am Freitagnachmittag gewinnt. Plattform J berichtete am vierten Dezember über die Berner Energiepolitik, wonach Grossräte BKW von der Börse nehmen wollen. Finanzen.ch berichtete am vierten Dezember, dass BKW am Vormittag nahe der Nulllinie notierte. Das waren die Meldungen zu BKW.",
+"say": "Neuigkeiten zu BKW. boerse.de berichtete am fünften Dezember über eine Hochstufung der BKW AG Namenaktie durch den BOTSI-Advisor von Rang zweihundertvierzig. finanzen.ch berichtete am vierten Dezember über eine stärkere Kurspräsentation der BKW Aktie am Freitagvormittag, die Renditeentwicklung für Anleger über zehn Jahre, den stärkeren Verlauf am Freitagmittag sowie Kursgewinne am Freitagnachmittag. Plattform J berichtete am vierten Dezember über die Berner Energiepolitik und Vorstösse von Grossräten, die BKW von der Börse zu nehmen. Das waren die Meldungen zu BKW.",
 "ids": [
+"c832321e8fb3",
 "e465d49cdf98",
 "3eb555087cd4",
 "14c939ef3738",
 "a0fbc590a201",
-"13f718d8f992",
-"aa3cff71eeba"
+"13f718d8f992"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_BKW_SW.mp3",
-"hash": "ef7aef0d1a0b20ac",
-"dur": 57.7,
+"hash": "0146edc06322dbac",
+"dur": 44.5,
 "engine": "edge"
 }
 },
 "UBSG.SW": {
 "name": "UBS Group",
-"say": "Neuigkeiten zu UBS Group. Business Wire berichtete am vierten Dezember, dass die UBS Couponzahlungen für acht ETRACS Exchange Traded Notes erklärt hat. Quiver Quantitative berichtete am vierten Dezember über eine Gewinnvorschau für Hello Group für das dritte Quartal 2026 sowie Insidergeschäfte und Hedgefonds-Aktivitäten. finanzen.ch berichtete am vierten Dezember über eine neue Analyse von RBC Capital Markets, die die Aktie der Deutschen Bank mit Outperform bewertet. finanzen.ch berichtete am vierten Dezember über eine Kaufempfehlung für die GEA-Aktie nach einer Analyse der UBS AG. finanzen.ch berichtete am vierten Dezember über eine neutrale Bewertung der Henkel Vz-Aktie nach einer UBS AG-Analyse. TradingView berichtete am vierten Dezember, dass die UBS CME Group auf Neutral belässt und das Kursziel von dreihundertzehn Dollar auf dreihundertdreissig Dollar erhöht hat. Das waren die Meldungen zu UBS Group.",
+"say": "Neuigkeiten zu UBS Group. Yahoo Finance berichtete am fünften Dezember, dass die UBS ihre kurzfristigen Goldpreisprognosen gesenkt hat, aber am Ziel von fünftausend Dollar für das Ende von 2027 festhält. finanzen.ch berichtete am fünften Dezember über den UBS-Ausblick für 2027 und die Einschätzung zum S&P fünfhundert sowie zu US-Aktien. Investing.com Australia berichtete am fünften Dezember über Formular vier von Delta Airlines. Yahoo Finance UK berichtete am fünften Dezember über eine strukturierte Anleihe der UBS AG London Branch. finanzen.ch berichtete am vierten Dezember über eine rote Tendenz der UBS Aktie am Freitagnachmittag. Business Wire berichtete am vierten Dezember über Couponzahlungen für acht ETRACS Exchange Traded Notes. Das waren die Meldungen zu UBS Group.",
 "ids": [
-"2bd3c7e84eb3",
-"0a0ed434927f",
-"639b054cb0f1",
-"d84ec19436b9",
-"446ac9e58b6b",
-"af829efc2916"
+"261e36954ef1",
+"5717b164bcc1",
+"09b48a3581bb",
+"c85a9e28fc88",
+"e437ece34b3d",
+"2bd3c7e84eb3"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_UBSG_SW.mp3",
-"hash": "f3ba2c9c61aefa25",
-"dur": 70.7,
+"hash": "2b7309d2c9ea4c14",
+"dur": 64.9,
 "engine": "edge"
 }
 },
 "1211.HK": {
 "name": "BYD",
-"say": "Neuigkeiten zu BYD. finanzen.ch berichtete am vierten Dezember, dass die BYD-Aktie am Freitagnachmittag Einbussen verzeichnete. The Globe and Mail berichtete am vierten Dezember in einer Meinungsäusserung über den Rückzug von Ford aus Deutschland als Zeichen für die europäische Automobilindustrie. Yahoo Finance berichtete am vierten Dezember darüber, welche ETFs mehr BYD halten, während das ungarische Werk Gestalt annimmt. Der Aktionär berichtete am vierten Dezember über die unter Druck geratene BYD-Aktie. Driving berichtete am vierten Dezember darüber, dass Warren Buffetts klügste Investition möglicherweise in diesem Autohersteller lag. Onvista berichtete am vierten Dezember über BYD-Aktien-Stammdaten mit der ISIN CNE100000296 und der WKN A0M4W9. Das waren die Meldungen zu BYD.",
+"say": "Neuigkeiten zu BYD. UrduPoint berichtete am fünften Dezember über eine Absichtserklärung von PSO zur Elektromobilität mit Mega Motor, einem Partner von BYD. TradingView berichtete am fünften Dezember über Finanzberichte von Beyond Discovery Limited. Onvista berichtete am fünften Dezember zur BYD Aktie mit Kennnummern. boerse.de berichtete am fünften Dezember über eine Abstufung von BYD durch den BOTSI-Advisor von Rang eintausendsechshundertachtundvierzig und über ein neues fünf-Jahres-Tief der BYD-Aktie. Der Aktionär kommentierte am fünften Dezember die deutsche Autoindustrie und China. Das waren die Meldungen zu BYD.",
 "ids": [
-"f83cfd0e9180",
-"9cd9922d504e",
-"59ad556027fc",
-"499a5f8ee083",
-"26da38fab4b0",
-"0a7067dfd8c5"
+"329fe1a80cb7",
+"055814011577",
+"0a7067dfd8c5",
+"efb723d9dbf2",
+"883a9b6a005a",
+"aa153cc24de1"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_1211_HK.mp3",
-"hash": "93547454c0074c84",
-"dur": 65.4,
+"hash": "2c080f6d570558a5",
+"dur": 51.1,
 "engine": "edge"
 }
 },
 "BNTX": {
 "name": "BioNTech",
-"say": "Neuigkeiten zu BioNTech. Der Aktionär berichtete am vierten Dezember über BioNTech vor einer grossen Neubewertung, wobei Summit in vier Tagen um einhundertsiebenundsechzig Prozent explodiert sei. marketscreener.com berichtete am dritten Dezember, dass JP Morgan sein Neutral-Rating bestätigt. MarketScreener Deutschland berichtete ebenfalls am dritten Dezember, dass JPMorgan BioNTech auf Neutral belässt mit einem Ziel von dreiundneunzig Dollar. boerse.de berichtete am dritten Dezember, dass JPMORGAN BioNTech hält. Quantisnow meldete am dritten Dezember MRNA im Vergleich zu ZURA. marketscreener.com berichtete am dritten Dezember über eine Kaufempfehlung von Jefferies für BioNTech SE. Das waren die Meldungen zu BioNTech.",
+"say": "Neuigkeiten zu BioNTech. wallstreetONLINE berichtete am fünften Dezember über einen Kursanstieg der BioNTech ADR um zehn Komma zwei Prozent und wachsende Euphorie im Forum. Börse Online berichtete am vierten Dezember über Börsennachrichten und Aktienanalysen. Der Aktionär berichtete am vierten Dezember über eine mögliche Neubewertung von BioNTech im Vergleich zu Kursbewegungen bei Summit. Yahoo Finanzen Deutschland berichtete am vierten Dezember über den Aktienkurs von AstraZeneca. marketscreener.com berichtete am dritten Dezember, dass JPMorgan das Neutral-Rating für BioNTech bestätigt hat, und MarketScreener Deutschland berichtete am dritten Dezember, dass JPMorgan BioNTech auf Neutral mit einem Ziel von dreiundneunzig Dollar belässt. Das waren die Meldungen zu BioNTech.",
 "ids": [
+"6a67cb801706",
+"fbc6632e4f01",
 "3e49c3e7947f",
+"7e2a12d5c173",
 "17a98fc56712",
-"9f32b58fbb5c",
-"85084551de51",
-"244ec6396c6a",
-"be5a650a4934"
+"9f32b58fbb5c"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_BNTX.mp3",
-"hash": "2b8aa1dac8d3c31d",
-"dur": 56.9,
+"hash": "5d51cb24f06dc6a0",
+"dur": 59.2,
 "engine": "edge"
 }
 },
 "ABBN.SW": {
 "name": "ABB LTD",
-"say": "Neuigkeiten zu ABB LTD. Stock Titan berichtete am vierten Dezember über AbbVie und Genmab, die eine unabhängige Überprüfung der Ergebnisse der Lymphomstudie vor der US-Überprüfung planen. Yahoo Finance berichtete am vierten Dezember, dass der weltweite Markt für Sammelschienensysteme bis 2036 ein Volumen von siebenundzwanzig Komma sechs Milliarden Dollar erreichen wird, angetrieben durch eine steigende Nachfrage nach Rechenzentren und Infrastruktur, mit Profilen von ABB, Siemens, Schneider Electric, Eaton Corp., Legrand, GE Vernova und weiteren Unternehmen. Zudem berichtete Yahoo Finance am vierten Dezember über eine Prognose für das Wachstum des Marktes für Gelenkroboter von elf Komma acht Milliarden Dollar im Jahr 2025 auf zweiundzwanzig Komma eins Milliarden Dollar bis 2034, unter anderem mit ABB, FANUC, Mitsubishi Electric und Yaskawa als wichtigen Akteuren. Ebenfalls am vierten Dezember berichtete Yahoo Finance über einen globalen strategischen Geschäftsbericht zu Wassertests und -analysen, wonach man sich bis 2030 einen Anteil an einem sechs Komma sieben Milliarden Dollar schweren Markt sichern kann, da 3M, Agilent Technologies, ABB, Analytik Jena und ALS den Wettbewerb intensivieren. Ein weiterer Bericht von Yahoo Finance vom vierten Dezember zu Fluidkupplungen zeigt eine Marktexpansion von sechshundert Millionen Dollar bis 2032, während ABB, Siemens, Voith, Regal Rexnord und VULKAN die Energieübertragung revolutionieren. Schliesslich berichtete Finanzen.net am vierten Dezember, dass der STOXX fünfzig im europäischen Freitagshandel nachmittags im Plus notierte. Das waren die Meldungen zu ABB LTD.",
+"say": "Neuigkeiten zu ABB LTD. NDTV Profit berichtete am fünften Dezember über den Aktienkurs von GE Vernova T&D India Ltd. Yahoo! Finance Canada berichtete am fünften Dezember über saisonale Renditediagramme für ABB Ltd. Stock Titan berichtete am vierten Dezember über klinische Studien von AbbVie und Genmab. Yahoo Finance berichtete am vierten Dezember, dass der weltweite Markt für Sammelschienensysteme bis 2036 ein Volumen von siebenundzwanzig Komma sechs Milliarden Dollar erreichen soll, wozu ABB neben Unternehmen wie Siemens beiträgt. Zudem berichtete Yahoo Finance über das prognostizierte Marktwachstum bei Gelenkrobotern von elf Komma acht Milliarden Dollar im Jahr 2025 auf zweiundzwanzig Komma eins Milliarden Dollar bis 2034 mit ABB als wichtigem Akteur sowie über den Markt für Wassertests und -analysen, der bis 2030 einen Wert von sechs Komma sieben Milliarden Dollar erreichen soll. Das waren die Meldungen zu ABB LTD.",
 "ids": [
+"5838612028ba",
+"813003725150",
 "ef9cf3080bb2",
 "09e531d58375",
 "45d446f3e27f",
-"b8172cac5126",
-"2a36eb7d3198",
-"e8daa595fe8a"
+"b8172cac5126"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_ABBN_SW.mp3",
-"hash": "358ae18deb1740b9",
-"dur": 122.4,
+"hash": "b4db3e9c75e0c164",
+"dur": 72.7,
 "engine": "edge"
 }
 },
 "STX": {
 "name": "Seagate Technology PLC",
-"say": "Neuigkeiten zu Seagate Technology PLC. MarketWatch berichtete am vierten Dezember, dass die Aktie von Seagate Technology Holdings PLC am Freitag im Vergleich zur Konkurrenz schlechter abschnitt. Yahoo Finance berichtete am vierten Dezember über die Top-Aktie des Jahres. Yahoo Finance berichtete am vierten Dezember, ob das grosse Jahr der SanDisk-Aktie etwas ändert. Wisevoter berichtete am vierten Dezember, dass Goldman Sachs die Aktie von Seagate aufgrund der Bewertung auf Neutral herabgestuft hat. Barron's berichtete am vierten Dezember über Nvidia, Microsoft, Oracle, CoreWeave, Anthropic und weitere Aktien, die den heutigen Markt erklären. Yahoo Finance berichtete am vierten Dezember, dass SpaceX um fünf Prozent fällt, da der stagnierende Umsatz von OpenAI die KI-Compute-Aktien nach unten drückt. Das waren die Meldungen zu Seagate Technology PLC.",
+"say": "Neuigkeiten zu Seagate Technology PLC. Yahoo Finance berichtete am fünften Dezember über Micron und das Kursziel von Goldman Sachs. Yahoo Finance berichtete am fünften Dezember über Cisco-Aktien und KI-Infrastruktur vor der Fed-Entscheidung. Yahoo Finance berichtete am vierten Dezember über Bitcoin und das Quanten-Statement von Saylor. MarketWatch berichtete am vierten Dezember, dass die Aktie von Seagate Technology Holdings PLC im Vergleich zur Konkurrenz schlechter abschneidet. Yahoo Finance berichtete am vierten Dezember über die Top-Aktie des Jahres. Yahoo Finance berichtete am vierten Dezember über die SanDisk-Aktie. Das waren die Meldungen zu Seagate Technology PLC.",
 "ids": [
+"e7ccc55781ab",
+"1304b18a85c6",
+"24aa69d54dfc",
 "1046a8ee2814",
 "ac1301153b45",
-"6bbca9e1b433",
-"a0b3e461d0e4",
-"5418d93f1148",
-"24ca88240667"
+"6bbca9e1b433"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_STX.mp3",
-"hash": "39c151f0902327e0",
-"dur": 64.5,
+"hash": "cbc4381ee79c676f",
+"dur": 52.0,
 "engine": "edge"
 }
 },
 "MU": {
 "name": "Micron Technology",
-"say": "Neuigkeiten zu Micron Technology. Investing.com Canada berichtete am vierten Dezember über das Formular vier für Micron Technology Inc. vom vierten Dezember. Yahoo Finance berichtete am vierten Dezember über die Top-Aktie des Jahres. Yahoo Finance berichtete am vierten Dezember, dass Goldman Sachs die Micron-Aktie gerade zum Kauf erklärt hat und beleuchtet die Gründe für eine abwartende Haltung. Yahoo Finance berichtete am vierten Dezember, dass Microsofts Cloud Momentum für 2027 eingepreist zu sein scheint. Yahoo Finance berichtete am vierten Dezember über Top-Forschungsberichte für Micron, Palo Alto Networks und Danaher. Yahoo Finance berichtete am vierten Dezember, ob das grosse Jahr der SanDisk-Aktie etwas ändert. Das waren die Meldungen zu Micron Technology.",
+"say": "Neuigkeiten zu Micron Technology. Yahoo Finance berichtete am fünften Dezember über die Anzahl der DRAM-Konkurrenten im Jahr 2000 im Vergleich zu heute. Yahoo Finance berichtete am fünften Dezember, dass Micron in einem Monat um elf Prozent gefallen ist und von Goldman Sachs hochgestuft wurde. Yahoo Finance berichtete am fünften Dezember über eine zehntausend-Dollar-Investition in Sandisk-Aktien nach dem Aktiensplit im Verhältnis acht zu eins. Yahoo Finance berichtete am fünften Dezember über Elon Musks Aussagen zur Speicherbandbreite als Einschränkung für Teslas nächsten KI-Chip, was positive Nachrichten für Micron sind. Yahoo Finance berichtete am fünften Dezember über ein wichtiges Ausrüstungsunternehmen für KI-Speicherchips von Micron und SanDisk. boerse.de berichtete am fünften Dezember, dass die Micron Technology-Aktie unter der zweihundert-Tage-Linie liegt. Das waren die Meldungen zu Micron Technology.",
 "ids": [
-"be7dfb07db1e",
-"ac1301153b45",
-"91b3718c4dbf",
-"5d10ef28a27b",
-"31ab2ce2b12e",
-"6bbca9e1b433"
+"7da7bf5049de",
+"e7ccc55781ab",
+"eee8c31c8ef9",
+"ca89e7be2249",
+"6ffc01c20ab0",
+"0f0caff6c6d8"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_MU.mp3",
-"hash": "c121d64c3104c1bb",
-"dur": 59.8,
+"hash": "ac54ebb1f5c3a7e8",
+"dur": 67.6,
 "engine": "edge"
 }
 },
@@ -3891,186 +3892,186 @@
 "markt_dig": {
 "latest": {
 "name": "Die neuesten 20 Marktmeldungen",
-"say": "Die neuesten Meldungen vom Gesamtmarkt. WirtschaftsWoche berichtete am vierten Dezember: Kurs gibt auch am Freitag nach – Bitcoin stürzt unter die fünfzigtausend-Dollar-Marke. Yahoo Finance berichtete am vierten Dezember: Aktien fallen aufgrund der Verzögerung der Nvidia-Anmeldung. wallstreetONLINE berichtete am vierten Dezember: Wir brauchen keine Erlaubnis für Unternehmertum. marketscreener.com berichtete am vierten Dezember: Die Wall Street verzeichnet einen starken Rückgang, da Nvidia neue KI-Sorgen auslöst. Reuters berichtete am vierten Dezember: Wall Street: Die Zinsaussichten der Fed dürften die fragile Erholung der US-Aktien auf die Probe stellen. TradingView berichtete am vierten Dezember: Nasdaq endet mit -zwei Komma vier Prozent, die Wall Street blutet, da der KI-Handel einbricht. wallstreetONLINE berichtete am vierten Dezember: Meinung: Bitcoin unter neunundvierzigtausend – Warum nach dem Crash zweihunderttausend Dollar drin sind. wallstreetONLINE berichtete am vierten Dezember: Nvidia droht der nächste Kursrutsch – die einhundert-Dollar-Marke wackelt. MarketScreener Schweiz berichtete am vierten Dezember: PROGNOSEN/Konjunkturdaten USA, Fed-Termine sieben. bis dreizehnten Dezember (fünfzig. KW). WSJ berichtete am vierten Dezember: Nvidia-Aktien führen erneuten Rückgang bei Tech-Aktien an. XTB.com berichtete am vierten Dezember: Börse heute: Tech Ausverkauf drückt Wall Street, Nvidia und Bitcoin brechen ein. Superpower Daily berichtete am vierten Dezember: Senator Cramer kritisiert Huang wegen China-Risiken und drängt den Handel zur Chip-Durchsetzung. Wisevoter berichtete am vierten Dezember: Europäische Aktien schliessen grösstenteils höher, da die Technologie einbricht. The Tech Buzz berichtete am vierten Dezember: Trump unterstützt Huang nach der Kritik im Senat – vorerst. wallstreetONLINE berichtete am vierten Dezember: Fortinet gewinnt in einer Woche achtundzwanzig Komma sechs Prozent - fünfter Gewinntag in Folge. wallstreetONLINE berichtete am vierten Dezember: Die Umbrüche durch KI werden gewaltig und wir haben keine Ahnung. TradingView berichtete am vierten Dezember: Die Aktie von Credo Technology gerät unter Druck, da sich der Ausverkauf von KI-Chips verschärft. wallstreetONLINE berichtete am vierten Dezember: Warum E-Autos künftig mehr zahlen könnten als Verbrenner. WSJ berichtete am vierten Dezember: Woche für Devisen und Anleihen: Die Fed wird eine arbeitsreiche Woche mit Zentralbankentscheidungen anführen. wallstreetONLINE berichtete am vierten Dezember: Freedom Holding stürzt nach SEC-Betrugsvorwürfen um achtundzwanzig Prozent ab. Das waren die neuesten Marktmeldungen.",
+"say": "Die neuesten Meldungen vom Gesamtmarkt. cwibc.co.id berichtete am fünften Dezember über Fragen zu Nvidia Chip Diversion an Jensen Huang. wallstreetONLINE berichtete am fünften Dezember über Bitcoin bei vierzigtausend. The Tech Buzz berichtete am fünften Dezember über Aussagen von Huang in einem Anhörungsverfahren. Kancelaria Prawna Skarbiec berichtete am fünften Dezember über Jensen Huang vor dem Senat bezüglich Exportkontrollen für KI-Chips. AOL.com berichtete am fünften Dezember über mögliche Beibehaltungen von Trumps Zöllen durch die Demokraten. Finanzen.net berichtete am fünften Dezember über Gewinne eines Swiss Life-Investments. Business Insider Deutschland berichtete am fünften Dezember über ein eigenes Geheimdienst-Team bei Nvidia wegen China-Sorgen. wallstreetONLINE berichtete am fünften Dezember über die Goldpreis-Prognose im Zusammenhang mit der Fed. Bloomberg.com berichtete am fünften Dezember über Nvidia und Taiwan-Chiplieferungen in der Compliance-Überprüfung. Der Rheintaler berichtete am fünften Dezember über den Swiss Market Index und dessen Dezemberauftakt. CASRAI berichtete am fünften Dezember über Chinas Warnung vor Exportbeschränkungen durch einen Eisernen Vorhang. finanzen.ch berichtete am fünften Dezember über den Handelsschluss der US-Börsen im Minus, den SMI mit Gewinnen, den höheren DAX und Verluste in Asien. wallstreetONLINE berichtete am fünften Dezember über Anthropic, OpenAI und das Geschäft mit der Angst. Tekedia berichtete am fünften Dezember über US-Chip-Exportbeschränkungen, die den Finanzierungsboom für asiatische Rechenzentren in Höhe von sechsunddreissig Komma neun Milliarden Dollar bedrohen. Tekedia berichtete am fünften Dezember über den KI-Ausverkauf durch Bedenken zu OpenAI-Umsätzen vor US-Arbeitsmarktdaten. Finanzen.net berichtete am fünften Dezember über Commerzbank, Marvell und Salesforce sowie deren Aktienkurse. wallstreetONLINE berichtete am fünften Dezember über die Zukunft der Commerzbank. Zürioberland24 berichtete am fünften Dezember über den nahe am Hoch stehenden SMI und korrigierende Kryptowährungen. Analytics Insight berichtete am fünften Dezember über Geldflüsse in Halbleiter- und Rechenzentrumsaktien. SuaraGarut.ID berichtete am fünften Dezember über Huang und Nvidia Exportkontrollen. Das waren die neuesten Marktmeldungen.",
 "ids": [
-"604469b6d351",
-"f8d0a5e45130",
-"ff8f0e01847b",
-"5def2a926aa2",
-"e3059951f3ec",
-"fb6d1409cb13",
-"c58bebf9849d",
-"253a158b9c58",
-"f49ed510b855",
-"def9ad566b93",
-"28e3c14c90f7",
-"c0936e7704ff",
-"55a621ec2152",
-"d3da90a121f1",
-"2414fe837bda",
-"551452318d45",
-"c3716c0a31ef",
-"04faf54e46e4",
-"f550f0152677",
-"cd280b3ed679"
+"89958e83d441",
+"cf2784b8d8ef",
+"4d032e5beb59",
+"1e460a8d1ce8",
+"59032264d1df",
+"705f30f2d5af",
+"f03c97dceb3d",
+"73e0992c16e9",
+"9818f08e80b6",
+"3050936fd15c",
+"9bc622e60a6c",
+"88968f6d44eb",
+"55177e9b0d3b",
+"24f18b7be2ef",
+"25ef9979d9db",
+"925b1ab9e6a4",
+"58c266610a4c",
+"889b52739909",
+"3e4155043995",
+"097fc92539d4"
 ],
 "n": 20,
 "audio": {
 "file": "ent/dm_latest.mp3",
-"hash": "ba8f27f63d300504",
-"dur": 207.2,
+"hash": "8a43e5cea582dedd",
+"dur": 174.6,
 "engine": "edge"
 }
 },
 "topics": {
 "Zölle": {
 "name": "Zölle und Handel",
-"say": "Zum Thema Zölle und Handel. Howl.Link berichtete am vierten Dezember: Poilievre schliesst Washington-Reise nach Treffen mit US-Gesetzgebern ab. EnergyNow berichtete am vierten Dezember: KOMMENTAR: So locken Sie trotz Trumps Zöllen Investitionen nach Neufundland – Fraser Institute. McMaster News berichtete am vierten Dezember: Hyänen vs. Elefanten: Wie können Mittelmächte in einem Handelskrieg die Nase vorn haben?. The Globe and Mail berichtete am vierten Dezember: Meinung: Der Freihandel zwischen Kanada und den USA gehörte der Vergangenheit an. Nach Trump wird es die Zukunft sein. Bloomberg.com berichtete am vierten Dezember: Jensen Huang wird vom US-Senat wegen Chips und Untreue kritisiert. Traders Union berichtete am vierten Dezember: Der Preisanstieg bei Alpek Polyester UK verschärft den Zollstreit auf dem britischen Kunststoffmarkt. The Well News berichtete am vierten Dezember: Neue Demokraten, einhundertdreiundvierzig stark, versprechen „Ergebnisse über Rhetorik“ in der neuen Mehrheit. www.malaysiasun.com berichtete am vierten Dezember: Indien gehört zu den Ländern, die über chinesische Importe besorgt sind, die US-Zölle umgehen: US-Handelsbeauftragter Jamieson Greer. Das war das Thema Zölle und Handel.",
+"say": "Zum Thema Zölle und Handel. AOL.com berichtete am fünften Dezember über die Frage, warum die Demokraten möglicherweise einige von Trumps Zöllen beibehalten könnten. Bloomingbit berichtete am fünften Dezember, dass Trump sagte, ausländischen Unternehmen könnten Zölle von bis zu dreihundert Prozent drohen, wenn sie keine US-Fabriken bauen. Chosunbiz berichtete am fünften Dezember ebenfalls, dass Trump Unternehmen ohne US-Fabriken mit Zöllen von bis zu dreihundert Prozent droht. Breakingthenews.net berichtete am fünften Dezember über Trumps Aussage, dass jedes Land uns abgezockt habe. Howl.Link berichtete am vierten Dezember über den Abschluss der Washington-Reise von Poilievre nach einem Treffen mit US-Gesetzgebern. EnergyNow veröffentlichte am vierten Dezember einen Kommentar des Fraser Institute dazu, wie man trotz Trumps Zöllen Investitionen nach Neufundland locken kann. McMaster News berichtete am vierten Dezember im Vergleich von Hyänen und Elefanten darüber, wie Mittelmächte in einem Handelskrieg die Nase vorn haben können. ABC News berichtete am vierten Dezember, dass Trump im ersten Jahr seiner Amtszeit einundzwanzigtausend Wertpapiergeschäfte bekannt gab. Das war das Thema Zölle und Handel.",
 "ids": [
+"59032264d1df",
+"b0f78a346b1f",
+"84eb14c1741d",
+"86296fc66675",
 "66838df76281",
 "fcba2bffc648",
 "e00c3e665dca",
-"40aa05fe1264",
-"686caf2cd4e6",
-"8c965cc5d754",
-"f21dbc5da74f",
-"ba08f1b84c94"
+"45e7b11da8b6"
 ],
 "n": 8,
 "audio": {
 "file": "ent/dm_Z_lle.mp3",
-"hash": "1bab0376898dbe65",
-"dur": 96.5,
+"hash": "235b72305f598ee7",
+"dur": 87.3,
 "engine": "edge"
 }
 },
 "Zinsen": {
 "name": "Zinsen und Notenbanken",
-"say": "Zum Thema Zinsen und Notenbanken. WirtschaftsWoche berichtete am vierten Dezember: Kurs gibt auch am Freitag nach – Bitcoin stürzt unter die fünfzigtausend-Dollar-Marke. Reuters berichtete am vierten Dezember: Wall Street: Die Zinsaussichten der Fed dürften die fragile Erholung der US-Aktien auf die Probe stellen. MarketScreener Schweiz berichtete am vierten Dezember: PROGNOSEN/Konjunkturdaten USA, Fed-Termine sieben. bis dreizehnten Dezember (fünfzig. KW). XTB.com berichtete am vierten Dezember: Börse heute: Tech Ausverkauf drückt Wall Street, Nvidia und Bitcoin brechen ein. Wisevoter berichtete am vierten Dezember: Europäische Aktien schliessen grösstenteils höher, da die Technologie einbricht. FAZ berichtete am vierten Dezember: Nvidia, Bitcoin, Fed: Was die Börsenwoche bewegt hat. XTB.com berichtete am vierten Dezember: Marktausblick: Fed Zinsentscheid, US Inflation, Nasdaq einhundert, EURUSD und Bitcoin im Fokus. MarketScreener Schweiz berichtete am vierten Dezember: Hassett sieht keinen Druck auf die Fed, die Zinsen anzuheben. Das war das Thema Zinsen und Notenbanken.",
+"say": "Zum Thema Zinsen und Notenbanken. Tekedia berichtete am fünften Dezember, dass Aktien ins Straucheln geraten, da Bedenken hinsichtlich der OpenAI-Umsätze den KI-Ausverkauf vor den US-Arbeitsmarktdaten verschärfen. Finanzen.net berichtete am fünften Dezember über starke Zahlen und Milliarden-Deals bei Commerzbank, Marvell und Salesforce und ging der Frage nach, warum die Aktien fallen. 3News berichtete am fünften Dezember, dass die US-Wirtschaft im November vor der Zinsentscheidung der Fed sechstausend Arbeitsplätze abbaut. WirtschaftsWoche berichtete am fünften Dezember, dass der Kurs in der Nacht weiter nachgab und der Bitcoin unter die vierundvierzigtausend-Dollar-Marke stürzte. StockStory berichtete am fünften Dezember, warum die Peabody Energy-Aktie heute fällt. Pension Pulse blog berichtete am fünften Dezember, dass Nvidia und OpenAI vor der Fed-Sitzung im Dezember auf Tech-Aktien gestiegen sind. Reuters berichtete am vierten Dezember, dass die Zinsaussichten der Fed die fragile Erholung der US-Aktien auf die Probe stellen dürften. Citybuzz berichtete am vierten Dezember über aktive Vorzugsaktien-ETF-Positionen für ermässigte Erträge, da sich die Zinsentscheidung der Fed abzeichnet. Das war das Thema Zinsen und Notenbanken.",
 "ids": [
-"604469b6d351",
+"25ef9979d9db",
+"925b1ab9e6a4",
+"e7e8932c6d7d",
+"e71570c6979a",
+"ca1a523c4c56",
+"468c429d035c",
 "e3059951f3ec",
-"f49ed510b855",
-"28e3c14c90f7",
-"55a621ec2152",
-"390ea62929e1",
-"5669cb3f7c01",
-"419f91a3108d"
+"b97dab3654bb"
 ],
 "n": 8,
 "audio": {
 "file": "ent/dm_Zinsen.mp3",
-"hash": "2e700cd48f89a064",
-"dur": 88.8,
+"hash": "585dd51ed6356ec0",
+"dur": 89.1,
 "engine": "edge"
 }
 },
 "SNB": {
 "name": "SNB und Schweiz",
-"say": "Zum Thema SNB und Schweiz. WSJ berichtete am vierten Dezember: Woche für Devisen und Anleihen: Die Fed wird eine arbeitsreiche Woche mit Zentralbankentscheidungen anführen. Business Upturn berichtete am vierten Dezember: Christine Lagarde wurde nach der Ankündigung des Ausscheidens aus der EZB zur nächsten Vorsitzenden des Weltwirtschaftsforums gewählt. Pound Sterling Live berichtete am vierten Dezember: Für Devisen steht eine Woche von Zentralbanken dominiert bevor. ActionForex berichtete am vierten Dezember: Der Dollar zieht sich aufgrund des NFP-Misserfolgs zurück, aber die Risikoaversion bietet eine Untergrenze, da sich der KI-Ausverkauf ausbreitet. Investing.com berichtete am vierten Dezember: Worauf sollten Forex-Händler achten, wenn sich Entscheidungen der Fed und der SNB abzeichnen? UBS mischt mit. Investing.com Deutsch berichtete am vierten Dezember: Zinsentscheide von Fed und SNB im Fokus: UBS erwartet nachlassende Dollar-Stärke. Investing.com Deutsch berichtete am vierten Dezember: Fed, SNB, US-Inflation: UBS rechnet danach mit schwächerem Dollar. FXStreet berichtete am vierten Dezember: zwei Prozent wöchentlicher Ausverkauf: Der Schweizer Franken wurde durch die Divergenz der Geldpolitik unter Druck gesetzt. Das war das Thema SNB und Schweiz.",
+"say": "Zum Thema SNB und Schweiz. The Economic Times berichtete am fünften Dezember über fünf Weltmarktthemen für die kommende Woche. FOREX.com veröffentlichte am fünften Dezember einen vollständigen Leitfaden zur Bank of Canada und zu den Zinssätzen. CEO Magazyn berichtete am vierten Dezember, dass die Schweiz bei niedriger Inflation bleibt und die OECD für 2027 eine Zinserhöhung sowie eine Exporterholung erwartet. WSJ berichtete am vierten Dezember über eine arbeitsreiche Woche für Devisen und Anleihen, in der die Fed eine Reihe von Zentralbankentscheidungen anführt. Business Upturn berichtete am vierten Dezember, dass Christine Lagarde nach der Ankündigung ihres Ausscheidens aus der EZB zur nächsten Vorsitzenden des Weltwirtschaftsforums gewählt wurde. Pound Sterling Live berichtete am vierten Dezember, dass für Devisen eine von Zentralbanken dominierte Woche bevorsteht. ActionForex berichtete am vierten Dezember, dass sich der Dollar aufgrund eines verfehlten Arbeitsmarktberichts zurückzieht, während die Risikoaversion eine Untergrenze bildet, da sich der KI-Ausverkauf ausbreitet. Investing.com berichtete am vierten Dezember, wie die UBS einschätzt, worauf Forex-Händler achten sollten, wenn sich Entscheidungen der Fed und der SNB abzeichnen. Das war das Thema SNB und Schweiz.",
 "ids": [
+"9c6bc3cef502",
+"cdd1efa1812c",
+"ae8ea8375429",
 "f550f0152677",
 "e54206f5d7ac",
 "326167190528",
 "4963fbbe2e3f",
-"8c5734e79c63",
-"c92adc8299a1",
-"df91c41720f4",
-"f840342a264a"
+"8c5734e79c63"
 ],
 "n": 8,
 "audio": {
 "file": "ent/dm_SNB.mp3",
-"hash": "b4250c60686ec8e9",
-"dur": 101.3,
+"hash": "fcc23fc767b66260",
+"dur": 95.8,
 "engine": "edge"
 }
 },
 "KI-Chips": {
 "name": "KI und Chips",
-"say": "Zum Thema KI und Chips. TradingView berichtete am vierten Dezember: Die Aktie von Credo Technology gerät unter Druck, da sich der Ausverkauf von KI-Chips verschärft. AOL.com berichtete am vierten Dezember: Prognose: zwei Chip-Aktien stehen vor einer massiven Rallye im Jahr 2027. Finanz und Wirtschaft berichtete am vierten Dezember: KI-Ausverkauf schafft Einstiegschance: Welche günstigen Tech-Aktien jetzt attraktiv sind. Wisevoter berichtete am vierten Dezember: AMD-Aktien rutschen vorbörslich ab, da Sorgen um KI-Umsätze aufkommen. Kotak Neo berichtete am vierten Dezember: Der Taiwan-Aktienindex stürzt um über eintausend Punkte ab, da Bedenken hinsichtlich des Exports von KI-Chips aus den USA TSMC und andere Technologieaktien belasten. Bloomberg.com berichtete am vierten Dezember: Wood von Jefferies kündigt Aktienrallye zum Jahresende an, nachdem die KI-Chips eingebrochen sind. Handelsblatt berichtete am vierten Dezember: Nach Nvidia-Affäre: Neues KI-Modell aus China nutzt Huawei-Chips. Frankfurter Rundschau berichtete am vierten Dezember: Glauben Sie etwa, dass Elvis noch lebt? Nvidia-Chef gerät bei Verhör im US-Senat massiv unter Druck. Das war das Thema KI und Chips.",
+"say": "Zum Thema KI und Chips. Analytics Insight berichtete am fünften Dezember, wohin das KI-Geld zwischen Halbleiter- und Rechenzentrumsaktien fliesst. Sharedeals.de lieferte am fünften Dezember eine ehrliche Antwort auf die Frage zu Nvidia, die alle stellen. Yahoo Finance berichtete am fünften Dezember über drei Anleger von AI-Chip-Aktien, die nach der Offenlegung der Nvidia-Kontrollschwäche im Auge behalten werden könnten, sowie über drei KI-Infrastrukturaktien über die Nvidia-Aktie hinaus. World Socialist Web Site berichtete am vierten Dezember, dass Senatoren beider Parteien Nvidia-CEO Verrat vorwerfen und eine Verschärfung des Konflikts mit China fordern. Yahoo Finance berichtete am vierten Dezember über drei Halbleiteraktien, die von den Ausgaben von TSMC Arizona profitieren, einschliesslich Lam Research-Aktien. Nasdaq zeigte am vierten Dezember drei Möglichkeiten auf, in KI-Chips zu investieren, ohne Nvidia-Aktien zu kaufen. TradingView berichtete am vierten Dezember, dass die Aktie von Credo Technology unter Druck gerät, da sich der Ausverkauf von KI-Chips vertieft. Das war das Thema KI und Chips.",
 "ids": [
-"c3716c0a31ef",
-"51138b7fe2c3",
-"3a8b35dc372b",
-"9dfbac7cdf4f",
-"e906ffbe5e56",
-"27eed66143ce",
-"a53e673f4592",
-"d9c4728c9c7d"
+"3e4155043995",
+"5e03087d1b7b",
+"fc497dedf278",
+"8262b3a29500",
+"ba29f57c1bb8",
+"34d34bd5d238",
+"63f969042bda",
+"c3716c0a31ef"
 ],
 "n": 8,
 "audio": {
 "file": "ent/dm_KI_Chips.mp3",
-"hash": "5c6ea824ed318deb",
-"dur": 96.8,
+"hash": "e615d050b4672374",
+"dur": 82.4,
 "engine": "edge"
 }
 },
 "Exportkontrollen": {
 "name": "Exportkontrollen",
-"say": "Zum Thema Exportkontrollen. Superpower Daily berichtete am vierten Dezember: Senator Cramer kritisiert Huang wegen China-Risiken und drängt den Handel zur Chip-Durchsetzung. The Tech Buzz berichtete am vierten Dezember: Trump unterstützt Huang nach der Kritik im Senat - vorerst. POLITICO.eu berichtete am vierten Dezember: Ausserordentlich unklug: Niederländischer Premierminister kritisiert US-Gesetzentwurf zu Chip-Exportkontrollen. Business Insider Deutschland berichtete am vierten Dezember: Fake - So lästert Elon Musk über Senatsanhörung von Nvidia-Chef Huang. The American Bazaar berichtete am vierten Dezember: Wovor hat er Angst? Lutnick muss mit einer Vorladung des Senats wegen Nvidia-Chip-Exporten nach China rechnen. The Tech Buzz berichtete am vierten Dezember: Senator Cramer nennt Nvidias Huang zu gemütlich gegenüber China. France vierundzwanzig berichtete am vierten Dezember: Der Chipkrieg zwischen den USA und China in Daten. A News berichtete am vierten Dezember: China warnt vor einem technischen Eisernen Vorhang der Exportkontrollen. Das war das Thema Exportkontrollen.",
+"say": "Zum Thema Exportkontrollen. cwibc.co.id berichtete am fünften Dezember über Fragen zu Jensen Huang und der Umleitung von Nvidia-Chips. The Tech Buzz berichtete am fünften Dezember, dass Huang in einer Anhörung einhundertvierzig Mal sagte, er erinnere sich nicht. Kancelaria Prawna Skarbiec berichtete am fünften Dezember über das, was Jensen Huang dem Senat zu Exportkontrollen für KI-Chips sagte. Business Insider Deutschland berichtete am fünften Dezember, dass Nvidia wegen Sorgen um China ein eigenes Geheimdienst-Team aufbaut. Bloomberg.com berichtete am fünften Dezember über Nvidias Meldung von Chiplieferungen aus Taiwan im Rahmen einer US-Compliance-Überprüfung. CASRAI berichtete am fünften Dezember über Chinas Warnung vor Exportbeschränkungen für Technologie durch einen eisernen Vorhang. Tekedia berichtete am fünften Dezember, dass US-amerikanische Chip-Exportbeschränkungen den Finanzierungsboom für asiatische Rechenzentren in Höhe von sechsunddreissig Komma neun Milliarden Dollar bedrohen, da Banken die Kreditvergabe verschärfen. SuaraGarut.ID berichtete am fünften Dezember, dass Huang Fehler einräumte und Nvidia-Exportkontrollen erklärte. Das war das Thema Exportkontrollen.",
 "ids": [
-"c0936e7704ff",
-"d3da90a121f1",
-"b6092467417f",
-"75c46092c087",
-"58b3a2c01b9a",
-"d0ad4049bbfd",
-"4a240f4dc069",
-"e530b53bf52a"
+"89958e83d441",
+"4d032e5beb59",
+"1e460a8d1ce8",
+"f03c97dceb3d",
+"9818f08e80b6",
+"9bc622e60a6c",
+"24f18b7be2ef",
+"097fc92539d4"
 ],
 "n": 8,
 "audio": {
 "file": "ent/dm_Exportkontrollen.mp3",
-"hash": "d9641a2f6ebd7989",
-"dur": 85.9,
+"hash": "6ac66a04580c6798",
+"dur": 87.2,
 "engine": "edge"
 }
 },
 "Wall Street": {
 "name": "Wall Street und Märkte",
-"say": "Zum Thema Wall Street und Märkte. Yahoo Finance berichtete am vierten Dezember: Aktien fallen aufgrund der Verzögerung der Nvidia-Anmeldung. wallstreetONLINE berichtete am vierten Dezember: Wir brauchen keine Erlaubnis für Unternehmertum. marketscreener.com berichtete am vierten Dezember: Die Wall Street verzeichnet einen starken Rückgang, da Nvidia neue KI-Sorgen auslöst. TradingView berichtete am vierten Dezember: Nasdaq endet mit -zwei Komma vier Prozent, die Wall Street blutet, da der KI-Handel einbricht. wallstreetONLINE berichtete am vierten Dezember: Meinung: Bitcoin unter neunundvierzigtausend - Warum nach dem Crash zweihunderttausend Dollar drin sind. wallstreetONLINE berichtete am vierten Dezember: Nvidia droht der nächste Kursrutsch - die einhundert-Dollar-Marke wackelt. WSJ berichtete am vierten Dezember: Nvidia-Aktien führen erneuten Rückgang bei Tech-Aktien an. wallstreetONLINE berichtete am vierten Dezember: Fortinet gewinnt in einer Woche achtundzwanzig Komma sechs Prozent - fünfter Gewinntag in Folge. Das war das Thema Wall Street und Märkte.",
+"say": "Zum Thema Wall Street und Märkte. wallstreetONLINE berichtete am fünften Dezember über Meinungen zum Bitcoin bei vierzigtausend sowie zum Goldpreis und der Frage, ob die Fed Gold über viertausend Dollar treibt. Zudem gab es Berichte über das Milliardengeschäft mit der Angst bei Anthropic und OpenAI, über die Commerzbank und Mailand sowie über Nutzerstimmen zur Anhörung von Jensen Huang. Auch Nachrichten zu den Aktien von Anthropic PBC, Hyperscale Technologies und CXMT wurden am fünften Dezember veröffentlicht. Das war das Thema Wall Street und Märkte.",
 "ids": [
-"f8d0a5e45130",
-"ff8f0e01847b",
-"5def2a926aa2",
-"fb6d1409cb13",
-"c58bebf9849d",
-"253a158b9c58",
-"def9ad566b93",
-"2414fe837bda"
+"cf2784b8d8ef",
+"73e0992c16e9",
+"55177e9b0d3b",
+"58c266610a4c",
+"94cc5864ac59",
+"983c8799e657",
+"04d4dcd2412c",
+"311d5f8c08e6"
 ],
 "n": 8,
 "audio": {
 "file": "ent/dm_Wall_Street.mp3",
-"hash": "f53f45bc3754e3ba",
-"dur": 85.7,
+"hash": "f38c3393326b4266",
+"dur": 41.7,
 "engine": "edge"
 }
 },
 "Schweizer Börse": {
 "name": "Schweizer Börse",
-"say": "Zum Thema Schweizer Börse. MarketScreener Schweiz berichtete am vierten Dezember über Gewinne zu Wochenschluss an den Aktienmärkten in der Schweiz. finanzen.ch blickte auf die Swiss Life-Aktie und wie viel Gewinn ein Investment von vor einem Jahr eingefahren hätte. marketscreener.com meldete, dass der Swiss Market Index die Woche positiv abschloss, während Swiss Re Verluste verzeichnete. Nach einer OpenAI-Umsatzenttäuschung ging der SMI mit Gewinnen ins Wochenende, während der DAX den Handel höher beendete und an den Börsen in Asien letztlich kräftige Verluste zu verzeichnen waren. MarketScreener Schweiz berichtete zudem, dass Adecco gegen den Trend an der Schweizer Börse von RBC abgekühlt wurde. Nau meldete einen steigenden SMI und spürte Optimismus an der Zürcher Börse. Yahoo! Finance Canada diskutierte den UBS SMI ETF CHF acc. Das war das Thema Schweizer Börse.",
+"say": "Zum Thema Schweizer Börse. Finanzen.net und finanzen.ch berichteten am fünften und vierten Dezember über Gewinne bei der Swiss Life-Aktie und das Renditepotenzial eines Investments vor einem Jahr. Der Rheintaler berichtete am fünften Dezember über den gelungenen Dezemberauftakt des Swiss Market Index. Finanzen.ch erwähnte zudem den Verlauf der US-Börsen im Minus nach einer OpenAI-Umsatzenttäuschung, während der SMI mit Gewinnen ins Wochenende ging. Zürioberland24 und Linth24 meldeten, dass der SMI nahe an seinem Hoch steht, während Kryptowährungen korrigieren. Finanz und Wirtschaft sowie MarketScreener Schweiz hoben am vierten und fünften Dezember hervor, dass zu Wochenschluss defensive Titel wie Novartis, Swiss Life und Molecular Partners gefragt waren, während Comet, Swiss Re und Roche Verluste verzeichneten. Das war das Thema Schweizer Börse.",
 "ids": [
+"705f30f2d5af",
+"3050936fd15c",
+"88968f6d44eb",
+"889b52739909",
+"5944209cf541",
+"2a2d9b7e39c8",
 "2dc2e1224f96",
-"03042aee8787",
-"1caec1edbb93",
-"9b3c694bea3d",
-"c423a2035395",
-"a56d4ffbdca0",
-"0fa9163e80ae",
-"80d254ea9cf1"
+"03042aee8787"
 ],
 "n": 8,
 "audio": {
 "file": "ent/dm_Schweizer_B_rse.mp3",
-"hash": "1c9ae6365f52a4a3",
-"dur": 66.0,
+"hash": "4a69ee3c7b5bb4fc",
+"dur": 65.2,
 "engine": "edge"
 }
 }
 }
 },
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@094878c6ab964ea144c439c41426dd56509ffe3d/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@332316189ea6b9487f843797fda791f4ada0d516/data/audio/"
 }
