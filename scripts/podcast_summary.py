@@ -460,8 +460,7 @@ def main():
     d = load()
     if title.lower().startswith("podcast-delete:"):
         ids = re.findall(r"\b[0-9a-f]{10}\b", title + " " + body)
-        before = len(d["items"]); d["items"] = [x for x in d["items"] if x.get("id") not in ids]
-        save(d); summary("🗑️ Gelöscht: %d Eintrag/Einträge." % (before - len(d["items"])), "ok"); return
+        n = apply_op({"delete": ids}); summary("🗑️ Gelöscht: %d Eintrag/Einträge." % n, "ok"); return
     url = find_url(title, body)
     if not url: summary("❌ Kein Link gefunden. Bitte in der App einen Link einfügen.", "fehler"); return
     u = norm(url); i = pid(u)
@@ -490,14 +489,30 @@ def main():
         log("Unerwarteter Fehler:", repr(e)[:300])
         item.update(fehler="Unerwarteter Fehler beim Verarbeiten. Bitte später nochmals versuchen."); msg = "❌ " + item["fehler"]; state = "fehler"
     item["done_at"] = now_iso(); item["sekunden"] = int(time.time() - t0)
-    d = load(); d["items"] = [x for x in d["items"] if x.get("id") != i]
-    old = None
-    if state != "ok":   # alte fertige Version behalten, nur Fehler dazuschreiben
-        old = next((x for x in load()["items"] if x.get("id") == i and x.get("status") == "fertig"), None)
-    if old: old.update(letzter_fehler=item.get("fehler"), letzter_versuch=item["done_at"]); d["items"].append(old)
-    else: d["items"].append(item)
-    save(d); summary(msg, state); log(msg)
+    apply_op({"put": item}); summary(msg, state); log(msg)
+
+
+OP = "/tmp/podcast-op.json"
+
+
+def apply_op(op=None):
+    """Aenderung auf den AKTUELLEN Stand von data/podcasts.json anwenden (auch nach git reset bei gleichzeitigen Laeufen)."""
+    if op is None: op = json.load(open(OP))
+    else: json.dump(op, open(OP, "w"), ensure_ascii=False)
+    d = load(); n = 0
+    if op.get("delete"):
+        before = len(d["items"]); d["items"] = [x for x in d["items"] if x.get("id") not in op["delete"]]; n = before - len(d["items"])
+    if op.get("put"):
+        item = op["put"]; i = item["id"]
+        old = next((x for x in d["items"] if x.get("id") == i), None)
+        d["items"] = [x for x in d["items"] if x.get("id") != i]
+        if item.get("status") != "fertig" and old and old.get("status") == "fertig":   # alte fertige Version behalten, nur Fehler vermerken
+            old.update(letzter_fehler=item.get("fehler"), letzter_versuch=item["done_at"]); d["items"].append(old)
+        else: d["items"].append(item)
+        n = 1
+    save(d); return n
 
 
 if __name__ == "__main__":
-    main()
+    if "--apply" in sys.argv: apply_op()
+    else: main()

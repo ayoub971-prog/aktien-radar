@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 var REPO = 'ayoub971-prog/aktien-radar';
-var APP_VERSION = 'v37';
+var APP_VERSION = 'v38';
 var SECTOR_ORDER = ['Halbleiter/Hardware', 'Software/KI', 'Energie', 'Industrie/Luftfahrt', 'Finanzen', 'Rohstoffe/Gold', 'Konsum/Internet', 'Gesundheit', 'ETFs/Indizes', 'Sonstige'];
 var TAGS = [
   { n: 'Quartalszahlen', re: /quartalszahl|quartalsergebnis|quartalsbericht|jahreszahlen|halbjahreszahlen|geschäftszahlen|\bearnings\b|quarterly results|\bq[1-4]\b.{0,12}(results|earnings|revenue)|(results|earnings) for (the )?(first|second|third|fourth)|\bumsatz\b|\bbilanz\b/i },
@@ -693,9 +693,10 @@ function viewList() {
   h += '<p class="tiny"><b>Weg 2:</b> "Watchlist exportieren" teilt den Stand per Teilen-Menü (z. B. an Mika), der sie einträgt.</p>';
   h += '<div style="display:flex;gap:8px;flex-wrap:wrap"><a class="pill" id="ghLink" target="_blank" rel="noopener noreferrer" style="padding:10px 16px;color:var(--text)">Per GitHub anfordern</a><button id="expBtn" class="primary">Watchlist exportieren</button></div><p class="tiny" id="expMsg"></p></div>';
   h += '<h2>Fragen (Gemini)</h2><div class="card"><p class="tiny" style="margin-top:0">' + (askKey() ? 'Ein Gemini-Schlüssel ist auf diesem Gerät gespeichert' + (askKeySrc() === 'lehrerin' ? ' (von der Lehrerin übernommen)' : '') + '. Er bleibt nur auf diesem Gerät.' : 'Für „Fragen“ braucht es einmalig deinen Gemini-Schlüssel. Er wird nur auf diesem Gerät gespeichert, nie im Code oder im Internet.') + '</p><input type="password" id="gkIn" placeholder="Gemini-Schlüssel einfügen" autocomplete="off" autocapitalize="none" spellcheck="false"><p style="margin:8px 0 0"><button id="gkSave" class="primary small">Speichern</button> ' + (lsGet('ar.gkey') ? '<button id="gkDel" class="small danger">Schlüssel löschen</button>' : '') + '</p><p class="tiny" id="gkMsg"></p></div>';
+  h += ghZugangHtml();
   h += '<h2>Anzeige</h2><p><button id="resetBtn" class="danger">Standardliste wiederherstellen</button></p><p class="tiny">Setzt entfernte Aktien, eigene Reihenfolge und eigene Sektoren zurück und löscht lokal hinzugefügte Aktien.</p>';
   $('view').innerHTML = h;
-  bindGhAdd();
+  bindGhAdd(); bindGhZugang();
   var aq = $('aq');
   function showRes() {
     var r = searchStocks(aq.value), o = '';
@@ -757,6 +758,318 @@ document.addEventListener('change', function (e) {
   var t = e.target; if (t && t.getAttribute && t.getAttribute('data-sec') && t.tagName === 'SELECT') { S.sec[t.getAttribute('data-sec')] = t.value; saveState(); }
 });
 
+/* ===== v38: Absenden an GitHub (gekapselt, auch für «Aktie hinzufügen» nutzbar) =====
+   Mit gespeichertem GitHub-Zugang (fine-grained Token, nur dieses Repository, «Issues: Read and write") wird still per API gesendet.
+   Ohne Zugang öffnet sich (synchron im Klick, kein Popup-Blocker) die vorbereitete GitHub-Seite «New issue». Der Zugang bleibt nur auf diesem Gerät (localStorage). */
+var GH_TOK_KEY = 'ar.ghzugang';
+function ghTok() { return lsGet(GH_TOK_KEY) || ''; }
+var GH_HINT = '\n\nWird automatisch verarbeitet. Tippe oben rechts auf „Submit new issue“ bzw. „Abschicken“ (Safari: grüner Knopf „Create“). Die Antwort kommt hier als Kommentar.';
+function ghIssueLink(title, body, label) { return 'https://github.com/' + REPO + '/issues/new?' + (label ? 'labels=' + encodeURIComponent(label) + '&' : '') + 'title=' + encodeURIComponent(title) + '&body=' + encodeURIComponent((body || '') + GH_HINT); }
+function ghOpen(url) { var w = null; try { w = window.open(url, '_blank'); } catch (e) {} if (!w) location.href = url; }
+function ghSubmit(title, body, label) {
+  title = String(title).slice(0, 250);
+  var t = ghTok();
+  if (!t) { ghOpen(ghIssueLink(title, body, label)); return Promise.resolve({ mode: 'link' }); }
+  var link = ghIssueLink(title, body, label);
+  return fetch('https://api.github.com/repos/' + REPO + '/issues', { method: 'POST', headers: { 'Authorization': 'Bearer ' + t, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json' }, body: JSON.stringify({ title: title, body: body || '' }) })
+    .then(function (r) {
+      if (r.ok) return r.json().then(function (j) { return { mode: 'api', number: j.number, url: j.html_url }; });
+      var e = new Error(r.status === 401 ? 'Der gespeicherte GitHub-Zugang ist ungültig oder abgelaufen.' : (r.status === 403 || r.status === 404) ? 'Der GitHub-Zugang darf in diesem Repository keine Issues anlegen.' : 'GitHub antwortet nicht (Fehler ' + r.status + ').');
+      e.link = link; throw e;
+    }, function () { var e = new Error('Keine Verbindung zu GitHub.'); e.link = link; throw e; });
+}
+function ghFail(e) { if (confirm(e.message + '\n\nStattdessen über die GitHub-Seite senden?')) ghOpen(e.link); }
+function ghZugangHtml() {
+  var has = !!ghTok();
+  return '<h2>Stilles Absenden (optional)</h2><div class="card"><p class="tiny" style="margin-top:0">' + (has ? '✅ Ein GitHub-Zugang ist auf diesem Gerät gespeichert. Aufträge (Podcasts, Aktie hinzufügen) gehen ohne GitHub-Seite direkt weg.' :
+    'Ohne Einrichtung öffnet die App für Aufträge eine GitHub-Seite (dort angemeldet sein und «Submit new issue» tippen). Mit einem persönlichen GitHub-Zugang (fine-grained, nur Repository «aktien-radar», Berechtigung «Issues: Read and write») sendet die App still. Er bleibt nur auf diesem Gerät.') +
+    '</p><input type="password" id="ghzIn" placeholder="GitHub-Zugang einfügen (github_pat_…)" autocomplete="off" autocapitalize="none" spellcheck="false"><p style="margin:8px 0 0"><button id="ghzSave" class="primary small">Speichern</button> ' + (has ? '<button id="ghzDel" class="small danger">Zugang löschen</button>' : '') + '</p><p class="tiny" id="ghzMsg"></p></div>';
+}
+function bindGhZugang() {
+  if (!$('ghzSave')) return;
+  $('ghzSave').onclick = function () {
+    var v = $('ghzIn').value.trim(); if (!/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(v)) { $('ghzMsg').textContent = 'Das sieht nicht wie ein GitHub-Zugang aus (beginnt mit github_pat_).'; return; }
+    $('ghzMsg').textContent = 'Prüfe …';
+    fetch('https://api.github.com/repos/' + REPO, { headers: { 'Authorization': 'Bearer ' + v, 'Accept': 'application/vnd.github+json' } }).then(function (r) {
+      if (!r.ok) { $('ghzMsg').textContent = r.status === 401 ? 'GitHub kennt diesen Zugang nicht (ungültig oder abgelaufen).' : 'Dieser Zugang sieht das Repository nicht. Bitte «aktien-radar» freigeben.'; return; }
+      lsSet(GH_TOK_KEY, v); viewList();
+    }, function () { $('ghzMsg').textContent = 'Keine Verbindung zu GitHub.'; });
+  };
+  if ($('ghzDel')) $('ghzDel').onclick = function () { if (!confirm('GitHub-Zugang von diesem Gerät löschen?')) return; try { localStorage.removeItem(GH_TOK_KEY); } catch (e) {} delete store[GH_TOK_KEY]; viewList(); };
+}
+
+/* ===== v38: Seite «Podcasts» – Kurzfassung per KI (GitHub-Action + Gemini-Gratisstufe), Kanäle/Abos, PDF, Vorlesen =====
+   Daten: data/podcasts.json (Zusammenfassungen), data/podcast-kanaele.json (Kanäle + Folgen). Lokal: ar.podpend, ar.podhide, ar.podseen. */
+var PCS = { d: null, k: null, at: 0, timer: null, spk: 0 };
+function pcJ(k, def) { try { return JSON.parse(lsGet(k) || '') || def; } catch (e) { return def; } }
+function pcPutJ(k, v) { lsSet(k, JSON.stringify(v)); }
+function pcNorm(u) { u = String(u || '').trim(); var m = /(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|live\/|embed\/)|youtu\.be\/|music\.youtube\.com\/watch\?v=)([\w-]{11})/.exec(u); return m ? 'https://www.youtube.com/watch?v=' + m[1] : u.replace(/#.*$/, ''); }
+function pcSafe(u) { return /^https?:\/\//i.test(String(u || '')) ? String(u) : '#'; }
+function pcLoad(force) {
+  if (!force && PCS.d && Date.now() - PCS.at < 60e3) return Promise.resolve();
+  var t = '?t=' + Date.now();
+  return Promise.all([getJSON('data/podcasts.json' + t)['catch'](function () { return PCS.d || { items: [], err: 1 }; }),
+    getJSON('data/podcast-kanaele.json' + t)['catch'](function () { return PCS.k || { kanaele: [], err: 1 }; })]).then(function (r) { PCS.d = r[0] || { items: [] }; PCS.k = r[1] || { kanaele: [] }; PCS.d.items = PCS.d.items || []; PCS.k.kanaele = PCS.k.kanaele || []; PCS.at = Date.now(); });
+}
+function pcItems() { var hide = pcJ('ar.podhide', []); return ((PCS.d && PCS.d.items) || []).filter(function (x) { return hide.indexOf(x.id) < 0; }); }
+function pcKan() { var hide = pcJ('ar.kanhide', []); return ((PCS.k && PCS.k.kanaele) || []).filter(function (x) { return hide.indexOf(x.id) < 0; }); }
+function pcItemFor(url) { var n = pcNorm(url); return pcItems().filter(function (x) { return x.url === n; })[0] || null; }
+function pcPend() {
+  var l = pcJ('ar.podpend', []), now = Date.now(), items = (PCS.d && PCS.d.items) || [], ks = (PCS.k && PCS.k.kanaele) || [], kf = (PCS.k && PCS.k.fehler) || [];
+  var after = function (iso, p) { return iso && Date.parse(iso) > p.at - 60e3; };
+  l = l.filter(function (p) {
+    if (now - p.at > 3 * 3600e3) return false;
+    if (p.kind === 'sum') return !items.some(function (x) { return x.url === p.url && (after(x.done_at, p) || after(x.letzter_versuch, p)); });
+    if (p.kind === 'kanal') {
+      var f = kf.filter(function (x) { return pcNorm(x.eingabe) === p.url && after(x.at, p); })[0];
+      if (f) { p.fehler = f.fehler; return now - p.at < 30 * 60e3; }
+      return !ks.some(function (k) { return pcNorm(k.eingabe) === p.url && after(k.checked_at, p); });
+    }
+    return false;
+  });
+  pcPutJ('ar.podpend', l); return l;
+}
+function pcPendFor(url) { var n = pcNorm(url); return pcPend().filter(function (p) { return p.kind === 'sum' && p.url === n; })[0] || null; }
+function pcSeen() { return pcJ('ar.podseen', {}); }
+function pcSetSeen(ids, on) { var s = pcSeen(); ids.forEach(function (i) { if (on) s[i] = Date.now(); else delete s[i]; }); pcPutJ('ar.podseen', s); }
+function pcSeenByUrl(url) { var n = pcNorm(url), ids = []; pcKan().forEach(function (k) { (k.folgen || []).forEach(function (f) { if (pcNorm(f.sum_link) === n || pcNorm(f.link) === n) ids.push(f.id); }); }); if (ids.length) pcSetSeen(ids, true); }
+function pcDate(iso) { if (!iso) return ''; var d = new Date(/T/.test(iso) ? iso : iso + 'T12:00:00'); if (isNaN(d)) return ''; return d.toLocaleDateString('de-CH', { weekday: 'short', day: 'numeric', month: 'numeric', year: 'numeric' }); }
+function pcDur(s) { s = +s || 0; if (!s) return ''; var h = Math.floor(s / 3600), m = Math.round((s % 3600) / 60); if (m === 60) { h++; m = 0; } return h ? h + ' Std. ' + (m ? m + ' Min.' : '') : Math.max(1, m) + ' Min.'; }
+function pcT(s) { s = +s || 0; var h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = s % 60; return (h ? h + ':' + (m < 10 ? '0' : '') : '') + m + ':' + (x < 10 ? '0' : '') + x; }
+function pcJump(it, s) {
+  if (s == null || !it.basis) return '';
+  if (it.art === 'youtube') return it.basis + '&t=' + s + 's';
+  if (it.art === 'audio') return it.basis + '#t=' + s;
+  return '';
+}
+function pcFrag(it, z) { if (it.art !== 'artikel' || !z) return ''; var w = String(z).split(/\s+/).slice(0, 7).join(' '); return (it.basis || it.url) + '#:~:text=' + encodeURIComponent(w); }
+function pcLang(it) { return (it.sprache_name || 'Original').toLowerCase(); }
+function pcSubmitSum(url, extra) {
+  var n = pcNorm(url);
+  var l = pcPend().filter(function (p) { return !(p.kind === 'sum' && p.url === n); }); l.push({ kind: 'sum', url: n, at: Date.now(), titel: (extra && extra.titel) || '' }); pcPutJ('ar.podpend', l);
+  var body = 'Link: ' + url + (extra && extra.titel ? '\nTitel: ' + extra.titel : '') + (extra && extra.quelle ? '\nQuelle: ' + extra.quelle : '') + (extra && extra.datum ? '\nDatum: ' + String(extra.datum).slice(0, 10) : '') + (extra && extra.seite && extra.seite !== url ? '\nSeite: ' + extra.seite : '');
+  return ghSubmit('podcast: ' + url, body).then(function (r) { return r; }, function (e) { pcPutJ('ar.podpend', pcPend().filter(function (p) { return !(p.kind === 'sum' && p.url === n); })); ghFail(e); throw e; });
+}
+function pcSubmitKanal(url) {
+  var n = pcNorm(url), l = pcPend().filter(function (p) { return !(p.kind === 'kanal' && p.url === n); }); l.push({ kind: 'kanal', url: n, at: Date.now() }); pcPutJ('ar.podpend', l);
+  return ghSubmit('kanal: ' + url, 'Link: ' + url).then(function (r) { return r; }, function (e) { pcPutJ('ar.podpend', pcPend().filter(function (p) { return !(p.kind === 'kanal' && p.url === n); })); ghFail(e); throw e; });
+}
+function pcPoll() {
+  clearTimeout(PCS.timer);
+  if (!pcPend().length) return;
+  PCS.timer = setTimeout(function () { if (!/^#\/podcasts/.test(location.hash) || document.visibilityState !== 'visible') return; pcLoad(true).then(pcRender); }, 20000);
+}
+function pcRender() {
+  var h = location.hash, m;
+  try { pcRender2(h); } catch (e) { showErr('Anzeige-Fehler (Podcasts): ' + e.message); }
+}
+function pcRender2(h) {
+  var m;
+  if ((m = /^#\/podcasts\/p\/([0-9a-f]+)/.exec(h))) viewPodItem(m[1]);
+  else if ((m = /^#\/podcasts\/k\/([0-9a-f]+)/.exec(h))) viewPodKanal(m[1]);
+  else if (/^#\/podcasts/.test(h)) viewPodcasts();
+}
+function pcStatus(it, p) {
+  if (p) return '<span class="pSt run">⏳ wird erstellt …</span>';
+  if (!it) return '';
+  if (it.status === 'fertig') return '<span class="pSt ok">✅ fertig</span>';
+  return '<span class="pSt err">❌ nicht möglich</span>';
+}
+function viewPodcasts() {
+  var v = $('view');
+  if (!PCS.d) { v.innerHTML = '<h2>🎙 Podcasts</h2><p class="tiny">Lade …</p>'; pcLoad().then(function () { if (/^#\/podcasts$/.test(location.hash)) pcRender(); }); return; }
+  var pend = pcPend(), tok = !!ghTok();
+  var h = '<h2>🎙 Podcasts</h2><div class="card podIn"><label for="podUrl" class="pLbl">Link einfügen</label>' +
+    '<div class="podUrlRow"><input type="url" id="podUrl" placeholder="YouTube-, Podcast- oder Artikel-Link" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false"><button type="button" id="podPaste" class="podPaste">📋 Einfügen</button></div>' +
+    '<button type="button" id="podSum" class="podBtn pBig">✨ Zusammenfassen</button><button type="button" id="podAbo" class="podBtn pBig pAbo">➕ Als Kanal abonnieren</button>' +
+    '<p class="tiny" id="podMsg" style="margin-bottom:0"><b>Zusammenfassen:</b> eine Folge, ein Video oder ein Artikel (dauert meist 2–5 Minuten). <b>Kanal abonnieren:</b> YouTube-Kanal (z. B. youtube.com/@name) oder Podcast (Apple Podcasts, Spotify, RSS). Neue Folgen erscheinen von selbst (alle 4 Std.), zusammengefasst wird nur, wenn du es antippst.' + (tok ? '' : ' Danach öffnet sich GitHub: dort «Submit new issue» tippen.') + '</p></div>';
+  var ks = pcKan(), seen = pcSeen();
+  var kp = pend.filter(function (p) { return p.kind === 'kanal'; });
+  if (ks.length || kp.length) {
+    h += '<h3>Meine Kanäle</h3><div class="pList">';
+    kp.forEach(function (p) { h += '<div class="pRow pPend"><b>' + esc(p.url.replace(/^https?:\/\/(www\.)?/, '')) + '</b>' + (p.fehler ? '<span class="pSt err">❌ ' + esc(p.fehler) + '</span>' : '<span class="pSt run">⏳ wird eingetragen … (ca. 1–2 Min.)</span>') + '</div>'; });
+    ks.forEach(function (k) {
+      var f = k.folgen || [], neu = f.filter(function (x) { return !seen[x.id]; }).length, last = f[0];
+      h += '<a class="pRow pKan" href="#/podcasts/k/' + esc(k.id) + '"><span class="pIc">' + (k.art === 'youtube' ? '▶️' : '🎧') + '</span><span class="pMain"><b>' + esc(k.name) + '</b><span class="tiny">' + (last ? 'Neuste Folge: ' + esc(pcDate(last.datum)) : 'noch keine Folgen') + (k.fehler ? ' · ⚠️ zuletzt nicht erreichbar' : '') + '</span></span>' + (neu ? '<span class="pNeu">' + neu + ' neu</span>' : '<span class="pOk">✓</span>') + '</a>';
+    });
+    h += '</div>';
+  }
+  var items = pcItems(), sp = pend.filter(function (p) { return p.kind === 'sum'; });
+  h += '<h3>Zusammenfassungen</h3>';
+  if (!items.length && !sp.length) h += '<p class="tiny">Noch keine. Füge oben einen Link ein und tippe «Zusammenfassen».</p>';
+  h += '<div class="pList">';
+  sp.forEach(function (p) {
+    var it = pcItemFor(p.url); if (it) return;   // läuft neu, Eintrag unten zeigt Status
+    var late = Date.now() - p.at > 15 * 60e3;
+    h += '<div class="pRow pPend"><b>' + esc(p.titel || p.url.replace(/^https?:\/\/(www\.)?/, '').slice(0, 70)) + '</b>' + pcStatus(null, p) + (late ? '<span class="tiny">Dauert länger als üblich. <a class="pA" href="https://github.com/' + REPO + '/issues?q=is%3Aissue+podcast" target="_blank" rel="noopener">Auf GitHub nachsehen</a></span>' : '') + '</div>';
+  });
+  items.forEach(function (it) {
+    var p = pcPendFor(it.url);
+    h += '<div class="pRowW"><a class="pRow" href="#/podcasts/p/' + esc(it.id) + '"><span class="pIc">' + (it.art === 'youtube' ? '▶️' : it.art === 'artikel' ? '📰' : '🎧') + '</span><span class="pMain"><b>' + esc(it.titel || it.titel_original || it.url) + '</b><span class="tiny">' + esc([it.quelle, pcDate(it.datum || it.requested_at), pcDur(it.dauer_s)].filter(Boolean).join(' · ')) + '</span>' + pcStatus(it, p) + '</span></a>' +
+      '<button type="button" class="pDel" data-pdel="' + esc(it.id) + '" aria-label="Löschen">🗑</button></div>';
+  });
+  h += '</div><p class="disc">KI-Zusammenfassungen (Google Gemini, Gratisstufe) können Fehler enthalten. Bei Wichtigem immer mit der Quelle vergleichen. Keine Anlageberatung.</p>';
+  v.innerHTML = h;
+  var inp = $('podUrl');
+  function val() { var u = inp.value.trim(); var m = /https?:\/\/\S+/.exec(u); if (!m) { $('podMsg').innerHTML = '<b class="down">Bitte einen Link einfügen, der mit https:// beginnt.</b>'; inp.focus(); return ''; } return m[0]; }
+  $('podSum').onclick = function () { var u = val(); if (!u) return; pcSubmitSum(u).then(function (r) { inp.value = ''; viewPodcasts(); pcPoll(); }, function () {}); };
+  $('podAbo').onclick = function () { var u = val(); if (!u) return; pcSubmitKanal(u).then(function () { inp.value = ''; viewPodcasts(); pcPoll(); }, function () {}); };
+  $('podPaste').onclick = function () { if (navigator.clipboard && navigator.clipboard.readText) navigator.clipboard.readText().then(function (t) { inp.value = (t || '').trim(); }, function () { inp.focus(); }); else inp.focus(); };
+  Array.prototype.forEach.call(v.querySelectorAll('[data-pdel]'), function (b) {
+    b.onclick = function () {
+      var id = b.getAttribute('data-pdel'), it = pcItems().filter(function (x) { return x.id === id; })[0];
+      if (!confirm('«' + ((it && (it.titel || it.url)) || '') + '» wirklich löschen?')) return;
+      var hd = pcJ('ar.podhide', []); hd.push(id); pcPutJ('ar.podhide', hd);
+      if (ghTok()) ghSubmit('podcast-delete: ' + id, 'Löschen auf allen Geräten.').then(function () {}, function () {});
+      viewPodcasts();
+    };
+  });
+  pcPoll();
+}
+function viewPodKanal(id) {
+  var v = $('view');
+  if (!PCS.k) { v.innerHTML = '<p class="tiny">Lade …</p>'; pcLoad().then(pcRender); return; }
+  var k = pcKan().filter(function (x) { return x.id === id; })[0];
+  if (!k) { v.innerHTML = '<a class="back" href="#/podcasts">‹ Podcasts</a><p>Diesen Kanal gibt es nicht mehr.</p>'; return; }
+  var seen = pcSeen(), f = k.folgen || [];
+  var h = '<a class="back" href="#/podcasts">‹ Podcasts</a><h2>' + (k.art === 'youtube' ? '▶️ ' : '🎧 ') + esc(k.name) + '</h2>' +
+    '<a class="podBtn pLink" href="' + esc(pcSafe(k.url)) + '" target="_blank" rel="noopener">Kanal öffnen ↗</a>' +
+    (k.via ? '<p class="tiny">' + esc(k.via) + '</p>' : '') + (k.fehler ? '<p class="banner">' + esc(k.fehler) + '</p>' : '') +
+    '<p class="tiny">' + f.length + ' Folgen · zuletzt geprüft ' + esc(pcDate(k.checked_at)) + '. Neue Folgen kommen von selbst (alle 4 Std.).</p>' +
+    '<div class="pTwo"><button type="button" id="kAll" class="small">✓ Alle als gesehen</button><button type="button" id="kNone" class="small">↺ Alle als neu</button></div><div class="pList">';
+  f.forEach(function (x) {
+    var it = pcItemFor(x.sum_link), p = pcPendFor(x.sum_link), s = !!seen[x.id];
+    h += '<div class="pFolge' + (s ? ' seen' : ' neu') + '"><div class="pFT">' + (s ? '<span class="pOk">✓</span> ' : '<span class="pNeu">NEU</span> ') + '<b>' + esc(x.titel) + '</b></div>' +
+      '<div class="tiny">' + esc([pcDate(x.datum), pcDur(x.dauer_s)].filter(Boolean).join(' · ')) + '</div><div class="pAct">' +
+      '<a class="pB" href="' + esc(pcSafe(x.link)) + '" target="_blank" rel="noopener" data-seen="' + esc(x.id) + '">▶ Original</a>' +
+      (p ? '<span class="pB pBusy">⏳ wird erstellt …</span>' : it && it.status === 'fertig' ? '<a class="pB pGo" href="#/podcasts/p/' + esc(it.id) + '" data-seen="' + esc(x.id) + '">📖 Zusammenfassung</a><button type="button" class="pB" data-ppdf="' + esc(it.id) + '">📄 Als PDF</button>' :
+        '<button type="button" class="pB pGo" data-fsum="' + esc(x.id) + '">✨ Zusammenfassen</button>' + (it && it.fehler ? '<span class="tiny down">' + esc(it.fehler) + '</span>' : '')) +
+      '<button type="button" class="pB pSm" data-tog="' + esc(x.id) + '">' + (s ? '↺ als neu' : '✓ gesehen') + '</button></div></div>';
+  });
+  h += '</div><p style="margin-top:22px"><button type="button" id="kDel" class="danger">Kanal entfernen</button></p>';
+  v.innerHTML = h;
+  Array.prototype.forEach.call(v.querySelectorAll('[data-seen]'), function (a) { a.addEventListener('click', function () { pcSetSeen([a.getAttribute('data-seen')], true); setTimeout(function () { if (location.hash === '#/podcasts/k/' + id) viewPodKanal(id); }, 300); }); });
+  Array.prototype.forEach.call(v.querySelectorAll('[data-tog]'), function (b) { b.onclick = function () { var i = b.getAttribute('data-tog'); pcSetSeen([i], !pcSeen()[i]); viewPodKanal(id); }; });
+  Array.prototype.forEach.call(v.querySelectorAll('[data-ppdf]'), function (b) { b.onclick = function () { var it = pcItems().filter(function (x) { return x.id === b.getAttribute('data-ppdf'); })[0]; if (it) { b.textContent = '⏳ PDF …'; pcPdf(it).then(function (m) { b.textContent = '📄 Als PDF'; if (m) alert(m); }); } }; });
+  Array.prototype.forEach.call(v.querySelectorAll('[data-fsum]'), function (b) { b.onclick = function () { var x = f.filter(function (y) { return y.id === b.getAttribute('data-fsum'); })[0]; if (!x) return; pcSubmitSum(x.sum_link, { titel: x.titel, quelle: k.name, datum: x.datum, seite: x.link }).then(function () { pcSetSeen([x.id], true); viewPodKanal(id); pcPoll(); }, function () {}); }; });
+  $('kAll').onclick = function () { pcSetSeen(f.map(function (x) { return x.id; }), true); viewPodKanal(id); };
+  $('kNone').onclick = function () { pcSetSeen(f.map(function (x) { return x.id; }), false); viewPodKanal(id); };
+  $('kDel').onclick = function () {
+    if (!confirm('Kanal «' + k.name + '» wirklich entfernen?')) return;
+    var hd = pcJ('ar.kanhide', []); hd.push(k.id); pcPutJ('ar.kanhide', hd);
+    ghSubmit('kanal-remove: ' + k.id, 'Kanal «' + k.name + '» entfernen.').then(function () {}, function () {});
+    location.hash = '#/podcasts';
+  };
+  pcPoll();
+}
+function pcQuote(it, z, s, uns) {
+  if (!z) return uns ? '<div class="pUns">⚠️ unsicher – bitte im Original prüfen</div>' : '';
+  var j = pcJump(it, s) || pcFrag(it, z);
+  return '<div class="pQ"><span class="pQL">Quelle (' + esc(pcLang(it)) + ')' + (s != null && it.art !== 'artikel' ? ', ' + pcT(s) : '') + ':</span> «' + esc(z) + '»' +
+    (j ? ' <a class="pTm" href="' + esc(pcSafe(j)) + '" target="_blank" rel="noopener">' + (it.art === 'artikel' ? 'Stelle im Artikel ↗' : '▶ ' + pcT(s) + ' anhören') + '</a>' : '') + (uns ? '<div class="pUns">⚠️ unsicher – bitte im Original prüfen</div>' : '') + '</div>';
+}
+function viewPodItem(id) {
+  var v = $('view');
+  if (!PCS.d) { v.innerHTML = '<p class="tiny">Lade …</p>'; pcLoad().then(pcRender); return; }
+  var it = pcItems().filter(function (x) { return x.id === id; })[0];
+  if (!it) { v.innerHTML = '<a class="back" href="#/podcasts">‹ Podcasts</a><p>Diese Zusammenfassung gibt es nicht mehr.</p>'; return; }
+  pcSeenByUrl(it.url);
+  var p = pcPendFor(it.url), orig = pcSafe(it.seite || it.basis || it.url);
+  var h = '<a class="back" href="#/podcasts">‹ Podcasts</a><h2 class="pH">' + esc(it.titel || it.titel_original || 'Podcast') + '</h2>';
+  if (it.titel_original && it.titel_original !== it.titel) h += '<p class="tiny">Originaltitel: ' + esc(it.titel_original) + '</p>';
+  h += '<div class="kv pKv">' + [['Quelle', it.quelle], ['Sprecher', (it.sprecher || []).join(', ')], ['Dauer', it.art === 'artikel' ? (it.woerter ? 'ca. ' + Math.max(1, Math.round(it.woerter / 200)) + ' Min. Lesezeit' : '') : pcDur(it.dauer_s)], ['Datum', pcDate(it.datum)], ['Sprache', it.sprache_name], ['Erstellt', pcDate(it.done_at)]]
+    .filter(function (r) { return r[1]; }).map(function (r) { return '<div><span>' + r[0] + '</span>' + esc(r[1]) + '</div>'; }).join('') + '</div>';
+  h += '<a class="podBtn pLink" href="' + esc(orig) + '" target="_blank" rel="noopener">Original öffnen ↗</a>';
+  if (p) h += '<div class="banner pend">⏳ Wird gerade neu erstellt … (meist 2–5 Minuten)</div>';
+  if (it.status !== 'fertig') {
+    h += '<div class="banner err">❌ ' + esc(it.fehler || 'Nicht möglich.') + '</div><button type="button" id="pAgain" class="podBtn pBig">🔄 Nochmals versuchen</button>';
+    v.innerHTML = h; bindAgain(); return;
+  }
+  h += '<div class="pWarn">🤖 KI-Zusammenfassung. Sie kann Fehler enthalten. Bei Wichtigem bitte mit der Quelle vergleichen' + (it.sprache !== 'de' ? ': Zu jedem Punkt steht das Originalzitat auf ' + esc(it.sprache_name) + ' mit Zeitmarke.' : '.') + '</div>';
+  h += '<div class="pTwo"><button type="button" id="pPdf" class="podBtn">📄 Als PDF</button><button type="button" id="pSpk" class="podBtn pSpk">🔊 Vorlesen</button></div><p class="tiny" id="pMsg"></p>';
+  if (it.letzter_fehler) h += '<p class="tiny">Letzter Neuversuch ging nicht: ' + esc(it.letzter_fehler) + '</p>';
+  h += '<h3>Kurzfassung</h3><p class="pTxt">' + esc(it.kurzfassung) + '</p><h3>Die wichtigsten Punkte</h3><ol class="pPts">';
+  (it.punkte || []).forEach(function (x) { h += '<li><div class="pTxt">' + esc(x.text) + '</div>' + pcQuote(it, x.zitat, x.zeit_s, x.unsicher) + '</li>'; });
+  h += '</ol>';
+  if ((it.firmen || []).length) {
+    h += '<h3>Erwähnte Aktien und Firmen</h3>';
+    it.firmen.forEach(function (x) { h += '<div class="bew"><b>' + esc(x.name) + '</b>' + (x.ticker ? ' <span class="sym">' + esc(x.ticker) + '</span>' : '') + '<div class="pTxt">' + esc(x.aussage) + '</div>' + (x.kurs_usd ? '<div class="pKurs">' + esc(x.kurs_usd) + '</div>' : '') + pcQuote(it, x.zitat, x.zeit_s, x.unsicher) + '</div>'; });
+  }
+  if (it.hinweis) h += '<h3>Ungenaue Stellen</h3><p class="pTxt">⚠️ ' + esc(it.hinweis) + '</p>';
+  h += '<button type="button" id="pAgain" class="podBtn pAbo" style="margin-top:18px">🔄 Neu zusammenfassen</button><p class="disc">Zusammengefasst von Google Gemini (' + esc(it.modell || '') + ', Gratisstufe). Keine Anlageberatung.</p>';
+  v.innerHTML = h; bindAgain();
+  $('pPdf').onclick = function () { var b = this; b.textContent = '⏳ PDF wird erstellt …'; pcPdf(it).then(function (m) { b.textContent = '📄 Als PDF'; $('pMsg').textContent = m || ''; }); };
+  $('pSpk').onclick = function () { pcSpeak(it, this); };
+  function bindAgain() { var b = $('pAgain'); if (b) b.onclick = function () { if (!confirm('Diese Quelle neu zusammenfassen?')) return; pcSubmitSum(it.link_eingabe || it.url, { titel: it.titel_original, quelle: it.quelle, datum: it.datum, seite: it.seite }).then(function () { viewPodItem(id); pcPoll(); }, function () {}); }; }
+  pcPoll();
+}
+/* Vorlesen mit der Gerätestimme (satzweise, wie der Aktien-Player) */
+function pcSpeak(it, btn) {
+  var S = window.speechSynthesis; if (!S) { alert('Vorlesen geht in diesem Browser nicht.'); return; }
+  if (PCS.spk) { PCS.spk = 0; S.cancel(); btn.textContent = '🔊 Vorlesen'; return; }
+  try { plStopSpeech(); } catch (e) {}
+  var txt = [it.titel, 'Kurzfassung.', it.kurzfassung, 'Die wichtigsten Punkte.'].concat((it.punkte || []).map(function (x, i) { return (i + 1) + '. ' + x.text; }))
+    .concat((it.firmen || []).length ? ['Erwähnte Firmen.'].concat(it.firmen.map(function (x) { return x.name + ': ' + x.aussage; })) : []).join(' ');
+  var parts = txt.match(/[^.!?]+[.!?]*/g) || [txt], tok = ++PCS.spk + 0, i = 0;
+  var vs = S.getVoices() || [], voice = vs.filter(function (x) { return /^de-CH/i.test(x.lang); })[0] || vs.filter(function (x) { return /^de/i.test(x.lang); })[0];
+  btn.textContent = '⏹ Stopp';
+  (function next() {
+    if (PCS.spk !== tok) return;
+    if (i >= parts.length) { PCS.spk = 0; btn.textContent = '🔊 Vorlesen'; return; }
+    var u = new SpeechSynthesisUtterance(parts[i++].trim()); u.lang = voice ? voice.lang : 'de-CH'; if (voice) u.voice = voice; u.rate = +(lsGet('ar.podrate') || 1);
+    u.onend = next; u.onerror = next; S.speak(u);
+  })();
+}
+window.addEventListener('hashchange', function () { if (PCS.spk) { PCS.spk = 0; try { window.speechSynthesis.cancel(); } catch (e) {} } });
+/* PDF lokal im Browser (vendor/jspdf, kein CDN) */
+function pcPdfBuild(it) {
+  return loadJsPdf().then(function (J) {
+    var doc = new J({ unit: 'mm', format: 'a4' }), W = 210, H = 297, M = 16, y = M;
+    function need(hh) { if (y + hh > H - M - 6) { doc.addPage(); y = M; } }
+    function para(txt, size, style, color, url, gap, ind) {
+      if (!txt) return;
+      doc.setFont('helvetica', style || 'normal'); doc.setFontSize(size); doc.setTextColor(color ? color[0] : 20, color ? color[1] : 20, color ? color[2] : 20);
+      var x = M + (ind || 0), ls = doc.splitTextToSize(pdfSafe(txt), W - 2 * M - (ind || 0)), lh = size * 0.42;
+      for (var i = 0; i < ls.length; i++) { need(lh); y += lh; if (url) doc.textWithLink(ls[i], x, y, { url: url }); else doc.text(ls[i], x, y); }
+      y += gap == null ? 2 : gap;
+    }
+    function head(t) { need(16); y += 4; doc.setDrawColor(31, 157, 85); doc.setLineWidth(0.7); doc.line(M, y, W - M, y); y += 2; para(t, 17, 'bold', [20, 110, 60], null, 2); }
+    var lang = pcLang(it), blue = [30, 90, 200], grey = [90, 90, 90];
+    function quote(z, s, uns, ind) {
+      if (z) para('Quelle (' + lang + ')' + (s != null && it.art !== 'artikel' ? ', ' + pcT(s) : '') + ': «' + z + '»', 12.5, 'italic', grey, null, 1, ind);
+      var j = z ? (pcJump(it, s) || pcFrag(it, z)) : '';
+      if (j) para(it.art === 'artikel' ? 'Stelle im Artikel öffnen' : 'Im Original anhören ab ' + pcT(s), 12.5, 'bold', blue, j, 1, ind);
+      if (uns) para('Achtung: unsicher - bitte im Original prüfen', 12, 'bold', [180, 60, 0], null, 1, ind);
+      y += 2;
+    }
+    para(it.titel || it.titel_original, 22, 'bold', null, null, 2);
+    if (it.titel_original && it.titel_original !== it.titel) para('Originaltitel: ' + it.titel_original, 12, 'normal', grey, null, 1);
+    para([it.quelle, (it.sprecher || []).join(', '), pcDate(it.datum), it.art === 'artikel' ? '' : pcDur(it.dauer_s), it.sprache_name].filter(Boolean).join(' · '), 13, 'normal', grey, null, 1);
+    var orig = it.seite || it.basis || it.url;
+    para('Original: ' + orig, 12, 'normal', blue, orig, 3);
+    para('KI-Zusammenfassung (Google Gemini). Sie kann Fehler enthalten. Bei Wichtigem bitte mit der Quelle vergleichen' + (it.sprache !== 'de' ? ' - zu jedem Punkt steht das Originalzitat auf ' + it.sprache_name + ' mit Zeitmarke.' : '.'), 12, 'bold', [150, 90, 0], null, 2);
+    head('Kurzfassung'); para(it.kurzfassung, 14, 'normal', null, null, 2);
+    head('Die wichtigsten Punkte');
+    (it.punkte || []).forEach(function (x, i) { para((i + 1) + '. ' + x.text, 14, 'bold', null, null, 1); quote(x.zitat, x.zeit_s, x.unsicher, 6); });
+    if ((it.firmen || []).length) { head('Erwähnte Aktien und Firmen'); it.firmen.forEach(function (x) { para(x.name + (x.ticker ? ' (' + x.ticker + ')' : ''), 14, 'bold', null, null, 1); para(x.aussage, 13.5, 'normal', null, null, 1, 6); if (x.kurs_usd) para(x.kurs_usd, 13, 'bold', null, null, 1, 6); quote(x.zitat, x.zeit_s, x.unsicher, 6); }); }
+    if (it.hinweis) { head('Ungenaue Stellen'); para(it.hinweis, 13, 'normal', null, null, 2); }
+    para('Erstellt mit Aktien-Radar am ' + new Date().toLocaleString('de-CH') + '. Keine Anlageberatung.', 10, 'normal', grey, null, 0);
+    var n = doc.getNumberOfPages();
+    for (var i = 1; i <= n; i++) { doc.setPage(i); doc.setFont('helvetica', 'normal'); doc.setFontSize(10); doc.setTextColor(120, 120, 120); doc.text('Seite ' + i + ' / ' + n, W - M, H - 8, { align: 'right' }); }
+    var name = 'Podcast-' + pdfSafe(it.titel || 'Zusammenfassung').replace(/[^A-Za-z0-9ÄÖÜäöü]+/g, '-').replace(/^-|-$/g, '').slice(0, 60) + '.pdf';
+    return { blob: doc.output('blob'), name: name, title: it.titel || 'Podcast' };
+  });
+}
+function pcPdf(it) {
+  return pcPdfBuild(it).then(function (r) {
+    var file = null; try { file = new File([r.blob], r.name, { type: 'application/pdf' }); } catch (e) {}
+    if (file && navigator.canShare && navigator.canShare({ files: [file] })) return navigator.share({ files: [file], title: r.title }).then(function () { return ''; }, function (e) { return e && e.name === 'AbortError' ? '' : pcDl(r); });
+    return pcDl(r);
+  }, function () { return 'PDF-Werkzeug konnte nicht geladen werden (offline?).'; });
+}
+function pcDl(r) { var a = document.createElement('a'); a.href = URL.createObjectURL(r.blob); a.download = r.name; document.body.appendChild(a); a.click(); a.remove(); return 'PDF gespeichert (Downloads).'; }
+window.AR_podPdfBuild = pcPdfBuild;   // für Tests
+
 /* ---------- Routing ---------- */
 function setTab(t) {
   var a = document.querySelectorAll('#tabs a');
@@ -772,6 +1085,7 @@ function route() {
     else if (h === '#/sendung') { setTab('home'); SN.show = 'mine'; viewSendung(); }
     else if (h === '#/nachdenken') { setTab('entdecken'); SN.show = 'ent'; viewSendung(); }
     else if (h === '#/entdecken') { setTab('entdecken'); viewEntdecken(); }
+    else if (/^#\/podcasts/.test(h)) { setTab('podcasts'); pcRender(); }
     else { setTab('home'); viewHome(); }
   } catch (err) { showErr('Anzeige-Fehler: ' + err.message); }
   updatePill();
@@ -1443,7 +1757,9 @@ function bindGhAdd() {
     var q = $('ghq').value.replace(/\s+/g, ' ').trim();
     if (!q) { $('ghq').focus(); return; }
     if (!/^[A-Za-z0-9ÄÖÜäöüéèàç^.=&' \-]{1,40}$/.test(q)) { alert('Bitte nur Name oder Kürzel (ohne Sonderzeichen).'); return; }
-    pendAdd('add', q); window.open(ghIssueUrl('add: ' + q), '_blank'); route();
+    pendAdd('add', q);
+    if (!ghTok()) { window.open(ghIssueUrl('add: ' + q), '_blank'); route(); return; }   // v38: mit GitHub-Zugang still senden
+    ghSubmit('add: ' + q, 'Wird automatisch verarbeitet.', 'aktie').then(function () { route(); }, function (e) { ghFail(e); route(); });
   };
   $('ghq').onkeydown = function (e) { if (e.key === 'Enter') $('ghAdd').onclick(); };
 }

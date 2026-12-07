@@ -8,7 +8,7 @@ permissions:
   contents: write
   issues: write
 concurrency:
-  group: aktien-radar-podcast
+  group: podcast-${{ github.event.issue.number }}   # je Auftrag eigener Lauf (sonst ersetzt GitHub wartende Laeufe)
   cancel-in-progress: false
 env:
   PYTHONUNBUFFERED: "1"
@@ -40,7 +40,12 @@ jobs:
           git add data/podcasts.json
           if git diff --cached --quiet; then echo "keine Aenderung"; exit 0; fi
           git commit -m "Podcast per Issue #${{ github.event.issue.number }}"
-          for n in 1 2 3 4 5; do git pull --rebase --autostash -q -X theirs || { git rebase --abort 2>/dev/null; sleep 5; continue; }; git push && break; sleep 5; done
+          # bei gleichzeitigen Laeufen: neuesten Stand holen und eigene Aenderung erneut anwenden (nichts geht verloren)
+          for n in 1 2 3 4 5 6; do
+            git push && break
+            sleep $((n * 4)); git fetch -q origin main && git reset -q --hard origin/main
+            python scripts/podcast_summary.py --apply && git add data/podcasts.json && git commit -qm "Podcast per Issue #${{ github.event.issue.number }}" || true
+          done
       - name: Antwort und schliessen
         if: always()
         env:
