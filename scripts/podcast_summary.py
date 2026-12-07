@@ -263,7 +263,7 @@ REGELN = """Regeln (sehr wichtig):
 - Nichts erfinden. Nur was in der Quelle wirklich gesagt bzw. geschrieben wird. Keine eigenen Meinungen, keine Anlageberatung.
 - Alles auf Deutsch (Schweizer Schreibweise: immer "ss", nie "ß"), einfache, klare Sätze.
 - Zu JEDEM Punkt ein kurzes wörtliches Originalzitat (max. 25 Wörter) in der ORIGINALSPRACHE der Quelle, nicht übersetzt.
-- Zeitmarke: Sekunden ab Beginn %(bezug)s, wo das Zitat vorkommt (ganze Zahl). %(zeitregel)s
+- Zeitmarke "zeit" im Format MM:SS (bzw. H:MM:SS) ab Beginn %(bezug)s, genau dort, wo das Zitat gesagt wird. %(zeitregel)s Nie eine Zeit nach dem Ende der Aufnahme.
 - Bist du bei einer Stelle unsicher (schlecht verständlich, Zahl unklar, Zitat nicht ganz sicher wörtlich), setze "unsicher": true.
 - Zahlen, Daten und Namen exakt wie gesagt (z. B. "November 20" = 20. November, nicht das Jahr 2020). Namen richtig schreiben (wie im Titel/Kanal).
 - Kurse, Kursziele und Beträge zu Aktien: so wie genannt, mit Währung (betrag als Zahl, waehrung als ISO-Code, z. B. USD, EUR, CHF).
@@ -272,16 +272,16 @@ REGELN = """Regeln (sehr wichtig):
 SCHEMA = """Antworte NUR mit JSON in genau diesem Format:
 {"titel": "kurzer deutscher Titel", "sprecher": ["Name (Rolle)"], "sprache": "ISO-Code der Quelle, z. B. en oder de",
  "kurzfassung": "3 bis 5 Sätze auf Deutsch",
- "punkte": [{"text": "wichtiger Punkt auf Deutsch (1-2 Sätze)", "zitat": "Originalzitat", "zeit_s": 123, "unsicher": false}],
- "firmen": [{"name": "Firma", "ticker": "Börsenkürzel falls bekannt, sonst leer", "aussage": "was über die Firma/Aktie gesagt wird (Deutsch)", "zitat": "Originalzitat", "zeit_s": 456, "kurs": {"betrag": 0, "waehrung": "USD", "art": "Kursziel|Kurs|leer"}, "unsicher": false}],
- "dauer_s": "Gesamtlänge der Aufnahme in Sekunden (0 bei Text)",
+ "punkte": [{"text": "wichtiger Punkt auf Deutsch (1-2 Sätze)", "zitat": "Originalzitat", "zeit": "02:03", "unsicher": false}],
+ "firmen": [{"name": "Firma", "ticker": "Börsenkürzel falls bekannt, sonst leer", "aussage": "was über die Firma/Aktie gesagt wird (Deutsch)", "zitat": "Originalzitat", "zeit": "07:36", "kurs": {"betrag": 0, "waehrung": "USD", "art": "Kursziel|Kurs|leer"}, "unsicher": false}],
+ "dauer": "Gesamtlänge der Aufnahme als MM:SS bzw. H:MM:SS (leer bei Text)",
  "hinweis": "kurzer Hinweis auf schwer verständliche/ungenaue Stellen, sonst leer"}
 punkte: 5 bis 10 (die wichtigsten, in zeitlicher Reihenfolge). firmen: nur Firmen/Aktien, über die eine Aussage gemacht wird (sonst leere Liste)."""
 
 
 def prompt_for(meta, teil=None):
     kind = meta["kind"]
-    zeitregel = "Bei Text-Quellen (Artikel) immer 0." if kind == "artikel" else "Prüfe die Zeitmarke genau."
+    zeitregel = "Bei Text-Quellen (Artikel) immer leer lassen." if kind == "artikel" else "Prüfe die Zeitmarke genau."
     bezug = "dieses Ausschnitts" if teil else ("der Aufnahme" if kind != "artikel" else "(bei Artikeln 0)")
     p = "Du bist ein sorgfältiger Finanzjournalist. Fasse diese Quelle für einen Schweizer Privatanleger zusammen.\n"
     p += "Quelle: %s | Titel: %s | Kanal/Sendung: %s | Veröffentlicht: %s\n" % ({"youtube": "YouTube-Video", "audio": "Podcast-Audio", "artikel": "Artikel"}[kind], meta.get("titel", ""), meta.get("quelle", ""), meta.get("datum") or "unbekannt")
@@ -297,7 +297,7 @@ def mmss(s):
 def merge(meta, teile):
     if len(teile) == 1: return teile[0]
     p = ("Hier sind Zusammenfassungen von %d aufeinanderfolgenden Teilen derselben Quelle (Titel: %s). Fasse sie zu EINER Zusammenfassung zusammen. "
-         "Übernimm Zitate und zeit_s UNVERÄNDERT aus den Teilen (zeit_s ist schon absolut). Wähle die 5 bis 10 wichtigsten Punkte insgesamt. Nichts hinzuerfinden.\n" % (len(teile), meta.get("titel", "")))
+         "Übernimm Zitate und Zeitmarken UNVERÄNDERT aus den Teilen (Feld zeit_s, Sekunden, schon absolut; gib es als \"zeit_s\" zurück). Wähle die 5 bis 10 wichtigsten Punkte insgesamt. Nichts hinzuerfinden.\n" % (len(teile), meta.get("titel", "")))
     p += SCHEMA + "\n\nTeile:\n" + json.dumps(teile, ensure_ascii=False)
     out, _ = gen([{"text": p}])
     return out
@@ -306,6 +306,8 @@ def merge(meta, teile):
 def fix_times(res, start, laenge):
     """Zeitmarken eines Ausschnitts absolut machen (Modell gibt manchmal schon absolute Zeiten)."""
     xs = [e for e in (res.get("punkte") or []) + (res.get("firmen") or []) if isinstance(e, dict)]
+    for e in xs:
+        if e.get("zeit_s") in (None, "") and e.get("zeit") not in (None, ""): e["zeit_s"] = to_s(e.get("zeit"))
     absolut = any((to_s(e.get("zeit_s")) or 0) > laenge + 30 for e in xs)
     for e in xs:
         t = to_s(e.get("zeit_s"))
@@ -405,18 +407,29 @@ def fmt_num(x):
 LANG = {"en": "Englisch", "de": "Deutsch", "fr": "Französisch", "it": "Italienisch", "es": "Spanisch", "ja": "Japanisch", "zh": "Chinesisch", "pt": "Portugiesisch", "nl": "Niederländisch", "ko": "Koreanisch", "ru": "Russisch", "ar": "Arabisch", "tr": "Türkisch", "hi": "Hindi", "pl": "Polnisch", "sv": "Schwedisch"}
 
 
+def zt(e):
+    t = to_s(e.get("zeit_s"))
+    return t if t is not None else to_s(e.get("zeit"))
+
+
 def clean(res, meta, fx):
+    for e in [x for x in res.get("firmen") or [] if isinstance(x, dict)]: e["zeit_s"] = zt(e)
     lang = str(res.get("sprache") or "").lower()[:2] or "de"
     def pt(e):
-        return {"text": ss(e.get("text")), "zitat": str(e.get("zitat") or "").strip().strip('"„“'), "zeit_s": to_s(e.get("zeit_s")), "unsicher": bool(e.get("unsicher"))}
+        return {"text": ss(e.get("text")), "zitat": str(e.get("zitat") or "").strip().strip('"„“'), "zeit_s": zt(e), "unsicher": bool(e.get("unsicher"))}
     punkte = [pt(e) for e in (res.get("punkte") or []) if isinstance(e, dict) and e.get("text")][:10]
     if meta["kind"] != "artikel": punkte.sort(key=lambda e: e["zeit_s"] if e["zeit_s"] is not None else 10 ** 7)
-    if not meta.get("dauer_s") and meta["kind"] != "artikel": meta["dauer_s"] = to_s(res.get("dauer_s")) or 0
+    if not meta.get("dauer_s") and meta["kind"] != "artikel": meta["dauer_s"] = to_s(res.get("dauer")) or to_s(res.get("dauer_s")) or 0
+    lim = meta.get("dauer_s") or 0
+    if lim:   # Zeitmarken nach dem Ende sind sicher falsch -> weglassen und als unsicher markieren
+        for e in punkte + [f for f in res.get("firmen") or [] if isinstance(f, dict)]:
+            t = to_s(e.get("zeit_s"))
+            if t is not None and t > lim + 5: e["zeit_s"] = None; e["unsicher"] = True
     firmen = []
     for e in (res.get("firmen") or [])[:15]:
         if not isinstance(e, dict) or not e.get("name"): continue
         firmen.append({"name": ss(e.get("name")), "ticker": ss(e.get("ticker")).upper()[:12], "aussage": ss(e.get("aussage")),
-                       "zitat": str(e.get("zitat") or "").strip().strip('"„“'), "zeit_s": to_s(e.get("zeit_s")),
+                       "zitat": str(e.get("zitat") or "").strip().strip('"„“'), "zeit_s": e.get("zeit_s"),
                        "kurs_usd": kurs_usd(e.get("kurs"), fx), "unsicher": bool(e.get("unsicher"))})
     if not punkte: raise Fehler("Die KI hat in dieser Quelle keine verwertbaren Punkte gefunden.")
     return {"titel": ss(res.get("titel")) or ss(meta.get("titel")), "titel_original": meta.get("titel", ""),
