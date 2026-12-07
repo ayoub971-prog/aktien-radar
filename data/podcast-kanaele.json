@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T15:53:29Z",
+ "generated_at": "2026-12-07T16:00:55Z",
  "kanaele": [
   {
    "art": "podcast",
@@ -283,6 +283,156 @@
     }
    ],
    "checked_at": "2026-12-07T15:53:29Z"
+  },
+  {
+   "art": "youtube",
+   "name": "Steve Eisman",
+   "url": "https://www.youtube.com/@RealEismanPlaybook",
+   "feed": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzQ2FFVe7m8yIgzXMZtlSjg",
+   "feed2": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQ2FFVe7m8yIgzXMZtlSjg",
+   "channel_id": "UCzQ2FFVe7m8yIgzXMZtlSjg",
+   "bild": "https://yt3.googleusercontent.com/K8ArKyY9V68hNXTvV9Tbzg2WMgOyH48-T7QmkV4Sct68oETra0imiCpwbNqrC5Bp_k3nXrxI=s900-c-k-c0x00ffffff-no-rj",
+   "id": "02f2523e7b",
+   "eingabe": "https://www.youtube.com/@RealEismanPlaybook",
+   "added_at": "2026-12-07T16:00:34Z",
+   "folgen": [
+    {
+     "id": "afeced602f",
+     "titel": "OpenAI Growth Slows & What it Means to the Market | The Weekly Wrap",
+     "datum": "2026-12-04T21:15:00Z",
+     "link": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
+     "sum_link": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
+     "dauer_s": 0,
+     "first_seen": "2026-12-07T16:00:55Z"
+    },
+    {
+     "id": "18d4a1496f",
+     "titel": "‘Big Short’ Investor Explains How to Invest for 2027",
+     "datum": "2026-12-02T22:00:34Z",
+     "link": "https://www.youtube.com/watch?v=eBJltAr3PjQ",
+     "sum_link": "https://www.youtube.com/watch?v=eBJltAr3PjQ",
+     "dauer_s": 0,
+     "first_seen": "2026-12-07T16:00:55Z"
+    },
+    {
+     "id": "1f2f10cf61",
+     "titel": "The Political Fallout of Jensen Huang's Return with Sarah Bianchi | The Real Eisman Playbook Ep 86",
+     "datum": "2026-11-30T17:00:15Z",
+     "link": "https://www.youtube.com/watch?v=EOV75zYMdmA",
+     "sum_link": "https://www.youtube.com/watch?v=EOV75zYMdmA",
+     "dauer_s": 0,
+     "first_seen": "2026-12-07T16:00:55Z"
+    },
+    {
+     "id": "cfd67447dc",
+     "titel": "Jensen's Back; AI Review | The Weekly Wrap",
+     "datum": "2026-11-27T21:15:23Z",
+     "link": "https://www.youtube.com/watch?v=CSjQp2vLXE8",
+     "sum_link": "https://www.youtube.com/watch?v=CSjQp2vLXE8",
+     "dauer_s": 0,
+     "first_seen": "2026-12-07T16:00:55Z"
+    },
+    {
+     "id": "df5b80ba95",
+     "titel": "Jensen Back, AI Trade on - Industrial Deep Dive with Steve Tusa | The Real Eisman Playbook Ep 85",
+     "datum": "2026-11-23T17:00:36Z",
+     "link": "https://www.youtube.com/watch?v=cTZ_eF8GkjY",
+     "sum_link": "https://www.youtube.com/watch?v=cTZ_eF8GkjY",
+     "dauer_s": 0,
+     "first_seen": "2026-12-07T16:00:55Z"
+    },
+    {
+     "id": "b3671bfefc",
+     "titel": "Huang's Resignation Dissolves the Nvidia AI Vertical Stack | The Weekly Wrap",
+     "datum": "2026-11-20T21:15:20Z",
+     "link": "https://www.youtube.com/watch?v=FHStp8pVMMI",
+     "sum_link": "https://www.youtube.com/watch?v=FHStp8pVMMI",
+     "dauer_s": 0,
+     "first_seen": "2026-12-07T16:00:55Z"
+    },
+    {
+     "id": "1f1c5cfd6b",
+     "titel": "How I Predicted the 2008 Housing Crisis (The Big Short Explained)",
+     "datum": "2026-11-18T22:24:04Z",
+     "link": "https://www.youtube.com/watch?v=9vu9gfv2G4M",
+     "sum_link": "https://www.youtube.com/watch?v=9vu9gfv2G4M",
+     "dauer_s": 0,
+     "first_seen": "2026-12-07T16:00:55Z"
+    },
+    {
+     "id": "be53e4655d",
+     "titel": "The Blue Wave Meets AI: What the Midterms Mean for Data Centers | The Real Eisman Playbook Ep 84",
+     "datum": "2026-11-16T17:00:20Z",
+     "link": "https://www.youtube.com/watch?v=wo07fmJw0Es",
+     "sum_link": "https://www.youtube.com/watch?v=wo07fmJw0Es",
+     "dauer_s": 0,
+     "first_seen": "2026-12-07T16:00:55Z"
+    },
+    {
+     "id": "92b6f7b2f4",
+     "titel": "The AI Debate is No Longer Boom vs Bust: Why It’s Time to Go Back to Stock Picking | The Weekly Wrap",
+     "datum": "2026-11-13T21:15:25Z",
+     "link": "https://www.youtube.com/watch?v=-X5VHEMgICI",
+     "sum_link": "https://www.youtube.com/watch?v=-X5VHEMgICI",
+     "dauer_s": 0,
+     "first_seen": "2026-12-07T16:00:55Z"
+    },
+    {
+     "id": "9eae281609",
+     "titel": "My Brutally Honest Thoughts About the AI Bubble.",
+     "datum": "2026-11-09T17:00:05Z",
+     "link": "https://www.youtube.com/watch?v=w1dRDj1QRks",
+     "sum_link": "https://www.youtube.com/watch?v=w1dRDj1QRks",
+     "dauer_s": 0,
+     "first_seen": "2026-12-07T16:00:55Z"
+    },
+    {
+     "id": "dacbc84aa2",
+     "titel": "The Midterms Have Changed the AI Narrative: S&P Down 4.4%, Nasdaq Down 5.5% | The Weekly Wrap",
+     "datum": "2026-11-06T21:15:30Z",
+     "link": "https://www.youtube.com/watch?v=1rNv4K_UZqY",
+     "sum_link": "https://www.youtube.com/watch?v=1rNv4K_UZqY",
+     "dauer_s": 0,
+     "first_seen": "2026-12-07T16:00:55Z"
+    },
+    {
+     "id": "4d0c84779d",
+     "titel": "Why Young Americans Feel Locked Out with the Lemonade Stand Podcast | The Real Eisman Playbook Ep 82",
+     "datum": "2026-11-02T17:00:33Z",
+     "link": "https://www.youtube.com/watch?v=pTFWpojm1dU",
+     "sum_link": "https://www.youtube.com/watch?v=pTFWpojm1dU",
+     "dauer_s": 0,
+     "first_seen": "2026-12-07T16:00:55Z"
+    },
+    {
+     "id": "022d8cdb47",
+     "titel": "Anthropic’s Growth is Slowing: Is AI Capex Next? | The Weekly Wrap",
+     "datum": "2026-10-30T20:15:04Z",
+     "link": "https://www.youtube.com/watch?v=z-pClpi6eTY",
+     "sum_link": "https://www.youtube.com/watch?v=z-pClpi6eTY",
+     "dauer_s": 0,
+     "first_seen": "2026-12-07T16:00:55Z"
+    },
+    {
+     "id": "b34fc8bcdc",
+     "titel": "Inflation, The Deficit & Why the Dollar Stays King with Benn Steil | The Real Eisman Playbook Ep 81",
+     "datum": "2026-10-26T16:00:19Z",
+     "link": "https://www.youtube.com/watch?v=ZR5-znz_WcM",
+     "sum_link": "https://www.youtube.com/watch?v=ZR5-znz_WcM",
+     "dauer_s": 0,
+     "first_seen": "2026-12-07T16:00:55Z"
+    },
+    {
+     "id": "3bee503e48",
+     "titel": "AI Narrative Switched, Debt Yields Spike | The Weekly Wrap",
+     "datum": "2026-10-23T20:15:05Z",
+     "link": "https://www.youtube.com/watch?v=qe9ePOlGdu4",
+     "sum_link": "https://www.youtube.com/watch?v=qe9ePOlGdu4",
+     "dauer_s": 0,
+     "first_seen": "2026-12-07T16:00:55Z"
+    }
+   ],
+   "checked_at": "2026-12-07T16:00:55Z"
   }
  ]
 }
