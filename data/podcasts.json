@@ -1,1 +1,92 @@
-{"generated_at": "", "items": []}
+{
+ "generated_at": "2026-12-07T15:50:12Z",
+ "items": [
+  {
+   "id": "afeced602f",
+   "url": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
+   "link_eingabe": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
+   "issue": 13,
+   "requested_at": "2026-12-07T15:47:23Z",
+   "status": "fertig",
+   "art": "youtube",
+   "quelle": "Steve Eisman",
+   "titel_original": "OpenAI Growth Slows & What it Means to the Market | The Weekly Wrap",
+   "datum": "",
+   "basis": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
+   "titel": "OpenAI-Wachstum und Marktausblick",
+   "sprecher": [
+    "Steve Eisman (Host)"
+   ],
+   "sprache": "en",
+   "sprache_name": "Englisch",
+   "kurzfassung": "Steve Eisman analysiert in seinem Marktbericht vom Dezember 2026 den Rückgang des Wachstums von OpenAI und dessen weitreichende Auswirkungen auf das gesamte Technologie-Ökosystem. Dabei beleuchtet er wichtige Marktentwicklungen wie Salesforce-Zahlen, Spekulationen um Tesla und SpaceX sowie die Rolle von KI-Investitionen. Abschliessend diskutiert er Risiken für hyperskalierende Unternehmen und gibt Tipps für Finanz- und Lebensversicherungen.",
+   "punkte": [
+    {
+     "text": "Eiseman kritisiert die Annahme, dass KI-Technologie eine Bubble darstellt, und nutzt KI-Modelle selbst erfolgreich für Recherchen und Aufgaben.",
+     "zitat": "I use AI, I use LLMs for research and agentic AI apps for certain tasks.",
+     "zeit_s": 326,
+     "unsicher": false
+    },
+    {
+     "text": "Der Markt hat im November 2020 einen Korrekturtiefstand erreicht und sich seitdem erholt, wobei S&P und Nasdaq um 7% beziehungsweise 9% gestiegen sind.",
+     "zitat": "The market reached a correction low on November 20 and since then the market has rallied back with the S&P up around 7% and Nasdaq up around 9%.",
+     "zeit_s": 546,
+     "unsicher": false
+    },
+    {
+     "text": "Der Sprecher betont, dass Kapitalismus und Märkte weder moralisch noch immoral sind, sondern amoral und einzig auf Gewinn ausgerichtet.",
+     "zitat": "Capitalism and markets are not immoral or moral. They are amoral. They just want to make money.",
+     "zeit_s": 597,
+     "unsicher": false
+    },
+    {
+     "text": "OpenAI und Anthropic haben astronomische Computer-Commitments in Höhe von zwei Billionen Dollar getätigt, deren Verwirklichung eine Rezession auslösen könnte.",
+     "zitat": "Anthropic and OpenAI have made two trillion dollars in compute commitments, and if anything were to happen to that, there's a good chance the US would go into recession.",
+     "zeit_s": 27,
+     "unsicher": false
+    },
+    {
+     "text": "Eiseman hinterfragt die Berichte über das gestoppte Wachstum von OpenAI und warnt vor den weitreichenden negativen Konsequenzen für das gesamte KI-Ökosystem.",
+     "zitat": "News reports indicate that OpenAI has stopped growing, and that has important and negative ramifications for the entire AI ecosystem.",
+     "zeit_s": 0,
+     "unsicher": false
+    }
+   ],
+   "firmen": [
+    {
+     "name": "Salesforce",
+     "ticker": "CRM",
+     "aussage": "Salesforce lieferte starke EPS- und Umsatzzahlen, aber die Prognose für das nächste Quartal enttäuschte.",
+     "zitat": "That's just what happened to Salesforce this week. EPS and revenue were a beat, but the future guidance was poor.",
+     "zeit_s": 509,
+     "kurs_usd": "Kursziel: 340 USD",
+     "unsicher": false
+    },
+    {
+     "name": "NVIDIA",
+     "ticker": "NVDA",
+     "aussage": "Es wird spekuliert, dass die US-Regierung in Nvidia investieren könnte, was strenge Regulierungen unwahrscheinlicher macht.",
+     "zitat": "President Trump suggested that the US government might invest in Nvidia. So it's hard to believe that the government will heavily regulate Nvidia when it owns shares.",
+     "zeit_s": 701,
+     "kurs_usd": "",
+     "unsicher": false
+    },
+    {
+     "name": "Oracle",
+     "ticker": "ORCL",
+     "aussage": "Oracle meldete im Herbst ein enormes Auftragswachstum von über 300 Milliarden Dollar, doch der anschliessende Kursrückgang zeigt die starke Abhängigkeit von OpenAI.",
+     "zitat": "Oracle last fall reported numbers that at first people got really excited about... It showed an enormous increase in its backlog to well over 300 billion.",
+     "zeit_s": 1507,
+     "kurs_usd": "Kurs: 230 USD",
+     "unsicher": false
+    }
+   ],
+   "hinweis": "",
+   "dauer_s": 0,
+   "modell": "gemini-flash-lite-latest",
+   "teile": 1,
+   "done_at": "2026-12-07T15:50:12Z",
+   "sekunden": 120
+  }
+ ]
+}
