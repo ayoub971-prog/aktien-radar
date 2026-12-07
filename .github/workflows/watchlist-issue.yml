@@ -5,14 +5,14 @@ on:
 permissions:
   contents: write
   issues: write
-concurrency:
-  group: aktien-radar-daten
-  cancel-in-progress: false
 jobs:
   apply:
     # nur der Repo-Besitzer, nur Issues mit Titel "Watchlist:"
     if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Watchlist:')
     runs-on: ubuntu-latest
+    concurrency:   # v38: erst auf Job-Ebene, damit fremde Issues (podcast:/kanal:) keine Daten-Laeufe verdraengen
+      group: aktien-radar-daten
+      cancel-in-progress: false
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
