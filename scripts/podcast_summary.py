@@ -65,9 +65,12 @@ def yt_meta(vid):
         code, _ = gerr(e)
         if code in (401, 403, 404): raise Fehler("Das YouTube-Video ist privat, gelöscht oder nicht öffentlich. Bitte ein öffentliches Video verwenden.")
     try:   # 1) YouTube-Player-Schnittstelle (liefert Dauer/Datum auch dort, wo die Seite 429 meldet)
-        body = json.dumps({"videoId": vid, "context": {"client": {"clientName": "WEB", "clientVersion": "2.20241201.00.00", "hl": "en"}}}).encode()
-        with http("https://www.youtube.com/youtubei/v1/player?prettyPrint=false", data=body, headers={"Content-Type": "application/json"}, timeout=25) as r:
-            o = json.loads(r.read())
+        for cn, cv in (("WEB", "2.20241201.00.00"), ("MWEB", "2.20241202.07.00")):
+            body = json.dumps({"videoId": vid, "context": {"client": {"clientName": cn, "clientVersion": cv, "hl": "en"}}}).encode()
+            with http("https://www.youtube.com/youtubei/v1/player?prettyPrint=false", data=body, headers={"Content-Type": "application/json"}, timeout=25) as r:
+                o = json.loads(r.read())
+            if (o.get("videoDetails") or {}).get("lengthSeconds"): break
+            log("YouTube-Player", cn, (o.get("playabilityStatus") or {}).get("status"))
         vd = o.get("videoDetails") or {}; mf = (o.get("microformat") or {}).get("playerMicroformatRenderer") or {}
         meta["dauer_s"] = int(vd.get("lengthSeconds") or 0); meta["datum"] = (mf.get("publishDate") or mf.get("uploadDate") or "")[:10]
         meta["titel"] = meta["titel"] or vd.get("title", ""); meta["quelle"] = meta["quelle"] or vd.get("author", "")
