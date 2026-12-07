@@ -1,72 +1,84 @@
 {
- "generated_at": "2026-12-07T16:05:33Z",
+ "generated_at": "2026-12-07T16:13:17Z",
  "items": [
   {
    "id": "afeced602f",
    "url": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
    "link_eingabe": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
-   "issue": 17,
-   "requested_at": "2026-12-07T16:00:21Z",
+   "issue": 20,
+   "requested_at": "2026-12-07T16:08:34Z",
    "status": "fertig",
    "art": "youtube",
    "quelle": "Steve Eisman",
    "titel_original": "OpenAI Growth Slows & What it Means to the Market | The Weekly Wrap",
    "datum": "",
    "basis": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
-   "titel": "OpenAI-Wachstum verlangsamt sich & Marktüberblick",
+   "titel": "OpenAI Growth Slows & What it Means to the Market",
    "sprecher": [
-    "Steve Eisman (Finanzanalyst / Investor)"
+    "Steve Eisman (Host)"
    ],
    "sprache": "en",
    "sprache_name": "Englisch",
-   "kurzfassung": "Steve Eisman bespricht im wöchentlichen Marktüberblick die Verlangsamung des OpenAI-Wachstums und deren weitreichende Implikationen für den gesamten KI-Sektor. Er analysiert unter anderem Salesforce, Tesla, SpaceX, Nvidia und Oracle sowie die generellen Marktrisiken und KI-Investitionen. Dabei warnt er vor möglichen Konsequenzen für Hyperscaler und die US-Wirtschaft bei einer allfälligen Abkühlung des KI-Booms.",
+   "kurzfassung": "Steve Eisman bespricht im wöchentlichen Marktüberblick aktuelle Ereignisse wie die angeblich stagnierende Entwicklung von OpenAI und die möglichen negativen Folgen für das gesamte KI-Ökosystem. Ausserdem analysiert er die jüngsten Quartalszahlen von Salesforce sowie Marktbewegungen, wirtschaftliche Risiken und mögliche Fusionen zwischen SpaceX und Tesla. Abschliessend geht er auf Probleme wie Token-Maxing und No-Moats bei KI-Modellen ein und stellt verschiedene Sponsoren vor.",
    "punkte": [
     {
-     "text": "OpenAI hat laut Berichten aufgehört zu wachsen, was negative Auswirkungen auf das gesamte KI-Ökosystem haben könnte.",
-     "zitat": "News reports indicate that OpenAI has stopped growing and that has important and negative ramifications for the entire AI ecosystem.",
+     "text": "OpenAI soll laut Medienberichten aufgehört haben zu wachsen, was negative Auswirkungen auf das gesamte KI-Ökosystem haben könnte.",
+     "zitat": "News reports indicate that OpenAI has stopped growing, and that has important and negative ramifications for the entire AI ecosystem.",
      "zeit_s": 0,
      "unsicher": false
     },
     {
-     "text": "Salesforce meldete schwächere Zahlen, woraufhin der Markt stark reagierte und die Aktie nachbörslich fiel.",
-     "zitat": "Anytime a software company reports weakish numbers, the market screams, that's apocalypse. That's just what happened to Salesforce this week.",
-     "zeit_s": 10,
+     "text": "Steve Eisman kündigt an, in dieser Folge auf die angeblich stagnierenden OpenAI-Zahlen und deren weitreichende Implikationen einzugehen.",
+     "zitat": "Because there was some very important news about OpenAI that came out Friday morning that I feel I must comment on.",
+     "zeit_s": 73,
      "unsicher": false
     },
     {
-     "text": "Der Markt verzeichnete nach dem Korrekturtief vom 20. November eine Erholung von rund 7 Prozent beim S&P und 9 Prozent beim Nasdaq.",
-     "zitat": "The market reached a correction low on November 20 and since then the market has rallied back with the S&P up around 7% and Nasdaq up around 9%.",
-     "zeit_s": 546,
+     "text": "Eisman würdigt den verstorbenen Warren Buffett als Riesen in der Investment-Community und respektierten Investor.",
+     "zitat": "I'd like to acknowledge the passing of Warren Buffett. He was a giant in the investment community and respected.",
+     "zeit_s": 94,
      "unsicher": false
     },
     {
-     "text": "Tesla setzt sich laut Eisman aus mehreren nicht grossartigen Geschäften zusammen, weshalb er eine Fusion mit SpaceX kritisch sähe.",
-     "zitat": "Tesla is now composed of several not great businesses. The electronic vehicle business keeps losing market share to the Chinese.",
-     "zeit_s": 622,
+     "text": "Eisman ist kritisch bezüglich der Kritik an ihm, da er KI und LLMs für Forschung und bestimmte Aufgaben intensiv nutzt.",
+     "zitat": "I use AI. I use LLMs for research and agentic AI apps for certain tasks. AI makes me much more efficient.",
+     "zeit_s": 206,
      "unsicher": false
     },
     {
-     "text": "Ein aktueller Zeitungsbericht zeigt, dass das Umsatzwachstum von OpenAI bei 50 Milliarden USD stagniert.",
-     "zitat": "There was an article in the Wall Street Journal that said that OpenAI's revenue has plateaued at 50 billion and has not grown at all for the last two months.",
-     "zeit_s": 811,
+     "text": "Der Markt verzeichnete ein Korrekturtief am November 20 und hat sich seitdem mit dem S&P um rund 7 Prozent und Nasdaq um rund 9 Prozent erholt.",
+     "zitat": "The market reached a correction low on November 20 and since then the market has rallied back with the S&P up around 7% and Nasdaq up around 9.",
+     "zeit_s": 345,
      "unsicher": false
     },
     {
-     "text": "Oracle verzeichnete im letzten Herbst stark steigende Nutzerzahlen nach optimistischen Berichten, fiel danach jedoch wieder stark zurück.",
-     "zitat": "Oracle, last fall reported numbers that at first people got really excited about. It showed an enormous increase in its backlog to well over 300 billion.",
-     "zeit_s": 1508,
+     "text": "Zwei grundlegende Annahmen für den KI-Boom sind, dass politische Risiken für Rechenzentren nach den Wahlen steigen, aber keine totale Moratorien kommen.",
+     "zitat": "Assumption number one is that while the political risks for AI data center construction have obviously gone up since the midterm elections...",
+     "zeit_s": 446,
      "unsicher": false
     },
     {
-     "text": "LLMs haben keine Burggräben (Moats) im Vergleich zu Googles traditioneller Suche, da Open-Weight-Modelle viel günstiger sind.",
-     "zitat": "The entire LLM industry doesn't have any moats. And what do I mean by moats? Well, let's think about Google search.",
-     "zeit_s": 1604,
+     "text": "Der Markt und der S&P 500 hängen stark von KI ab, wobei Infotech 35 Prozent ausmacht und mit weiteren Sektoren fast 50 Prozent erreicht.",
+     "zitat": "Infotech is 35% of the S&P. If you add to that all the companies like Google and Amazon that are not technically in infotech...",
+     "zeit_s": 524,
      "unsicher": false
     },
     {
-     "text": "Anfang des Jahres gab es einen Trend zur Token-Maximierung, der zu massiven Umsatzsteigerungen bei Anthropic führte.",
-     "zitat": "At the beginning of this year, there was a trend of something called token maxing. And what that basically was is that enterprises, the CEOs of those companies... told their tech people to use AI 24/7 to help with the costs.",
-     "zeit_s": 1650,
+     "text": "Token-Maxing und der Trend, dass Unternehmen und CEOs KI rund um die Uhr zur Kostensenkung nutzen, führten zu sequenziell starkem Umsatzwachstum bei Anthropic.",
+     "zitat": "At the beginning of this year, there was a trend of something called token maxing. And what that basically was is that enterprises...",
+     "zeit_s": 1011,
+     "unsicher": false
+    },
+    {
+     "text": "Anthroics Umsatzwachstum verlangsamte sich im Laufe des Jahres, sodass im dritten Quartal das Wachstum im Vergleich zum Vorquartal sank.",
+     "zitat": "Revenue growth slowed so that in the third quarter, revenue growth was up 45% sequentially, which is great.",
+     "zeit_s": 1075,
+     "unsicher": false
+    },
+    {
+     "text": "Anthropic hat im Oktober seine Preise um etwa 50 Prozent gesenkt, um Marktanteile von chinesischen Open-Weight-Modellen zurückzugewinnen.",
+     "zitat": "Anthropic apparently has cut its prices by about 50% in October to try and take market share back from the Chinese open weight models.",
+     "zeit_s": 1098,
      "unsicher": false
     }
    ],
@@ -74,55 +86,55 @@
     {
      "name": "Salesforce",
      "ticker": "CRM",
-     "aussage": "Salesforce meldete schwache Quartalszahlen und eine schwache Prognose, was die Aktie nachbörslich um 10 Prozent fallen liess.",
-     "zitat": "EPS and revenue were a beat, but the future guidance was poor. Salesforce guided the next quarter to EPS of 340 on 12.22 billion in revenue.",
-     "zeit_s": 509,
+     "aussage": "Salesforce meldete schwache Zahlen beziehungsweise Guidance, worauf die Aktie nachbörslich um 10 Prozent fiel.",
+     "zitat": "That's just what happened to Salesforce this week. EPS and revenue were a beat, but the future guidance was poor.",
+     "zeit_s": 305,
      "kurs_usd": "Kurs: 340 USD",
-     "unsicher": false
-    },
-    {
-     "name": "Tesla",
-     "ticker": "TSLA",
-     "aussage": "Tesla leidet unter Marktanteilsverlusten in China, unbewiesener Autonomie und schwächelndem Solargeschäft.",
-     "zitat": "Tesla is now composed of several not great businesses. The electronic vehicle business keeps losing market share to the Chinese.",
-     "zeit_s": 622,
-     "kurs_usd": "",
      "unsicher": false
     },
     {
      "name": "SpaceX",
      "ticker": "",
-     "aussage": "Wird im Zusammenhang mit einer möglichen Fusion mit Tesla genannt, die Eisman ablehnen würde.",
-     "zitat": "It looks like SpaceX is getting closer to buying or merging with Tesla, but if I were a SpaceX shareholder, I'd vote against the merger.",
-     "zeit_s": 20,
+     "aussage": "Eisman würde als SpaceX-Aktionär gegen eine mögliche Fusion mit Tesla stimmen, weil er von Teslas Geschäften nicht überzeugt ist.",
+     "zitat": "If I were a SpaceX shareholder, I'd vote against the merger. Anthropic and OpenAI have made $2 trillion in compute commitments.",
+     "zeit_s": 23,
+     "kurs_usd": "",
+     "unsicher": false
+    },
+    {
+     "name": "Tesla",
+     "ticker": "TSLA",
+     "aussage": "Tesla ist laut Eisman aus mehreren nicht so tollen Unternehmen zusammengesetzt, darunter Elektrofahrzeuge, Solar, Autonomes Fahren und Robotik.",
+     "zitat": "Tesla is now composed of several not great businesses. The electronic vehicle business keeps losing market share to the Chinese.",
+     "zeit_s": 378,
      "kurs_usd": "",
      "unsicher": false
     },
     {
      "name": "Nvidia",
      "ticker": "NVDA",
-     "aussage": "Eisman erwähnt Nvidia im Kontext hoher KI-Infrastruktur-Ausgaben und Konzentration auf wenige Grosskunden.",
-     "zitat": "If you start with Nvidia, yes, the revenue is growing over 100%, but 70% of that revenue is from five customers...",
-     "zeit_s": 1320,
+     "aussage": "Der US-Präsident schlug vor, dass die Regierung in Nvidia investieren könnte, was eine Regulierung unwahrscheinlicher macht.",
+     "zitat": "President Trump suggested that the US government might invest in Nvidia. So it's hard to believe that the government will heavily regulate Nvidia...",
+     "zeit_s": 421,
      "kurs_usd": "",
      "unsicher": false
     },
     {
      "name": "Oracle",
      "ticker": "ORCL",
-     "aussage": "Oracle verzeichnete starkes Wachstum durch Data-Center-Aufträge, ist jedoch extrem von OpenAI abhängig.",
-     "zitat": "Oracle last fall reported numbers that at first people got really excited about... The stock which had been 230 climbed within two, three days to 330.",
-     "zeit_s": 1508,
+     "aussage": "Oracle meldete im letzten Herbst starke Zahlen mit einem grossen Anstieg des Backlogs, stürzte danach aber wieder ab.",
+     "zitat": "Oracle last fall reported numbers that at first people got really excited about. It showed an enormous increase in its backlog...",
+     "zeit_s": 907,
      "kurs_usd": "Kurs: 230 USD",
      "unsicher": false
     }
    ],
    "hinweis": "",
-   "dauer_s": 2228,
+   "dauer_s": 1348,
    "modell": "gemini-flash-lite-latest",
    "teile": 1,
-   "done_at": "2026-12-07T16:05:28Z",
-   "sekunden": 276
+   "done_at": "2026-12-07T16:13:10Z",
+   "sekunden": 251
   },
   {
    "id": "66d5d7715f",
