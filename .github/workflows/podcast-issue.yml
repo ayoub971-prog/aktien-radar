@@ -1,0 +1,52 @@
+name: Podcast zusammenfassen (per Issue)
+# Die App legt ein Issue "podcast: <link>" (oder "podcast-delete: <id>") an, still per GitHub-API oder per vorbereitetem Link.
+# Nur Issues von ayoub971-prog werden verarbeitet. Ergebnis: data/podcasts.json, Antwort als Kommentar, Issue wird geschlossen.
+on:
+  issues:
+    types: [opened, reopened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: aktien-radar-podcast
+  cancel-in-progress: false
+env:
+  PYTHONUNBUFFERED: "1"
+jobs:
+  podcast:
+    if: github.event.issue.user.login == 'ayoub971-prog' && (startsWith(github.event.issue.title, 'podcast:') || startsWith(github.event.issue.title, 'podcast-delete:'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: ffmpeg
+        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+      - name: Zusammenfassen (Gemini-Gratisstufe)
+        timeout-minutes: 25
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_CREATED: ${{ github.event.issue.created_at }}
+        run: python scripts/podcast_summary.py
+      - name: Committen
+        run: |
+          git config user.name "aktien-radar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/podcasts.json
+          if git diff --cached --quiet; then echo "keine Aenderung"; exit 0; fi
+          git commit -m "Podcast per Issue #${{ github.event.issue.number }}"
+          for n in 1 2 3 4 5; do git pull --rebase --autostash -q -X theirs || { git rebase --abort 2>/dev/null; sleep 5; continue; }; git push && break; sleep 5; done
+      - name: Antwort und schliessen
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+        run: |
+          [ -f /tmp/summary.md ] || echo "❌ Es ist ein Fehler aufgetreten. Bitte später nochmals versuchen." > /tmp/summary.md
+          gh issue comment "$N" -R "$GITHUB_REPOSITORY" --body-file /tmp/summary.md
+          if [ "$(cat /tmp/state 2>/dev/null)" = "ok" ]; then gh issue close "$N" -R "$GITHUB_REPOSITORY" -r completed; else gh issue close "$N" -R "$GITHUB_REPOSITORY" -r "not planned"; fi
