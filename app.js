@@ -882,7 +882,7 @@ function viewPodcasts() {
   var h = '<h2>🎙 Podcasts</h2><div class="card podIn"><label for="podUrl" class="pLbl">Link einfügen</label>' +
     '<div class="podUrlRow"><input type="url" id="podUrl" placeholder="YouTube-, Podcast- oder Artikel-Link" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false"><button type="button" id="podPaste" class="podPaste">📋 Einfügen</button></div>' +
     '<button type="button" id="podSum" class="podBtn pBig">✨ Zusammenfassen</button><button type="button" id="podAbo" class="podBtn pBig pAbo">➕ Als Kanal abonnieren</button>' +
-    '<p class="tiny" id="podMsg" style="margin-bottom:0"><b>Zusammenfassen:</b> eine Folge, ein Video oder ein Artikel (dauert meist 2–5 Minuten). <b>Kanal abonnieren:</b> YouTube-Kanal (z. B. youtube.com/@name) oder Podcast (Apple Podcasts, Spotify, RSS). Neue Folgen erscheinen von selbst (alle 4 Std.), zusammengefasst wird nur, wenn du es antippst.' + (tok ? '' : ' Danach öffnet sich GitHub: dort «Submit new issue» tippen.') + '</p></div>';
+    '<p class="tiny" id="podMsg" style="margin-bottom:0"><b>Zusammenfassen:</b> eine Folge, ein Video oder ein Artikel (dauert meist 3–10 Minuten, lange Folgen länger). <b>Kanal abonnieren:</b> YouTube-Kanal (z. B. youtube.com/@name) oder Podcast (Apple Podcasts, Spotify, RSS). Neue Folgen erscheinen von selbst (alle 4 Std.), zusammengefasst wird nur, wenn du es antippst.' + (tok ? '' : ' Danach öffnet sich GitHub: dort «Submit new issue» tippen.') + '</p></div>';
   var ks = pcKan(), seen = pcSeen();
   var kp = pend.filter(function (p) { return p.kind === 'kanal'; });
   if (ks.length || kp.length) {
@@ -980,7 +980,7 @@ function viewPodItem(id) {
   h += '<div class="kv pKv">' + [['Quelle', it.quelle], ['Sprecher', (it.sprecher || []).join(', ')], ['Dauer', it.art === 'artikel' ? (it.woerter ? 'ca. ' + Math.max(1, Math.round(it.woerter / 200)) + ' Min. Lesezeit' : '') : pcDur(it.dauer_s)], ['Datum', pcDate(it.datum)], ['Sprache', it.sprache_name], ['Erstellt', pcDate(it.done_at)]]
     .filter(function (r) { return r[1]; }).map(function (r) { return '<div><span>' + r[0] + '</span>' + esc(r[1]) + '</div>'; }).join('') + '</div>';
   h += '<a class="podBtn pLink" href="' + esc(orig) + '" target="_blank" rel="noopener">Original öffnen ↗</a>';
-  if (p) h += '<div class="banner pend">⏳ Wird gerade neu erstellt … (meist 2–5 Minuten)</div>';
+  if (p) h += '<div class="banner pend">⏳ Wird gerade neu erstellt … (meist 3–10 Minuten)</div>';
   if (it.status !== 'fertig') {
     h += '<div class="banner err">❌ ' + esc(it.fehler || 'Nicht möglich.') + '</div><button type="button" id="pAgain" class="podBtn pBig">🔄 Nochmals versuchen</button>';
     v.innerHTML = h; bindAgain(); return;

@@ -6,7 +6,7 @@ KI: Google Gemini, nur Gratisstufe, Repo-Secret `GEMINI_API_KEY` (nie ausgeben, 
 
 ## Seite «Podcasts» (v38)
 **Bedienung:** Reiter «Podcasts» unten → Link einfügen (Knopf «📋 Einfügen») →
-- «✨ Zusammenfassen»: eine Folge / ein Video / ein Artikel. Dauert meist 2–5 Minuten (bei grosser Last der Gratis-KI bis ca. 10 Min.). Status in der Liste: «⏳ wird erstellt …» → «✅ fertig» oder «❌ nicht möglich» mit Grund.
+- «✨ Zusammenfassen»: eine Folge / ein Video / ein Artikel. Dauert meist 3–10 Minuten (Video 20–40 Min.: ca. 3–6 Min.; lange Audio-Folgen über 50 Min. werden in Teilen verarbeitet und brauchen 10–20 Min.). Status in der Liste: «⏳ wird erstellt …» → «✅ fertig» oder «❌ nicht möglich» mit Grund.
 - «➕ Als Kanal abonnieren»: YouTube-Kanal (`youtube.com/@name`, Kanal- oder Video-Link), Apple-Podcasts-Sendung, Spotify-Sendung (nur wenn es denselben Podcast öffentlich gibt) oder RSS-Feed. Neue Folgen kommen alle 4 Std. von selbst, ohne KI. Kanal-Knopf zeigt «N neu» und das Datum der neusten Folge.
 - In einem Kanal: pro Folge «▶ Original», «✨ Zusammenfassen» bzw. «📖 Zusammenfassung» + «📄 Als PDF», «✓ gesehen»/«↺ als neu». Ungesehen = orange mit «NEU», gesehen = grau mit ✓ (automatisch beim Öffnen von Original oder Zusammenfassung).
 - Zusammenfassung: Kurzfassung (3–5 Sätze), 5–10 wichtigste Punkte, erwähnte Firmen (Kursziele in USD umgerechnet über `data/fx.json`). Zu jedem Punkt das Originalzitat in der Originalsprache («Quelle (englisch): …») mit Zeitmarke; der Link springt an die Stelle (YouTube `&t=`, Audio `#t=`, Artikel Textstelle). Unsichere Stellen sind markiert.
