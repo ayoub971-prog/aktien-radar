@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T16:13:17Z",
+ "generated_at": "2026-12-07T16:14:07Z",
  "items": [
   {
    "id": "afeced602f",
@@ -135,6 +135,101 @@
    "teile": 1,
    "done_at": "2026-12-07T16:13:10Z",
    "sekunden": 251
+  },
+  {
+   "id": "cf4c8fd5f9",
+   "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6253563282.mp3",
+   "link_eingabe": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6253563282.mp3",
+   "issue": 19,
+   "requested_at": "2026-12-07T16:00:33Z",
+   "status": "fertig",
+   "art": "audio",
+   "quelle": "www.podtrac.com",
+   "titel_original": "TIP866: Anthropic Stock: Is the Future of AI worth Trillions? w/ Daniel Mahncke & Shawn O’Malley",
+   "datum": "2026-12-03",
+   "basis": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6253563282.mp3",
+   "seite": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6253563282.mp3",
+   "titel": "Anthropic Stock und die Zukunft der KI",
+   "sprecher": [
+    "Shawn O'Malley (Host)",
+    "Daniel Mahncke (Gast)"
+   ],
+   "sprache": "en",
+   "sprache_name": "Englisch",
+   "kurzfassung": "Der Podcast beleuchtet die rasante Entwicklung, die astronomische Finanzierung und die enormen Infrastrukturinvestitionen von Anthropic im KI-Sektor. Es wird analysiert, wie stark das Unternehmen im Vergleich zu Konkurrenten wie OpenAI aufgestellt ist und welche gigantischen Summen in Rechenleistung fliessen. Abschliessend diskutieren die Sprecher die Bewertung vor einem potenziellen Börsengang, bestehende Risiken sowie das Chance-Risiko-Verhältnis eines solchen Investments.",
+   "punkte": [
+    {
+     "text": "Anthropic hat OpenAI vor einiger Zeit überholt und gilt als einer der wichtigsten Akteure im KI-Rennen.",
+     "zitat": "Anthropic overtook OpenAI a while ago and is now the leader of the AI arms race",
+     "zeit_s": 24,
+     "unsicher": false
+    },
+    {
+     "text": "Anthropic hat sich verpflichtet, rund USD 900 Milliarden für Rechenleistung auszugeben.",
+     "zitat": "Anthropic says it has committed to spend roughly USD 900 billion on computing power over the next two decades",
+     "zeit_s": 153,
+     "unsicher": false
+    },
+    {
+     "text": "Anthropic verfügt über erhebliche Barreserven und Finanzierungen.",
+     "zitat": "Anthropic could have roughly $215 billion of cash",
+     "zeit_s": 3059,
+     "unsicher": false
+    },
+    {
+     "text": "Der Sprecher zeigt sich überrascht über die Kaufabsichten für den IPO, da es viele Gründe zur Vorsicht gibt.",
+     "zitat": "I must say I'm surprised to hear that you will buy shares in the IPO",
+     "zeit_s": 6106,
+     "unsicher": false
+    },
+    {
+     "text": "Die aktuelle Bewertung zeigt eine asymmetrische Struktur mit viel Potenzial nach oben und unten.",
+     "zitat": "There's a whole lot of potential upside, but also there's a whole lot of potential downside",
+     "zeit_s": 6144,
+     "unsicher": false
+    },
+    {
+     "text": "Ein Zitat von Sir John Templeton warnt davor, dieselben Wertpapiere wie alle anderen zu kaufen.",
+     "zitat": "If you buy the same securities everyone else is buying, you will have the same results as everyone else",
+     "zeit_s": 6329,
+     "unsicher": false
+    }
+   ],
+   "firmen": [
+    {
+     "name": "Anthropic",
+     "ticker": "",
+     "aussage": "Anthropic hat sich zu extrem hohen Investitionen verpflichtet und verfügt über geschätzte 215 Milliarden USD an Barmitteln.",
+     "zitat": "Anthropic could have roughly $215 billion of cash",
+     "zeit_s": 3059,
+     "kurs_usd": "",
+     "unsicher": false
+    },
+    {
+     "name": "Amazon",
+     "ticker": "AMZN",
+     "aussage": "Amazon ist stark in Anthropic investiert.",
+     "zitat": "buy now is close to $300 billion",
+     "zeit_s": 3035,
+     "kurs_usd": "300’000’000’000 USD",
+     "unsicher": false
+    },
+    {
+     "name": "Google",
+     "ticker": "GOOGL",
+     "aussage": "Google wird als relevanter Player und Investor im Bereich KI genannt.",
+     "zitat": "because we are on Amazon and also Google",
+     "zeit_s": 6319,
+     "kurs_usd": "",
+     "unsicher": false
+    }
+   ],
+   "hinweis": "",
+   "dauer_s": 6311,
+   "modell": "gemini-3.5-flash-lite",
+   "teile": 3,
+   "done_at": "2026-12-07T16:14:02Z",
+   "sekunden": 766
   },
   {
    "id": "66d5d7715f",
