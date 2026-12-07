@@ -1,155 +1,288 @@
 {
- "generated_at": "2026-12-07T15:53:10Z",
+ "generated_at": "2026-12-07T15:53:29Z",
  "kanaele": [
   {
-   "art": "youtube",
-   "name": "Steve Eisman",
-   "url": "https://www.youtube.com/@RealEismanPlaybook",
-   "feed": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzQ2FFVe7m8yIgzXMZtlSjg",
-   "feed2": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQ2FFVe7m8yIgzXMZtlSjg",
-   "channel_id": "UCzQ2FFVe7m8yIgzXMZtlSjg",
-   "bild": "https://yt3.googleusercontent.com/K8ArKyY9V68hNXTvV9Tbzg2WMgOyH48-T7QmkV4Sct68oETra0imiCpwbNqrC5Bp_k3nXrxI=s900-c-k-c0x00ffffff-no-rj",
-   "id": "02f2523e7b",
-   "eingabe": "https://www.youtube.com/@RealEismanPlaybook",
-   "added_at": "2026-12-07T15:52:57Z",
+   "art": "podcast",
+   "name": "The Investor's Podcast (We Study Billionaires)  - The Investor’s Podcast Network",
+   "url": "https://podcasts.apple.com/us/podcast/the-investors-podcast-we-study-billionaires-the/id928933489",
+   "feed": "https://feeds.megaphone.fm/PPLLC8974708240",
+   "bild": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f7/8b/ab/f78bab41-ca54-ff6c-b351-8d60f13500bb/mza_7509818263305350160.jpg/600x600bb.jpg",
+   "id": "d32b75b51e",
+   "eingabe": "https://podcasts.apple.com/ch/podcast/we-study-billionaires/id928933489",
+   "added_at": "2026-12-07T15:53:29Z",
    "folgen": [
     {
-     "id": "afeced602f",
-     "titel": "OpenAI Growth Slows & What it Means to the Market | The Weekly Wrap",
-     "datum": "2026-12-04T21:15:00Z",
-     "link": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
-     "sum_link": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T15:53:10Z"
+     "id": "053364b4cb",
+     "titel": "TIP867: Are You the Biggest Risk in Your Portfolio? w/ David Fagan",
+     "datum": "2026-12-06T01:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4686768190.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4686768190.mp3",
+     "dauer_s": 4600,
+     "first_seen": "2026-12-07T15:53:29Z"
     },
     {
-     "id": "18d4a1496f",
-     "titel": "‘Big Short’ Investor Explains How to Invest for 2027",
-     "datum": "2026-12-02T22:00:34Z",
-     "link": "https://www.youtube.com/watch?v=eBJltAr3PjQ",
-     "sum_link": "https://www.youtube.com/watch?v=eBJltAr3PjQ",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T15:53:10Z"
+     "id": "cf4c8fd5f9",
+     "titel": "TIP866: Anthropic Stock: Is the Future of AI worth Trillions? w/ Daniel Mahncke & Shawn O’Malley",
+     "datum": "2026-12-03T01:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6253563282.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6253563282.mp3",
+     "dauer_s": 6083,
+     "first_seen": "2026-12-07T15:53:29Z"
     },
     {
-     "id": "1f2f10cf61",
-     "titel": "The Political Fallout of Jensen Huang's Return with Sarah Bianchi | The Real Eisman Playbook Ep 86",
-     "datum": "2026-11-30T17:00:15Z",
-     "link": "https://www.youtube.com/watch?v=EOV75zYMdmA",
-     "sum_link": "https://www.youtube.com/watch?v=EOV75zYMdmA",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T15:53:10Z"
+     "id": "9c50e6708f",
+     "titel": "TIP865: Nebius (NBIS): Bull vs. Bear w/ Stig Brodersen, Ralph Summerford & Manish Karira",
+     "datum": "2026-11-29T01:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8355631574.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8355631574.mp3",
+     "dauer_s": 7005,
+     "first_seen": "2026-12-07T15:53:29Z"
     },
     {
-     "id": "cfd67447dc",
-     "titel": "Jensen's Back; AI Review | The Weekly Wrap",
-     "datum": "2026-11-27T21:15:23Z",
-     "link": "https://www.youtube.com/watch?v=CSjQp2vLXE8",
-     "sum_link": "https://www.youtube.com/watch?v=CSjQp2vLXE8",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T15:53:10Z"
+     "id": "8688db3b68",
+     "titel": "TIP864: Rollins (ROL): Can You Still Make a Killing in Pest Control? w/ Kyle Grieve & Shawn O'Malley",
+     "datum": "2026-11-26T01:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6176494112.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6176494112.mp3",
+     "dauer_s": 4351,
+     "first_seen": "2026-12-07T15:53:29Z"
     },
     {
-     "id": "df5b80ba95",
-     "titel": "Jensen Back, AI Trade on - Industrial Deep Dive with Steve Tusa | The Real Eisman Playbook Ep 85",
-     "datum": "2026-11-23T17:00:36Z",
-     "link": "https://www.youtube.com/watch?v=cTZ_eF8GkjY",
-     "sum_link": "https://www.youtube.com/watch?v=cTZ_eF8GkjY",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T15:53:10Z"
+     "id": "302fa28c8c",
+     "titel": "TIP863: S&P Global (SPGI): A Market Titan Goes on a Rare Sale w/ Shawn O’Malley & Daniel Mahncke",
+     "datum": "2026-11-22T01:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4310701582.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4310701582.mp3",
+     "dauer_s": 4962,
+     "first_seen": "2026-12-07T15:53:29Z"
     },
     {
-     "id": "b3671bfefc",
-     "titel": "Huang's Resignation Dissolves the Nvidia AI Vertical Stack | The Weekly Wrap",
-     "datum": "2026-11-20T21:15:20Z",
-     "link": "https://www.youtube.com/watch?v=FHStp8pVMMI",
-     "sum_link": "https://www.youtube.com/watch?v=FHStp8pVMMI",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T15:53:10Z"
+     "id": "5c91b5db6f",
+     "titel": "TIP862: Apple (AAPL): Is Apple Priced for a Massive Drawdown? w/ Daniel Mahncke & Shawn O'Malley",
+     "datum": "2026-11-19T01:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5853946094.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5853946094.mp3",
+     "dauer_s": 4638,
+     "first_seen": "2026-12-07T15:53:29Z"
     },
     {
-     "id": "1f1c5cfd6b",
-     "titel": "How I Predicted the 2008 Housing Crisis (The Big Short Explained)",
-     "datum": "2026-11-18T22:24:04Z",
-     "link": "https://www.youtube.com/watch?v=9vu9gfv2G4M",
-     "sum_link": "https://www.youtube.com/watch?v=9vu9gfv2G4M",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T15:53:10Z"
+     "id": "2e7e201525",
+     "titel": "TIP861: Reddit (RDDT): Record Cash Flow, Collapsing Share Price w/ Kyle Grieve & Shawn O'Malley",
+     "datum": "2026-11-15T01:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC3301804361.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC3301804361.mp3",
+     "dauer_s": 4019,
+     "first_seen": "2026-12-07T15:53:29Z"
     },
     {
-     "id": "be53e4655d",
-     "titel": "The Blue Wave Meets AI: What the Midterms Mean for Data Centers | The Real Eisman Playbook Ep 84",
-     "datum": "2026-11-16T17:00:20Z",
-     "link": "https://www.youtube.com/watch?v=wo07fmJw0Es",
-     "sum_link": "https://www.youtube.com/watch?v=wo07fmJw0Es",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T15:53:10Z"
+     "id": "4dae2c4666",
+     "titel": "TIP860: Canadian Pacific Kansas City Limited (CP.TO): Irreplaceable Moat, Unproven Compounding w/ Kyle Grieve & Shawn O'Malley",
+     "datum": "2026-11-12T01:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6108688084.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6108688084.mp3",
+     "dauer_s": 4725,
+     "first_seen": "2026-12-07T15:53:29Z"
     },
     {
-     "id": "92b6f7b2f4",
-     "titel": "The AI Debate is No Longer Boom vs Bust: Why It’s Time to Go Back to Stock Picking | The Weekly Wrap",
-     "datum": "2026-11-13T21:15:25Z",
-     "link": "https://www.youtube.com/watch?v=-X5VHEMgICI",
-     "sum_link": "https://www.youtube.com/watch?v=-X5VHEMgICI",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T15:53:10Z"
+     "id": "0b5947a817",
+     "titel": "TIP859: Mercado Libre ($MELI): We Doubled Down on Meli w/ Daniel Mahncke & Shawn O'Malley",
+     "datum": "2026-11-08T01:06:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC7783428823.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC7783428823.mp3",
+     "dauer_s": 3849,
+     "first_seen": "2026-12-07T15:53:29Z"
     },
     {
-     "id": "9eae281609",
-     "titel": "My Brutally Honest Thoughts About the AI Bubble.",
-     "datum": "2026-11-09T17:00:05Z",
-     "link": "https://www.youtube.com/watch?v=w1dRDj1QRks",
-     "sum_link": "https://www.youtube.com/watch?v=w1dRDj1QRks",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T15:53:10Z"
+     "id": "51d098d7e0",
+     "titel": "TIP858: McDonald's ($MCD): Generational Compounder in Historical Drawdown w/ Daniel Mahncke & Shawn O'Malley",
+     "datum": "2026-11-05T01:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8444798174.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8444798174.mp3",
+     "dauer_s": 4950,
+     "first_seen": "2026-12-07T15:53:29Z"
     },
     {
-     "id": "dacbc84aa2",
-     "titel": "The Midterms Have Changed the AI Narrative: S&P Down 4.4%, Nasdaq Down 5.5% | The Weekly Wrap",
-     "datum": "2026-11-06T21:15:30Z",
-     "link": "https://www.youtube.com/watch?v=1rNv4K_UZqY",
-     "sum_link": "https://www.youtube.com/watch?v=1rNv4K_UZqY",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T15:53:10Z"
+     "id": "86f7cad1c8",
+     "titel": "TIP857: S&P Global, Novo, Deckers Brands w/ Stig Brodersen, Tobias Carlisle, & Hari Ramachandra",
+     "datum": "2026-11-01T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC9584730002.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC9584730002.mp3",
+     "dauer_s": 5258,
+     "first_seen": "2026-12-07T15:53:29Z"
     },
     {
-     "id": "4d0c84779d",
-     "titel": "Why Young Americans Feel Locked Out with the Lemonade Stand Podcast | The Real Eisman Playbook Ep 82",
-     "datum": "2026-11-02T17:00:33Z",
-     "link": "https://www.youtube.com/watch?v=pTFWpojm1dU",
-     "sum_link": "https://www.youtube.com/watch?v=pTFWpojm1dU",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T15:53:10Z"
+     "id": "c308a5b7f9",
+     "titel": "TIP856: Airbnb (ABNB): The Business Outgrew Its Peak, The Stock Hasn't w/ Kyle Grieve & Shawn O'Malley",
+     "datum": "2026-10-29T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4938822257.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4938822257.mp3",
+     "dauer_s": 5165,
+     "first_seen": "2026-12-07T15:53:29Z"
     },
     {
-     "id": "022d8cdb47",
-     "titel": "Anthropic’s Growth is Slowing: Is AI Capex Next? | The Weekly Wrap",
-     "datum": "2026-10-30T20:15:04Z",
-     "link": "https://www.youtube.com/watch?v=z-pClpi6eTY",
-     "sum_link": "https://www.youtube.com/watch?v=z-pClpi6eTY",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T15:53:10Z"
+     "id": "7553fc05ce",
+     "titel": "TIP855: Shopify (SHOP): The Big Winner of Agentic Commerce? w/ Shawn O'Malley & Daniel Mahncke",
+     "datum": "2026-10-25T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC2359056543.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC2359056543.mp3",
+     "dauer_s": 4727,
+     "first_seen": "2026-12-07T15:53:29Z"
     },
     {
-     "id": "b34fc8bcdc",
-     "titel": "Inflation, The Deficit & Why the Dollar Stays King with Benn Steil | The Real Eisman Playbook Ep 81",
-     "datum": "2026-10-26T16:00:19Z",
-     "link": "https://www.youtube.com/watch?v=ZR5-znz_WcM",
-     "sum_link": "https://www.youtube.com/watch?v=ZR5-znz_WcM",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T15:53:10Z"
+     "id": "e7218d9aba",
+     "titel": "TIP854: GE Aerospace: Chris Hohn’s Biggest Bet w/ Daniel Mahncke & Shawn O'Malley",
+     "datum": "2026-10-22T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC7350732955.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC7350732955.mp3",
+     "dauer_s": 4337,
+     "first_seen": "2026-12-07T15:53:29Z"
     },
     {
-     "id": "3bee503e48",
-     "titel": "AI Narrative Switched, Debt Yields Spike | The Weekly Wrap",
-     "datum": "2026-10-23T20:15:05Z",
-     "link": "https://www.youtube.com/watch?v=qe9ePOlGdu4",
-     "sum_link": "https://www.youtube.com/watch?v=qe9ePOlGdu4",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T15:53:10Z"
+     "id": "773a675649",
+     "titel": "RWH074: True Wealth w/ Matt Ludmer",
+     "datum": "2026-10-18T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8782502974.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8782502974.mp3",
+     "dauer_s": 9196,
+     "first_seen": "2026-12-07T15:53:29Z"
+    },
+    {
+     "id": "36e78accdb",
+     "titel": "TIP853: Aritzia (ATZ.TO): The Women's Apparel Brand Conquering the US, plus Nike, Lulu, and More w/ Kyle Grieve & Shawn O'Malley",
+     "datum": "2026-10-15T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8948298638.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8948298638.mp3",
+     "dauer_s": 5008,
+     "first_seen": "2026-12-07T15:53:29Z"
+    },
+    {
+     "id": "3056dc653f",
+     "titel": "RWH073: Unstoppable w/ Sir Michael Moritz",
+     "datum": "2026-10-11T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC9272992158.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC9272992158.mp3",
+     "dauer_s": 5296,
+     "first_seen": "2026-12-07T15:53:29Z"
+    },
+    {
+     "id": "17e19c51cc",
+     "titel": "TIP852: Hermès and LVMH Stock: Time to Buy Luxury? w/ Daniel Mahncke & Shawn O'Malley",
+     "datum": "2026-10-08T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC1967876268.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC1967876268.mp3",
+     "dauer_s": 4548,
+     "first_seen": "2026-12-07T15:53:29Z"
+    },
+    {
+     "id": "f2b892bb9e",
+     "titel": "TIP851: HEICO Vs. TransDigm: Whose Aerospace Monopoly Is Better? w/ Kyle Grieve & Shawn O'Malley",
+     "datum": "2026-10-04T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4575291873.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4575291873.mp3",
+     "dauer_s": 4650,
+     "first_seen": "2026-12-07T15:53:29Z"
+    },
+    {
+     "id": "ae8604145a",
+     "titel": "TIP850: Walmart (WMT): From Discount Retailer to eCommerce Powerhouse w/ Kyle Grieve & Shawn O'Malley",
+     "datum": "2026-10-01T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8078977187.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8078977187.mp3",
+     "dauer_s": 4587,
+     "first_seen": "2026-12-07T15:53:29Z"
+    },
+    {
+     "id": "fa99686c54",
+     "titel": "TIP849: Average Returns Can Still Make You Wealthy w/ David Fagan",
+     "datum": "2026-09-27T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC1122315138.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC1122315138.mp3",
+     "dauer_s": 4287,
+     "first_seen": "2026-12-07T15:53:29Z"
+    },
+    {
+     "id": "0dbb195e5c",
+     "titel": "TIP848: Meta (META): What the Market Misses? w/ Daniel Mahncke & Shawn O'Malley",
+     "datum": "2026-09-24T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8255479800.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8255479800.mp3",
+     "dauer_s": 5186,
+     "first_seen": "2026-12-07T15:53:29Z"
+    },
+    {
+     "id": "06e9eab24c",
+     "titel": "RWH072: The Making of A Money Master w/ Rob Vinall",
+     "datum": "2026-09-20T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4291199861.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4291199861.mp3",
+     "dauer_s": 6492,
+     "first_seen": "2026-12-07T15:53:29Z"
+    },
+    {
+     "id": "46a96e0e8c",
+     "titel": "TIP847: Alphabet (GOOGL): The Megacap That Still Might Be Underrated w/ Kyle Grieve & Shawn O’Malley",
+     "datum": "2026-09-17T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5795979126.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5795979126.mp3",
+     "dauer_s": 4768,
+     "first_seen": "2026-12-07T15:53:29Z"
+    },
+    {
+     "id": "39fc6fdf96",
+     "titel": "TIP846: Stock Picker: How to Live Off Your Portfolio w/ Ian Cassel",
+     "datum": "2026-09-13T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6933946523.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6933946523.mp3",
+     "dauer_s": 4508,
+     "first_seen": "2026-12-07T15:53:29Z"
+    },
+    {
+     "id": "765d8d1c49",
+     "titel": "TIP845: Copart Stock (CPRT): Is Copart Now a Buy? w/ Daniel Mahncke & Shawn O'Malley",
+     "datum": "2026-09-10T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4029790556.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4029790556.mp3",
+     "dauer_s": 4153,
+     "first_seen": "2026-12-07T15:53:29Z"
+    },
+    {
+     "id": "db1b461d7a",
+     "titel": "TIP844: Uber (UBER): The Autonomy Referendum — Is Mr. Market Completely Wrong? w/ Daniel Mahncke & Shawn O’Malley",
+     "datum": "2026-09-06T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5483990906.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5483990906.mp3",
+     "dauer_s": 4011,
+     "first_seen": "2026-12-07T15:53:29Z"
+    },
+    {
+     "id": "fbd3b99056",
+     "titel": "TIP843: AppLovin (APP): The 30-Bagger Down More Than Half w/ Kyle Grieve & Shawn O'Malley",
+     "datum": "2026-09-03T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC3269112983.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC3269112983.mp3",
+     "dauer_s": 5414,
+     "first_seen": "2026-12-07T15:53:29Z"
+    },
+    {
+     "id": "0f0a90391f",
+     "titel": "TIP842: Comfort Systems USA (FIX): The Five-Bagger We Passed On w/ Kyle Grieve & Shawn O'Malley",
+     "datum": "2026-08-30T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8691360905.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8691360905.mp3",
+     "dauer_s": 4748,
+     "first_seen": "2026-12-07T15:53:29Z"
+    },
+    {
+     "id": "f92ce3f132",
+     "titel": "TIP841: Palantir – Palantir is Cheaper than I Thought! w/ Daniel Mahncke & Shawn O’Malley",
+     "datum": "2026-08-27T00:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8215943310.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8215943310.mp3",
+     "dauer_s": 4471,
+     "first_seen": "2026-12-07T15:53:29Z"
     }
    ],
-   "checked_at": "2026-12-07T15:53:10Z"
+   "checked_at": "2026-12-07T15:53:29Z"
   }
  ]
 }
