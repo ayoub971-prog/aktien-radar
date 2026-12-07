@@ -9,7 +9,8 @@ from datetime import datetime, timezone
 API = "https://generativelanguage.googleapis.com/v1beta"
 UPLOAD = "https://generativelanguage.googleapis.com/upload/v1beta/files"
 # nur Modelle, die im Gratis-Kontingent laufen (wie scripts/ai_summary.py); erstes verfuegbares gewinnt
-MODELS = ["gemini-2.5-flash", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite", "gemini-flash-lite-latest"]
+# (gemini-2.5-* ist fuer neue Nutzer abgeschaltet, Stand Dez. 2026)
+MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-flash-lite-latest", "gemini-2.5-flash-lite"]
 PATH = "data/podcasts.json"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 MAX_S = 3 * 3600          # laenger als 3 Std: ablehnen
@@ -63,6 +64,17 @@ def yt_meta(vid):
     except Exception as e:
         code, _ = gerr(e)
         if code in (401, 403, 404): raise Fehler("Das YouTube-Video ist privat, gelöscht oder nicht öffentlich. Bitte ein öffentliches Video verwenden.")
+    try:   # 1) YouTube-Player-Schnittstelle (liefert Dauer/Datum auch dort, wo die Seite 429 meldet)
+        body = json.dumps({"videoId": vid, "context": {"client": {"clientName": "WEB", "clientVersion": "2.20241201.00.00", "hl": "en"}}}).encode()
+        with http("https://www.youtube.com/youtubei/v1/player?prettyPrint=false", data=body, headers={"Content-Type": "application/json"}, timeout=25) as r:
+            o = json.loads(r.read())
+        vd = o.get("videoDetails") or {}; mf = (o.get("microformat") or {}).get("playerMicroformatRenderer") or {}
+        meta["dauer_s"] = int(vd.get("lengthSeconds") or 0); meta["datum"] = (mf.get("publishDate") or mf.get("uploadDate") or "")[:10]
+        meta["titel"] = meta["titel"] or vd.get("title", ""); meta["quelle"] = meta["quelle"] or vd.get("author", "")
+        if vd.get("isLive") or vd.get("isLiveContent") and not meta["dauer_s"]: raise Fehler("Das ist eine laufende Live-Sendung. Bitte nach dem Ende nochmals versuchen.")
+        if meta["dauer_s"]: return meta
+    except Fehler: raise
+    except Exception as e: log("YouTube-Player nicht lesbar:", gerr(e))
     try:
         t, _, _ = get_text("https://www.youtube.com/watch?v=%s&hl=en" % vid, timeout=25)
         m = re.search(r'"lengthSeconds":"(\d+)"', t); meta["dauer_s"] = int(m.group(1)) if m else 0
@@ -190,7 +202,9 @@ def gen(parts, max_tokens=8192):
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.15, "maxOutputTokens": max_tokens,
                                  "mediaResolution": "MEDIA_RESOLUTION_LOW"}}
     last = ""
-    for m in (MODEL_OK or MODELS):
+    order = (MODEL_OK or MODELS) + [x for x in MODELS if x not in MODEL_OK]
+    for runde in range(2):
+      for m in order:
         for attempt in range(3):
             try:
                 d = gpost("/models/%s:generateContent" % m, body)
@@ -204,7 +218,7 @@ def gen(parts, max_tokens=8192):
                 code, msg = gerr(e); last = "%s %s" % (code, msg); log("Gemini", m, code, msg[:200])
                 if code == 404 or (code == 400 and "model" in msg.lower() and "not" in msg.lower()): break   # Modell gibt es nicht -> naechstes
                 if code == 429: time.sleep(35 * (attempt + 1)); continue
-                if code in (500, 503, 504): time.sleep(10); continue
+                if code in (500, 503, 504): time.sleep(15 * (attempt + 1) + 30 * runde); continue
                 if code == 400 and re.search(r"token|too long|exceed", msg, re.I): raise Fehler("Die Quelle ist für die Gratis-KI zu lang. Bitte eine kürzere Folge (unter 2 Stunden) verwenden.")
                 if code in (400, 403) and re.search(r"video|youtube|file|access|permission|private", msg, re.I): raise Fehler("Die KI kann dieses Video nicht öffnen (privat, altersbeschränkt oder gesperrt).")
                 break
@@ -212,6 +226,7 @@ def gen(parts, max_tokens=8192):
                 last = str(e); log("Antwort unbrauchbar", m, e); time.sleep(5); continue
             except Exception as e:
                 last = str(e)[:200]; log("Netzfehler", m, last); time.sleep(10); continue
+      time.sleep(30)
     if "429" in last: raise Fehler("Die Gratis-KI ist gerade ausgelastet (Tageslimit). Bitte in ein paar Stunden nochmals «Zusammenfassen» tippen.")
     raise Fehler("Die KI hat keine brauchbare Antwort geliefert. Bitte später nochmals versuchen.")
 
@@ -247,6 +262,7 @@ REGELN = """Regeln (sehr wichtig):
 - Zu JEDEM Punkt ein kurzes wörtliches Originalzitat (max. 25 Wörter) in der ORIGINALSPRACHE der Quelle, nicht übersetzt.
 - Zeitmarke: Sekunden ab Beginn %(bezug)s, wo das Zitat vorkommt (ganze Zahl). %(zeitregel)s
 - Bist du bei einer Stelle unsicher (schlecht verständlich, Zahl unklar, Zitat nicht ganz sicher wörtlich), setze "unsicher": true.
+- Zahlen, Daten und Namen exakt wie gesagt (z. B. "November 20" = 20. November, nicht das Jahr 2020). Namen richtig schreiben (wie im Titel/Kanal).
 - Kurse, Kursziele und Beträge zu Aktien: so wie genannt, mit Währung (betrag als Zahl, waehrung als ISO-Code, z. B. USD, EUR, CHF).
 """
 
@@ -255,6 +271,7 @@ SCHEMA = """Antworte NUR mit JSON in genau diesem Format:
  "kurzfassung": "3 bis 5 Sätze auf Deutsch",
  "punkte": [{"text": "wichtiger Punkt auf Deutsch (1-2 Sätze)", "zitat": "Originalzitat", "zeit_s": 123, "unsicher": false}],
  "firmen": [{"name": "Firma", "ticker": "Börsenkürzel falls bekannt, sonst leer", "aussage": "was über die Firma/Aktie gesagt wird (Deutsch)", "zitat": "Originalzitat", "zeit_s": 456, "kurs": {"betrag": 0, "waehrung": "USD", "art": "Kursziel|Kurs|leer"}, "unsicher": false}],
+ "dauer_s": "Gesamtlänge der Aufnahme in Sekunden (0 bei Text)",
  "hinweis": "kurzer Hinweis auf schwer verständliche/ungenaue Stellen, sonst leer"}
 punkte: 5 bis 10 (die wichtigsten, in zeitlicher Reihenfolge). firmen: nur Firmen/Aktien, über die eine Aussage gemacht wird (sonst leere Liste)."""
 
@@ -264,7 +281,7 @@ def prompt_for(meta, teil=None):
     zeitregel = "Bei Text-Quellen (Artikel) immer 0." if kind == "artikel" else "Prüfe die Zeitmarke genau."
     bezug = "dieses Ausschnitts" if teil else ("der Aufnahme" if kind != "artikel" else "(bei Artikeln 0)")
     p = "Du bist ein sorgfältiger Finanzjournalist. Fasse diese Quelle für einen Schweizer Privatanleger zusammen.\n"
-    p += "Quelle: %s | Titel: %s | Kanal/Sendung: %s\n" % ({"youtube": "YouTube-Video", "audio": "Podcast-Audio", "artikel": "Artikel"}[kind], meta.get("titel", ""), meta.get("quelle", ""))
+    p += "Quelle: %s | Titel: %s | Kanal/Sendung: %s | Veröffentlicht: %s\n" % ({"youtube": "YouTube-Video", "audio": "Podcast-Audio", "artikel": "Artikel"}[kind], meta.get("titel", ""), meta.get("quelle", ""), meta.get("datum") or "unbekannt")
     if teil: p += "Dies ist Teil %d von %d (von %s bis %s der ganzen Aufnahme). Zeitmarken relativ zum Beginn DIESES Ausschnitts.\n" % (teil[0], teil[1], mmss(teil[2]), mmss(teil[3]))
     return p + REGELN % {"bezug": bezug, "zeitregel": zeitregel} + SCHEMA
 
@@ -390,6 +407,8 @@ def clean(res, meta, fx):
     def pt(e):
         return {"text": ss(e.get("text")), "zitat": str(e.get("zitat") or "").strip().strip('"„“'), "zeit_s": to_s(e.get("zeit_s")), "unsicher": bool(e.get("unsicher"))}
     punkte = [pt(e) for e in (res.get("punkte") or []) if isinstance(e, dict) and e.get("text")][:10]
+    if meta["kind"] != "artikel": punkte.sort(key=lambda e: e["zeit_s"] if e["zeit_s"] is not None else 10 ** 7)
+    if not meta.get("dauer_s") and meta["kind"] != "artikel": meta["dauer_s"] = to_s(res.get("dauer_s")) or 0
     firmen = []
     for e in (res.get("firmen") or [])[:15]:
         if not isinstance(e, dict) or not e.get("name"): continue
@@ -450,9 +469,14 @@ def main():
     t0 = time.time()
     try:
         if not KEY: raise Fehler("Die KI ist im Repository nicht eingerichtet.")
-        meta = detect(url); log("Art:", meta["kind"], "Dauer:", meta.get("dauer_s"), "Titel:", meta.get("titel", "")[:80])
+        meta = detect(url)
+        for k_, rx in (("titel", r"(?m)^Titel:\s*(.+)$"), ("quelle", r"(?m)^Quelle:\s*(.+)$"), ("datum", r"(?m)^Datum:\s*(\d{4}-\d\d-\d\d)"), ("seite", r"(?m)^Seite:\s*(https?://\S+)")):
+            mm = re.search(rx, body or "")
+            if mm and (not meta.get(k_) or (k_ == "titel" and meta["kind"] == "audio")): meta[k_] = mm.group(1).strip()
+        log("Art:", meta["kind"], "Dauer:", meta.get("dauer_s"), "Titel:", meta.get("titel", "")[:80])
         item.update(art=meta["kind"], quelle=ss(meta.get("quelle")), titel_original=meta.get("titel", ""), datum=meta.get("datum", ""), basis=meta.get("basis", u))
         if meta.get("seite"): item["seite"] = meta["seite"]
+        if not meta.get("dauer_s") and meta["kind"] == "youtube": meta["dauer_s"] = 0
         teile, model = {"youtube": run_youtube, "audio": run_audio, "artikel": run_artikel}[meta["kind"]](meta)
         res = merge(meta, teile)
         item.update(clean(res, meta, load_fx()))

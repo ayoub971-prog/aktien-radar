@@ -1,0 +1,51 @@
+name: Podcast-Kanaele (Abos, neue Folgen)
+# Issue "kanal: <link>" / "kanal-remove: <id>" (nur ayoub971-prog) oder alle 4 Std.: neue Folgen holen.
+# KEINE KI: nur Folgenlisten (YouTube-RSS, Podcast-RSS). Zusammenfassen nur auf Knopfdruck in der App.
+on:
+  issues:
+    types: [opened, reopened]
+  schedule:
+    - cron: '41 */4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: aktien-radar-kanaele
+  cancel-in-progress: false
+env:
+  PYTHONUNBUFFERED: "1"
+jobs:
+  kanaele:
+    if: github.event_name != 'issues' || (github.event.issue.user.login == 'ayoub971-prog' && (startsWith(github.event.issue.title, 'kanal:') || startsWith(github.event.issue.title, 'kanal-remove:')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Kanal eintragen / Folgen holen
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          if [ ! -f data/podcast-kanaele.json ] && [ "${{ github.event_name }}" != "issues" ]; then echo '{"kanaele": []}' > data/podcast-kanaele.json; fi
+          python scripts/podcast_kanaele.py
+      - name: Committen
+        run: |
+          git config user.name "aktien-radar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/podcast-kanaele.json
+          if git diff --cached --quiet; then echo "keine Aenderung"; exit 0; fi
+          git commit -m "Kanaele $(date -u +%Y-%m-%dT%H:%MZ)"
+          for n in 1 2 3 4 5; do git pull --rebase --autostash -q -X theirs || { git rebase --abort 2>/dev/null; sleep 5; continue; }; git push && break; sleep 5; done
+      - name: Antwort und schliessen
+        if: always() && github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+        run: |
+          [ -f /tmp/summary.md ] || echo "❌ Es ist ein Fehler aufgetreten. Bitte später nochmals versuchen." > /tmp/summary.md
+          gh issue comment "$N" -R "$GITHUB_REPOSITORY" --body-file /tmp/summary.md
+          if [ "$(cat /tmp/state 2>/dev/null)" = "ok" ]; then gh issue close "$N" -R "$GITHUB_REPOSITORY" -r completed; else gh issue close "$N" -R "$GITHUB_REPOSITORY" -r "not planned"; fi
