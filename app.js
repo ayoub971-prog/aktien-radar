@@ -880,7 +880,7 @@ function viewPodcasts() {
   if (!PCS.d) { v.innerHTML = '<h2>🎙 Podcasts</h2><p class="tiny">Lade …</p>'; pcLoad().then(function () { if (/^#\/podcasts$/.test(location.hash)) pcRender(); }); return; }
   var pend = pcPend(), tok = !!ghTok();
   var h = '<h2>🎙 Podcasts</h2><div class="card podIn"><label for="podUrl" class="pLbl">Link einfügen</label>' +
-    '<div class="podUrlRow"><input type="url" id="podUrl" placeholder="YouTube-, Podcast- oder Artikel-Link" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false"><button type="button" id="podPaste" class="podPaste">📋 Einfügen</button></div>' +
+    '<div class="podUrlRow"><input type="url" id="podUrl" placeholder="Link hier einfügen" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false"><button type="button" id="podPaste" class="podPaste">📋 Einfügen</button></div>' +
     '<button type="button" id="podSum" class="podBtn pBig">✨ Zusammenfassen</button><button type="button" id="podAbo" class="podBtn pBig pAbo">➕ Als Kanal abonnieren</button>' +
     '<p class="tiny" id="podMsg" style="margin-bottom:0"><b>Zusammenfassen:</b> eine Folge, ein Video oder ein Artikel (dauert meist 3–10 Minuten, lange Folgen länger). <b>Kanal abonnieren:</b> YouTube-Kanal (z. B. youtube.com/@name) oder Podcast (Apple Podcasts, Spotify, RSS). Neue Folgen erscheinen von selbst (alle 4 Std.), zusammengefasst wird nur, wenn du es antippst.' + (tok ? '' : ' Danach öffnet sich GitHub: dort «Submit new issue» tippen.') + '</p></div>';
   var ks = pcKan(), seen = pcSeen();
