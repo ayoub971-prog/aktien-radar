@@ -1,6 +1,84 @@
 {
- "generated_at": "2026-12-07T16:14:07Z",
+ "generated_at": "2026-12-07T16:18:42Z",
  "items": [
+  {
+   "id": "66d5d7715f",
+   "url": "https://www.youtube.com/watch?v=8cqPK2pxSfw",
+   "link_eingabe": "https://www.youtube.com/watch?v=8cqPK2pxSfw",
+   "issue": 21,
+   "requested_at": "2026-12-07T16:16:53Z",
+   "status": "fertig",
+   "art": "youtube",
+   "quelle": "Klartext Finanzen - RealUnit Schweiz AG",
+   "titel_original": "Felix Zulauf warnt: Aktien minus 30 %, dann kommt die Schuldenkrise",
+   "datum": "",
+   "basis": "https://www.youtube.com/watch?v=8cqPK2pxSfw",
+   "titel": "Felix Zulauf: Weltmachtverlust des Westens und drohende Krisen",
+   "sprecher": [
+    "Felix Zulauf (Gast)",
+    "Dr. Dietmar Peetz (CIO RealUnit Schweiz AG)"
+   ],
+   "sprache": "de",
+   "sprache_name": "Deutsch",
+   "kurzfassung": "Felix Zulauf analysiert im Gespräch mit Dr. Dietmar Peetz den Machtverlust des Westens und warnt vor einem weltweiten Systembruch. Er prognostiziert drastische Zinssenkungen, Einbrüche an den Börsen und eine schwere Schuldenkrise. Zudem kritisiert er die Wirtschaftspolitik in Europa und sieht Gold als wichtigste Reservewährung.",
+   "punkte": [
+    {
+     "text": "Felix Zulauf sieht die Machtdominanz des Westens nach 500 Jahren schwinden und rechnet mit dem Ende dieses grossen Zyklus.",
+     "zitat": "Der Westen hat jetzt erstmals in der Geschichte der letzten 500 Jahre eigentlich die Machtdominanz in der Welt verloren.",
+     "zeit_s": 0,
+     "unsicher": false
+    },
+    {
+     "text": "Er prognostiziert einen weltweiten Systembruch und erwartet nach Zinssenkungen einen massiven Ölanstieg auf 200 USD.",
+     "zitat": "dann knallt's und dann erwarte ich den Ölpreis im Laufe der späten 20er Jahre bei etwa 200 Dollar.",
+     "zeit_s": 22,
+     "unsicher": false
+    },
+    {
+     "text": "Der Markt wird als unbestechlicher Schiedsrichter agieren und die bisherige Wirtschaftspolitik als falsch entlarven.",
+     "zitat": "Der Markt ist schlussendlich der Schiedsrichter und der Markt sagt, ihr macht es alles falsch.",
+     "zeit_s": 58,
+     "unsicher": false
+    },
+    {
+     "text": "Zulauf bewertet den Rücktritt von Christine Lagarde nicht als Erbsetzbewegung, da sie eine typische Karriereistin ist.",
+     "zitat": "Ich glaube nicht, dass es eine Ersetzbewegung ist. Lagarde ist eine typische Karrieristin",
+     "zeit_s": 166,
+     "unsicher": false
+    },
+    {
+     "text": "Er kritisiert grüne und ideologische Wirtschaftspolitik in Europa, die zu Energiestnotstand und Wettbewerbsverlust führt.",
+     "zitat": "Also wir wollen grün sein, nicht? Wir wollen grün sein, koste es, was es wolle.",
+     "zeit_s": 345,
+     "unsicher": false
+    },
+    {
+     "text": "Die Zinszyklen verlaufen in Wellen, und der 40-jährige Abwärtstrend im Zins fand seinen Tiefpunkt im Jahr 2020.",
+     "zitat": "der hat den Tiefpunkt im Jahr 2020 mit der Corona-Krise gehabt.",
+     "zeit_s": 647,
+     "unsicher": false
+    },
+    {
+     "text": "Zulauf warnt vor einer zunehmenden Kapitalabflusssperre und massiven Verwerfungen im globalen Handel und Währungssystem.",
+     "zitat": "zu Kapitalrestriktionen gibt, dass man Kapital nicht mehr über die Grenze schieben kann",
+     "zeit_s": 788,
+     "unsicher": false
+    },
+    {
+     "text": "Er sieht den aktuellen Zinserhöhungszyklus als beendet und erwartet in kommenden Jahren drastische Zinssenkungen.",
+     "zitat": "wenn das ein bisschen nach oben geht, 20 Basisunkte oder 15, dann kann man wahrscheinlich einen Drehansätzen",
+     "zeit_s": null,
+     "unsicher": true
+    }
+   ],
+   "firmen": [],
+   "hinweis": "",
+   "dauer_s": 2583,
+   "modell": "gemini-3.5-flash-lite",
+   "teile": 1,
+   "done_at": "2026-12-07T16:18:37Z",
+   "sekunden": 79
+  },
   {
    "id": "afeced602f",
    "url": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
@@ -230,84 +308,6 @@
    "teile": 3,
    "done_at": "2026-12-07T16:14:02Z",
    "sekunden": 766
-  },
-  {
-   "id": "66d5d7715f",
-   "url": "https://www.youtube.com/watch?v=8cqPK2pxSfw",
-   "link_eingabe": "https://www.youtube.com/watch?v=8cqPK2pxSfw",
-   "issue": 14,
-   "requested_at": "2026-12-07T15:47:25Z",
-   "status": "fertig",
-   "art": "youtube",
-   "quelle": "Klartext Finanzen - RealUnit Schweiz AG",
-   "titel_original": "Felix Zulauf warnt: Aktien minus 30 %, dann kommt die Schuldenkrise",
-   "datum": "",
-   "basis": "https://www.youtube.com/watch?v=8cqPK2pxSfw",
-   "titel": "Felix Zulauf über globale Krisen, Rohstoffe und Systemwechsel",
-   "sprecher": [
-    "Dr. Dietmar Peetz (CIO RealUnit Schweiz AG)",
-    "Felix Zulauf (Gast)"
-   ],
-   "sprache": "de",
-   "sprache_name": "Deutsch",
-   "kurzfassung": "Der Finanzexperte Felix Zulauf analysiert im Gespräch mit Dr. Dietmar Peetz drastische Veränderungen und Zyklen in der Weltwirtschaft. Er warnt vor einem Vertrauensverlust in westliche Währungen und Institutionen, einer bevorstehenden Schuldenkrise und massiven Problemen in der europäischen Industrie und Demografie. Gleichzeitig prognostiziert er für Rohstoffe und Gold steigende Notierungen und betont die Bedeutung von Sachwerten in einer sich wandelnden globalen Ordnung.",
-   "punkte": [
-    {
-     "text": "Der Westen verliert zum ersten Mal seit 500 Jahren seine Machtdominanz in der Welt.",
-     "zitat": "Der Westen hat jetzt erstmals in der Geschichte der letzten 500 Jahre eigentlich die Machtdominanz in der Welt verloren.",
-     "zeit_s": 0,
-     "unsicher": false
-    },
-    {
-     "text": "Die weltweite Bevölkerung hat ihren Zuwachs- und Wachstumszenit bereits 1968 erreicht.",
-     "zitat": "Die Weltbevölkerung hat in der Zunahme, also in der Wachstumsrate, hat eigentlich die Spitze schon 1968 erreicht.",
-     "zeit_s": 430,
-     "unsicher": false
-    },
-    {
-     "text": "Eine stark ideologisch geprägte Wirtschaftspolitik in Europa führt zu Energiemirgendstand und Verlust der Wettbewerbsfähigkeit.",
-     "zitat": "Wir wollen grün sein, nicht? Wir wollen grün sein, koste es, was es wolle.",
-     "zeit_s": 546,
-     "unsicher": false
-    },
-    {
-     "text": "Der Zinszyklus hat gedreht, aber die stark aufgehäuften Schuldenberge in Europa erschweren Kurskorrekturen.",
-     "zitat": "Wir sehen ja jetzt diese aufgetürmten Schuldenberge, die ja über Jahrzehnte immer nur gewachsen sind.",
-     "zeit_s": 905,
-     "unsicher": false
-    },
-    {
-     "text": "Die US-Demografie und wirtschaftliche Entwicklung führen zu veränderten Rahmenbedingungen in der Weltwirtschaft.",
-     "zitat": "Amerika ist da anders. Da ist die Eigenverantwortung sehr viel größer.",
-     "zeit_s": 2108,
-     "unsicher": false
-    },
-    {
-     "text": "Die USA und Europa stehen vor grossen geopolitischen Konflikten und veränderten Allianzen im globalen Gefüge.",
-     "zitat": "Die Europäer befürchten, dass die Russen uns angreifen.",
-     "zeit_s": 2203,
-     "unsicher": false
-    },
-    {
-     "text": "Die Globalisierung gerät ins Stocken, und der Dollar wird als Reservewährung unter Druck geraten.",
-     "zitat": "Der Dollar wird nächstes Jahres meines Erachtens mit einem Einbruch an der Börse auch massiv unter Druck kommen.",
-     "zeit_s": 2942,
-     "unsicher": false
-    },
-    {
-     "text": "Zentralbanken weltweit kaufen und stocken Gold auf, da traditionelle Reservewährungen an Vertrauen verlieren.",
-     "zitat": "Gold ist heute ein höherer Teil in der gesamten Welt in den Zentralbanken als amerikanische Treasuries.",
-     "zeit_s": 4520,
-     "unsicher": false
-    }
-   ],
-   "firmen": [],
-   "hinweis": "",
-   "dauer_s": 0,
-   "modell": "gemini-flash-lite-latest",
-   "teile": 1,
-   "done_at": "2026-12-07T15:56:11Z",
-   "sekunden": 153
   }
  ]
 }
