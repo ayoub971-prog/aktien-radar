@@ -1,6 +1,241 @@
 {
 "episodes": [
 {
+"id": "n-2026-12-08-t",
+"kind": "tag",
+"show": "ent",
+"date": "2026-12-08",
+"title": "Zum Nachdenken, Dienstag, achten Dezember",
+"generated_at": "2026-12-08T02:49:55Z",
+"writer": "Vorlage aus den Daten, Redakteur-KI (Gemini Gratis-Kontingent) mit Faktencheck",
+"chapters": [
+{
+"name": "Begrüssung",
+"say": "Willkommen zu Zum Nachdenken vom Aktien-Radar, heute Dienstag, achten Dezember. Hier geht es nicht um deine eigenen Aktien, sondern um auffällige Aktien ausserhalb deiner Liste: die grössten Gewinner, Aktien mit grossem Potenzial laut vielen Analysten, schlecht bewertete Aktien und grosse Verlierer. Alles stammt aus gesammelten Daten von Yahoo Finance, Beträge nenne ich in Dollar. Das ist keine Anlageberatung, sondern Stoff zum Nachdenken.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_00.mp3",
+"hash": "dcfa16995422620b",
+"dur": 31.2
+}
+},
+{
+"name": "Die grössten Gewinner",
+"say": "Zuerst die grössten Gewinner. Das sind Aktien, deren Kurs in den letzten drei Monaten am stärksten gestiegen ist.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_01.mp3",
+"hash": "3523a65efc3383a5",
+"dur": 8.3
+}
+},
+{
+"name": "Gewinner: Moderna",
+"sym": "MRNA",
+"say": "Zur Aktie Moderna. Moderna kostet im Moment zweihundertachtundfünfzig Dollar und neununddreissig Cent. Der Kurs von Moderna veränderte sich im letzten Monat um minus drei Komma neun Prozent und in drei Monaten um plus neunzig Komma fünf Prozent. Neunzehn Analysten haben für Moderna ein durchschnittliches Kursziel von einhundertsechsundsechzig Dollar und siebenunddreissig Cent, das sind minus fünfunddreissig Komma sechs Prozent gegenüber dem aktuellen Kurs. Yahoo Finance meldete am siebten Dezember: Die US-Gesundheitsbehörde FDA krempelt im Vorfeld der Einreichung von Modernas Krebsimpfstoff die mRNA-Richtlinien um. Ein starker Anstieg kann auf echte Fortschritte hinweisen, aber nach so einem Lauf ist oft schon viel Erwartung im Kurs von Moderna enthalten. Das war Moderna.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_02.mp3",
+"hash": "88e53744b5e6d47f",
+"dur": 57.8
+}
+},
+{
+"name": "Gewinner: SharkNinja",
+"sym": "SN",
+"say": "Zur Aktie SharkNinja. SharkNinja kostet im Moment zweihundertvierundsechzig Dollar und dreiundzwanzig Cent. Der Kurs von SharkNinja veränderte sich im letzten Monat um plus fünfzehn Komma eins Prozent und in drei Monaten um plus sechsundfünfzig Komma eins Prozent. Vierzehn Analysten haben für SharkNinja ein durchschnittliches Kursziel von zweihundertzweiundfünfzig Dollar und acht Cent, das sind minus vier Komma sechs Prozent gegenüber dem aktuellen Kurs. Yahoo Finance meldete am vierten Dezember, warum SharkNinja seit dem letzten Quartalsbericht um achtzehn Komma acht Prozent gestiegen ist. Ein starker Anstieg kann auf echte Fortschritte hinweisen, aber nach so einem Lauf ist oft schon viel Erwartung im Kurs von SharkNinja enthalten. Das war SharkNinja.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_03.mp3",
+"hash": "44f09e6c9aa7442e",
+"dur": 56.5
+}
+},
+{
+"name": "Andere Aktien mit Chancen",
+"say": "Jetzt Andere Aktien mit Chancen. Bedingung: mindestens acht Analysten, ein durchschnittliches Kursziel mindestens dreissig Prozent über dem Kurs, und eine frische Meldung zu einem Produkt, einem Partner oder einem Auftrag. Das ist keine Kaufempfehlung.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_04.mp3",
+"hash": "89cd21b9f087f2cc",
+"dur": 18.1
+}
+},
+{
+"name": "Chance: Oracle",
+"sym": "ORCL",
+"say": "Zur Aktie Oracle. Oracle kostet im Moment vierundneunzig Dollar und achtzig Cent. Der Kurs von Oracle veränderte sich im letzten Monat um minus zwanzig Komma neun Prozent und in drei Monaten um minus einundvierzig Komma drei Prozent. Vierzig Analysten haben für Oracle ein durchschnittliches Kursziel von zweihundertsechsunddreissig Dollar und achtzehn Cent, das sind plus einhundertneunundvierzig Komma eins Prozent gegenüber dem aktuellen Kurs. Yahoo Finance meldete am siebten Dezember, dass SpaceX einen KI-Deal im Wert von einundfünfzig Milliarden Dollar finalisiert hat, was eine grosse und teure Wette darauf ist, dass die heutige Technologie auch in fünf Jahren noch wertvoll sein wird. Das Kursziel ist ein Durchschnitt der Analysten und keine Garantie; die genaue Begründung für Oracle steht nicht in den Daten. Das war Oracle.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_05.mp3",
+"hash": "7a709b4a7c93537a",
+"dur": 59.4
+}
+},
+{
+"name": "Chance: Super Micro Computer",
+"sym": "SMCI",
+"say": "Zur Aktie Super Micro Computer. Super Micro Computer kostet im Moment dreiundzwanzig Dollar und acht Cent. Der Kurs von Super Micro Computer veränderte sich im letzten Monat um minus neunzehn Komma drei Prozent und in drei Monaten um minus vierzig Komma sieben Prozent. Fünfzehn Analysten haben für Super Micro Computer ein durchschnittliches Kursziel von dreiundvierzig Dollar und sechzig Cent, das sind plus achtundachtzig Komma neun Prozent gegenüber dem aktuellen Kurs. Yahoo Finance meldete am fünften Dezember, dass die Aktie von Super Micro Computer vor der Einführung von Dense Storage und vor Compliance-Fragen steht. Das Kursziel ist ein Durchschnitt der Analysten und keine Garantie; die genaue Begründung für Super Micro Computer steht nicht in den Daten. Das war Super Micro Computer.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_06.mp3",
+"hash": "38c78ec2a4b09aa7",
+"dur": 58.3
+}
+},
+{
+"name": "Chance: Lam Research",
+"sym": "LRCX",
+"say": "Zur Aktie Lam Research. Lam Research kostet im Moment einhundertneunzig Dollar und zweiundvierzig Cent. Der Kurs von Lam Research veränderte sich im letzten Monat um minus vierzehn Prozent und in drei Monaten um minus neununddreissig Komma sieben Prozent. Dreissig Analysten haben für Lam Research ein durchschnittliches Kursziel von dreihundertsiebenundfünfzig Dollar und vierzig Cent, das sind plus siebenundachtzig Komma sieben Prozent gegenüber dem aktuellen Kurs. Yahoo Finance meldete am sechsten Dezember laut SemiAnalysis, dass mittlerweile über die Hälfte der Low-NA-EUV-Aufträge von ASML aus dem Bereich DRAM stammen, was ASML eng an den Speichermarkt bindet. Das Kursziel ist ein Durchschnitt der Analysten und keine Garantie; die genaue Begründung für Lam Research steht nicht in den Daten. Das war Lam Research.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_07.mp3",
+"hash": "daed2da4097da8e1",
+"dur": 59.3
+}
+},
+{
+"name": "Schlecht bewertete Aktien",
+"say": "Nun zu schlecht bewerteten Aktien. Hier haben Banken ihre Empfehlung gesenkt, oder das durchschnittliche Kursziel liegt unter dem aktuellen Kurs.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_08.mp3",
+"hash": "4bf83ee86411fcdb",
+"dur": 10.8
+}
+},
+{
+"name": "Schlecht bewertet: The Clorox",
+"sym": "CLX",
+"say": "Zur Aktie The Clorox. The Clorox kostet im Moment einhundertdreizehn Dollar und siebenundsechzig Cent. Der Kurs von The Clorox veränderte sich im letzten Monat um plus sieben Komma sieben Prozent und in drei Monaten um plus sechsundzwanzig Komma acht Prozent. Sechzehn Analysten haben für The Clorox ein durchschnittliches Kursziel von siebenundneunzig Dollar und vierundneunzig Cent, das sind minus dreizehn Komma acht Prozent gegenüber dem aktuellen Kurs. Abstufungen zeigen, dass Fachleute vorsichtiger werden; ob sie bei The Clorox recht behalten, ist offen. Das war The Clorox.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_09.mp3",
+"hash": "c37fd29bbfa2702e",
+"dur": 42.9
+}
+},
+{
+"name": "Schlecht bewertet: HP",
+"sym": "HPQ",
+"say": "Zur Aktie HP. HP kostet im Moment einunddreissig Dollar und dreiundzwanzig Cent. Der Kurs von HP veränderte sich im letzten Monat um plus zehn Komma fünf Prozent und in drei Monaten um minus drei Komma sechs Prozent. Siebzehn Analysten haben für HP ein durchschnittliches Kursziel von siebenundzwanzig Dollar und fünfundfünfzig Cent, das sind minus elf Komma acht Prozent gegenüber dem aktuellen Kurs. Bei den letzten Quartalszahlen meldete HP einen Gewinn je Aktie von null Dollar und dreiundachtzig Cent, erwartet waren null Dollar und vierundsiebzig Cent. Yahoo Finance meldete am vierten Dezember, dass HP im Jahr 2027 mit sinkenden PC-Auslieferungen rechnet, aber auf KI setzt, um das Umsatzwachstum voranzutreiben. Abstufungen zeigen, dass Fachleute vorsichtiger werden; ob sie bei HP recht behalten, ist offen. Das war HP.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_10.mp3",
+"hash": "836444904e13e0dc",
+"dur": 64.6
+}
+},
+{
+"name": "Grosse Verlierer",
+"say": "Zum Schluss die grossen Verlierer. Das sind Aktien, die im letzten Monat am stärksten gefallen sind.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_11.mp3",
+"hash": "ff26c6de6f640649",
+"dur": 7.8
+}
+},
+{
+"name": "Verlierer: Williams-Sonoma",
+"sym": "WSM",
+"say": "Zur Aktie Williams-Sonoma. Williams-Sonoma kostet im Moment einhundertachtundachtzig Dollar und achtundneunzig Cent. Der Kurs von Williams-Sonoma veränderte sich im letzten Monat um minus siebenundzwanzig Komma acht Prozent und in drei Monaten um minus sechzehn Komma neun Prozent. Einundzwanzig Analysten haben für Williams-Sonoma ein durchschnittliches Kursziel von zweihundertsiebenundvierzig Dollar und fünfundneunzig Cent, das sind plus einunddreissig Komma zwei Prozent gegenüber dem aktuellen Kurs. Bei den letzten Quartalszahlen meldete Williams-Sonoma einen Gewinn je Aktie von zwei Dollar und achtunddreissig Cent, erwartet waren zwei Dollar und einundzwanzig Cent. Yahoo Finance meldete am siebten Dezember, dass Williams-Sonoma innerhalb eines Monats um sechsundzwanzig Prozent eingebrochen ist, und diskutierte, ob man die Aktie kaufen, verkaufen oder halten sollte. Ein grosser Kursverlust kann eine Warnung sein oder eine Übertreibung; bei Williams-Sonoma lohnt sich ein genauer Blick auf die Gründe. Das war Williams-Sonoma.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_12.mp3",
+"hash": "42f334b2c29b622c",
+"dur": 72.2
+}
+},
+{
+"name": "Verlierer: Coinbase Global",
+"sym": "COIN",
+"say": "Zur Aktie Coinbase Global. Coinbase Global kostet im Moment achtundneunzig Dollar und fünfundfünfzig Cent. Der Kurs von Coinbase Global veränderte sich im letzten Monat um minus siebenundzwanzig Komma sechs Prozent und in drei Monaten um minus dreiundvierzig Komma sechs Prozent. Sechsunddreissig Analysten haben für Coinbase Global ein durchschnittliches Kursziel von einhundertzweiundachtzig Dollar und einundzwanzig Cent, das sind plus vierundachtzig Komma neun Prozent gegenüber dem aktuellen Kurs. Yahoo Finance meldete am siebten Dezember, dass ein börsennotiertes Unternehmen sein Bitcoin-Engagement reduziert hat, um Coinbase zurückzuzahlen. Ein grosser Kursverlust kann eine Warnung sein oder eine Übertreibung; bei Coinbase Global lohnt sich ein genauer Blick auf die Gründe. Das war Coinbase Global.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_13.mp3",
+"hash": "57273f6ce65d758a",
+"dur": 57.5
+}
+},
+{
+"name": "Begriff: Volatilität",
+"say": "Zum Lernen, der Begriff: Volatilität. Volatilität beschreibt, wie stark ein Kurs schwankt. Eine volatile Aktie kann an einem Tag zehn Prozent steigen oder fallen. Mehr Schwankung heisst mehr Chance, aber auch mehr Risiko.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_14.mp3",
+"hash": "d4e9c5bf1b968154",
+"dur": 18.6
+}
+},
+{
+"name": "Schluss",
+"say": "Das war Zum Nachdenken vom Aktien-Radar. Die Listen findest du in der App auf der Seite Entdecken, den ganzen Text über den Knopf Als Text. Denk daran: Das ist keine Anlageberatung. Bis zum nächsten Mal.",
+"audio": {
+"file": "nachdenken/n-2026-12-08-t_15.mp3",
+"hash": "c0eb227ac2742f5b",
+"dur": 16.4
+}
+}
+],
+"dur": 639.7,
+"full": {
+"file": "nachdenken/n-2026-12-08-t_full.mp3",
+"dur": 639.6,
+"marks": [
+[
+0,
+0.0
+],
+[
+1,
+31.2
+],
+[
+2,
+39.5
+],
+[
+3,
+97.3
+],
+[
+4,
+153.8
+],
+[
+5,
+171.9
+],
+[
+6,
+231.3
+],
+[
+7,
+289.6
+],
+[
+8,
+348.9
+],
+[
+9,
+359.7
+],
+[
+10,
+402.6
+],
+[
+11,
+467.2
+],
+[
+12,
+475.0
+],
+[
+13,
+547.2
+],
+[
+14,
+604.7
+],
+[
+15,
+623.3
+]
+]
+}
+},
+{
 "id": "n-2026-12-05-w",
 "kind": "woche",
 "show": "ent",
@@ -3054,245 +3289,10 @@
 ]
 ]
 }
-},
-{
-"id": "n-2026-11-18-t",
-"kind": "tag",
-"show": "ent",
-"date": "2026-11-18",
-"title": "Zum Nachdenken, Mittwoch, achtzehnten November",
-"generated_at": "2026-11-18T21:08:25Z",
-"writer": "Vorlage aus den Daten, Redakteur-KI (Gemini Gratis-Kontingent) mit Faktencheck",
-"chapters": [
-{
-"name": "Begrüssung",
-"say": "Willkommen zu Zum Nachdenken vom Aktien-Radar, heute Mittwoch, achtzehnten November. Hier geht es nicht um deine eigenen Aktien, sondern um auffällige Aktien ausserhalb deiner Liste: die grössten Gewinner, Aktien mit grossem Potenzial laut vielen Analysten, schlecht bewertete Aktien und grosse Verlierer. Alles stammt aus gesammelten Daten von Yahoo Finance, Beträge nenne ich in Dollar. Das ist keine Anlageberatung, sondern Stoff zum Nachdenken.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_00.mp3",
-"hash": "2026e763c37cbb43",
-"dur": 31.5
-}
-},
-{
-"name": "Die grössten Gewinner",
-"say": "Zuerst die grössten Gewinner. Das sind Aktien, deren Kurs in den letzten drei Monaten am stärksten gestiegen ist.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_01.mp3",
-"hash": "3523a65efc3383a5",
-"dur": 8.3
-}
-},
-{
-"name": "Gewinner: Okta",
-"sym": "OKTA",
-"say": "Zur Aktie Okta. Okta kostet im Moment einhundertvierundneunzig Dollar und vierundneunzig Cent. Der Kurs von Okta veränderte sich im letzten Monat um plus null Komma fünf Prozent und in drei Monaten um plus vierundvierzig Komma vier Prozent. Dreiundvierzig Analysten haben für Okta ein durchschnittliches Kursziel von zweihundertvierzehn Dollar und zweiundsiebzig Cent, das sind plus neun Komma neun Prozent gegenüber dem aktuellen Kurs. Yahoo Finance meldete am achtzehnten November, dass Palo Alto um sieben Prozent und Okta um elf Prozent gestiegen sind, während der Chef des Heimatschutzministeriums vor einer schweren Cyber-Bedrohung gewarnt hat. Ein starker Anstieg kann auf echte Fortschritte hinweisen, aber nach so einem Lauf ist oft schon viel Erwartung im Kurs von Okta enthalten. Das war Okta.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_02.mp3",
-"hash": "9c9b6fec5a7ced92",
-"dur": 57.7
-}
-},
-{
-"name": "Gewinner: Moderna",
-"sym": "MRNA",
-"say": "Zur Aktie Moderna. Moderna kostet im Moment einhundertsiebenundneunzig Dollar und vier Cent. Der Kurs von Moderna veränderte sich im letzten Monat um minus achtzehn Komma sechs Prozent und in drei Monaten um plus fünfunddreissig Komma sieben Prozent. Neunzehn Analysten haben für Moderna ein durchschnittliches Kursziel von einhundertfünfundsechzig Dollar und zweiunddreissig Cent, das sind minus sechzehn Komma fünf Prozent gegenüber dem aktuellen Kurs. Bei den letzten Quartalszahlen meldete Moderna einen Gewinn je Aktie von null Dollar und achtunddreissig Cent, erwartet waren minus ein Dollar und fünfundzwanzig Cent. Yahoo Finance meldete am achtzehnten November Berichte zum globalen Markt für medizinische Gegenmassnahmen bis 2030 unter anderem mit Moderna. Ein starker Anstieg kann auf echte Fortschritte hinweisen, aber nach so einem Lauf ist oft schon viel Erwartung im Kurs von Moderna enthalten. Das war Moderna.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_03.mp3",
-"hash": "6dec6b0860eefdf3",
-"dur": 67.6
-}
-},
-{
-"name": "Andere Aktien mit Chancen",
-"say": "Jetzt Andere Aktien mit Chancen. Bedingung: mindestens acht Analysten, ein durchschnittliches Kursziel mindestens dreissig Prozent über dem Kurs, und eine frische Meldung zu einem Produkt, einem Partner oder einem Auftrag. Das ist keine Kaufempfehlung.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_04.mp3",
-"hash": "89cd21b9f087f2cc",
-"dur": 18.1
-}
-},
-{
-"name": "Chance: Oracle",
-"sym": "ORCL",
-"say": "Zur Aktie Oracle. Oracle kostet im Moment einhundertdreizehn Dollar und achtzig Cent. Der Kurs von Oracle veränderte sich im letzten Monat um minus dreizehn Komma zwei Prozent und in drei Monaten um minus zweiundzwanzig Komma drei Prozent. Vierzig Analysten haben für Oracle ein durchschnittliches Kursziel von zweihundertsechsunddreissig Dollar und achtzehn Cent, das sind plus einhundertsieben Komma eins Prozent gegenüber dem aktuellen Kurs. Die Bank Stephens und Company hat Oracle hochgestuft, mit der neuen Empfehlung Übergewichten. Yahoo Finance meldete am achtzehnten November einen Marktbericht zum Bereich Asset Tracking und künstliche Intelligenz bis 2030, in dem unter anderem Oracle genannt wird. Das Kursziel ist ein Durchschnitt der Analysten und keine Garantie; die genaue Begründung für Oracle steht nicht in den Daten. Das war Oracle.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_05.mp3",
-"hash": "f66ed7fbeb1c1275",
-"dur": 62.3
-}
-},
-{
-"name": "Chance: Lumentum",
-"sym": "LITE",
-"say": "Zur Aktie Lumentum. Lumentum kostet im Moment fünfhunderteinundfünfzig Dollar und einundfünfzig Cent. Der Kurs von Lumentum veränderte sich im letzten Monat um minus dreiunddreissig Prozent und in drei Monaten um minus sechsunddreissig Komma fünf Prozent. Fünfundzwanzig Analysten haben für Lumentum ein durchschnittliches Kursziel von eintausendvierundsechzig Dollar und fünfundsiebzig Cent, das sind plus zweiundneunzig Komma fünf Prozent gegenüber dem aktuellen Kurs. Die Bank B. Riley Securities hat Lumentum abgestuft, mit der neuen Empfehlung Neutral. Bei den letzten Quartalszahlen meldete Lumentum einen Gewinn je Aktie von vier Dollar und siebenundfünfzig Cent, erwartet waren vier Dollar und zweiundzwanzig Cent. Yahoo Finance meldete am achtzehnten November Berichte zur Einschätzung von Needham zu Lumentum. Das Kursziel ist ein Durchschnitt der Analysten und keine Garantie; die genaue Begründung für Lumentum steht nicht in den Daten. Das war Lumentum.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_06.mp3",
-"hash": "9da42fdf186a182d",
-"dur": 69.3
-}
-},
-{
-"name": "Chance: Axon Enterprise",
-"sym": "AXON",
-"say": "Zur Aktie Axon Enterprise. Axon Enterprise kostet im Moment dreihunderteins Dollar und eins Cent. Der Kurs von Axon Enterprise veränderte sich im letzten Monat um minus dreiundzwanzig Komma drei Prozent und in drei Monaten um minus zweiundfünfzig Prozent. Neunzehn Analysten haben für Axon Enterprise ein durchschnittliches Kursziel von fünfhunderteinundvierzig Dollar und zweiunddreissig Cent, das sind plus achtzig Prozent gegenüber dem aktuellen Kurs. Bei den letzten Quartalszahlen meldete Axon Enterprise einen Gewinn je Aktie von ein Dollar und zweiundsiebzig Cent, erwartet waren ein Dollar und neunundachtzig Cent. Yahoo Finance meldete am siebzehnten November, dass Axon wegen verzögerter Bundeszuschüsse für Drohnen im Monat um einundzwanzig Prozent gesunken ist, was als reine Zeitfrage bezeichnet wurde. Das Kursziel ist ein Durchschnitt der Analysten und keine Garantie; die genaue Begründung für Axon Enterprise steht nicht in den Daten. Das war Axon Enterprise.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_07.mp3",
-"hash": "59977f1d5b7e4aa3",
-"dur": 72.0
-}
-},
-{
-"name": "Schlecht bewertete Aktien",
-"say": "Nun zu schlecht bewerteten Aktien. Hier haben Banken ihre Empfehlung gesenkt, oder das durchschnittliche Kursziel liegt unter dem aktuellen Kurs.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_08.mp3",
-"hash": "4bf83ee86411fcdb",
-"dur": 10.8
-}
-},
-{
-"name": "Schlecht bewertet: Fidelity National Information Services",
-"sym": "FIS",
-"say": "Zur Aktie Fidelity National Information Services. Fidelity National Information Services kostet im Moment sechsundzwanzig Dollar und einundachtzig Cent. Der Kurs von Fidelity National Information Services veränderte sich im letzten Monat um minus sechsundzwanzig Komma vier Prozent und in drei Monaten um minus fünfunddreissig Komma eins Prozent. Dreiundzwanzig Analysten haben für Fidelity National Information Services ein durchschnittliches Kursziel von fourunddreissig Dollar und siebzig Cent, das sind plus neunundzwanzig Komma zwei Prozent gegenüber dem aktuellen Kurs. Die Bank Argus Research hat Fidelity National Information Services mit Halten abgestuft. Die Bank RBC Capital hat Fidelity National Information Services mit Wie der Sektor abgestuft. Bei den letzten Quartalszahlen meldete Fidelity National Information Services einen Gewinn je Aktie von ein Dollar und einundsechzig Cent, erwartet waren ein Dollar und sechzig Cent. Yahoo Finance meldete am achtzehnten November Berichte zu einer Partnerschaft im Kassenbereich und weiteren Auszeichnungen. Abstufungen zeigen, dass Fachleute vorsichtiger werden; ob sie bei Fidelity National Information Services recht behalten, ist offen. Das war Fidelity National Information Services.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_09.mp3",
-"hash": "0b93e2413366adb2",
-"dur": 93.0
-}
-},
-{
-"name": "Schlecht bewertet: Reddit",
-"sym": "RDDT",
-"say": "Zur Aktie Reddit. Reddit kostet im Moment vierundneunzig Dollar und einunddreissig Cent. Der Kurs von Reddit veränderte sich im letzten Monat um minus neununddreissig Komma vier Prozent und in drei Monaten um minus achtunddreissig Komma fünf Prozent. Neunundzwanzig Analysten haben für Reddit ein durchschnittliches Kursziel von einhundertachtundvierzig Dollar und sechsundvierzig Cent, das sind plus sechsundfünfzig Komma neun Prozent gegenüber dem aktuellen Kurs. Die Bank Evercore ISI Group hat Reddit mit Im Rahmen abgestuft. Die Bank Loop Capital hat Reddit mit Halten abgestuft. Bei den letzten Quartalszahlen meldete Reddit einen Gewinn je Aktie von ein Dollar und vierzig Cent, erwartet waren ein Dollar und dreiunddreissig Cent. Yahoo Finance meldete am achtzehnten November, dass Reddit Massnahmen ergreift, um menschliche Daten in einem zunehmend von künstlicher Intelligenz geschriebenen Internet zu schützen. Abstufungen zeigen, dass Fachleute vorsichtiger werden; ob sie bei Reddit recht behalten, ist offen. Das war Reddit.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_10.mp3",
-"hash": "91d3419fa256c550",
-"dur": 74.2
-}
-},
-{
-"name": "Grosse Verlierer",
-"say": "Zum Schluss die grossen Verlierer. Das sind Aktien, die im letzten Monat am stärksten gefallen sind.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_11.mp3",
-"hash": "ff26c6de6f640649",
-"dur": 7.8
-}
-},
-{
-"name": "Verlierer: Sandisk",
-"sym": "SNDK",
-"say": "Zur Aktie Sandisk. Sandisk kostet im Moment siebenhundertvierundsiebzig Dollar und dreiundvierzig Cent. Der Kurs von Sandisk veränderte sich im letzten Monat um minus dreiundvierzig Komma drei Prozent und in drei Monaten um minus einundfünfzig Komma fünf Prozent. Vierundzwanzig Analysten haben für Sandisk ein durchschnittliches Kursziel von zweitausendsiebenundvierzig Dollar und achtunddreissig Cent, das sind plus einhundertzweiundsechzig Komma neun Prozent gegenüber dem aktuellen Kurs. Die Bank Fox Advisors hat Sandisk mit Marktgewichten abgestuft. Bei den letzten Quartalszahlen meldete Sandisk einen Gewinn je Aktie von neunundvierzig Dollar und einundfünfzig Cent, erwartet waren sechsundvierzig Dollar und einundvierzig Cent. Yahoo Finance meldete am achtzehnten November Berichte zu Gewinnüberraschungen und einem anstehenden Aktiensplit im Verhältnis acht zu eins. Ein grosser Kursverlust kann eine Warnung sein oder eine Übertreibung; bei Sandisk lohnt sich ein genauer Blick auf die Gründe. Das war Sandisk.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_12.mp3",
-"hash": "c457b8190fffeb1d",
-"dur": 72.7
-}
-},
-{
-"name": "Verlierer: Coinbase Global",
-"sym": "COIN",
-"say": "Zur Aktie Coinbase Global. Coinbase Global kostet im Moment einhundertzehn Dollar und achtundsechzig Cent. Der Kurs von Coinbase Global veränderte sich im letzten Monat um minus fünfunddreissig Komma zwei Prozent und in drei Monaten um minus vierzig Komma sechs Prozent. Vierunddreissig Analysten haben für Coinbase Global ein durchschnittliches Kursziel von einhundertfünfundneunzig Dollar, das sind plus fünfundsiebzig Komma neun Prozent gegenüber dem aktuellen Kurs. Die Bank Morgan Stanley hat Coinbase Global abgestuft, neue Empfehlung Untergewichten. Bei den letzten Quartalszahlen meldete Coinbase Global einen Gewinn je Aktie von zwei Dollar und einundfünfzig Cent, erwartet waren null Dollar und acht Cent. Yahoo Finance meldete am am achtzehnten November: Coinbase AI blocks vier Komma sieben Dollar million deepfake Elon Musk crypto scam. Ein grosser Kursverlust kann eine Warnung sein oder eine Übertreibung; bei Coinbase Global lohnt sich ein genauer Blick auf die Gründe. Das war Coinbase Global.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_13.mp3",
-"hash": "4f20f346b53e3972",
-"dur": 73.1
-}
-},
-{
-"name": "Begriff: Marge",
-"say": "Zum Lernen, der Begriff: Marge. Die Marge sagt, wie viel vom Umsatz als Gewinn übrig bleibt. Eine Marge von zwanzig Prozent heisst: von hundert Dollar Umsatz bleiben zwanzig Dollar Gewinn. Steigende Margen gelten als gutes Zeichen.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_14.mp3",
-"hash": "fa530c37fb130b73",
-"dur": 18.8
-}
-},
-{
-"name": "Schluss",
-"say": "Das war Zum Nachdenken vom Aktien-Radar. Die Listen findest du in der App auf der Seite Entdecken, den ganzen Text über den Knopf Als Text. Denk daran: Das ist keine Anlageberatung. Bis zum nächsten Mal.",
-"audio": {
-"file": "nachdenken/n-2026-11-18-t_15.mp3",
-"hash": "c0eb227ac2742f5b",
-"dur": 16.4
-}
 }
 ],
-"dur": 753.6,
-"full": {
-"file": "nachdenken/n-2026-11-18-t_full.mp3",
-"dur": 753.4,
-"marks": [
-[
-0,
-0.0
-],
-[
-1,
-31.5
-],
-[
-2,
-39.8
-],
-[
-3,
-97.5
-],
-[
-4,
-165.1
-],
-[
-5,
-183.2
-],
-[
-6,
-245.5
-],
-[
-7,
-314.8
-],
-[
-8,
-386.8
-],
-[
-9,
-397.6
-],
-[
-10,
-490.6
-],
-[
-11,
-564.8
-],
-[
-12,
-572.6
-],
-[
-13,
-645.3
-],
-[
-14,
-718.4
-],
-[
-15,
-737.2
-]
-]
-}
-}
-],
-"generated_at": "2026-12-05T19:05:22Z",
+"generated_at": "2026-12-08T02:49:55Z",
 "voice": "de-CH-LeniNeural",
 "source": "Yahoo Finance, SEC EDGAR, Schlagzeilen (Google News u.a.); Text: Gemini Gratis-Kontingent oder Vorlage",
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@0ffe88d02a0cbf44617c65fc9b51176f843614f3/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@3816d64524c0f7b5c8d215bb4a569e036bebf553/data/audio/"
 }
