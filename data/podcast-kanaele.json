@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T16:00:55Z",
+ "generated_at": "2026-12-08T05:28:33Z",
  "kanaele": [
   {
    "art": "podcast",
@@ -282,7 +282,7 @@
      "first_seen": "2026-12-07T15:53:29Z"
     }
    ],
-   "checked_at": "2026-12-07T15:53:29Z"
+   "checked_at": "2026-12-08T05:26:34Z"
   },
   {
    "art": "youtube",
@@ -297,12 +297,21 @@
    "added_at": "2026-12-07T16:00:34Z",
    "folgen": [
     {
+     "id": "e6327b3301",
+     "titel": "Why Tech's Biggest Companies Are Facing New Risks in 2027 | The Real Eisman Playbook Episode 87",
+     "datum": "2026-12-07T17:00:24Z",
+     "link": "https://www.youtube.com/watch?v=FwxsLl2OLIk",
+     "sum_link": "https://www.youtube.com/watch?v=FwxsLl2OLIk",
+     "dauer_s": 3085,
+     "first_seen": "2026-12-08T05:28:32Z"
+    },
+    {
      "id": "afeced602f",
      "titel": "OpenAI Growth Slows & What it Means to the Market | The Weekly Wrap",
      "datum": "2026-12-04T21:15:00Z",
      "link": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
      "sum_link": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
-     "dauer_s": 0,
+     "dauer_s": 1348,
      "first_seen": "2026-12-07T16:00:55Z"
     },
     {
@@ -311,7 +320,7 @@
      "datum": "2026-12-02T22:00:34Z",
      "link": "https://www.youtube.com/watch?v=eBJltAr3PjQ",
      "sum_link": "https://www.youtube.com/watch?v=eBJltAr3PjQ",
-     "dauer_s": 0,
+     "dauer_s": 2184,
      "first_seen": "2026-12-07T16:00:55Z"
     },
     {
@@ -320,7 +329,7 @@
      "datum": "2026-11-30T17:00:15Z",
      "link": "https://www.youtube.com/watch?v=EOV75zYMdmA",
      "sum_link": "https://www.youtube.com/watch?v=EOV75zYMdmA",
-     "dauer_s": 0,
+     "dauer_s": 2376,
      "first_seen": "2026-12-07T16:00:55Z"
     },
     {
@@ -329,7 +338,7 @@
      "datum": "2026-11-27T21:15:23Z",
      "link": "https://www.youtube.com/watch?v=CSjQp2vLXE8",
      "sum_link": "https://www.youtube.com/watch?v=CSjQp2vLXE8",
-     "dauer_s": 0,
+     "dauer_s": 1886,
      "first_seen": "2026-12-07T16:00:55Z"
     },
     {
@@ -338,7 +347,7 @@
      "datum": "2026-11-23T17:00:36Z",
      "link": "https://www.youtube.com/watch?v=cTZ_eF8GkjY",
      "sum_link": "https://www.youtube.com/watch?v=cTZ_eF8GkjY",
-     "dauer_s": 0,
+     "dauer_s": 2314,
      "first_seen": "2026-12-07T16:00:55Z"
     },
     {
@@ -347,7 +356,7 @@
      "datum": "2026-11-20T21:15:20Z",
      "link": "https://www.youtube.com/watch?v=FHStp8pVMMI",
      "sum_link": "https://www.youtube.com/watch?v=FHStp8pVMMI",
-     "dauer_s": 0,
+     "dauer_s": 1330,
      "first_seen": "2026-12-07T16:00:55Z"
     },
     {
@@ -356,7 +365,7 @@
      "datum": "2026-11-18T22:24:04Z",
      "link": "https://www.youtube.com/watch?v=9vu9gfv2G4M",
      "sum_link": "https://www.youtube.com/watch?v=9vu9gfv2G4M",
-     "dauer_s": 0,
+     "dauer_s": 1592,
      "first_seen": "2026-12-07T16:00:55Z"
     },
     {
@@ -365,7 +374,7 @@
      "datum": "2026-11-16T17:00:20Z",
      "link": "https://www.youtube.com/watch?v=wo07fmJw0Es",
      "sum_link": "https://www.youtube.com/watch?v=wo07fmJw0Es",
-     "dauer_s": 0,
+     "dauer_s": 3173,
      "first_seen": "2026-12-07T16:00:55Z"
     },
     {
@@ -421,18 +430,9 @@
      "sum_link": "https://www.youtube.com/watch?v=ZR5-znz_WcM",
      "dauer_s": 0,
      "first_seen": "2026-12-07T16:00:55Z"
-    },
-    {
-     "id": "3bee503e48",
-     "titel": "AI Narrative Switched, Debt Yields Spike | The Weekly Wrap",
-     "datum": "2026-10-23T20:15:05Z",
-     "link": "https://www.youtube.com/watch?v=qe9ePOlGdu4",
-     "sum_link": "https://www.youtube.com/watch?v=qe9ePOlGdu4",
-     "dauer_s": 0,
-     "first_seen": "2026-12-07T16:00:55Z"
     }
    ],
-   "checked_at": "2026-12-07T16:00:55Z"
+   "checked_at": "2026-12-08T05:28:32Z"
   }
  ]
 }
