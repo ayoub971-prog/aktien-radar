@@ -1,6 +1,200 @@
 {
 "episodes": [
 {
+"id": "2026-12-08-t",
+"kind": "tag",
+"date": "2026-12-08",
+"title": "Morgen-Sendung, Dienstag, achten Dezember",
+"generated_at": "2026-12-08T15:46:40Z",
+"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
+"chapters": [
+{
+"name": "Begrüssung",
+"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Dienstag, achten Dezember. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
+"audio": {
+"file": "sendung/2026-12-08-t_00.mp3",
+"hash": "7b0c505eac79a416",
+"dur": 29.4
+}
+},
+{
+"name": "Markt kurz",
+"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei minus einem Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Meta mit plus vier Prozent, Microsoft mit plus eins Komma neun Prozent, ZKB Gold ETF mit plus einem Prozent. Am schwächsten: Bloom Energy mit minus neun Komma vier Prozent, GE Vernova mit minus sechs Komma acht Prozent. Zum Thema Schweizer Börse meldet Cash: Borsa-Ticker: Das aktuelle Marktgeschehen im Überblick. Zum Thema Schweizer Börse meldet Finanz und Wirtschaft: SMI leicht im Minus – KI-Sorgen belasten, Swiss Life, Lonza und Novartis gefragt, Nestlé, Vontobel und Partners Group verlieren.",
+"audio": {
+"file": "sendung/2026-12-08-t_01.mp3",
+"hash": "2b12b1f8ee02aba9",
+"dur": 54.4
+}
+},
+{
+"name": "Nvidia",
+"sym": "NVDA",
+"say": "Zur Aktie Nvidia. Nvidia hat einige Super-Micro-Deals wegen Bedenken der Endbenutzer blockiert und den Chiphersteller OEMs nicht informiert, nachdem Megaspeed auf die schwarze Liste gesetzt wurde. Ausserdem wurde der Nvidia-Verwaltungsrat von einem Investor nach der Wiedereinstellung von Jensen Huang verklagt. Nvidia steht im Dezember unter Druck und sieht sich laut Berichten mit Buchhaltungsproblemen konfrontiert. Meine Einordnung aus diesen Meldungen: Sie könnten Nvidia eher schwächen. Das war Nvidia.",
+"audio": {
+"file": "sendung/2026-12-08-t_02.mp3",
+"hash": "515117cb87ef8cc4",
+"dur": 37.7
+}
+},
+{
+"name": "Microsoft",
+"sym": "MSFT",
+"say": "Zur Aktie Microsoft. Microsoft wurde zusammen mit Amazon von Reuters angewiesen, die Big-Tech-Gatekeeper-Regeln der EU einzuhalten. Gleichzeitig treibt Microsoft die globale Infrastruktur voran und kündigte die allgemeine Verfügbarkeit der Nordwolkenregion Taiwan an. Die steigende Nachfrage im gesamten Ausbau der KI-Infrastruktur für Unternehmen stärkt Microsoft Corp. Das war Microsoft.",
+"audio": {
+"file": "sendung/2026-12-08-t_03.mp3",
+"hash": "35fdf6b772bb207b",
+"dur": 31.1
+}
+},
+{
+"name": "Meta",
+"sym": "META",
+"say": "Zur Aktie Meta. Meta Platforms hat den Muse AI Agent in der EU eingeführt, was zu einem Kursanstieg der Meta-Aktie beigetragen hat. Ausserdem hat Meta Platforms die Einführung von Scam Alert auf WhatsApp angekündigt. KI-gestütztes Anzeigen-Targeting ermöglicht ausserdem eine Umsatzbeschleunigung für Meta-Plattformen. Meine Einordnung aus diesen Meldungen: Sie könnten Meta eher stärken. Das war Meta.",
+"audio": {
+"file": "sendung/2026-12-08-t_04.mp3",
+"hash": "d1d1f4e26d402e05",
+"dur": 32.2
+}
+},
+{
+"name": "Amazon",
+"sym": "AMZN",
+"say": "Zur Aktie Amazon. Amazon und Microsoft wurden angewiesen, die Big-Tech-Gatekeeper-Regeln der EU einzuhalten. Amazon wird zudem befürwortet, das grösste Rechenzentrum Grossbritanniens in Teesside zu bauen. Das AWS-Wachstum und das Ergo-KI-Modell rechtfertigen laut Analysen massive Ausgaben von Amazon. Meine Einordnung aus diesen Meldungen: Sie könnten Amazon eher stärken. Das war Amazon.",
+"audio": {
+"file": "sendung/2026-12-08-t_05.mp3",
+"hash": "a025da210b908fac",
+"dur": 31.3
+}
+},
+{
+"name": "Broadcom",
+"sym": "AVGO",
+"say": "Zur Aktie Broadcom. Broadcom steht im Fokus von wichtigen Gewinnberichten und Quartalszahlen. Die Aktie von Broadcom geriet zuletzt im Zuge eines generellen Ausverkaufs von KI-Chips und fallender Chip-Aktien unter Druck. Konkrete neue Produkt- oder Auftragsmeldungen zu Broadcom liegen in den aktuellen Schlagzeilen nicht vor. Ob das Broadcom stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Broadcom.",
+"audio": {
+"file": "sendung/2026-12-08-t_06.mp3",
+"hash": "d6a45c0cbaa8b951",
+"dur": 32.0
+}
+},
+{
+"name": "Samsung Electronics",
+"sym": "005930.KS",
+"say": "Zur Aktie Samsung Electronics. Samsung steht laut Berichten kurz vor einer fünfzehn-Milliarden-Dollar-Übernahme von Modexus. Zudem verzeichnet Shenzhen Camsense steigende Aktien aufgrund der Sicherung von Sensoraufträgen von Samsung. Samsung-Aktien fielen zeitweise, da Nervosität bei der Einreichung von Nvidia-Anmeldungen die Chiphersteller in Mitleidenschaft zieht. Meine Einordnung aus diesen Meldungen: Sie könnten Samsung Electronics eher stärken. Das war Samsung Electronics.",
+"audio": {
+"file": "sendung/2026-12-08-t_07.mp3",
+"hash": "453a9738a4bbb3d5",
+"dur": 36.5
+}
+},
+{
+"name": "IBM",
+"sym": "IBM",
+"say": "Zur Aktie IBM. IBM profitiert laut Analysen vom Wettlauf um mehr Verschlüsselung und könnte einer der grossten Gewinner bei der Umstellung auf neue Verschlüsselung sein. IBM wird zudem in Marktprognosen für den Bereich Kunstliche Intelligenz als Service sowie fur KI-GPU-Orchestrierungsplattformen als wichtiger Akteur genannt. Meine Einordnung aus diesen Meldungen: Sie könnten IBM eher starken. Das war IBM.",
+"audio": {
+"file": "sendung/2026-12-08-t_08.mp3",
+"hash": "0e09ed14ef6caa9f",
+"dur": 31.8
+}
+},
+{
+"name": "GE Vernova",
+"sym": "GEV",
+"say": "Zur Aktie GE Vernova. GE Vernova hat sich einen Vertrag zur Unterstützung einer zuverlässigen Stromversorgung für Neufundland und Labrador gesichert. Die Aktien von GE Vernova fielen jedoch, da JPMorgan eine Herabstufung vornahm und auf Spitzenstrombestellungen hinwies. Die Meldungen zu GE Vernova zeigen sowohl einen konkreten Auftrag als auch Gegenwind durch Analysten. Ob das GE Vernova starkt oder schwächt, ist aus den Meldungen noch unklar. Das war GE Vernova.",
+"audio": {
+"file": "sendung/2026-12-08-t_09.mp3",
+"hash": "3f74cfa7624a1380",
+"dur": 36.6
+}
+},
+{
+"name": "Quartalszahlen diese Woche",
+"say": "Quartalszahlen diese Woche. Diese Firmen aus deiner Liste melden ihre Quartalszahlen. Zur Aktie Broadcom: Zahlen Mittwoch, am neunten Dezember. Die Analysten erwarten im Schnitt einen Gewinn je Aktie von drei Dollar und dreiundachtzig Cent. Beim Umsatz erwarten sie rund vierunddreissig Komma neun Milliarden Dollar.",
+"audio": {
+"file": "sendung/2026-12-08-t_10.mp3",
+"hash": "e0c5b66ebec43476",
+"dur": 24.6
+}
+},
+{
+"name": "Begriff: Marktkapitalisierung",
+"say": "Zum Lernen, der Begriff des Tages: Marktkapitalisierung. Die Marktkapitalisierung ist der Börsenwert einer Firma: Aktienkurs mal Zahl der Aktien. Sie zeigt, wie gross eine Firma an der Börse ist, nicht wie viel sie verdient.",
+"audio": {
+"file": "sendung/2026-12-08-t_11.mp3",
+"hash": "fd2d7e9460f7ac4a",
+"dur": 17.6
+}
+},
+{
+"name": "Schluss",
+"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
+"audio": {
+"file": "sendung/2026-12-08-t_12.mp3",
+"hash": "cc4bc23e3e69d9dd",
+"dur": 11.5
+}
+}
+],
+"dur": 406.7,
+"full": {
+"file": "sendung/2026-12-08-t_full.mp3",
+"dur": 406.8,
+"marks": [
+[
+0,
+0.0
+],
+[
+1,
+29.4
+],
+[
+2,
+83.8
+],
+[
+3,
+121.5
+],
+[
+4,
+152.6
+],
+[
+5,
+184.8
+],
+[
+6,
+216.1
+],
+[
+7,
+248.1
+],
+[
+8,
+284.6
+],
+[
+9,
+316.4
+],
+[
+10,
+353.0
+],
+[
+11,
+377.6
+],
+[
+12,
+395.2
+]
+]
+}
+},
+{
 "id": "2026-12-07-t",
 "kind": "tag",
 "date": "2026-12-07",
@@ -2566,204 +2760,10 @@
 ]
 ]
 }
-},
-{
-"id": "2026-11-20-t",
-"kind": "tag",
-"date": "2026-11-20",
-"title": "Morgen-Sendung, Freitag, zwanzigsten November",
-"generated_at": "2026-11-20T13:25:43Z",
-"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
-"chapters": [
-{
-"name": "Begrüssung",
-"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Freitag, zwanzigsten November. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
-"audio": {
-"file": "sendung/2026-11-20-t_00.mp3",
-"hash": "ac8982acc70371b7",
-"dur": 29.8
-}
-},
-{
-"name": "Markt kurz",
-"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei minus zwei Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Intel mit plus eins Komma neun Prozent, Seagate Technology mit plus eins Komma eins Prozent, SoftBank mit plus eins Komma eins Prozent. Am schwächsten: Samsung Electronics mit minus sieben Prozent, Marvell mit minus vier Komma neun Prozent. Zum Thema Exportkontrollen meldet Forbes Middle East: AMD-Aktien fallen, nachdem Leerverkäufer sagen, dass es ein eigenes China-Problem gibt. Zum Thema Schweizer Börse meldet Cash: Börsen-Ticker: SMI im roten Bereich.",
-"audio": {
-"file": "sendung/2026-11-20-t_01.mp3",
-"hash": "f2d8531a366348ec",
-"dur": 50.0
-}
-},
-{
-"name": "Microsoft",
-"sym": "MSFT",
-"say": "Zur Aktie Microsoft. Es gibt Neuigkeiten zu einem Packaging-Deal zwischen Microsoft und Intel Foundry. Ausserdem fuehrt InstaLILY das Produkt Lily for Sales auf Microsoft Dynamics dreihundertfünfundsechzig ein, wo Verkäufer und KI-Agenten in Gemeinschaftsräumen zusammenarbeiten. Der CEO von Microsoft hat zudem erklaert, warum das Unternehmen Mitarbeiter zur Kündigung aufgefordert hat. Ob das Microsoft stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Microsoft.",
-"audio": {
-"file": "sendung/2026-11-20-t_02.mp3",
-"hash": "7c3b172a5809355e",
-"dur": 38.4
-}
-},
-{
-"name": "Nvidia",
-"sym": "NVDA",
-"say": "Zur Aktie Nvidia. Nvidia plant Berichten zufolge einen fünfhundert-Millionen-Dollar-Deal, der die Reaktion seiner KI verändern könnte. Gleichzeitig gibt es Ermittlungen und Berichte über den Einfluss des Unternehmens auf eine Untersuchung zu Megaspeed. Die Nvidia Aktie rutschte nach einem Rekordgewinn ab. Ob das Nvidia stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Nvidia.",
-"audio": {
-"file": "sendung/2026-11-20-t_03.mp3",
-"hash": "f1fa70ac0da70bbf",
-"dur": 29.1
-}
-},
-{
-"name": "UBS",
-"sym": "UBSG.SW",
-"say": "Zur Aktie UBS. Die UBS hat die Aktienbewertung von Bill.com im Zusammenhang mit einer Übernahmevereinbarung herabgestuft. Zudem hat die UBS eine Kaufempfehlung für die StandardAero-Aktie nach einer Werksbesichtigung bekräftigt. Die UBS äusserte sich ausserdem zu den strategischen Investitionen von Lowe. Ob das UBS stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war UBS.",
-"audio": {
-"file": "sendung/2026-11-20-t_04.mp3",
-"hash": "64316bbca3e73618",
-"dur": 30.6
-}
-},
-{
-"name": "Meta",
-"sym": "META",
-"say": "Zur Aktie Meta. Meta bewertet das Netto-Null-Ziel für das Jahr 2030 neu, da der Ausbau der KI die Versorgung mit sauberer Energie belastet. Der neue KI-Agent von Meta wirft zudem ernsthafte Datenschutzfragen auf. Accenture hat einen Plan zum Abbau von Meta-bezogenen Stellen gestartet. Meine Einordnung aus diesen Meldungen: Sie könnten Meta eher schwächen. Das war Meta.",
-"audio": {
-"file": "sendung/2026-11-20-t_05.mp3",
-"hash": "ed2072110dd384de",
-"dur": 30.9
-}
-},
-{
-"name": "Intel",
-"sym": "INTC",
-"say": "Zur Aktie Intel. Ein Chip-Durchbruch hat der Intel-Aktie neue Impulse gegeben. In diesem Zusammenhang gibt es einen Packaging-Deal zwischen Microsoft und Intel Foundry. Beobachter diskutieren, was dieser Chip-Durchbruch für die Intel Aktie bedeutet. Meine Einordnung aus diesen Meldungen: Sie könnten Intel eher stärken. Das war Intel.",
-"audio": {
-"file": "sendung/2026-11-20-t_06.mp3",
-"hash": "583a2e110fa87ae5",
-"dur": 25.8
-}
-},
-{
-"name": "Taiwan Semiconductor",
-"sym": "TSM",
-"say": "Zur Aktie Taiwan Semiconductor. TSMC verschärft die Beschränkungen für chinesische Chipdesigner als Reaktion auf neue US-Vorschriften und US-Exportregeln. Zudem stoppt TSMC vorgezogene Chipbestellungen chinesischer Designer in Taiwan. Diese Massnahmen hängen mit der Produktion von KI-Chips zusammen. Ob das Taiwan Semiconductor stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Taiwan Semiconductor.",
-"audio": {
-"file": "sendung/2026-11-20-t_07.mp3",
-"hash": "58623ff73f776883",
-"dur": 33.9
-}
-},
-{
-"name": "Micron",
-"sym": "MU",
-"say": "Zur Aktie Micron. Der Micron CEO hat eine deutliche Botschaft an Käufer von Speicherchips gerichtet. Ausserdem sind fünfundsiebzig Prozent der Kapazität für das Jahr 2027 ausverkauft, und das Unternehmen verzeichnet einen grossen Auftragsbestand. Purpose Investments hat zudem einen Purpose Micron Yield Shares ETF eingeführt. Meine Einordnung aus diesen Meldungen: Sie könnten Micron eher stärken. Das war Micron.",
-"audio": {
-"file": "sendung/2026-11-20-t_08.mp3",
-"hash": "a335050f8d7e262b",
-"dur": 34.8
-}
-},
-{
-"name": "Amazon",
-"sym": "AMZN",
-"say": "Zur Aktie Amazon gibt es neue Meldungen. Amazon investiert Milliarden mit Fokus auf Indien, James Bond und Logistik. Ausserdem hat Pixalate eine 4D Invalid Traffic Blockierung im RTB Fabric von Amazon Web Services eingeführt. Zudem wurde bekannt, dass Blue Owl fünfhundertdreizehn Millionen Dollar zur Finanzierung eines Amazon-Rechenzentrums nutzt. Diese Entwicklungen sind für die Aktie von Bedeutung, da sie Einblicke in strategische Investitionen und technologische Erweiterungen geben. Das war Amazon.",
-"audio": {
-"file": "sendung/2026-11-20-t_09.mp3",
-"hash": "bfbc2b59bfa099fa",
-"dur": 39.5
-}
-},
-{
-"name": "Quartalszahlen diese Woche",
-"say": "Kommen wir zu den Quartalszahlen dieser Woche. In diesem Zeitraum sind für deine Aktien keine Quartalszahlen angekündigt.",
-"audio": {
-"file": "sendung/2026-11-20-t_10.mp3",
-"hash": "bbc2dd8fc222fb2b",
-"dur": 9.4
-}
-},
-{
-"name": "Begriff: Umsatz",
-"say": "Zum Lernen, der Begriff des Tages: Umsatz. Der Umsatz ist alles Geld, das eine Firma mit ihren Produkten einnimmt, bevor Kosten abgezogen werden. Wächst der Umsatz schnell, verkauft die Firma mehr. Ob sie damit auch Geld verdient, zeigt erst der Gewinn.",
-"audio": {
-"file": "sendung/2026-11-20-t_11.mp3",
-"hash": "0efcf82133716178",
-"dur": 19.9
-}
-},
-{
-"name": "Schluss",
-"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
-"audio": {
-"file": "sendung/2026-11-20-t_12.mp3",
-"hash": "cc4bc23e3e69d9dd",
-"dur": 11.5
-}
 }
 ],
-"dur": 383.6,
-"full": {
-"file": "sendung/2026-11-20-t_full.mp3",
-"dur": 383.5,
-"marks": [
-[
-0,
-0.0
-],
-[
-1,
-29.8
-],
-[
-2,
-79.8
-],
-[
-3,
-118.2
-],
-[
-4,
-147.3
-],
-[
-5,
-177.9
-],
-[
-6,
-208.8
-],
-[
-7,
-234.6
-],
-[
-8,
-268.5
-],
-[
-9,
-303.3
-],
-[
-10,
-342.8
-],
-[
-11,
-352.2
-],
-[
-12,
-372.1
-]
-]
-}
-}
-],
-"generated_at": "2026-12-07T16:05:27Z",
+"generated_at": "2026-12-08T15:46:40Z",
 "voice": "de-CH-LeniNeural",
 "source": "Yahoo Finance, SEC EDGAR, Schlagzeilen (Google News u.a.); Text: Gemini Gratis-Kontingent oder Vorlage",
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@3816d64524c0f7b5c8d215bb4a569e036bebf553/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@48dc01725a9bd59ef4cc3ed08632b7f371cd6905/data/audio/"
 }
