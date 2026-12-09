@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:52:06Z",
+ "generated_at": "2026-12-09T11:59:47Z",
  "kanaele": [
   {
    "art": "podcast",
@@ -282,7 +282,7 @@
      "first_seen": "2026-12-07T15:53:29Z"
     }
    ],
-   "checked_at": "2026-12-08T20:51:55Z"
+   "checked_at": "2026-12-09T11:59:44Z"
   },
   {
    "art": "youtube",
@@ -383,7 +383,7 @@
      "datum": "2026-11-13T21:15:25Z",
      "link": "https://www.youtube.com/watch?v=-X5VHEMgICI",
      "sum_link": "https://www.youtube.com/watch?v=-X5VHEMgICI",
-     "dauer_s": 0,
+     "dauer_s": 1626,
      "first_seen": "2026-12-07T16:00:55Z"
     },
     {
@@ -392,7 +392,7 @@
      "datum": "2026-11-09T17:00:05Z",
      "link": "https://www.youtube.com/watch?v=w1dRDj1QRks",
      "sum_link": "https://www.youtube.com/watch?v=w1dRDj1QRks",
-     "dauer_s": 0,
+     "dauer_s": 2415,
      "first_seen": "2026-12-07T16:00:55Z"
     },
     {
@@ -401,7 +401,7 @@
      "datum": "2026-11-06T21:15:30Z",
      "link": "https://www.youtube.com/watch?v=1rNv4K_UZqY",
      "sum_link": "https://www.youtube.com/watch?v=1rNv4K_UZqY",
-     "dauer_s": 0,
+     "dauer_s": 1876,
      "first_seen": "2026-12-07T16:00:55Z"
     },
     {
@@ -410,7 +410,7 @@
      "datum": "2026-11-02T17:00:33Z",
      "link": "https://www.youtube.com/watch?v=pTFWpojm1dU",
      "sum_link": "https://www.youtube.com/watch?v=pTFWpojm1dU",
-     "dauer_s": 0,
+     "dauer_s": 3456,
      "first_seen": "2026-12-07T16:00:55Z"
     },
     {
@@ -419,7 +419,7 @@
      "datum": "2026-10-30T20:15:04Z",
      "link": "https://www.youtube.com/watch?v=z-pClpi6eTY",
      "sum_link": "https://www.youtube.com/watch?v=z-pClpi6eTY",
-     "dauer_s": 0,
+     "dauer_s": 1805,
      "first_seen": "2026-12-07T16:00:55Z"
     },
     {
@@ -428,11 +428,11 @@
      "datum": "2026-10-26T16:00:19Z",
      "link": "https://www.youtube.com/watch?v=ZR5-znz_WcM",
      "sum_link": "https://www.youtube.com/watch?v=ZR5-znz_WcM",
-     "dauer_s": 0,
+     "dauer_s": 2982,
      "first_seen": "2026-12-07T16:00:55Z"
     }
    ],
-   "checked_at": "2026-12-08T20:52:05Z"
+   "checked_at": "2026-12-09T11:59:46Z"
   }
  ]
 }
