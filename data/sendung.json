@@ -1,6 +1,200 @@
 {
 "episodes": [
 {
+"id": "2026-12-10-t",
+"kind": "tag",
+"date": "2026-12-10",
+"title": "Morgen-Sendung, Donnerstag, zehnten Dezember",
+"generated_at": "2026-12-10T20:00:27Z",
+"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
+"chapters": [
+{
+"name": "Begrüssung",
+"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Donnerstag, zehnten Dezember. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
+"audio": {
+"file": "sendung/2026-12-10-t_00.mp3",
+"hash": "18175e53be63e08b",
+"dur": 29.9
+}
+},
+{
+"name": "Markt kurz",
+"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei plus null Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Micron mit plus elf Komma eins Prozent, Robinhood mit plus sieben Komma zwei Prozent, SoftBank mit plus sechs Prozent. Am schwächsten: Microsoft mit minus vier Prozent, ServiceNow mit minus zwei Komma fünf Prozent. Zum Thema SNB meldet finews.ch: SNB-Zinswende ist auf 2027 verschoben. Zum Thema Zinsen meldet Bloomberg.com: US-Aktien-Futures steigen nach Zinserhöhung der Fed, Nvidia legt zu: Markets Wrap.",
+"audio": {
+"file": "sendung/2026-12-10-t_01.mp3",
+"hash": "0c8d5a5eb02e5df2",
+"dur": 50.3
+}
+},
+{
+"name": "Broadcom",
+"sym": "AVGO",
+"say": "Zur Aktie Broadcom. Der Chiphersteller Broadcom rechnet mit einer Verdoppelung des Umsatzes und nennt SpaceX als mysterioesen Kunden. Ausserdem hat Broadcom das KI-Umsatzziel auf einhundertfünfundzwanzig Milliarden Dollar angehoben. Der Quartalsumsatz von Broadcom ist um siebenundneunzig Prozent gestiegen, angetrieben durch KI-Chips und Software. Meine Einordnung aus diesen Meldungen: Sie könnten Broadcom eher stärken. Das war Broadcom.",
+"audio": {
+"file": "sendung/2026-12-10-t_02.mp3",
+"hash": "dd397beb70804fe6",
+"dur": 33.8
+}
+},
+{
+"name": "Nvidia",
+"sym": "NVDA",
+"say": "Zur Aktie Nvidia. Nvidia hat eine zehn-Q-Einreichung vorgenommen und sich auf diesen Bericht eingestellt, um Unternehmenskonflikte zu bewaeltigen. Gleichzeitig hat Nvidia das Gehalt von CEO Jensen Huang auf eins Dollar gekuerzt und neue rechtliche Herausforderungen offengelegt. Der CEO von Apollo warnt vor Risiken beim Ruecktritt von Nvidia. Ob das Nvidia stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Nvidia.",
+"audio": {
+"file": "sendung/2026-12-10-t_03.mp3",
+"hash": "1aaeb8727d9eeb76",
+"dur": 32.1
+}
+},
+{
+"name": "Micron",
+"sym": "MU",
+"say": "Zur Aktie Micron. Micron profitiert von gestiegenen Grenzwerten beim Rueckkauf im Wert von fünfunddreissig Komma sechs Milliarden Dollar durch das CHIPS-Gesetz. Speicherengpaesse und positive Aussagen von Toyota unterstuetzen Micron im Chipmarkt. Der chinesische Riese YMTC plant jedoch vier neue Fabriken als zusaetzliche Konkurrenz fuer Micron. Meine Einordnung aus diesen Meldungen: Sie könnten Micron eher stärken. Das war Micron.",
+"audio": {
+"file": "sendung/2026-12-10-t_04.mp3",
+"hash": "9edeee9b3c45395e",
+"dur": 35.0
+}
+},
+{
+"name": "Meta",
+"sym": "META",
+"say": "Zur Aktie Meta. Meta hat ReelTalk mit Jimmy Rees vorgestellt, um Instagram-Algorithmen zu beleuchten. Ein EU-Gericht lehnte Anfechtungen von Meta ab, und Meta konnte Daten der Europaeischen Kommission nicht vorenthalten. Ausserdem verbindet sich Agoda nahtlos mit Meta's Muse in Korea, und ein Entwickler begibt Schulden in Höhe von eins Komma neunundvierzig Milliarden Dollar fuer ein Rechenzentrum von Meta. Ob das Meta stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Meta.",
+"audio": {
+"file": "sendung/2026-12-10-t_05.mp3",
+"hash": "8a8f00575a06b86b",
+"dur": 37.2
+}
+},
+{
+"name": "Microsoft",
+"sym": "MSFT",
+"say": "Zur Aktie Microsoft. Microsoft plant eine gemeinsame Forschungskooperation und Projektrekrutierung mit dem Microsoft Research Center im Jahr 2027. BearingPoint hat zudem die Microsoft-Fähigkeiten durch die Uebernahme von Crimson gestärkt. Microsoft wird zudem als wichtiger Akteur im Markt für Hyperscale-Rechenzentren und bei Cloud-Investitionen in Kanada genannt. Das war Microsoft.",
+"audio": {
+"file": "sendung/2026-12-10-t_06.mp3",
+"hash": "8208fc2b2d2428c4",
+"dur": 32.7
+}
+},
+{
+"name": "Samsung Electronics",
+"sym": "005930.KS",
+"say": "Zur Aktie Samsung Electronics. Samsung Electronics tätigt eine Uebernahme im Ausland im Wert von vierzehn Komma fünf Milliarden Dollar und kauft das Unternehmen Modexus per Barübernahme. Samsung Electronics setzt damit darauf, dass der KI-Engpass nicht mehr nur bei Chips liegt. Modexus wurde durch diesen Schritt stark nachgefragt. Meine Einordnung aus diesen Meldungen: Sie könnten Samsung Electronics eher stärken. Das war Samsung Electronics.",
+"audio": {
+"file": "sendung/2026-12-10-t_07.mp3",
+"hash": "ce82acdbf1e8e9c3",
+"dur": 34.7
+}
+},
+{
+"name": "ServiceNow",
+"sym": "NOW",
+"say": "Zur Aktie ServiceNow. ServiceNow steht bei Investoren im Rahmen von cRPO unter Pruefung. ServiceNow hat das offene, Open-Source basierte Craft Sharing Protocol veroeffentlicht. Dieses Protokoll wurde gemeinsam mit neunundzwanzig Partnern lanciert, um Unternehmen, Mitarbeiter und KI-Agenten bei der Problemloesung zu unterstuetzen. Das war ServiceNow.",
+"audio": {
+"file": "sendung/2026-12-10-t_08.mp3",
+"hash": "1206689a932c7bb9",
+"dur": 28.3
+}
+},
+{
+"name": "SK Hynix",
+"sym": "HY9H.MU",
+"say": "Zur Aktie SK Hynix. SK Hynix baut eine Speicherverpackungsanlage in Malaysia. SK Hynix unterstuetzt zudem Echtzeitentscheidungen bei Robotern im Zeitalter der physischen KI. Laut RBC ist die chinesische NAND-Schwaeche auf Spotmaerkte eingedaemmt. Das war SK Hynix.",
+"audio": {
+"file": "sendung/2026-12-10-t_09.mp3",
+"hash": "46224c3443dd3372",
+"dur": 23.1
+}
+},
+{
+"name": "Quartalszahlen diese Woche",
+"say": "Quartalszahlen diese Woche. In diesem Zeitraum sind fuer deine Aktien keine Quartalszahlen angekuendigt.",
+"audio": {
+"file": "sendung/2026-12-10-t_10.mp3",
+"hash": "5c3f72ac8744e7d7",
+"dur": 8.6
+}
+},
+{
+"name": "Begriff: Dividende",
+"say": "Zum Lernen, der Begriff des Tages: Dividende. Eine Dividende ist ein Teil des Gewinns, den die Firma an ihre Aktionäre auszahlt, meist pro Quartal oder einmal im Jahr. Wachstumsfirmen zahlen oft keine Dividende, weil sie das Geld wieder investieren.",
+"audio": {
+"file": "sendung/2026-12-10-t_11.mp3",
+"hash": "854a0edfb5548d56",
+"dur": 18.9
+}
+},
+{
+"name": "Schluss",
+"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
+"audio": {
+"file": "sendung/2026-12-10-t_12.mp3",
+"hash": "cc4bc23e3e69d9dd",
+"dur": 11.5
+}
+}
+],
+"dur": 376.1,
+"full": {
+"file": "sendung/2026-12-10-t_full.mp3",
+"dur": 375.9,
+"marks": [
+[
+0,
+0.0
+],
+[
+1,
+29.9
+],
+[
+2,
+80.2
+],
+[
+3,
+114.0
+],
+[
+4,
+146.1
+],
+[
+5,
+181.1
+],
+[
+6,
+218.3
+],
+[
+7,
+251.0
+],
+[
+8,
+285.7
+],
+[
+9,
+314.0
+],
+[
+10,
+337.1
+],
+[
+11,
+345.7
+],
+[
+12,
+364.6
+]
+]
+}
+},
+{
 "id": "2026-12-09-t",
 "kind": "tag",
 "date": "2026-12-09",
@@ -2551,204 +2745,10 @@
 ]
 ]
 }
-},
-{
-"id": "2026-11-23-t",
-"kind": "tag",
-"date": "2026-11-23",
-"title": "Morgen-Sendung, Montag, dreiundzwanzigsten November",
-"generated_at": "2026-11-23T15:09:15Z",
-"writer": "Vorlage aus den Daten",
-"chapters": [
-{
-"name": "Begrüssung",
-"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Montag, dreiundzwanzigsten November. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
-"audio": {
-"file": "sendung/2026-11-23-t_00.mp3",
-"hash": "027a785e4fc7ab29",
-"dur": 30.2
-}
-},
-{
-"name": "Markt kurz",
-"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei minus drei Komma sieben Prozent gegenüber dem Vortag. In deiner Liste am stärksten: SK Hynix mit plus acht Komma drei Prozent, DroneShield Limited mit plus zwei Komma neun Prozent, BKW mit plus null Komma vier Prozent. Am schwächsten: SoftBank mit minus siebzehn Komma drei Prozent, Bloom Energy mit minus fünfzehn Komma drei Prozent. Zum Thema SNB meldet Finanz und Wirtschaft: SNB-Vizepräsident: Achten vor Zinsentscheid auf Zweitrundeneffekte. Zum Thema Schweizer Börse meldet Cash: Börsen-Ticker: Das aktuelle Marktgeschehen im Überblick.",
-"audio": {
-"file": "sendung/2026-11-23-t_01.mp3",
-"hash": "fd428eb33b058571",
-"dur": 52.0
-}
-},
-{
-"name": "Nvidia",
-"sym": "NVDA",
-"say": "Zur Aktie Nvidia. Handelsblatt meldet am zweiundzwanzigsten November: Nvidia-Skandal: Hatte Alice Huang Kontakte zu Chipschmugglern?. Reuters meldet am zwanzigsten November: EXKLUSIV: Laut Quellen steht die Buchhaltung von Nvidia im Mittelpunkt der Ermittlungen der US-Börsenaufsicht SEC. Spiegel meldet am zwanzigsten November: Nvidia: US-Börsenaufsicht ermittelt gegen Chip-Riesen. Ob diese Meldungen Nvidia stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Nvidia.",
-"audio": {
-"file": "sendung/2026-11-23-t_02.mp3",
-"hash": "1579ac830d7a9c69",
-"dur": 38.4
-}
-},
-{
-"name": "Meta",
-"sym": "META",
-"say": "Zur Aktie Meta. Investing.com UK meldet am dreiundzwanzigsten November: Form vier Meta Platforms Inc. Für: dreiundzwanzigsten November Von Investing.com. Yahoo Finance meldet am dreiundzwanzigsten November: Nach dem Blockbuster-Börsengang von Anthropic möchte OpenAI, dass sich die KI-Konkurrenten auf Entwicklungsgrenzen einigen, während Meta einen kontrollierten Ansatz fordert. Investing.com UK meldet am zweiundzwanzigsten November: Form vier Meta Platforms Inc. Für: zweiundzwanzigsten November Von Investing.com. Ob diese Meldungen Meta stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Meta.",
-"audio": {
-"file": "sendung/2026-11-23-t_03.mp3",
-"hash": "ea051df87d63f5a1",
-"dur": 53.7
-}
-},
-{
-"name": "Amazon",
-"sym": "AMZN",
-"say": "Zur Aktie Amazon. Financial Times meldet am einundzwanzigsten November: Amazon schliesst einen sieben Komma fünf-Milliarden-Dollar-Deal zum Kauf des KI-Start-ups Decart ab. Yahoo Finance meldet am zweiundzwanzigsten November: Es ist Gier: Zohran Mamdani kritisiert Amazon wegen neuer fünf-Dollar-Gebührenerhöhung in NYC. Wird Ihre nächste Bestellung bald teurer?. Yahoo Finance meldet am zweiundzwanzigsten November: Der Start von ULA Vulcan endet für Amazons Satelliten-Internet-Ambitionen in einer Katastrophe. Ob diese Meldungen Amazon stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Amazon.",
-"audio": {
-"file": "sendung/2026-11-23-t_04.mp3",
-"hash": "940e1cd9bb057852",
-"dur": 49.9
-}
-},
-{
-"name": "Intel",
-"sym": "INTC",
-"say": "Zur Aktie Intel. The Globe and Mail meldet am zweiundzwanzigsten November: Intel gibt an, gerade seinen ersten Kunden für seinen fortschrittlichsten Chipherstellungsprozess gewonnen zu haben. Die Aktie liegt immer noch mehr als sechzig Prozent unter ihrem Rekord vom Juni. Yahoo Finance meldet am dreiundzwanzigsten November: NVDA-, INTC-, MU- und AMD-Chip-Aktien steigen: Dan Ives sagt: Bären fühlen sich bestätigt, aber die KI-Welle ist nicht aufzuhalten. Barchart.com meldet am zweiundzwanzigsten November: Intel hat gerade seinen ersten 18A-P-Chip-Kunden gewonnen. Was das für die INTC-Aktie bedeutet. Ob diese Meldungen Intel stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Intel.",
-"audio": {
-"file": "sendung/2026-11-23-t_05.mp3",
-"hash": "048d28f6270a2a3e",
-"dur": 57.7
-}
-},
-{
-"name": "Microsoft",
-"sym": "MSFT",
-"say": "Zur Aktie Microsoft. TheStreet meldet am zweiundzwanzigsten November: Die Bank of America sendet ein starkes Signal an Microsoft-Aktieninvestoren. Livemint meldet am zweiundzwanzigsten November: Microsoft überarbeitet das Azure-Vergütungsmodell: Wer erhält zusätzliche Aktien und wer muss auf die Probe gestellt werden? Folgendes ändert sich. Yahoo Finance meldet am einundzwanzigsten November: Hat die Microsoft-KI-Partnerschaft gerade die Investitionserzählung von Danaher (DHR) verändert?. Ob diese Meldungen Microsoft stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Microsoft.",
-"audio": {
-"file": "sendung/2026-11-23-t_06.mp3",
-"hash": "000cb36a938b4736",
-"dur": 48.9
-}
-},
-{
-"name": "Broadcom",
-"sym": "AVGO",
-"say": "Zur Aktie Broadcom. TheStreet meldet am zweiundzwanzigsten November: Googles Chipplan 2027 ist eine schlechte Nachricht für Broadcom. Yahoo Finance meldet am zweiundzwanzigsten November: Hier erfahren Sie, was eine Investition von eintausend Dollar in Broadcom-Aktien bis 2035 wert sein könnte. Investing.com Nigeria meldet am zweiundzwanzigsten November: Formular vier Broadcom Inc. Für: zweiundzwanzigsten November Von Investing.com. Ob diese Meldungen Broadcom stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Broadcom.",
-"audio": {
-"file": "sendung/2026-11-23-t_07.mp3",
-"hash": "4e07a595d8ebefd6",
-"dur": 48.1
-}
-},
-{
-"name": "Micron",
-"sym": "MU",
-"say": "Zur Aktie Micron. Yahoo Finance meldet am dreiundzwanzigsten November: NVDA-, INTC-, MU- und AMD-Chip-Aktien steigen: Dan Ives sagt: „Bären fühlen sich bestätigt“, aber die KI-Welle ist nicht aufzuhalten. Investing.com Canada meldet am einundzwanzigsten November: Form vier Micron Technology Inc. Für: einundzwanzigsten November Von Investing.com. FinanzNachrichten.de meldet am einundzwanzigsten November: Intel, Micron und Nvidia unter Druck. Ob diese Meldungen Micron stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Micron.",
-"audio": {
-"file": "sendung/2026-11-23-t_08.mp3",
-"hash": "a21b223050da7bc7",
-"dur": 48.9
-}
-},
-{
-"name": "SK Hynix",
-"sym": "HY9H.MU",
-"say": "Zur Aktie SK Hynix. Barchart.com meldet am einundzwanzigsten November: Coatue Management setzt auf die Aktie von SK hynix, da die Nachfrage nach HBM-Chips steigt. Investing.com Australia meldet am zwanzigsten November: Warum rutscht die Aktie von SK hynix ADR heute ab? Von Investing.com. MLQ.ai meldet am zweiundzwanzigsten November: Masayoshi Son von SoftBank prüfte eine Übernahme von SK Hynix im Wert von eins Billion US-Dollar, bevor er sie auf Eis legte. Ob diese Meldungen SK Hynix stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war SK Hynix.",
-"audio": {
-"file": "sendung/2026-11-23-t_09.mp3",
-"hash": "3bdaaa61908a4264",
-"dur": 50.5
-}
-},
-{
-"name": "Quartalszahlen diese Woche",
-"say": "Kommen wir zu den Quartalszahlen dieser Woche. In diesem Zeitraum sind für deine Aktien keine Quartalszahlen angekündigt.",
-"audio": {
-"file": "sendung/2026-11-23-t_10.mp3",
-"hash": "bbc2dd8fc222fb2b",
-"dur": 9.4
-}
-},
-{
-"name": "Begriff: Prognose",
-"say": "Zum Lernen, der Begriff des Tages: Prognose. Viele Firmen geben bei den Quartalszahlen eine Prognose, auf Englisch Guidance, für die nächsten Monate. Oft bewegt die Prognose den Kurs stärker als die Zahlen selbst, weil die Börse in die Zukunft schaut.",
-"audio": {
-"file": "sendung/2026-11-23-t_11.mp3",
-"hash": "ad88ebbb2f3e5ce3",
-"dur": 18.5
-}
-},
-{
-"name": "Schluss",
-"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
-"audio": {
-"file": "sendung/2026-11-23-t_12.mp3",
-"hash": "cc4bc23e3e69d9dd",
-"dur": 11.5
-}
 }
 ],
-"dur": 517.7,
-"full": {
-"file": "sendung/2026-11-23-t_full.mp3",
-"dur": 517.6,
-"marks": [
-[
-0,
-0.0
-],
-[
-1,
-30.2
-],
-[
-2,
-82.2
-],
-[
-3,
-120.6
-],
-[
-4,
-174.3
-],
-[
-5,
-224.2
-],
-[
-6,
-281.9
-],
-[
-7,
-330.8
-],
-[
-8,
-378.9
-],
-[
-9,
-427.8
-],
-[
-10,
-478.3
-],
-[
-11,
-487.7
-],
-[
-12,
-506.2
-]
-]
-}
-}
-],
-"generated_at": "2026-12-09T18:13:41Z",
+"generated_at": "2026-12-10T20:00:27Z",
 "voice": "de-CH-LeniNeural",
 "source": "Yahoo Finance, SEC EDGAR, Schlagzeilen (Google News u.a.); Text: Gemini Gratis-Kontingent oder Vorlage",
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@7e5b3f1b031c8481cb6ca42c2e7741a5a384b994/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@03289f6406f78f210a24bc9c2c556700db5120a9/data/audio/"
 }
