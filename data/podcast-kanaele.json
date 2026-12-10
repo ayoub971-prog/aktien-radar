@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:59:47Z",
+ "generated_at": "2026-12-10T03:40:09Z",
  "kanaele": [
   {
    "art": "podcast",
@@ -11,6 +11,15 @@
    "eingabe": "https://podcasts.apple.com/ch/podcast/we-study-billionaires/id928933489",
    "added_at": "2026-12-07T15:53:29Z",
    "folgen": [
+    {
+     "id": "9d4cb2c380",
+     "titel": "TIP868: Nubank (NU): Mispriced Compounder or Credit Cycle Casualty? w/ Kyle Grieve & Shawn O'Malley",
+     "datum": "2026-12-10T01:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5837724005.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5837724005.mp3",
+     "dauer_s": 5020,
+     "first_seen": "2026-12-10T03:40:07Z"
+    },
     {
      "id": "053364b4cb",
      "titel": "TIP867: Are You the Biggest Risk in Your Portfolio? w/ David Fagan",
@@ -271,18 +280,9 @@
      "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8691360905.mp3",
      "dauer_s": 4748,
      "first_seen": "2026-12-07T15:53:29Z"
-    },
-    {
-     "id": "f92ce3f132",
-     "titel": "TIP841: Palantir – Palantir is Cheaper than I Thought! w/ Daniel Mahncke & Shawn O’Malley",
-     "datum": "2026-08-27T00:00:00Z",
-     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8215943310.mp3",
-     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8215943310.mp3",
-     "dauer_s": 4471,
-     "first_seen": "2026-12-07T15:53:29Z"
     }
    ],
-   "checked_at": "2026-12-09T11:59:44Z"
+   "checked_at": "2026-12-10T03:40:07Z"
   },
   {
    "art": "youtube",
@@ -432,7 +432,7 @@
      "first_seen": "2026-12-07T16:00:55Z"
     }
    ],
-   "checked_at": "2026-12-09T11:59:46Z"
+   "checked_at": "2026-12-10T03:40:08Z"
   }
  ]
 }
