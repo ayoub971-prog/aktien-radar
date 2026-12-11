@@ -1,6 +1,200 @@
 {
 "episodes": [
 {
+"id": "2026-12-11-t",
+"kind": "tag",
+"date": "2026-12-11",
+"title": "Morgen-Sendung, Freitag, elften Dezember",
+"generated_at": "2026-12-11T21:13:16Z",
+"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
+"chapters": [
+{
+"name": "Begrüssung",
+"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Freitag, elften Dezember. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
+"audio": {
+"file": "sendung/2026-12-11-t_00.mp3",
+"hash": "5e029701229f84d5",
+"dur": 29.6
+}
+},
+{
+"name": "Markt kurz",
+"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei minus zwei Komma neun Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Broadcom mit plus zwei Prozent, BYD mit plus eins Komma sechs Prozent, JD.com mit plus null Komma sechs Prozent. Am schwächsten: Applied Materials mit minus acht Komma neun Prozent, Intel mit minus sieben Komma vier Prozent. Zum Thema Wall Street meldet MarketWatch: Die Aktie von Principal Financial stürzt ab, als die Wall Street von einem Cybervorfall erfährt, der Tausende von Mitarbeitern von ihren vierhunderteins-k-Plänen ausschliesst. Zum Thema Schweizer Börse meldet Cash: Börsen-Ticker: SMI stabilisiert sich auf tieferem Niveau.",
+"audio": {
+"file": "sendung/2026-12-11-t_01.mp3",
+"hash": "5184123aec95be41",
+"dur": 57.2
+}
+},
+{
+"name": "Broadcom",
+"sym": "AVGO",
+"say": "Zur Aktie Broadcom. Broadcom hebt sein KI-Umsatzziel auf einhundertfünfundzwanzig Milliarden Dollar an. Ausserdem betont Broadcom, dass das Unternehmen keine eigenständigen Neocloud-Deals verfolgen wird, es sei denn, die Top-fünf-Chipkunden stehen hinter der Nachfrage. Broadcom profitierte diese Woche zudem von einem starken Bericht, der KI-Investoren beruhigte. Meine Einordnung aus diesen Meldungen: Sie könnten Broadcom eher stärken. Das war Broadcom.",
+"audio": {
+"file": "sendung/2026-12-11-t_02.mp3",
+"hash": "a232017c44947990",
+"dur": 34.5
+}
+},
+{
+"name": "IBM",
+"sym": "IBM",
+"say": "Zur Aktie IBM. IBM präsentiert das Ausmass seines Quantengeschäfts und prognostiziert ein jährliches Umsatzpotenzial von dreissig Milliarden Dollar innerhalb eines Jahrzehnts. Der CEO von IBM erklärt dazu, dass Post-Quantum-Reparaturen bis zu zwei Prozent der gesamten Technologieausgaben des Unternehmens ausmachen könnten. Die Roadmap für Quantencomputing bei IBM wird am Markt vorerst neutral bewertet. Meine Einordnung aus diesen Meldungen: Sie könnten IBM eher stärken. Das war IBM.",
+"audio": {
+"file": "sendung/2026-12-11-t_03.mp3",
+"hash": "671173146df5a568",
+"dur": 38.5
+}
+},
+{
+"name": "Palantir",
+"sym": "PLTR",
+"say": "Zur Aktie Palantir. Palantir Technologies stellt auf der AIPCon zwölf neue souveräne KI-Tools vor. Ausserdem zeigt Palantir Technologies neue KI-Partnerschaften und reale Anwendungen auf einer Konferenz. Zudem gründen Ondas und Palantir ein Joint Venture namens Regna AI. Meine Einordnung aus diesen Meldungen: Sie könnten Palantir eher stärken. Das war Palantir.",
+"audio": {
+"file": "sendung/2026-12-11-t_04.mp3",
+"hash": "e3993197ccb7f0f3",
+"dur": 31.0
+}
+},
+{
+"name": "Nvidia",
+"sym": "NVDA",
+"say": "Zur Aktie Nvidia. Der Nvidia-Chef kündigt an, dass Chips zum Teil vermieten statt verkaufen werden. Die Meldungen zu Nvidia erwähnen zudem Belastungen an den Börsen in Asien und Kursbewegungen nahe von Tiefstständen. Der generelle KI-Boom wird jedoch als grossartig für Nvidia beschrieben. Ob das Nvidia stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Nvidia.",
+"audio": {
+"file": "sendung/2026-12-11-t_05.mp3",
+"hash": "0de9337453ab8785",
+"dur": 29.0
+}
+},
+{
+"name": "Meta",
+"sym": "META",
+"say": "Zur Aktie Meta. Meta hat das Produkt Muse for Small Business in Australien gestartet, um weniger geschäftige Arbeit und mehr Raum zum Wachsen zu bieten. Umweltschützer fechten Pläne für ein Meta Platforms-Rechenzentrum in Louisiana unter Berufung auf ein neues US-Gesetz an. Die Meta-Aktien stiegen zuletzt trotz einer Niederlage vor einem EU-Gericht und einer neuen britischen WhatsApp-KI-Untersuchung. Ob das Meta stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Meta.",
+"audio": {
+"file": "sendung/2026-12-11-t_06.mp3",
+"hash": "4087b08088a5e265",
+"dur": 36.0
+}
+},
+{
+"name": "Robinhood",
+"sym": "HOOD",
+"say": "Zur Aktie Robinhood. Robinhood führt neue Crypto Perpetual Futures ein. Robinhood meldet ausserdem ein Gesamtplattformvermögen von dreihundertzweiundsechzig Komma neun Milliarden Dollar sowie Nettomittelzuflüsse im November von neun Milliarden Dollar. Währenddessen sinken laut den Meldungen die Optionen- und Krypto-Volumina bei Robinhood. Ob das Robinhood stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Robinhood.",
+"audio": {
+"file": "sendung/2026-12-11-t_07.mp3",
+"hash": "467d16b6fae2a472",
+"dur": 33.3
+}
+},
+{
+"name": "Micron",
+"sym": "MU",
+"say": "Zur Aktie Micron. Micron Technology verzeichnete im Quartal einen Anstieg des Umsatzes mit SSDs für Rechenzentren um das Zehnfache auf zehn Milliarden Dollar. Marktbeobachter spekulieren über günstige Bewertungen und einen möglichen Aktiensplit. Die Micron-Aktie verzeichnete zuletzt allerdings auch Kursrückgänge im Zuge fallender Chip-Aktien. Meine Einordnung aus diesen Meldungen: Sie könnten Micron eher stärken. Das war Micron.",
+"audio": {
+"file": "sendung/2026-12-11-t_08.mp3",
+"hash": "934f63475baa8236",
+"dur": 33.8
+}
+},
+{
+"name": "UBS",
+"sym": "UBSG.SW",
+"say": "Zur Aktie UBS gibt es neue Einschätzungen aus verschiedenen Märkten. Die Grossbank hat das Aktienrating von Chord Energy wegen eines ausgewogenen Risiko-Ertrags-Verhältnisses herabgestuft. Gleichzeitig hat die UBS das Kursziel von Meesho um einunddreissig Prozent erhöht, da sich der EBITDA-Breakeven naehert. Zudem nennt die UBS Micron als Top-Speicherkauf und mischt sich in Diskussionen ein, ob der US-Aktienmarkt zwei weitere Zinserhoehungen der Federal Reserve verkraften kann.",
+"audio": {
+"file": "sendung/2026-12-11-t_09.mp3",
+"hash": "7318079bfa4af630",
+"dur": 33.7
+}
+},
+{
+"name": "Quartalszahlen diese Woche",
+"say": "Quartalszahlen diese Woche. In diesem Zeitraum sind fuer deine Aktien keine Quartalszahlen angekuendigt.",
+"audio": {
+"file": "sendung/2026-12-11-t_10.mp3",
+"hash": "5c3f72ac8744e7d7",
+"dur": 8.6
+}
+},
+{
+"name": "Begriff: Volatilität",
+"say": "Zum Lernen, der Begriff des Tages: Volatilität. Volatilität beschreibt, wie stark ein Kurs schwankt. Eine volatile Aktie kann an einem Tag zehn Prozent steigen oder fallen. Mehr Schwankung heisst mehr Chance, aber auch mehr Risiko.",
+"audio": {
+"file": "sendung/2026-12-11-t_11.mp3",
+"hash": "0bd2337a80eb5ce4",
+"dur": 19.2
+}
+},
+{
+"name": "Schluss",
+"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
+"audio": {
+"file": "sendung/2026-12-11-t_12.mp3",
+"hash": "cc4bc23e3e69d9dd",
+"dur": 11.5
+}
+}
+],
+"dur": 395.9,
+"full": {
+"file": "sendung/2026-12-11-t_full.mp3",
+"dur": 396.0,
+"marks": [
+[
+0,
+0.0
+],
+[
+1,
+29.6
+],
+[
+2,
+86.8
+],
+[
+3,
+121.3
+],
+[
+4,
+159.8
+],
+[
+5,
+190.8
+],
+[
+6,
+219.8
+],
+[
+7,
+255.8
+],
+[
+8,
+289.1
+],
+[
+9,
+322.9
+],
+[
+10,
+356.6
+],
+[
+11,
+365.2
+],
+[
+12,
+384.4
+]
+]
+}
+},
+{
 "id": "2026-12-10-t",
 "kind": "tag",
 "date": "2026-12-10",
@@ -2551,204 +2745,10 @@
 ]
 ]
 }
-},
-{
-"id": "2026-11-24-t",
-"kind": "tag",
-"date": "2026-11-24",
-"title": "Morgen-Sendung, Dienstag, vierundzwanzigsten November",
-"generated_at": "2026-11-24T15:06:54Z",
-"writer": "Vorlage aus den Daten",
-"chapters": [
-{
-"name": "Begrüssung",
-"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Dienstag, vierundzwanzigsten November. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
-"audio": {
-"file": "sendung/2026-11-24-t_00.mp3",
-"hash": "62dde81babd96086",
-"dur": 30.2
-}
-},
-{
-"name": "Markt kurz",
-"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei plus vier Komma sieben Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Nvidia mit plus einunddreissig Komma fünf Prozent, SK Hynix mit plus neunzehn Komma drei Prozent, SoftBank mit plus neunzehn Komma drei Prozent. Am schwächsten: BYD mit minus eins Komma sieben Prozent, SPDR MSCI World Energy ETF mit minus eins Komma eins Prozent. Zum Thema Schweizer Börse meldet FAZ: Lindt & Sprüngli: Investoren erhöhen den Druck auf Ernst Tanner. Zum Thema Schweizer Börse meldet Cash: Börsen-Ticker: SMI mit Gewinnmitnahmen erwartet – UBS im Fokus – Nvidia mit spektakulärem Kurssprung – Ölpreis gibt weiter nach.",
-"audio": {
-"file": "sendung/2026-11-24-t_01.mp3",
-"hash": "6c3dc4b1634900d6",
-"dur": 58.7
-}
-},
-{
-"name": "Nvidia",
-"sym": "NVDA",
-"say": "Zur Aktie Nvidia. FAZ meldet am vierundzwanzigsten November: Nokia-Aktie: Comeback dank KI-Netz und Nvidia-Partnerschaft?. Der Aktionär meldet am vierundzwanzigsten November: Nvidia-Aktie mit Kursfeuerwerk: Der Markt feiert Huang, doch die heiklen Fragen bleiben. Yahoo Finance meldet am vierundzwanzigsten November: Die Aktien steigen, da Huangs Rückkehr zu Nvidia den Optimismus der Anleger steigert. Ob diese Meldungen Nvidia stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Nvidia.",
-"audio": {
-"file": "sendung/2026-11-24-t_02.mp3",
-"hash": "2bda5f4513891399",
-"dur": 40.4
-}
-},
-{
-"name": "Arm",
-"sym": "ARM",
-"say": "Zur Aktie Arm. finanzen.ch meldet am dreiundzwanzigsten November: Arm-CEO Rene Haas verlängert Vertrag und wird stellvertretender Vorsitzender von SoftBank. Investing.com Deutsch meldet am dreiundzwanzigsten November: Arm-Aktie legt kräftig zu: CEO Rene Haas verlängert Vertrag bis 2033. marketscreener.com meldet am dreiundzwanzigsten November: Arm Stock gewinnt, da CEO Rene Haas seinen Vertrag verlängert. Ob diese Meldungen Arm stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Arm.",
-"audio": {
-"file": "sendung/2026-11-24-t_03.mp3",
-"hash": "f43f8f2f1e2c05df",
-"dur": 44.2
-}
-},
-{
-"name": "Amazon",
-"sym": "AMZN",
-"say": "Zur Aktie Amazon. MarketWatch meldet am dreiundzwanzigsten November: Amazon hat möglicherweise gerade einen „günstigen“ Weg gefunden, viel mehr aus seinen Chips herauszuholen. Investor's Business Daily meldet am dreiundzwanzigsten November: Amazon führt KI-Chip-Umstellung durch; Aktie steigt parallel zur Nvidia-Relief-Rallye. About Amazon meldet am dreiundzwanzigsten November: Amazon kauft Decarts KI-Optimierungstechnologie, um Chip- und Modellinnovationen für Kunden voranzutreiben. Ob diese Meldungen Amazon stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Amazon.",
-"audio": {
-"file": "sendung/2026-11-24-t_04.mp3",
-"hash": "5423d0a3876ea833",
-"dur": 45.7
-}
-},
-{
-"name": "Meta",
-"sym": "META",
-"say": "Zur Aktie Meta. Facebook meldet am dreiundzwanzigsten November: Forscher nutzen die offenen KI-Modelle von Meta, um die Medizin zu verändern. The Globe and Mail meldet am dreiundzwanzigsten November: Zacks Investment Ideas bietet Highlights: Anthropic, SpaceX und Meta Platforms. Investing.com Nigeria meldet am vierundzwanzigsten November: Form einhundertvierundvierzig Meta-Plattformen für: vierundzwanzigsten November Von Investing.com. Ob diese Meldungen Meta stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Meta.",
-"audio": {
-"file": "sendung/2026-11-24-t_05.mp3",
-"hash": "2d52fe17c4f31c85",
-"dur": 45.6
-}
-},
-{
-"name": "Bloom Energy",
-"sym": "BE",
-"say": "Zur Aktie Bloom Energy. TradingView meldet am vierundzwanzigsten November: BE-Aktie verzeichnet die besten Zuwächse seit fast fünf Monaten: Bloom Energy-Bären dominieren die Stimmung, aber Bullen wittern ein Comeback: „Der KI-Ausbau beträgt nur fünfzehn Prozent“. Yahoo Finance meldet am vierundzwanzigsten November: Bloom Energy-Aktie: Was sich in der Nachfrage nach KI-Rechenzentren geändert hat. Yahoo Finance meldet am vierundzwanzigsten November: Die Midterms bringen die Genehmigung des Rechenzentrums wieder ins Spiel. Hier sind zwei Industrieaktien, die gewinnen, wenn sich die Macht hinter dem Zähler bewegt. Ob diese Meldungen Bloom Energy stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Bloom Energy.",
-"audio": {
-"file": "sendung/2026-11-24-t_06.mp3",
-"hash": "51405e5707157c08",
-"dur": 54.4
-}
-},
-{
-"name": "Intel",
-"sym": "INTC",
-"say": "Zur Aktie Intel. Investor Relations :: Intel Corporation (INTC) meldet am dreiundzwanzigsten November: Intel Corporation nimmt an kommenden Investorenkonferenzen teil. Yahoo Finance meldet am dreiundzwanzigsten November: INTW 2X Intel ETF steigt an einem Tag um sechsundzwanzig Prozent: Sollten Anleger diesen gehebelten Intel-Fonds wieder auf zehn Dollar bringen?. Yahoo Finance meldet am dreiundzwanzigsten November: Globaler Marktbericht für Metalloxid-Halbleiter (MOS)-Mikroprozessoren 2026 | Profitieren Sie von KI, Chiplets und RISC-V, da NVIDIA, Intel, Broadcom und Texas Instruments eine durchschnittliche jährliche Wachstumsrate von zehn Komma eins Prozent erzielen. Ob diese Meldungen Intel stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Intel.",
-"audio": {
-"file": "sendung/2026-11-24-t_07.mp3",
-"hash": "bd97f49d907f8e14",
-"dur": 63.1
-}
-},
-{
-"name": "Microsoft",
-"sym": "MSFT",
-"say": "Zur Aktie Microsoft. The Globe and Mail meldet am dreiundzwanzigsten November: Kann Akamai seine Reichweite im Bereich der mobilen Sicherheit durch die Zusammenarbeit mit Microsoft stärken?. Yahoo Finance meldet am vierundzwanzigsten November: Satya Nadella, CEO von Microsoft, bot sechzigtausend Mitarbeitern Übernahmen an, sodass jeder „das Gefühl hatte, eine Agentur zu haben“ – betont jedoch, dass die Softwareentwicklung „sehr lebendig“ sei. Yahoo Finance meldet am vierundzwanzigsten November: Was die Enterprise AI-Partnerschaften von Microsoft (MSFT) für Aktionäre bedeuten. Ob diese Meldungen Microsoft stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Microsoft.",
-"audio": {
-"file": "sendung/2026-11-24-t_08.mp3",
-"hash": "4fed0a95b31b1ac9",
-"dur": 52.8
-}
-},
-{
-"name": "Micron",
-"sym": "MU",
-"say": "Zur Aktie Micron. Yahoo Finance meldet am dreiundzwanzigsten November: SanDisk steigt um zweiundzwanzig Prozent, da die Rückkehr von Jensen Huang zu NVIDIA eine Erholung der KI-Chips auslöst; Seagate steigt um achtzehn Prozent, Micron steigt um sechzehn Prozent. Yahoo Finance meldet am dreiundzwanzigsten November: „Ich erwarte absolut nicht“, dass Kunden ihre Angebote brechen, sagt der CEO von Micron. Hier erfahren Sie, was sich darauf abspielt. Yahoo Finance meldet am dreiundzwanzigsten November: Micron Technology, Inc. (MU) zieht die Aufmerksamkeit der Anleger auf sich: Das sollten Sie wissen. Ob diese Meldungen Micron stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Micron.",
-"audio": {
-"file": "sendung/2026-11-24-t_09.mp3",
-"hash": "de604fe95598cf8f",
-"dur": 55.6
-}
-},
-{
-"name": "Quartalszahlen diese Woche",
-"say": "Kommen wir zu den Quartalszahlen dieser Woche. In diesem Zeitraum sind für deine Aktien keine Quartalszahlen angekündigt.",
-"audio": {
-"file": "sendung/2026-11-24-t_10.mp3",
-"hash": "bbc2dd8fc222fb2b",
-"dur": 9.4
-}
-},
-{
-"name": "Begriff: Marktkapitalisierung",
-"say": "Zum Lernen, der Begriff des Tages: Marktkapitalisierung. Die Marktkapitalisierung ist der Börsenwert einer Firma: Aktienkurs mal Zahl der Aktien. Sie zeigt, wie gross eine Firma an der Börse ist, nicht wie viel sie verdient.",
-"audio": {
-"file": "sendung/2026-11-24-t_11.mp3",
-"hash": "fd2d7e9460f7ac4a",
-"dur": 17.6
-}
-},
-{
-"name": "Schluss",
-"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
-"audio": {
-"file": "sendung/2026-11-24-t_12.mp3",
-"hash": "cc4bc23e3e69d9dd",
-"dur": 11.5
-}
 }
 ],
-"dur": 529.2,
-"full": {
-"file": "sendung/2026-11-24-t_full.mp3",
-"dur": 529.0,
-"marks": [
-[
-0,
-0.0
-],
-[
-1,
-30.2
-],
-[
-2,
-88.9
-],
-[
-3,
-129.3
-],
-[
-4,
-173.5
-],
-[
-5,
-219.2
-],
-[
-6,
-264.8
-],
-[
-7,
-319.2
-],
-[
-8,
-382.3
-],
-[
-9,
-435.1
-],
-[
-10,
-490.7
-],
-[
-11,
-500.1
-],
-[
-12,
-517.7
-]
-]
-}
-}
-],
-"generated_at": "2026-12-10T20:00:27Z",
+"generated_at": "2026-12-11T21:13:16Z",
 "voice": "de-CH-LeniNeural",
 "source": "Yahoo Finance, SEC EDGAR, Schlagzeilen (Google News u.a.); Text: Gemini Gratis-Kontingent oder Vorlage",
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@4fcd2e57f4735748396788a83ce6dcd32c33c5fc/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@73de8907af8b55510e14c1502f6461c42876daa7/data/audio/"
 }
