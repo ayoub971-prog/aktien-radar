@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T10:38:11Z",
+ "generated_at": "2026-12-12T06:09:51Z",
  "kanaele": [
   {
    "art": "podcast",
@@ -282,7 +282,7 @@
      "first_seen": "2026-12-07T15:53:29Z"
     }
    ],
-   "checked_at": "2026-12-11T10:38:09Z"
+   "checked_at": "2026-12-12T06:09:35Z"
   },
   {
    "art": "youtube",
@@ -297,6 +297,105 @@
    "added_at": "2026-12-07T16:00:34Z",
    "folgen": [
     {
+     "id": "ed932d9192",
+     "titel": "The End of the Speculative Era: Is Investing Entering a New Regime? | The Weekly Wrap",
+     "datum": "2026-12-11T21:15:13Z",
+     "link": "https://www.youtube.com/watch?v=phClAVqjP74",
+     "sum_link": "https://www.youtube.com/watch?v=phClAVqjP74",
+     "dauer_s": 0,
+     "first_seen": "2026-12-12T06:09:50Z"
+    },
+    {
+     "id": "653dc9fdcb",
+     "titel": "The Most Dangerous Three Words in Investing…",
+     "datum": "2026-12-11T21:00:22Z",
+     "link": "https://www.youtube.com/watch?v=ukeozHtk_4s",
+     "sum_link": "https://www.youtube.com/watch?v=ukeozHtk_4s",
+     "dauer_s": 0,
+     "first_seen": "2026-12-12T06:09:50Z"
+    },
+    {
+     "id": "b4a2f2556f",
+     "titel": "The Market Signal That Shows Fear | For more from this episode, subscribe to our Substack!",
+     "datum": "2026-12-11T18:00:31Z",
+     "link": "https://www.youtube.com/watch?v=PLNKF70dkr4",
+     "sum_link": "https://www.youtube.com/watch?v=PLNKF70dkr4",
+     "dauer_s": 0,
+     "first_seen": "2026-12-12T06:09:50Z"
+    },
+    {
+     "id": "b04a918cf4",
+     "titel": "Is Nvidia Funding the Companies That Buy From It?",
+     "datum": "2026-12-10T21:00:23Z",
+     "link": "https://www.youtube.com/watch?v=rywkoxvajdg",
+     "sum_link": "https://www.youtube.com/watch?v=rywkoxvajdg",
+     "dauer_s": 0,
+     "first_seen": "2026-12-12T06:09:50Z"
+    },
+    {
+     "id": "4001112418",
+     "titel": "Why Private Equity Is in for a Rude Awakening",
+     "datum": "2026-12-10T18:00:39Z",
+     "link": "https://www.youtube.com/watch?v=VjWsFgxPp7Q",
+     "sum_link": "https://www.youtube.com/watch?v=VjWsFgxPp7Q",
+     "dauer_s": 0,
+     "first_seen": "2026-12-12T06:09:50Z"
+    },
+    {
+     "id": "55469fcf33",
+     "titel": "Could One Policy Change Trigger a Recession?",
+     "datum": "2026-12-09T21:00:23Z",
+     "link": "https://www.youtube.com/watch?v=mQiKSZKkUjo",
+     "sum_link": "https://www.youtube.com/watch?v=mQiKSZKkUjo",
+     "dauer_s": 0,
+     "first_seen": "2026-12-12T06:09:50Z"
+    },
+    {
+     "id": "58a8da9980",
+     "titel": "The Crypto Ship Has Sailed | For more from this episode, subscribe to our Substack!",
+     "datum": "2026-12-09T17:36:39Z",
+     "link": "https://www.youtube.com/watch?v=zsvA_orEIEI",
+     "sum_link": "https://www.youtube.com/watch?v=zsvA_orEIEI",
+     "dauer_s": 0,
+     "first_seen": "2026-12-12T06:09:50Z"
+    },
+    {
+     "id": "b71953a4f1",
+     "titel": "What the Big Short Investor Does in a Market Like This...",
+     "datum": "2026-12-08T21:00:26Z",
+     "link": "https://www.youtube.com/watch?v=H-7_TwnlGFI",
+     "sum_link": "https://www.youtube.com/watch?v=H-7_TwnlGFI",
+     "dauer_s": 0,
+     "first_seen": "2026-12-12T06:09:50Z"
+    },
+    {
+     "id": "0f77e50d0f",
+     "titel": "Why the AI Bubble Won't Crash Like 1999",
+     "datum": "2026-12-08T18:00:20Z",
+     "link": "https://www.youtube.com/watch?v=88fYuULQGj0",
+     "sum_link": "https://www.youtube.com/watch?v=88fYuULQGj0",
+     "dauer_s": 67,
+     "first_seen": "2026-12-12T06:09:50Z"
+    },
+    {
+     "id": "21884fb573",
+     "titel": "Why the Recent OpenAI News is So Important",
+     "datum": "2026-12-07T23:00:03Z",
+     "link": "https://www.youtube.com/watch?v=5oFGGYXHNvI",
+     "sum_link": "https://www.youtube.com/watch?v=5oFGGYXHNvI",
+     "dauer_s": 0,
+     "first_seen": "2026-12-12T06:09:50Z"
+    },
+    {
+     "id": "3ddc269389",
+     "titel": "The Financing Structure Holding Up the AI Boom…",
+     "datum": "2026-12-07T21:00:37Z",
+     "link": "https://www.youtube.com/watch?v=FYbkS4aXNTc",
+     "sum_link": "https://www.youtube.com/watch?v=FYbkS4aXNTc",
+     "dauer_s": 0,
+     "first_seen": "2026-12-12T06:09:50Z"
+    },
+    {
      "id": "e6327b3301",
      "titel": "Why Tech's Biggest Companies Are Facing New Risks in 2027 | The Real Eisman Playbook Episode 87",
      "datum": "2026-12-07T17:00:24Z",
@@ -306,133 +405,34 @@
      "first_seen": "2026-12-08T05:28:32Z"
     },
     {
-     "id": "afeced602f",
-     "titel": "OpenAI Growth Slows & What it Means to the Market | The Weekly Wrap",
-     "datum": "2026-12-04T21:15:00Z",
-     "link": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
-     "sum_link": "https://www.youtube.com/watch?v=Bh0huqOUkNI",
-     "dauer_s": 1348,
-     "first_seen": "2026-12-07T16:00:55Z"
+     "id": "09e72ae345",
+     "titel": "Why U.S. Home Sales Hit a 30-Year Low | For more from this episode, subscribe to our Substack!",
+     "datum": "2026-12-06T21:00:19Z",
+     "link": "https://www.youtube.com/watch?v=R1Fi9WLaLs0",
+     "sum_link": "https://www.youtube.com/watch?v=R1Fi9WLaLs0",
+     "dauer_s": 0,
+     "first_seen": "2026-12-12T06:09:50Z"
     },
     {
-     "id": "18d4a1496f",
-     "titel": "‘Big Short’ Investor Explains How to Invest for 2027",
-     "datum": "2026-12-02T22:00:34Z",
-     "link": "https://www.youtube.com/watch?v=eBJltAr3PjQ",
-     "sum_link": "https://www.youtube.com/watch?v=eBJltAr3PjQ",
-     "dauer_s": 2184,
-     "first_seen": "2026-12-07T16:00:55Z"
+     "id": "b16abcc1df",
+     "titel": "The Risks Still Sitting Under the AI Trade....",
+     "datum": "2026-12-06T18:00:25Z",
+     "link": "https://www.youtube.com/watch?v=ULDcBCp2cSQ",
+     "sum_link": "https://www.youtube.com/watch?v=ULDcBCp2cSQ",
+     "dauer_s": 0,
+     "first_seen": "2026-12-12T06:09:50Z"
     },
     {
-     "id": "1f2f10cf61",
-     "titel": "The Political Fallout of Jensen Huang's Return with Sarah Bianchi | The Real Eisman Playbook Ep 86",
-     "datum": "2026-11-30T17:00:15Z",
-     "link": "https://www.youtube.com/watch?v=EOV75zYMdmA",
-     "sum_link": "https://www.youtube.com/watch?v=EOV75zYMdmA",
-     "dauer_s": 2376,
-     "first_seen": "2026-12-07T16:00:55Z"
-    },
-    {
-     "id": "cfd67447dc",
-     "titel": "Jensen's Back; AI Review | The Weekly Wrap",
-     "datum": "2026-11-27T21:15:23Z",
-     "link": "https://www.youtube.com/watch?v=CSjQp2vLXE8",
-     "sum_link": "https://www.youtube.com/watch?v=CSjQp2vLXE8",
-     "dauer_s": 1886,
-     "first_seen": "2026-12-07T16:00:55Z"
-    },
-    {
-     "id": "df5b80ba95",
-     "titel": "Jensen Back, AI Trade on - Industrial Deep Dive with Steve Tusa | The Real Eisman Playbook Ep 85",
-     "datum": "2026-11-23T17:00:36Z",
-     "link": "https://www.youtube.com/watch?v=cTZ_eF8GkjY",
-     "sum_link": "https://www.youtube.com/watch?v=cTZ_eF8GkjY",
-     "dauer_s": 2314,
-     "first_seen": "2026-12-07T16:00:55Z"
-    },
-    {
-     "id": "b3671bfefc",
-     "titel": "Huang's Resignation Dissolves the Nvidia AI Vertical Stack | The Weekly Wrap",
-     "datum": "2026-11-20T21:15:20Z",
-     "link": "https://www.youtube.com/watch?v=FHStp8pVMMI",
-     "sum_link": "https://www.youtube.com/watch?v=FHStp8pVMMI",
-     "dauer_s": 1330,
-     "first_seen": "2026-12-07T16:00:55Z"
-    },
-    {
-     "id": "1f1c5cfd6b",
-     "titel": "How I Predicted the 2008 Housing Crisis (The Big Short Explained)",
-     "datum": "2026-11-18T22:24:04Z",
-     "link": "https://www.youtube.com/watch?v=9vu9gfv2G4M",
-     "sum_link": "https://www.youtube.com/watch?v=9vu9gfv2G4M",
-     "dauer_s": 1592,
-     "first_seen": "2026-12-07T16:00:55Z"
-    },
-    {
-     "id": "be53e4655d",
-     "titel": "The Blue Wave Meets AI: What the Midterms Mean for Data Centers | The Real Eisman Playbook Ep 84",
-     "datum": "2026-11-16T17:00:20Z",
-     "link": "https://www.youtube.com/watch?v=wo07fmJw0Es",
-     "sum_link": "https://www.youtube.com/watch?v=wo07fmJw0Es",
-     "dauer_s": 3173,
-     "first_seen": "2026-12-07T16:00:55Z"
-    },
-    {
-     "id": "92b6f7b2f4",
-     "titel": "The AI Debate is No Longer Boom vs Bust: Why It’s Time to Go Back to Stock Picking | The Weekly Wrap",
-     "datum": "2026-11-13T21:15:25Z",
-     "link": "https://www.youtube.com/watch?v=-X5VHEMgICI",
-     "sum_link": "https://www.youtube.com/watch?v=-X5VHEMgICI",
-     "dauer_s": 1626,
-     "first_seen": "2026-12-07T16:00:55Z"
-    },
-    {
-     "id": "9eae281609",
-     "titel": "My Brutally Honest Thoughts About the AI Bubble.",
-     "datum": "2026-11-09T17:00:05Z",
-     "link": "https://www.youtube.com/watch?v=w1dRDj1QRks",
-     "sum_link": "https://www.youtube.com/watch?v=w1dRDj1QRks",
-     "dauer_s": 2415,
-     "first_seen": "2026-12-07T16:00:55Z"
-    },
-    {
-     "id": "dacbc84aa2",
-     "titel": "The Midterms Have Changed the AI Narrative: S&P Down 4.4%, Nasdaq Down 5.5% | The Weekly Wrap",
-     "datum": "2026-11-06T21:15:30Z",
-     "link": "https://www.youtube.com/watch?v=1rNv4K_UZqY",
-     "sum_link": "https://www.youtube.com/watch?v=1rNv4K_UZqY",
-     "dauer_s": 1876,
-     "first_seen": "2026-12-07T16:00:55Z"
-    },
-    {
-     "id": "4d0c84779d",
-     "titel": "Why Young Americans Feel Locked Out with the Lemonade Stand Podcast | The Real Eisman Playbook Ep 82",
-     "datum": "2026-11-02T17:00:33Z",
-     "link": "https://www.youtube.com/watch?v=pTFWpojm1dU",
-     "sum_link": "https://www.youtube.com/watch?v=pTFWpojm1dU",
-     "dauer_s": 3456,
-     "first_seen": "2026-12-07T16:00:55Z"
-    },
-    {
-     "id": "022d8cdb47",
-     "titel": "Anthropic’s Growth is Slowing: Is AI Capex Next? | The Weekly Wrap",
-     "datum": "2026-10-30T20:15:04Z",
-     "link": "https://www.youtube.com/watch?v=z-pClpi6eTY",
-     "sum_link": "https://www.youtube.com/watch?v=z-pClpi6eTY",
-     "dauer_s": 1805,
-     "first_seen": "2026-12-07T16:00:55Z"
-    },
-    {
-     "id": "b34fc8bcdc",
-     "titel": "Inflation, The Deficit & Why the Dollar Stays King with Benn Steil | The Real Eisman Playbook Ep 81",
-     "datum": "2026-10-26T16:00:19Z",
-     "link": "https://www.youtube.com/watch?v=ZR5-znz_WcM",
-     "sum_link": "https://www.youtube.com/watch?v=ZR5-znz_WcM",
-     "dauer_s": 2982,
-     "first_seen": "2026-12-07T16:00:55Z"
+     "id": "1deb0ae61e",
+     "titel": "Could State Politics Derail AI Data Centers?",
+     "datum": "2026-12-05T21:00:49Z",
+     "link": "https://www.youtube.com/watch?v=FJOJcQF2KJo",
+     "sum_link": "https://www.youtube.com/watch?v=FJOJcQF2KJo",
+     "dauer_s": 0,
+     "first_seen": "2026-12-12T06:09:50Z"
     }
    ],
-   "checked_at": "2026-12-11T10:38:10Z"
+   "checked_at": "2026-12-12T06:09:50Z"
   }
  ]
 }
