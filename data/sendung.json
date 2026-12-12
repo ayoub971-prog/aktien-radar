@@ -1,6 +1,215 @@
 {
 "episodes": [
 {
+"id": "2026-12-12-w",
+"kind": "woche",
+"date": "2026-12-12",
+"title": "Wochenrückblick, Samstag, zwölften Dezember",
+"generated_at": "2026-12-12T22:56:19Z",
+"writer": "Gemini (Gratis-Kontingent) 10 Firmen, Rest Vorlage",
+"chapters": [
+{
+"name": "Begrüssung",
+"say": "Willkommen zum Wochenrückblick vom Aktien-Radar, heute Samstag, zwölften Dezember. Wir gehen deine Aktien einzeln durch: Kurs der Woche in Dollar, neue Bewertungen von Banken und die wichtigsten Firmen-Meldungen. Danach der Kalender der Quartalszahlen für nächste Woche und ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
+"audio": {
+"file": "sendung/2026-12-12-w_00.mp3",
+"hash": "cc94ef1f574b93f5",
+"dur": 30.3
+}
+},
+{
+"name": "Broadcom",
+"sym": "AVGO",
+"say": "Zur Aktie Broadcom. Der Chiphersteller rechnet mit einer Verdoppelung des Umsatzes, wobei SpaceX laut Analysten ein mysteriöser Kunde ist. Broadcom entwickelt sich zur neuen beliebten KI-Chip-Aktie der Wall Street und erhält eine neue Kaufempfehlung. Zudem steigt Broadcom um acht Prozent, da laut Citi die Google-Nachfrage wieder zunimmt. Der Kurs von Broadcom veränderte sich in den letzten fünf Handelstagen um plus dreizehn Komma zwei Prozent auf dreihundertfünfzig Dollar und achtzig Cent. Diese Woche gab es zu Broadcom keine neuen Bewertungen von Banken in den Daten. Das durchschnittliche Kursziel für Broadcom liegt bei fünfhundertdrei Dollar und achtundneunzig Cent. Meine Einordnung aus diesen Meldungen: Sie könnten Broadcom eher stärken. Das war Broadcom.",
+"audio": {
+"file": "sendung/2026-12-12-w_01.mp3",
+"hash": "e9653d8b99214aa4",
+"dur": 56.4
+}
+},
+{
+"name": "Nvidia",
+"sym": "NVDA",
+"say": "Zur Aktie Nvidia. Nvidia hat eine zehn-Q-Einreichung vorgenommen, um Turbulenzen zu bewaeltigen, und das Gehalt von Jensen Huang auf eins Dollar gekürzt. Ausserdem verzeichnet Nvidia neue rechtliche Herausforderungen, und die Aktie stürzt um zweiunddreissig Prozent ab, während Mitarbeiter neue Aktien bekommen. Der Kurs von Nvidia veränderte sich in den letzten fünf Handelstagen um minus zwei Komma eins Prozent auf einhundertsiebenundzwanzig Dollar und dreiundfünfzig Cent. Diese Woche gab es zu Nvidia keine neuen Bewertungen von Banken in den Daten. Das durchschnittliche Kursziel für Nvidia liegt bei zweihundertdreiunddreissig Dollar und sechzehn Cent. Meine Einordnung aus diesen Meldungen: Sie könnten Nvidia eher schwächen. Das war Nvidia.",
+"audio": {
+"file": "sendung/2026-12-12-w_02.mp3",
+"hash": "a8c6b6f7cb5f4844",
+"dur": 53.3
+}
+},
+{
+"name": "IBM",
+"sym": "IBM",
+"say": "Zur Aktie IBM. IBM und Red Hat haben mehr als eintausend bisher unbekannte Schwachstellen in Open-Source-Software behoben. Zudem helfen IBM und AWS in einer neuen Transformationsgruppe dabei, zertifizierte KI-Agenten zu skalieren und sich auf Quantenrisiken vorzubereiten. Ausserdem arbeitet In-Solutions Global mit IBM zusammen, um die Softwareentwicklung mit KI zu transformieren. Der Kurs von IBM veränderte sich in den letzten fünf Handelstagen um plus eins Prozent auf zweihundertfünfundsiebzig Dollar und dreissig Cent. Diese Woche gab es zu IBM keine neuen Bewertungen von Banken in den Daten. Das durchschnittliche Kursziel für IBM liegt bei zweihundertdreiundsiebzig Dollar und zweiundfünfzig Cent. Meine Einordnung aus diesen Meldungen: Sie könnten IBM eher stärken. Das war IBM.",
+"audio": {
+"file": "sendung/2026-12-12-w_03.mp3",
+"hash": "c04bfedcec590eb8",
+"dur": 60.3
+}
+},
+{
+"name": "Meta",
+"sym": "META",
+"say": "Zur Aktie Meta. Meta hat Muse for Small Business in Australien gestartet, um Geschaeftsarbeit zu reduzieren und das Wachstum zu foerdern. Auf WhatsApp wurde zudem ein Scam Alert gestartet und die Zusammenarbeit mit SEBI in Indien verstaerkt, um das Bewusstsein fuer Investitionsbetrug zu schaerfen. Der Kurs von Meta veränderte sich in den letzten fünf Handelstagen um plus fünf Komma neun Prozent auf sechshundertsiebenundachtzig Dollar und vierunddreissig Cent. Diese Woche gab es zu Meta keine neuen Bewertungen von Banken in den Daten. Das durchschnittliche Kursziel für Meta liegt bei achthundertzweiundvierzig Dollar und zweiundneunzig Cent. Meine Einordnung aus diesen Meldungen: Sie könnten Meta eher stärken. Das war Meta.",
+"audio": {
+"file": "sendung/2026-12-12-w_04.mp3",
+"hash": "bead65c8afe3d958",
+"dur": 52.8
+}
+},
+{
+"name": "Micron",
+"sym": "MU",
+"say": "Zur Aktie Micron. Micron verzeichnet eine naechste grosse KI-Wette, die nichts mit Rechenzentren zu tun hat, und profitiert von angehobenen Grenzwerten des CHIPS-Gesetzes bei Rueckkaeufen im Wert von fünfunddreissig Komma zwei Milliarden Dollar. Gleichzeitig gibt es neuen Wettbewerb, da der chinesische Riese YMTC vier neue Fabriken plant. Der Kurs von Micron veränderte sich in den letzten fünf Handelstagen um plus zwölf Komma fünf Prozent auf siebenhundertsechsundfünfzig Dollar und fünfundsiebzig Cent. Diese Woche gab es zu Micron keine neuen Bewertungen von Banken in den Daten. Das durchschnittliche Kursziel für Micron liegt bei eintausendvierhunderteinunddreissig Dollar und neunundsechzig Cent. Ob das Micron stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Micron.",
+"audio": {
+"file": "sendung/2026-12-12-w_05.mp3",
+"hash": "f5b671ce029de0f2",
+"dur": 57.2
+}
+},
+{
+"name": "Microsoft",
+"sym": "MSFT",
+"say": "Zur Aktie Microsoft. Microsoft staerkt sein langfristiges Engagement in den VAE mit drei neuen Availability Zones. Ausserdem bietet Microsoft sechzigtausend Mitarbeitern entweder eine Uebernahme an oder fordert, eins Prozent all-in bei Copilot zu sein. Das britische Beratungsunternehmen Crimson wurde zudem von BearingPoint uebernommen, um die Microsoft-Faehigkeiten zu staerken. Der Kurs von Microsoft veränderte sich in den letzten fünf Handelstagen um minus drei Komma sechs Prozent auf vierhundertneununddreissig Dollar und einundneunzig Cent. Diese Woche gab es zu Microsoft keine neuen Bewertungen von Banken in den Daten. Das durchschnittliche Kursziel für Microsoft liegt bei sechshundertsechsunddreissig Dollar und fünfundfünfzig Cent. Ob das Microsoft stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Microsoft.",
+"audio": {
+"file": "sendung/2026-12-12-w_06.mp3",
+"hash": "ec1a59234e68f2b5",
+"dur": 62.0
+}
+},
+{
+"name": "UBS",
+"sym": "UBSG.SW",
+"say": "Zur Aktie UBS. Die UBS hat das Aktienrating von Chord Energy herabgestuft und sieht Raum fuer Wachstum bei Auftraegen fur Energietechnologie und Oelfeldservices bei Baker Hughes. Ausserdem stuft die UBS Micron als Top-Speicherkauf ein und sieht ein Plus von zwanzig Prozent bei Vertriebshaendlern im Bereich Luft- und Raumfahrt sowie Rechenzentren. Der Kurs von UBS veraenderte sich in den letzten fuenf Handelstagen um minus eins Komma zwei Prozent auf dreiundvierzig Dollar und vierzig Cent. Diese Woche gab es zu UBS keine neuen Bewertungen von Banken in den Daten. Meine Einordnung aus diesen Meldungen: Sie koennten UBS eher staerken. Das war UBS.",
+"audio": {
+"file": "sendung/2026-12-12-w_07.mp3",
+"hash": "fb044b1c51909261",
+"dur": 48.5
+}
+},
+{
+"name": "Amazon",
+"sym": "AMZN",
+"say": "Zur Aktie Amazon. Das von Amazon unterstuetzte Unternehmen X-Energy strebt den Bau seines ersten Kernkraftwerks der naechsten Generation in Texas an. Amazon weitet zudem das Lebensmittelgeschaeft am selben Tag aus und sieht sich mit einem neuen Gesetzentwurf in New York City sowie einer neuen Steuer in Brasilien konfrontiert. Der Kurs von Amazon veraenderte sich in den letzten fuenf Handelstagen um plus eins Komma null Prozent auf zweihundertzweiundfunfzig Dollar und neununddreissig Cent. Diese Woche gab es zu Amazon keine neuen Bewertungen von Banken in den Daten. Ob das Amazon staerkt oder schwaecht, ist aus den Meldungen noch unklar. Das war Amazon.",
+"audio": {
+"file": "sendung/2026-12-12-w_08.mp3",
+"hash": "c8552d1448cfc5d4",
+"dur": 47.9
+}
+},
+{
+"name": "Taiwan Semiconductor",
+"sym": "TSM",
+"say": "Zur Aktie Taiwan Semiconductor. Taiwan Semiconductor hat einen eintausendfünfhundertsechsunddreissig-Core-HPC-Chip in Produktion genommen und im November einen Umsatzanstieg von dreiundsechzig Komma fünf Prozent gegenueber dem Vorjahr gemeldet. Zusaetzlich kaempft Taiwan Semiconductor gemeinsam mit anderen Firmen um Chip-Talente, waehrend KI-Finanzierungssorgen die Aktie belasten. Der Kurs von Taiwan Semiconductor veraenderte sich in den letzten fuenf Handelstagen um plus zwei Komma eines Prozent auf dreihundertdreissig Dollar und siebenundneunzig Cent. Diese Woche gab es zu Taiwan Semiconductor keine neuen Bewertungen von Banken in den Daten. Ob das Taiwan Semiconductor staerkt oder schwaecht, ist aus den Meldungen noch unklar. Das war Taiwan Semiconductor.",
+"audio": {
+"file": "sendung/2026-12-12-w_09.mp3",
+"hash": "da09c4a7dadd7433",
+"dur": 55.5
+}
+},
+{
+"name": "Palantir",
+"sym": "PLTR",
+"say": "Zur Aktie Palantir. Der Chef von Palantir, Alex Karp, hat vor einem Modellmonopol in der kuenstlichen Intelligenz gewarnt und betont, wie wichtig die funktionierenden offenen Modelle von Nvidia fuer die USA sind. Palantir meldete zudem Formular-vier-Einreichungen und warnt vor katastrophalen Folgen eines einzigen uebermaechtigen KI-Modells. Der Kurs von Palantir veraenderte sich in den letzten fuenf Handelstagen um minus null Komma sechs Prozent auf einhundertneunundsiebzig Dollar und dreiundachtzig Cent. Diese Woche gab es zu Palantir keine neuen Bewertungen von Banken in den Daten. Ob das Palantir staerkt oder schwaecht, ist aus den Meldungen noch unklar. Das war Palantir.",
+"audio": {
+"file": "sendung/2026-12-12-w_10.mp3",
+"hash": "b82bfe8f7d8d7f5e",
+"dur": 49.7
+}
+},
+{
+"name": "Quartalszahlen nächste Woche",
+"say": "Quartalszahlen nächste Woche. Diese Firmen aus deiner Liste melden ihre Quartalszahlen. Zur Aktie Micron: Zahlen Donnerstag, am siebzehnten Dezember. Die Analysten erwarten im Schnitt einen Gewinn je Aktie von achtunddreissig Dollar und neunundzwanzig Cent. Beim Umsatz erwarten sie rund einundsechzig Komma neun Milliarden Dollar.",
+"audio": {
+"file": "sendung/2026-12-12-w_11.mp3",
+"hash": "943013dc2b5e9099",
+"dur": 25.8
+}
+},
+{
+"name": "Begriff: Marge",
+"say": "Zum Lernen, der Begriff des Tages: Marge. Die Marge sagt, wie viel vom Umsatz als Gewinn übrig bleibt. Eine Marge von zwanzig Prozent heisst: von hundert Dollar Umsatz bleiben zwanzig Dollar Gewinn. Steigende Margen gelten als gutes Zeichen.",
+"audio": {
+"file": "sendung/2026-12-12-w_12.mp3",
+"hash": "8df4969c29cf4a63",
+"dur": 19.3
+}
+},
+{
+"name": "Schluss",
+"say": "Das war der Wochenrückblick vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis nächste Woche.",
+"audio": {
+"file": "sendung/2026-12-12-w_13.mp3",
+"hash": "a47779957ec83468",
+"dur": 12.4
+}
+}
+],
+"dur": 631.4,
+"full": {
+"file": "sendung/2026-12-12-w_full.mp3",
+"dur": 631.3,
+"marks": [
+[
+0,
+0.0
+],
+[
+1,
+30.3
+],
+[
+2,
+86.7
+],
+[
+3,
+140.0
+],
+[
+4,
+200.3
+],
+[
+5,
+253.1
+],
+[
+6,
+310.3
+],
+[
+7,
+372.3
+],
+[
+8,
+420.8
+],
+[
+9,
+468.7
+],
+[
+10,
+524.2
+],
+[
+11,
+573.9
+],
+[
+12,
+599.7
+],
+[
+13,
+619.0
+]
+]
+}
+},
+{
 "id": "2026-12-11-t",
 "kind": "tag",
 "date": "2026-12-11",
@@ -2551,204 +2760,10 @@
 ]
 ]
 }
-},
-{
-"id": "2026-11-25-t",
-"kind": "tag",
-"date": "2026-11-25",
-"title": "Morgen-Sendung, Mittwoch, fünfundzwanzigsten November",
-"generated_at": "2026-11-25T14:47:30Z",
-"writer": "Vorlage aus den Daten",
-"chapters": [
-{
-"name": "Begrüssung",
-"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Mittwoch, fünfundzwanzigsten November. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
-"audio": {
-"file": "sendung/2026-11-25-t_00.mp3",
-"hash": "df8b0df40b97eaa5",
-"dur": 30.2
-}
-},
-{
-"name": "Markt kurz",
-"say": "Der Markt kurz. Zum Thema Schweizer Börse meldet Cash: Börsen-Ticker: SMI vor höherem Start. Zum Thema Exportkontrollen meldet Handelsblatt: Chipunternehmen: Was Nvidia, Huang und der Trump-Regierung jetzt vom US-Kongress droht.",
-"audio": {
-"file": "sendung/2026-11-25-t_01.mp3",
-"hash": "b7b2488d8616e646",
-"dur": 20.4
-}
-},
-{
-"name": "Nvidia",
-"sym": "NVDA",
-"say": "Zur Aktie Nvidia. Investor's Business Daily meldet am vierundzwanzigsten November: Nvidia- und Chip-Aktien fallen, da die Angst vor Ausgaben für Rechenzentren zurückkehrt. Yahoo Finance meldet am fünfundzwanzigsten November: Le Monde beschreibt das mutmassliche Nvidia-Chip-Umleitungsnetzwerk durch Südostasien. Seeking Alpha meldet am vierundzwanzigsten November: SA fragt: Worauf sollten Nvidia-Investoren in den nächsten Wochen achten? (NVDA:NASDAQ). Ob diese Meldungen Nvidia stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Nvidia.",
-"audio": {
-"file": "sendung/2026-11-25-t_02.mp3",
-"hash": "6b89cdab052414c1",
-"dur": 44.5
-}
-},
-{
-"name": "Palantir",
-"sym": "PLTR",
-"say": "Zur Aktie Palantir. Investing.com India meldet am fünfundzwanzigsten November: Formular vier Palantir Technologies Inc: Ryan D. Taylor (Leiter) Für: zwanzigsten November Von Investing.com. Investing.com UK meldet am fünfundzwanzigsten November: Palantir-Beamter Ryan Taylor verkauft Aktien im Wert von sieben Komma zwei sieben Millionen Dollar von Investing.com. Investing.com India meldet am fünfundzwanzigsten November: Buchhaltungschef von Palantir verkauft Aktien im Wert von über fünfhundertneununddreissigtausend Dollar Von Investing.com. Ob diese Meldungen Palantir stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Palantir.",
-"audio": {
-"file": "sendung/2026-11-25-t_03.mp3",
-"hash": "eddf572d6516ba8c",
-"dur": 56.0
-}
-},
-{
-"name": "Amazon",
-"sym": "AMZN",
-"say": "Zur Aktie Amazon. The Globe and Mail meldet am vierundzwanzigsten November: Warum ein milliardenschwerer Investor gerade drei Milliarden Dollar in Amazon, Meta und Alphabet gesteckt hat. Yahoo Finance meldet am fünfundzwanzigsten November: Amazon versucht, Sie mit Black-Friday-Angeboten auszutricksen, sagt Elizabeth Warren: Der E-Commerce-Riese wehrt sich. Investing.com UK meldet am fünfundzwanzigsten November: Andrew Jassy, CEO von Amazon, verkauft Unternehmensaktien im Wert von fünf Komma eins drei Millionen Dollar Von Investing.com. Ob diese Meldungen Amazon stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Amazon.",
-"audio": {
-"file": "sendung/2026-11-25-t_04.mp3",
-"hash": "b8bde2bf12ec9f3f",
-"dur": 52.1
-}
-},
-{
-"name": "Meta",
-"sym": "META",
-"say": "Zur Aktie Meta. The Globe and Mail meldet am vierundzwanzigsten November: Warum ein milliardenschwerer Investor gerade drei Milliarden Dollar in Amazon, Meta und Alphabet gesteckt hat. Yahoo Finance meldet am vierundzwanzigsten November: Meta führt seinen persönlichen Muse-Agenten in Grossbritannien ein – allerdings mit einer grossen Warnung. TradingView meldet am vierundzwanzigsten November: Mark Zuckerbergs Meta steht vor einem neuen Kampf um die Kontrolle. Ob diese Meldungen Meta stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Meta.",
-"audio": {
-"file": "sendung/2026-11-25-t_05.mp3",
-"hash": "2bf367a47c326bdd",
-"dur": 43.6
-}
-},
-{
-"name": "Microsoft",
-"sym": "MSFT",
-"say": "Zur Aktie Microsoft. Yahoo Finance meldet am vierundzwanzigsten November: Globaler Marktbericht für Subjektzugriffsanforderungssoftware 2026 | Profitieren Sie von einer durchschnittlichen jährlichen Wachstumsrate von dreizehn Komma fünf Prozent auf zwei Komma neun sechs Milliarden Dollar bis 2030, indem Microsoft, IBM, OneTrust und BigID die KI-Cloud-Compliance beschleunigen. Yahoo Finance meldet am vierundzwanzigsten November: Globaler Marktbericht für Dokumentenzusammenarbeit 2026: Grösse, Anteil, Trends und Prognose bis 2030 | Profitieren Sie von KI, Cloud und sicheren Workflows mit Microsoft, Google, Adobe und Box. Microsoft Source meldet am vierundzwanzigsten November: Warum Christoph Monschein von Edenred jeden Tag mit einem KI-Briefing beginnt. Ob diese Meldungen Microsoft stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Microsoft.",
-"audio": {
-"file": "sendung/2026-11-25-t_06.mp3",
-"hash": "5d25db8398c782f9",
-"dur": 70.7
-}
-},
-{
-"name": "UBS",
-"sym": "UBSG.SW",
-"say": "Zur Aktie UBS. Yahoo Finance meldet am vierundzwanzigsten November 2026, dass das Tesla-Robotaxi-Geschäft im aktualisierten UBS-Modell auf achtzig Milliarden Dollar geschätzt wird. Finanzen.ch meldet am vierundzwanzigsten November 2026, dass Economiesuisse eine tragfähige Lösung bei den UBS-Kapitalvorgaben fordert. Yahoo Finance meldet am vierundzwanzigsten November 2026 ausserdem, dass die Erholung der KI-Aktien laut UBS eine Chance ist, das Engagement grosser Technologieunternehmen zu reduzieren, während die KI-Investitionsgeschichte jedoch intakt bleibt. Ob diese Meldungen UBS stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war UBS.",
-"audio": {
-"file": "sendung/2026-11-25-t_07.mp3",
-"hash": "8b1eb6766f13ec22",
-"dur": 55.6
-}
-},
-{
-"name": "BYD",
-"sym": "1211.HK",
-"say": "Zur Aktie BYD. Yahoo Finance meldet am vierundzwanzigsten November 2026, dass Jim Ratcliffe die Ineos-Autofabrik an das chinesische Unternehmen BYD verkauft. Seeking Alpha meldet am vierundzwanzigsten November 2026, dass BYD voraussichtlich der erste chinesische Automobilhersteller sein wird, der ein bestehendes Werk in Europa erwirbt. Yahoo Finance meldet am vierundzwanzigsten November 2026 zudem, dass BYD Verhandlungen über den Kauf des Werks in Hambach aufnimmt, während INEOS in die USA wechselt. Ob diese Meldungen BYD stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war BYD.",
-"audio": {
-"file": "sendung/2026-11-25-t_08.mp3",
-"hash": "77cc374f8f6dd407",
-"dur": 54.0
-}
-},
-{
-"name": "Intel",
-"sym": "INTC",
-"say": "Zur Aktie Intel. Yahoo Finance meldet am vierundzwanzigsten November 2026 im globalen Marktbericht zur Herstellung von Mikroprozessorchips bis 2030, dass die Nachfrage nach KI-Chips bei zweihundertzehn Komma zwei Milliarden Dollar liegt, wozu Unternehmen wie TSMC, NVIDIA, Samsung, Intel und AMD beitragen. Yahoo Finance meldet am vierundzwanzigsten November 2026 im Marktbericht für Hybrid-GPUs und CPUs, dass NVIDIA, Intel, AMD, Samsung und Arm KI-Rechenzentren bis 2030 auf achtunddreissig Komma eins Milliarden Dollar vorantreiben. Yahoo Finance meldet am vierundzwanzigsten November 2026 ausserdem, dass Intel das Model Context Protocol und die Claude Compliance API-Integration eingeführt hat. Ob diese Meldungen Intel stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Intel.",
-"audio": {
-"file": "sendung/2026-11-25-t_09.mp3",
-"hash": "52c9fbada717d179",
-"dur": 67.7
-}
-},
-{
-"name": "Quartalszahlen diese Woche",
-"say": "Kommen wir zu den Quartalszahlen dieser Woche. In diesem Zeitraum sind für deine Aktien keine Quartalszahlen angekündigt.",
-"audio": {
-"file": "sendung/2026-11-25-t_10.mp3",
-"hash": "bbc2dd8fc222fb2b",
-"dur": 9.4
-}
-},
-{
-"name": "Begriff: Hochstufung und Abstufung",
-"say": "Zum Lernen, der Begriff des Tages: Hochstufung und Abstufung. Wenn eine Bank ihre Empfehlung verbessert, zum Beispiel von Halten auf Kaufen, heisst das Hochstufung. Das Gegenteil ist eine Abstufung. Solche Änderungen bewegen den Kurs oft am gleichen Tag.",
-"audio": {
-"file": "sendung/2026-11-25-t_11.mp3",
-"hash": "3e37cea3e5f0347e",
-"dur": 19.2
-}
-},
-{
-"name": "Schluss",
-"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
-"audio": {
-"file": "sendung/2026-11-25-t_12.mp3",
-"hash": "cc4bc23e3e69d9dd",
-"dur": 11.5
-}
 }
 ],
-"dur": 534.9,
-"full": {
-"file": "sendung/2026-11-25-t_full.mp3",
-"dur": 534.9,
-"marks": [
-[
-0,
-0.0
-],
-[
-1,
-30.2
-],
-[
-2,
-50.6
-],
-[
-3,
-95.1
-],
-[
-4,
-151.1
-],
-[
-5,
-203.2
-],
-[
-6,
-246.8
-],
-[
-7,
-317.5
-],
-[
-8,
-373.1
-],
-[
-9,
-427.1
-],
-[
-10,
-494.8
-],
-[
-11,
-504.2
-],
-[
-12,
-523.4
-]
-]
-}
-}
-],
-"generated_at": "2026-12-11T21:13:16Z",
+"generated_at": "2026-12-12T22:56:19Z",
 "voice": "de-CH-LeniNeural",
 "source": "Yahoo Finance, SEC EDGAR, Schlagzeilen (Google News u.a.); Text: Gemini Gratis-Kontingent oder Vorlage",
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@ef133245dbb0a09ae9c83b6e328bf419d68b2070/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@82bcb7fb99c2bf033fae94ea9b1cdccd166373ce/data/audio/"
 }
