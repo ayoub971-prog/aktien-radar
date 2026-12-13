@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:34:01Z",
+ "generated_at": "2026-12-13T13:54:28Z",
  "kanaele": [
   {
    "art": "podcast",
@@ -11,6 +11,15 @@
    "eingabe": "https://podcasts.apple.com/ch/podcast/we-study-billionaires/id928933489",
    "added_at": "2026-12-07T15:53:29Z",
    "folgen": [
+    {
+     "id": "e0790728f0",
+     "titel": "RWH075: What I Learned In 2026 w/ William Green",
+     "datum": "2026-12-13T01:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC7262329181.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC7262329181.mp3",
+     "dauer_s": 7238,
+     "first_seen": "2026-12-13T13:54:12Z"
+    },
     {
      "id": "9d4cb2c380",
      "titel": "TIP868: Nubank (NU): Mispriced Compounder or Credit Cycle Casualty? w/ Kyle Grieve & Shawn O'Malley",
@@ -271,18 +280,9 @@
      "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC3269112983.mp3",
      "dauer_s": 5414,
      "first_seen": "2026-12-07T15:53:29Z"
-    },
-    {
-     "id": "0f0a90391f",
-     "titel": "TIP842: Comfort Systems USA (FIX): The Five-Bagger We Passed On w/ Kyle Grieve & Shawn O'Malley",
-     "datum": "2026-08-30T00:00:00Z",
-     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8691360905.mp3",
-     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8691360905.mp3",
-     "dauer_s": 4748,
-     "first_seen": "2026-12-07T15:53:29Z"
     }
    ],
-   "checked_at": "2026-12-13T00:33:45Z"
+   "checked_at": "2026-12-13T13:54:12Z"
   },
   {
    "art": "youtube",
@@ -432,7 +432,7 @@
      "first_seen": "2026-12-13T00:34:00Z"
     }
    ],
-   "checked_at": "2026-12-13T00:34:00Z"
+   "checked_at": "2026-12-13T13:54:27Z"
   }
  ]
 }
