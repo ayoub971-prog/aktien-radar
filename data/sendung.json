@@ -1,6 +1,200 @@
 {
 "episodes": [
 {
+"id": "2026-12-14-t",
+"kind": "tag",
+"date": "2026-12-14",
+"title": "Morgen-Sendung, Montag, vierzehnten Dezember",
+"generated_at": "2026-12-14T21:23:51Z",
+"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
+"chapters": [
+{
+"name": "Begrüssung",
+"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Montag, vierzehnten Dezember. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
+"audio": {
+"file": "sendung/2026-12-14-t_00.mp3",
+"hash": "9dd7b1c507a9d394",
+"dur": 30.0
+}
+},
+{
+"name": "Markt kurz",
+"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei plus null Komma drei Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Broadcom mit plus acht Komma sieben Prozent, Micron mit plus sechs Komma sechs Prozent, Meta mit plus fünf Komma neun Prozent. Am schwächsten: ServiceNow mit minus fünf Komma fünf Prozent, Robinhood mit minus drei Prozent. Zum Thema KI-Chips meldet The Globe and Mail eine Prognose zum Aktienkurs von Broadcom im Jahr 2027 nach den phänomenalen Ergebnissen des vierten Quartals. Zum Thema Wall Street meldet Barron's, dass sich der nächste grosse Katalysator von Nvidia in Washington und nicht an der Wall Street befindet.",
+"audio": {
+"file": "sendung/2026-12-14-t_01.mp3",
+"hash": "c12e567d4adecd5f",
+"dur": 54.6
+}
+},
+{
+"name": "Nvidia",
+"sym": "NVDA",
+"say": "Zur Aktie Nvidia. Nvidia verzeichnet eine riesige Bestellung von zwei Millionen KI-Chips durch Amazon. Zudem sorgt eine Untersuchung zu einem Nvidia-Chip und der Rolle von Alice Huang bei Megaspeed fuer Aufsehen. Nvidia steht im Fokus von Marktbeobachtern wegen eines moeglichen Kaufrausches und Aussichten auf ein hoeheres KI-Chip-Angebot im Jahr 2027. Nvidia wird ausserdem mit AMD verglichen. Meine Einordnung aus diesen Meldungen: Sie koennten Nvidia eher staerken. Das war Nvidia.",
+"audio": {
+"file": "sendung/2026-12-14-t_02.mp3",
+"hash": "714c54ad3263fa41",
+"dur": 37.9
+}
+},
+{
+"name": "Broadcom",
+"sym": "AVGO",
+"say": "Zur Aktie Broadcom. Broadcom steht vor der Herausforderung, dass der erste Grossinvestor von Anthropic eine Trainingspause wuenscht, was als schlechte Nachricht gilt. Investoren verschlingen Broadcom-Aktien im Vorfeld von Aktionärsinitiativen. Broadcom wird zudem in Warnungen im Zusammenhang mit Chip-Verleihern und Bewertungen genannt. Broadcom bekommt ausserdem Analysten-Kommentare zu Bewertungsrisiken zu spüren. Ob das Broadcom stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Broadcom.",
+"audio": {
+"file": "sendung/2026-12-14-t_03.mp3",
+"hash": "9632387625e7a09b",
+"dur": 39.3
+}
+},
+{
+"name": "Microsoft",
+"sym": "MSFT",
+"say": "Zur Aktie Microsoft. Microsoft meldet einen Ausfall bei Azure-Diensten. Microsofts Brad Smith fordert den Kongress auf, die KI-Regulierung angesichts von Bedrohungen zu beschleunigen. Microsoft wird zudem in Berichten im Zusammenhang mit Elon Musk erwaehnt. Microsoft verzeichnet ausserdem eine Transaktion von Direktor Mark Mason. Meine Einordnung aus diesen Meldungen: Sie koennten Microsoft eher schwaechen. Das war Microsoft.",
+"audio": {
+"file": "sendung/2026-12-14-t_04.mp3",
+"hash": "835bd8da347b4c7b",
+"dur": 34.4
+}
+},
+{
+"name": "Meta",
+"sym": "META",
+"say": "Zur Aktie Meta. Meta-Plattformen sind von weit verbreiteten US-Stoerungen und einem Ausfall betroffen. Ausfaelle bei Instagram und WhatsApp waehrend eines Microsoft Azure-Ausfalls beunruhigten Meta-Investoren. Wells Fargo hat das Preisziel fuer Meta-Plattformen angepasst. Meta verzeichnet ausserdem eine Form einhundertvierundvierzig Meldung. Meine Einordnung aus diesen Meldungen: Sie koennten Meta eher schwaechen. Das war Meta.",
+"audio": {
+"file": "sendung/2026-12-14-t_05.mp3",
+"hash": "2938a7769dfe9d13",
+"dur": 33.7
+}
+},
+{
+"name": "Amazon",
+"sym": "AMZN",
+"say": "Zur Aktie Amazon. Amazon setzt mit einer Bestellung von zwei Millionen GPUs voll auf Nvidia-Chips. Amazon und Nvidia senden mit diesen zwei Millionen KI-Chips ein starkes Signal im Megatrend. Amazon erweitert ausserdem seine Rechenzentrumskapazität in Singapur. Netflix hängt Amazon im Rahmen eines Fussball-WM-Deals ab. Meine Einordnung aus diesen Meldungen: Sie koennten Amazon eher staerken. Das war Amazon.",
+"audio": {
+"file": "sendung/2026-12-14-t_06.mp3",
+"hash": "827516b33ed61203",
+"dur": 34.6
+}
+},
+{
+"name": "Micron",
+"sym": "MU",
+"say": "Zur Aktie Micron. Micron duerfte laut Wedbush angesichts hoher Vertragspreise die Schaetzungen wahrscheinlich uebertreffen. Micron gewinnt laut Deloitte auf Kosten von Nvidia an Anteil bei Hyperscaler-Investitionen. Micron steht zudem im Fokus von Speicheraktien-Analysen und duerfte zusammen mit Oracle die KI-Ausgaben praegen. Meine Einordnung aus diesen Meldungen: Sie koennten Micron eher staerken. Das war Micron.",
+"audio": {
+"file": "sendung/2026-12-14-t_07.mp3",
+"hash": "6f908b5e8ef317d7",
+"dur": 32.4
+}
+},
+{
+"name": "UBS",
+"sym": "UBSG.SW",
+"say": "Zur Aktie UBS. Die UBS hat Ratingänderungen für europäische Versicherungs- und Telekommunikationsaktien vorgenommen. Die UBS nennt die Top fünf der europäischen Investitionsgüteraktien für 2027. Die UBS hat zudem die Berichterstattung über InnovAge mit einem neutralen Rating und einem Kursziel aufgenommen. Die UBS macht ausserdem eine Aussage zu nächsten Schritten der Fed. Das war UBS.",
+"audio": {
+"file": "sendung/2026-12-14-t_08.mp3",
+"hash": "73d3547270772ffe",
+"dur": 32.5
+}
+},
+{
+"name": "GE Aerospace",
+"sym": "GE",
+"say": "Zur Aktie GE Aerospace. Godrej Enterprises hat einen vier-Jahres-Vertrag mit GE Aerospace zur Herstellung von Triebwerkskomponenten unterzeichnet. Die Aktien von GE Aerospace fallen, nachdem die Reparatur des 777X-Triebwerks bei Tests fehlgeschlagen ist. Ein Rückschlag beim GE9X-Triebwerk sorgt für vorbörslichen Abwärtsdruck bei GE Aerospace. Das war GE Aerospace.",
+"audio": {
+"file": "sendung/2026-12-14-t_09.mp3",
+"hash": "705f092d64ec72f5",
+"dur": 33.0
+}
+},
+{
+"name": "Quartalszahlen diese Woche",
+"say": "Quartalszahlen diese Woche. Diese Firmen aus deiner Liste melden ihre Quartalszahlen. Zur Aktie Micron: Zahlen Donnerstag, am siebzehnten Dezember. Die Analysten erwarten im Schnitt einen Gewinn je Aktie von achtunddreissig Dollar und vierundvierzig Cent. Beim Umsatz erwarten sie rund zweiundsechzig Komma zwei Milliarden Dollar.",
+"audio": {
+"file": "sendung/2026-12-14-t_10.mp3",
+"hash": "fc945afac62ced92",
+"dur": 25.7
+}
+},
+{
+"name": "Begriff: Freier Cashflow",
+"say": "Zum Lernen, der Begriff des Tages: Freier Cashflow. Der freie Cashflow ist das Geld, das nach allen Ausgaben und Investitionen wirklich übrig bleibt. Damit kann eine Firma Schulden abbauen, Aktien zurückkaufen oder Dividenden zahlen.",
+"audio": {
+"file": "sendung/2026-12-14-t_11.mp3",
+"hash": "362fff8fc4ef59e0",
+"dur": 17.9
+}
+},
+{
+"name": "Schluss",
+"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
+"audio": {
+"file": "sendung/2026-12-14-t_12.mp3",
+"hash": "cc4bc23e3e69d9dd",
+"dur": 11.5
+}
+}
+],
+"dur": 417.5,
+"full": {
+"file": "sendung/2026-12-14-t_full.mp3",
+"dur": 417.5,
+"marks": [
+[
+0,
+0.0
+],
+[
+1,
+30.0
+],
+[
+2,
+84.6
+],
+[
+3,
+122.5
+],
+[
+4,
+161.8
+],
+[
+5,
+196.2
+],
+[
+6,
+229.9
+],
+[
+7,
+264.5
+],
+[
+8,
+296.9
+],
+[
+9,
+329.4
+],
+[
+10,
+362.4
+],
+[
+11,
+388.1
+],
+[
+12,
+406.0
+]
+]
+}
+},
+{
 "id": "2026-12-12-w",
 "kind": "woche",
 "date": "2026-12-12",
@@ -2566,204 +2760,10 @@
 ]
 ]
 }
-},
-{
-"id": "2026-11-26-t",
-"kind": "tag",
-"date": "2026-11-26",
-"title": "Morgen-Sendung, Donnerstag, sechsundzwanzigsten November",
-"generated_at": "2026-11-26T14:11:25Z",
-"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
-"chapters": [
-{
-"name": "Begrüssung",
-"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Donnerstag, sechsundzwanzigsten November. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
-"audio": {
-"file": "sendung/2026-11-26-t_00.mp3",
-"hash": "6782471186fa8272",
-"dur": 30.4
-}
-},
-{
-"name": "Markt kurz",
-"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei minus null Komma drei Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Hyliion mit plus vier Komma zwei Prozent, Meta mit plus drei Komma vier Prozent, IBM mit plus drei Komma drei Prozent. Am schwächsten: SK Hynix mit minus elf Komma eins Prozent, SoftBank mit minus sechs Komma fünf Prozent. Zum Thema KI-Chips meldet Handelsblatt: Nikkei, Kospi, Topix: Asiens Börsen stabilisieren sich – KI- und Chipaktien steigen teilweise stark. Zum Thema Zinsen meldet Finanz und Wirtschaft: Zinsen und Devisen: Labile Lage an den Börsen lässt Anleihenrenditen sinken.",
-"audio": {
-"file": "sendung/2026-11-26-t_01.mp3",
-"hash": "b3a9b339b7408437",
-"dur": 54.8
-}
-},
-{
-"name": "Nvidia",
-"sym": "NVDA",
-"say": "Zur Aktie Nvidia. Kioxia und Nvidia arbeiten zusammen, um die effektive Speicherkapazität mit hoher Bandbreite mit SSDs zu erweitern. Ausserdem legt Nvidia eine acht Jahre alte Investorenklage auf zweihundertneunzig Millionen Dollar bei. Nvidia arbeitet somit an neuen Produktkooperationen, während im Kongress und bei Exportbeschränkungen über Nvidia diskutiert wird. Meine Einordnung aus diesen Meldungen: Sie könnten Nvidia eher stärken. Das war Nvidia.",
-"audio": {
-"file": "sendung/2026-11-26-t_02.mp3",
-"hash": "6defa8b966725e87",
-"dur": 35.9
-}
-},
-{
-"name": "Amazon",
-"sym": "AMZN",
-"say": "Zur Aktie Amazon. MegazoneCloud eröffnet sein Amazon Quick Center of Excellence, um Unternehmensdaten in autonome Massnahmen umzuwandeln. In Zusammenarbeit mit Amazon bringt Duracell zudem mit Power Playland on the Pier Weihnachtszauber nach Chicago. Amazon äussert sich zudem skeptisch zu Musks Plänen für eine Million KI-Satelliten. Meine Einordnung aus diesen Meldungen: Sie könnten Amazon eher stärken. Das war Amazon.",
-"audio": {
-"file": "sendung/2026-11-26-t_03.mp3",
-"hash": "0fbace1e8c6d4b6a",
-"dur": 33.7
-}
-},
-{
-"name": "Meta",
-"sym": "META",
-"say": "Zur Aktie Meta. Laut Meta steigert der KI-Agent Muse die Conversions für Werbetreibende und erteilt bereits einundfünfzig Prozent der AI-Agent-Bestellungen. Meta gibt an, dass Muse bereit für den Black Friday ist. Meta treibt damit seine KI-Strategie mit neuen Agenten-Produkten voran. Meine Einordnung aus diesen Meldungen: Sie könnten Meta eher stärken. Das war Meta.",
-"audio": {
-"file": "sendung/2026-11-26-t_04.mp3",
-"hash": "c916b2d1b3a51514",
-"dur": 30.7
-}
-},
-{
-"name": "Microsoft",
-"sym": "MSFT",
-"say": "Zur Aktie Microsoft. Microsoft treibt zusammen mit Firmen wie Cisco, Huawei, HPE und Nokia die Cloud-Automatisierung im Bereich der softwaredefinierten Netzwerke voran. Gleichzeitig belasten KI-Investitionen und geänderte Regelungen für Greencard-Einreichungen nach Massenentlassungen den freien Cashflow von Microsoft. Microsoft setzt stark auf Cloud-Projekte, kämpft aber mit regulatorischen und finanziellen Hürden. Ob das Microsoft stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Microsoft.",
-"audio": {
-"file": "sendung/2026-11-26-t_05.mp3",
-"hash": "01c8c526648fffce",
-"dur": 39.6
-}
-},
-{
-"name": "Palantir",
-"sym": "PLTR",
-"say": "Zur Aktie Palantir. Palantir verzeichnet Kursbewegungen, während Peter Thiel Palantir-Aktien im Wert von einhundertzweiundzwanzig Komma drei Millionen Dollar kauft. Palantir steht im Fokus von Insiderkäufen inmitten der allgemeinen KI-Volatilität. Konkrete neue Produktmeldungen oder Aufträge liegen für Palantir in den Schlagzeilen jedoch nicht vor. Ob das Palantir stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Palantir.",
-"audio": {
-"file": "sendung/2026-11-26-t_06.mp3",
-"hash": "cf65c91b445d678c",
-"dur": 34.5
-}
-},
-{
-"name": "Micron",
-"sym": "MU",
-"say": "Zur Aktie Micron. Micron Technology rutscht im Zuge allgemeiner Kursrückgänge bei Chipwerten ab. Zu neuen Produkten, Partnern oder Aufträgen von Micron gibt es in den aktuellen Meldungen keine Details. Die Schlagzeilen zu Micron sind daher zu dünn für eine positive Einordnung. Ob das Micron stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Micron.",
-"audio": {
-"file": "sendung/2026-11-26-t_07.mp3",
-"hash": "336dd9ce2bc034cb",
-"dur": 28.8
-}
-},
-{
-"name": "UBS",
-"sym": "UBSG.SW",
-"say": "Zur Aktie UBS. Die UBS Group AG erwirbt einen Anteil von fünf Komma zwei Prozent am Bergbaugiganten Sibanye-Stillwater. Zudem bringt die UBS Los Angeles zur Art Basel Miami Beach mit LA in MIA, verankert durch Alex Israels Werk Traffic. Das war UBS.",
-"audio": {
-"file": "sendung/2026-11-26-t_08.mp3",
-"hash": "88ed383d4da70198",
-"dur": 22.6
-}
-},
-{
-"name": "Taiwan Semiconductor",
-"sym": "TSM",
-"say": "Zur Aktie Taiwan Semiconductor. Taiwan Semiconductor erwaegt ein dreitausend Hektar grosses Aggieland-Gelaende fuer eine Chipfabrik im Wert von zweiundzwanzig Komma sechs Milliarden Dollar. Trump reist nach Arizona, um die Computerchip-Fabriken von Taiwan Semiconductor zu erweitern. Taiwan Semiconductor setzt damit massiv auf den Ausbau seiner Fabriken und sendet ein starkes KI-Signal. Das war Taiwan Semiconductor.",
-"audio": {
-"file": "sendung/2026-11-26-t_09.mp3",
-"hash": "d3fd80692977f7aa",
-"dur": 32.7
-}
-},
-{
-"name": "Quartalszahlen diese Woche",
-"say": "Kommen wir zu den Quartalszahlen dieser Woche. In diesem Zeitraum sind für deine Aktien keine Quartalszahlen angekündigt.",
-"audio": {
-"file": "sendung/2026-11-26-t_10.mp3",
-"hash": "bbc2dd8fc222fb2b",
-"dur": 9.4
-}
-},
-{
-"name": "Begriff: Dividende",
-"say": "Zum Lernen, der Begriff des Tages: Dividende. Eine Dividende ist ein Teil des Gewinns, den die Firma an ihre Aktionäre auszahlt, meist pro Quartal oder einmal im Jahr. Wachstumsfirmen zahlen oft keine Dividende, weil sie das Geld wieder investieren.",
-"audio": {
-"file": "sendung/2026-11-26-t_11.mp3",
-"hash": "854a0edfb5548d56",
-"dur": 18.9
-}
-},
-{
-"name": "Schluss",
-"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
-"audio": {
-"file": "sendung/2026-11-26-t_12.mp3",
-"hash": "cc4bc23e3e69d9dd",
-"dur": 11.5
-}
 }
 ],
-"dur": 383.5,
-"full": {
-"file": "sendung/2026-11-26-t_full.mp3",
-"dur": 383.5,
-"marks": [
-[
-0,
-0.0
-],
-[
-1,
-30.4
-],
-[
-2,
-85.2
-],
-[
-3,
-121.1
-],
-[
-4,
-154.8
-],
-[
-5,
-185.5
-],
-[
-6,
-225.1
-],
-[
-7,
-259.6
-],
-[
-8,
-288.4
-],
-[
-9,
-311.0
-],
-[
-10,
-343.7
-],
-[
-11,
-353.1
-],
-[
-12,
-372.0
-]
-]
-}
-}
-],
-"generated_at": "2026-12-12T22:56:19Z",
+"generated_at": "2026-12-14T21:23:51Z",
 "voice": "de-CH-LeniNeural",
 "source": "Yahoo Finance, SEC EDGAR, Schlagzeilen (Google News u.a.); Text: Gemini Gratis-Kontingent oder Vorlage",
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@49b5c125058b799ba9fef5f1e81b26e40adaa613/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@78ef10258f6a8b063d9e18d654a260582fcf4189/data/audio/"
 }
