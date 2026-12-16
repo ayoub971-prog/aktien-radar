@@ -525,7 +525,7 @@
  "status": "ok",
  "checked_at": "2026-12-16T18:33:20Z",
  "quota_until": 1797145572.0867014,
- "base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@563b69d0f5f3a1cb92f7aefdf2618da0a727ce7a/data/audio/",
+ "base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@5297653e5042eed8b3f5f629d46d622d3dcb102f/data/audio/",
  "extra": {
   "intro": {
    "file": "_intro.mp3",
