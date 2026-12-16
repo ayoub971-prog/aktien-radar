@@ -1,6 +1,200 @@
 {
 "episodes": [
 {
+"id": "2026-12-16-t",
+"kind": "tag",
+"date": "2026-12-16",
+"title": "Morgen-Sendung, Mittwoch, sechzehnten Dezember",
+"generated_at": "2026-12-16T00:37:44Z",
+"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
+"chapters": [
+{
+"name": "Begrüssung",
+"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Mittwoch, sechzehnten Dezember. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
+"audio": {
+"file": "sendung/2026-12-16-t_00.mp3",
+"hash": "aa32028d7d435616",
+"dur": 29.8
+}
+},
+{
+"name": "Markt kurz",
+"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei minus null Komma fünf Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Arm mit plus sechs Prozent, DroneShield Limited mit plus fünf Komma vier Prozent, Micron mit plus vier Komma eins Prozent. Am schwächsten: SK Hynix mit minus vier Prozent, Robinhood mit minus drei Komma sieben Prozent. Zum Thema SNB meldet NZZ: SNB zieht sich aus der Papierindustrie zurück - mit hohen Kosten. Zum Thema Wall Street meldet Bloomberg: Das neue Problem der Wall Street sind zu viele Aktien.",
+"audio": {
+"file": "sendung/2026-12-16-t_01.mp3",
+"hash": "af1d72487d21a650",
+"dur": 48.1
+}
+},
+{
+"name": "Nvidia",
+"sym": "NVDA",
+"say": "Zur Aktie Nvidia. Berichten zufolge stoppt Nvidia die Lieferung von KI-Chips nach China. Nvidia steht zudem unter Beobachtung, da Analysten das Kursziel gesenkt haben und Partner im Bereich Neocloud als Risiko eingestuft werden. Trotz dieser Nachrichten bleibt Nvidia ein zentraler Akteur im KI-Chip-Markt. Meine Einordnung aus diesen Meldungen: Sie könnten Nvidia eher schwächen. Das war Nvidia.",
+"audio": {
+"file": "sendung/2026-12-16-t_02.mp3",
+"hash": "0e57d3e430da6c58",
+"dur": 30.8
+}
+},
+{
+"name": "Microsoft",
+"sym": "MSFT",
+"say": "Zur Aktie Microsoft. Microsoft verzeichnete innerhalb von zwei Tagen zwei Serviceausfälle, was den Aktienkurs auf den niedrigsten Stand seit Juli drückte. Dennoch bleibt das Azure-Wachstum von Microsoft stark, da eine ungedeckte Computing-Nachfrage besteht. Ob das Microsoft stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Microsoft.",
+"audio": {
+"file": "sendung/2026-12-16-t_03.mp3",
+"hash": "6bb7fd644e842d84",
+"dur": 27.5
+}
+},
+{
+"name": "Meta",
+"sym": "META",
+"say": "Zur Aktie Meta. Die Integration der Meta Muse AI in den Bestellprozess von Sweetgreen sorgt für Aufmerksamkeit. Gleichzeitig muss Meta laut der britischen Wettbewerbsbehörde CMA WhatsApp für konkurrierende KI-Agenten offen halten. Meine Einordnung aus diesen Meldungen: Sie könnten Meta eher stärken. Das war Meta.",
+"audio": {
+"file": "sendung/2026-12-16-t_04.mp3",
+"hash": "8dc030a92396cacb",
+"dur": 25.7
+}
+},
+{
+"name": "Micron",
+"sym": "MU",
+"say": "Zur Aktie Micron. Micron zeigt eine neue Widerstandsfähigkeit, die trotz einer Erinnerungswarnung für Aufmerksamkeit sorgt. Es wird von einer sogenannten Geheimwaffe berichtet, die bei Micron gerade eingeschaltet wurde. Analysten sind sich jedoch uneinig, ob Micron vor den Ergebnissen ein Kauf ist. Ob das Micron stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Micron.",
+"audio": {
+"file": "sendung/2026-12-16-t_05.mp3",
+"hash": "6768b58a22ed3634",
+"dur": 30.0
+}
+},
+{
+"name": "Amazon",
+"sym": "AMZN",
+"say": "Zur Aktie Amazon. Amazon profitiert von einem Zahlungsaufschub durch Nvidia für KI-Chips von fast einem Jahr. Zudem ist Amazon an einem Deal mit dem Kernreaktor-Startup X-Energy beteiligt. In einem Lagerhaus in Redlands kam es jedoch zu Arbeitsniederlegungen und Ankündigungen für gewerkschaftliche Aktionen. Meine Einordnung aus diesen Meldungen: Sie könnten Amazon eher stärken. Das war Amazon.",
+"audio": {
+"file": "sendung/2026-12-16-t_06.mp3",
+"hash": "41d85dec5a69feba",
+"dur": 31.0
+}
+},
+{
+"name": "JD.com",
+"sym": "013A.F",
+"say": "Zur Aktie JD.com. JD.com hat ein öffentliches Delisting-Übernahmeangebot für die CECONOMY AG gestartet. Der Angebotspreis für CECONOMY liegt bei vier Komma sechs null Euro pro Aktie. Mit diesem Schritt möchte JD.com die CECONOMY AG von der Börse nehmen. Meine Einordnung aus diesen Meldungen: Sie könnten JD.com eher stärken. Das war JD.com.",
+"audio": {
+"file": "sendung/2026-12-16-t_07.mp3",
+"hash": "0d4f39a7defa33fc",
+"dur": 31.6
+}
+},
+{
+"name": "SoftBank",
+"sym": "SFTBY",
+"say": "Zur Aktie SoftBank. SoftBank führt die neue Marke AI INNOVENDOR für Telekommunikationsanbieter ein, um die globale Expansion voranzutreiben. Zudem ist der Börsengang der von SoftBank unterstützten indischen Hotelkette Oyo mit dreihundertsechzig Millionen Dollar am letzten Tag vollständig ausgebucht. Die Aktie von SoftBank hat in der Vergangenheit einen starken Anstieg verzeichnet. Meine Einordnung aus diesen Meldungen: Sie könnten SoftBank eher stärken. Das war SoftBank.",
+"audio": {
+"file": "sendung/2026-12-16-t_08.mp3",
+"hash": "d44696e8b277e5ec",
+"dur": 37.2
+}
+},
+{
+"name": "Intel",
+"sym": "INTC",
+"say": "Kommen wir zur Aktie von Intel. Intel arbeitet mit Toray Engineering zusammen, um Engpässe bei der Chip-Verpackung zu beseitigen. Der Markt fur KI-GPUs und Hochleistungs-Computing-Plattformen wird bis 2030 beziehungsweise 2031 voraussichtlich stark wachsen, wobei Intel als einer der wichtigen Akteure genannt wird. Intel steht dabei im direkten Vergleich zu anderen Chip-Herstellern. Das war Intel.",
+"audio": {
+"file": "sendung/2026-12-16-t_09.mp3",
+"hash": "b5c277c9ddf81a68",
+"dur": 32.0
+}
+},
+{
+"name": "Quartalszahlen diese Woche",
+"say": "Quartalszahlen diese Woche. Diese Firmen aus deiner Liste melden ihre Quartalszahlen. Zur Aktie Micron: Zahlen Donnerstag, am siebzehnten Dezember. Die Analysten erwarten im Schnitt einen Gewinn je Aktie von achtunddreissig Dollar und vierundvierzig Cent. Beim Umsatz erwarten sie rund zweiundsechzig Komma zwei Milliarden Dollar.",
+"audio": {
+"file": "sendung/2026-12-16-t_10.mp3",
+"hash": "fc945afac62ced92",
+"dur": 25.7
+}
+},
+{
+"name": "Begriff: Kursziel",
+"say": "Zum Lernen, der Begriff des Tages: Kursziel. Ein Kursziel ist der Preis, den eine Analystin oder ein Analyst einer Bank für eine Aktie in etwa zwölf Monaten erwartet. Es ist eine Meinung, keine Garantie. Spannend wird es, wenn mehrere Banken ihr Kursziel in die gleiche Richtung ändern.",
+"audio": {
+"file": "sendung/2026-12-16-t_11.mp3",
+"hash": "5deec85532a70497",
+"dur": 21.3
+}
+},
+{
+"name": "Schluss",
+"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
+"audio": {
+"file": "sendung/2026-12-16-t_12.mp3",
+"hash": "cc4bc23e3e69d9dd",
+"dur": 11.5
+}
+}
+],
+"dur": 382.2,
+"full": {
+"file": "sendung/2026-12-16-t_full.mp3",
+"dur": 382.2,
+"marks": [
+[
+0,
+0.0
+],
+[
+1,
+29.8
+],
+[
+2,
+77.9
+],
+[
+3,
+108.7
+],
+[
+4,
+136.2
+],
+[
+5,
+161.9
+],
+[
+6,
+191.9
+],
+[
+7,
+222.9
+],
+[
+8,
+254.5
+],
+[
+9,
+291.7
+],
+[
+10,
+323.7
+],
+[
+11,
+349.4
+],
+[
+12,
+370.7
+]
+]
+}
+},
+{
 "id": "2026-12-14-t",
 "kind": "tag",
 "date": "2026-12-14",
@@ -2566,204 +2760,10 @@
 ]
 ]
 }
-},
-{
-"id": "2026-11-27-t",
-"kind": "tag",
-"date": "2026-11-27",
-"title": "Morgen-Sendung, Freitag, siebenundzwanzigsten November",
-"generated_at": "2026-11-27T14:08:57Z",
-"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
-"chapters": [
-{
-"name": "Begrüssung",
-"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Freitag, siebenundzwanzigsten November. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
-"audio": {
-"file": "sendung/2026-11-27-t_00.mp3",
-"hash": "1813c85fb06071db",
-"dur": 30.1
-}
-},
-{
-"name": "Markt kurz",
-"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei minus null Komma drei Prozent gegenüber dem Vortag. In deiner Liste am stärksten: SK Hynix mit plus fünf Komma drei Prozent, DroneShield Limited mit plus vier Komma sieben Prozent, Hyliion mit plus vier Komma zwei Prozent. Am schwächsten: SoftBank mit minus sechs Komma fünf Prozent, Micron mit minus vier Komma sechs Prozent. Zum Thema Zölle meldet Bloomberg.com: Zwei Jahre nach Trumps Zollerklärung versucht Kanada, weiterzumachen. Zum Thema Exportkontrollen meldet The New York Times: Nvidia stoppt Verkäufe nach Südostasien, da die USA die Beschränkungen für China verschärfen.",
-"audio": {
-"file": "sendung/2026-11-27-t_01.mp3",
-"hash": "95e68d87782273b4",
-"dur": 53.7
-}
-},
-{
-"name": "Nvidia",
-"sym": "NVDA",
-"say": "Zur Aktie Nvidia. Singapur muss noch bestätigen, ob Nvidia die Lieferungen fortgeschrittener Chips gestoppt hat. Die Nvidia Aktie erholt sich nach Nvidia Chef Drama, da eine SpaceX Investition Aufmerksamkeit erregt. Singapur muss laut dem stellvertretenden Ministerpräsidenten die Berichte über Nvidia noch prüfen. Ob das Nvidia stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Nvidia.",
-"audio": {
-"file": "sendung/2026-11-27-t_02.mp3",
-"hash": "d442c8286ffa4040",
-"dur": 31.3
-}
-},
-{
-"name": "Amazon",
-"sym": "AMZN",
-"say": "Zur Aktie Amazon. Die deutsche Gewerkschaft Ver.di ruft am Black Friday zum Streik auf Amazon Websites auf. Amazon hat versucht, Musks Plan für eins Million KI Satelliten zu vereiteln, doch der FCC Vorsitzende gab SpaceX grünes Licht. Amazon und Walmart kämpfen ausserdem um den einhundertvierundzwanzig Milliarden Dollar Weihnachtseinkaufsmarkt. Meine Einordnung aus diesen Meldungen: Sie könnten Amazon eher stärken. Das war Amazon.",
-"audio": {
-"file": "sendung/2026-11-27-t_03.mp3",
-"hash": "cd5f870734c8e883",
-"dur": 34.9
-}
-},
-{
-"name": "UBS",
-"sym": "UBSG.SW",
-"say": "Zur Aktie UBS. Die UBS hat ein neues Rating zur adidas Aktie veröffentlicht und Swatch hat in Zürich die Führung übernommen, während die UBS die Aktie nicht mehr zum Verkauf einstuft. Zudem bekräftigt die UBS ihr Kaufrating für Entegris und gibt einen Ausblick auf Schwellenländeraktien. Meine Einordnung aus diesen Meldungen: Sie könnten UBS eher stärken. Das war UBS.",
-"audio": {
-"file": "sendung/2026-11-27-t_04.mp3",
-"hash": "d9b5b84e20e85ebf",
-"dur": 28.8
-}
-},
-{
-"name": "Broadcom",
-"sym": "AVGO",
-"say": "Zur Aktie Broadcom. Broadcom könnte laut Berichten der grösste Gewinner der Umstellung auf benutzerdefinierte KI Chips werden. Broadcom sinkt innerhalb einer Woche auf ein zweiundfünfzig Wochen Tief, da Google Berichten zufolge die TPU Bestellungen kürzt. Die fünf grossen Deals von Broadcom kosten einhundertsiebenundfünfzig Komma sechs Milliarden US Dollar, wobei VMware allein fünfundfünfzig Prozent ausmachte. Ob das Broadcom stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Broadcom.",
-"audio": {
-"file": "sendung/2026-11-27-t_05.mp3",
-"hash": "0986d7a6bdabf97c",
-"dur": 38.1
-}
-},
-{
-"name": "Micron",
-"sym": "MU",
-"say": "Zur Aktie Micron. Microns fünfzig Milliarden Dollar Investition in Taiwan birgt ein neues Arbeitsrisiko. Micron hat sich Kundenzusagen in Höhe von zweiunddreissig Milliarden US Dollar gesichert. Bei Micron bleibt es trotz der Diskussionen über ein nahendes Speichermaximum schwierig, das Geschäft abzuschreiben. Meine Einordnung aus diesen Meldungen: Sie könnten Micron eher stärken. Das war Micron.",
-"audio": {
-"file": "sendung/2026-11-27-t_06.mp3",
-"hash": "47f6c18e7dfbdcff",
-"dur": 31.1
-}
-},
-{
-"name": "Meta",
-"sym": "META",
-"say": "Zur Aktie Meta. Die steigenden Investitionsausgaben von Meta Platforms belasten den freien Cashflow im Rahmen von Monetarisierungsdebatten. Die Meta Aktie hält sich bei sechshundertzehn US Dollar, da Muse einundfünfzig Prozent der KI Einkaufsbestellungen entgegennimmt. Tröstlich für Meta ist, dass die Aktie auch aus Aussichten auf eine Amazon Partnerschaft profitiert. Meine Einordnung aus diesen Meldungen: Sie könnten Meta eher stärken. Das war Meta.",
-"audio": {
-"file": "sendung/2026-11-27-t_07.mp3",
-"hash": "85dc93fd450a7e90",
-"dur": 34.7
-}
-},
-{
-"name": "Microsoft",
-"sym": "MSFT",
-"say": "Zur Aktie Microsoft. Microsoft Aktien fallen leicht, während Nadella auf günstigere interne KI Modelle setzt. Microsoft steht wegen einer drohenden Gewinn Erosion durch Abschreibungen und KI Investitionen unter Druck. Ausserdem gestaltet ein Cloud Inferenz Deal von Microsoft mit Cerebras die KI Strategie der Firma neu. Meine Einordnung aus diesen Meldungen: Sie könnten Microsoft eher stärken. Das war Microsoft.",
-"audio": {
-"file": "sendung/2026-11-27-t_08.mp3",
-"hash": "2727973fc3b226e0",
-"dur": 33.6
-}
-},
-{
-"name": "Siemens Energy",
-"sym": "SMEGF",
-"say": "Zur Aktie von Siemens Energy gibt es neue Nachrichten. Das Unternehmen hat einen wichtigen Vertrag zur Wiederbelebung des venezolanischen Stromnetzes unterzeichnet. Nach diesem Energieabkommen mit Venezuela stiegen die Aktien von Siemens Energy um drei Prozent. Insgesamt geht es fuer die Aktie damit wieder stark bergauf. Das war die Zusammenfassung zu Siemens Energy.",
-"audio": {
-"file": "sendung/2026-11-27-t_09.mp3",
-"hash": "45c528eecbfe0fa9",
-"dur": 27.0
-}
-},
-{
-"name": "Quartalszahlen diese Woche",
-"say": "Kommen wir zu den Quartalszahlen dieser Woche. In diesem Zeitraum sind für deine Aktien keine Quartalszahlen angekündigt.",
-"audio": {
-"file": "sendung/2026-11-27-t_10.mp3",
-"hash": "bbc2dd8fc222fb2b",
-"dur": 9.4
-}
-},
-{
-"name": "Begriff: Volatilität",
-"say": "Zum Lernen, der Begriff des Tages: Volatilität. Volatilität beschreibt, wie stark ein Kurs schwankt. Eine volatile Aktie kann an einem Tag zehn Prozent steigen oder fallen. Mehr Schwankung heisst mehr Chance, aber auch mehr Risiko.",
-"audio": {
-"file": "sendung/2026-11-27-t_11.mp3",
-"hash": "0bd2337a80eb5ce4",
-"dur": 19.2
-}
-},
-{
-"name": "Schluss",
-"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
-"audio": {
-"file": "sendung/2026-11-27-t_12.mp3",
-"hash": "cc4bc23e3e69d9dd",
-"dur": 11.5
-}
 }
 ],
-"dur": 383.4,
-"full": {
-"file": "sendung/2026-11-27-t_full.mp3",
-"dur": 383.5,
-"marks": [
-[
-0,
-0.0
-],
-[
-1,
-30.1
-],
-[
-2,
-83.8
-],
-[
-3,
-115.1
-],
-[
-4,
-150.0
-],
-[
-5,
-178.8
-],
-[
-6,
-216.9
-],
-[
-7,
-248.0
-],
-[
-8,
-282.7
-],
-[
-9,
-316.3
-],
-[
-10,
-343.3
-],
-[
-11,
-352.7
-],
-[
-12,
-371.9
-]
-]
-}
-}
-],
-"generated_at": "2026-12-14T21:23:51Z",
+"generated_at": "2026-12-16T00:37:44Z",
 "voice": "de-CH-LeniNeural",
 "source": "Yahoo Finance, SEC EDGAR, Schlagzeilen (Google News u.a.); Text: Gemini Gratis-Kontingent oder Vorlage",
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@8d58bc4c6427f49885c0527a65fabf08e0e3df4f/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@da2f3ec1eb19832bb55013c256c281788b8255ac/data/audio/"
 }
