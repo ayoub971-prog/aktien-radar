@@ -5,7 +5,7 @@
 "kind": "tag",
 "date": "2026-12-16",
 "title": "Morgen-Sendung, Mittwoch, sechzehnten Dezember",
-"generated_at": "2026-12-16T00:37:44Z",
+"generated_at": "2026-12-16T15:33:34Z",
 "writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
 "chapters": [
 {
@@ -19,91 +19,91 @@
 },
 {
 "name": "Markt kurz",
-"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei minus null Komma fünf Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Arm mit plus sechs Prozent, DroneShield Limited mit plus fünf Komma vier Prozent, Micron mit plus vier Komma eins Prozent. Am schwächsten: SK Hynix mit minus vier Prozent, Robinhood mit minus drei Komma sieben Prozent. Zum Thema SNB meldet NZZ: SNB zieht sich aus der Papierindustrie zurück - mit hohen Kosten. Zum Thema Wall Street meldet Bloomberg: Das neue Problem der Wall Street sind zu viele Aktien.",
+"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei minus eins Komma drei Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Arm mit plus drei Prozent, SoftBank mit plus zwei Komma acht Prozent, Samsung Electronics mit plus eins Komma drei Prozent. Am schwächsten: BioNTech mit minus vier Komma sechs Prozent, Robinhood mit minus vier Komma fünf Prozent. Zum Thema Exportkontrollen meldet Bilanz: Lutnicks Gegner ziehen vor brisanter Kongressanhörung die Daumenschrauben an. Zum Thema Schweizer Börse meldet Cash: Börsen-Ticker: Schweizer Aktienmarkt mit Verlusten – siebzehn von zwanzig SMI-Titeln geben nach – Richemont, Amrize und Sika im Angebot – Roche und ABB stark.",
 "audio": {
 "file": "sendung/2026-12-16-t_01.mp3",
-"hash": "af1d72487d21a650",
-"dur": 48.1
+"hash": "39574b706083e342",
+"dur": 56.7
 }
 },
 {
 "name": "Nvidia",
 "sym": "NVDA",
-"say": "Zur Aktie Nvidia. Berichten zufolge stoppt Nvidia die Lieferung von KI-Chips nach China. Nvidia steht zudem unter Beobachtung, da Analysten das Kursziel gesenkt haben und Partner im Bereich Neocloud als Risiko eingestuft werden. Trotz dieser Nachrichten bleibt Nvidia ein zentraler Akteur im KI-Chip-Markt. Meine Einordnung aus diesen Meldungen: Sie könnten Nvidia eher schwächen. Das war Nvidia.",
+"say": "Zur Aktie Nvidia. Nvidia stoppt Berichten zufolge die Lieferung von KI-Chips nach China. Gleichzeitig verliert Nvidia Marktanteile an lokale Rivalen wie Huawei. Zudem steht Nvidia wegen der Übernahme von Run:ai und der Aufsicht des Boards unter Beobachtung. Nvidia sieht sich aktuell mit erheblichem Druck konfrontiert. Meine Einordnung aus diesen Meldungen: Sie könnten Nvidia eher schwächen. Das war Nvidia.",
 "audio": {
 "file": "sendung/2026-12-16-t_02.mp3",
-"hash": "0e57d3e430da6c58",
-"dur": 30.8
+"hash": "9074666c11d2548b",
+"dur": 32.6
 }
 },
 {
 "name": "Microsoft",
 "sym": "MSFT",
-"say": "Zur Aktie Microsoft. Microsoft verzeichnete innerhalb von zwei Tagen zwei Serviceausfälle, was den Aktienkurs auf den niedrigsten Stand seit Juli drückte. Dennoch bleibt das Azure-Wachstum von Microsoft stark, da eine ungedeckte Computing-Nachfrage besteht. Ob das Microsoft stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Microsoft.",
+"say": "Zur Aktie Microsoft. Microsoft Copilot erreicht mittlerweile achtzig Millionen wöchentliche Nutzer, რაც einer Verdoppelung gegenüber dem Vorjahr entspricht. Dennoch steht Microsoft vor der Herausforderung, den Produktivitätsnutzen der hohen KI-Investitionen zu beweisen. Die Aktie von Microsoft leidet zudem unter einer tiefen Korrektur durch den zunehmenden Wettbewerb. Microsoft muss sich in diesem schwierigen Marktumfeld behaupten. Ob das Microsoft stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Microsoft.",
 "audio": {
 "file": "sendung/2026-12-16-t_03.mp3",
-"hash": "6bb7fd644e842d84",
-"dur": 27.5
-}
-},
-{
-"name": "Meta",
-"sym": "META",
-"say": "Zur Aktie Meta. Die Integration der Meta Muse AI in den Bestellprozess von Sweetgreen sorgt für Aufmerksamkeit. Gleichzeitig muss Meta laut der britischen Wettbewerbsbehörde CMA WhatsApp für konkurrierende KI-Agenten offen halten. Meine Einordnung aus diesen Meldungen: Sie könnten Meta eher stärken. Das war Meta.",
-"audio": {
-"file": "sendung/2026-12-16-t_04.mp3",
-"hash": "8dc030a92396cacb",
-"dur": 25.7
-}
-},
-{
-"name": "Micron",
-"sym": "MU",
-"say": "Zur Aktie Micron. Micron zeigt eine neue Widerstandsfähigkeit, die trotz einer Erinnerungswarnung für Aufmerksamkeit sorgt. Es wird von einer sogenannten Geheimwaffe berichtet, die bei Micron gerade eingeschaltet wurde. Analysten sind sich jedoch uneinig, ob Micron vor den Ergebnissen ein Kauf ist. Ob das Micron stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Micron.",
-"audio": {
-"file": "sendung/2026-12-16-t_05.mp3",
-"hash": "6768b58a22ed3634",
-"dur": 30.0
+"hash": "b26c49a7cb746d1e",
+"dur": 39.5
 }
 },
 {
 "name": "Amazon",
 "sym": "AMZN",
-"say": "Zur Aktie Amazon. Amazon profitiert von einem Zahlungsaufschub durch Nvidia für KI-Chips von fast einem Jahr. Zudem ist Amazon an einem Deal mit dem Kernreaktor-Startup X-Energy beteiligt. In einem Lagerhaus in Redlands kam es jedoch zu Arbeitsniederlegungen und Ankündigungen für gewerkschaftliche Aktionen. Meine Einordnung aus diesen Meldungen: Sie könnten Amazon eher stärken. Das war Amazon.",
+"say": "Zur Aktie Amazon. Amazon Web Services hat einen milliardenschweren Deal mit STMicroelectronics zur Lieferung von KI-Laserchips für Rechenzentren abgeschlossen. Im Rahmen dieser Partnerschaft stellt Amazon Optionen für bis zu dreizehn Komma sechs Millionen Aktien aus. Zudem profitiert Amazon von einer möglichen fünfzig-Milliarden-Dollar-Infusion des Pentagons zur Erweiterung der Rechenkapazitäten. Amazon baut seine Infrastruktur damit massiv aus. Meine Einordnung aus diesen Meldungen: Sie könnten Amazon eher stärken. Das war Amazon.",
+"audio": {
+"file": "sendung/2026-12-16-t_04.mp3",
+"hash": "ce5223b540bfc258",
+"dur": 41.0
+}
+},
+{
+"name": "Broadcom",
+"sym": "AVGO",
+"say": "Zur Aktie Broadcom. Analysten sehen Broadcom aktuell als eine der besten Wetten im Bereich der KI-Chips. Broadcom profitiert von den enormen Ausgaben grosser Akteure wie Anthropic und OpenAI. Bernstein hat Broadcom zudem als Top-Halbleiter-Aktie eingestuft. Broadcom wird von Experten als starke Alternative zu anderen Chip-Werten gesehen. Meine Einordnung aus diesen Meldungen: Sie könnten Broadcom eher stärken. Das war Broadcom.",
+"audio": {
+"file": "sendung/2026-12-16-t_05.mp3",
+"hash": "dff2f68b69e16635",
+"dur": 35.2
+}
+},
+{
+"name": "Micron",
+"sym": "MU",
+"say": "Zur Aktie Micron. Micron zeigt eine neue Widerstandsfähigkeit trotz früherer Warnungen zum Speicherbedarf. Die Aktie von Micron konnte sich zuletzt im Vorfeld des anstehenden Gewinnberichts erholen. Dennoch gibt es kritische Stimmen, die zu einer Herabstufung des Ratings führten. Micron befindet sich in einer spannenden Phase vor der Veröffentlichung der Quartalszahlen. Ob das Micron stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Micron.",
 "audio": {
 "file": "sendung/2026-12-16-t_06.mp3",
-"hash": "41d85dec5a69feba",
-"dur": 31.0
+"hash": "ca852fd65000244b",
+"dur": 34.5
+}
+},
+{
+"name": "Meta",
+"sym": "META",
+"say": "Zur Aktie Meta. Meta hat den neuen KI-Agenten Muse in Indien eingeführt. Mit der Einführung von Muse baut Meta seine Präsenz im Bereich der künstlichen Intelligenz weiter aus. Meta setzt damit verstärkt auf neue KI-Anwendungen für Nutzer. Meta bleibt damit ein zentraler Akteur in der KI-Entwicklung. Das war Meta.",
+"audio": {
+"file": "sendung/2026-12-16-t_07.mp3",
+"hash": "629d339260979787",
+"dur": 26.7
 }
 },
 {
 "name": "JD.com",
 "sym": "013A.F",
-"say": "Zur Aktie JD.com. JD.com hat ein öffentliches Delisting-Übernahmeangebot für die CECONOMY AG gestartet. Der Angebotspreis für CECONOMY liegt bei vier Komma sechs null Euro pro Aktie. Mit diesem Schritt möchte JD.com die CECONOMY AG von der Börse nehmen. Meine Einordnung aus diesen Meldungen: Sie könnten JD.com eher stärken. Das war JD.com.",
-"audio": {
-"file": "sendung/2026-12-16-t_07.mp3",
-"hash": "0d4f39a7defa33fc",
-"dur": 31.6
-}
-},
-{
-"name": "SoftBank",
-"sym": "SFTBY",
-"say": "Zur Aktie SoftBank. SoftBank führt die neue Marke AI INNOVENDOR für Telekommunikationsanbieter ein, um die globale Expansion voranzutreiben. Zudem ist der Börsengang der von SoftBank unterstützten indischen Hotelkette Oyo mit dreihundertsechzig Millionen Dollar am letzten Tag vollständig ausgebucht. Die Aktie von SoftBank hat in der Vergangenheit einen starken Anstieg verzeichnet. Meine Einordnung aus diesen Meldungen: Sie könnten SoftBank eher stärken. Das war SoftBank.",
+"say": "Zur Aktie JD.com. JD.com hat ein öffentliches Delisting-Übernahmeangebot für den deutschen Einzelhändler Ceconomy gestartet. Das Angebot von JD.com liegt bei rund vier Komma neun vier Dollar pro Aktie. Zusätzlich wurde JD.com in neue Perpetual Futures-Kontrakte bei Binance aufgenommen. Das war JD.com.",
 "audio": {
 "file": "sendung/2026-12-16-t_08.mp3",
-"hash": "d44696e8b277e5ec",
-"dur": 37.2
+"hash": "806420561d297b8a",
+"dur": 28.0
 }
 },
 {
-"name": "Intel",
-"sym": "INTC",
-"say": "Kommen wir zur Aktie von Intel. Intel arbeitet mit Toray Engineering zusammen, um Engpässe bei der Chip-Verpackung zu beseitigen. Der Markt fur KI-GPUs und Hochleistungs-Computing-Plattformen wird bis 2030 beziehungsweise 2031 voraussichtlich stark wachsen, wobei Intel als einer der wichtigen Akteure genannt wird. Intel steht dabei im direkten Vergleich zu anderen Chip-Herstellern. Das war Intel.",
+"name": "UBS",
+"sym": "UBSG.SW",
+"say": "Zur Aktie UBS. State Street prüft Gemeinschaftsprojekte für US-Geschäfte der UBS. Eine Partnerschaft mit State Street steht im Zusammenhang mit Kapitalbeschränkungen in der Schweiz. Das war UBS.",
 "audio": {
 "file": "sendung/2026-12-16-t_09.mp3",
-"hash": "b5c277c9ddf81a68",
-"dur": 32.0
+"hash": "d6a485cd1bdcfab5",
+"dur": 17.0
 }
 },
 {
@@ -134,10 +134,10 @@
 }
 }
 ],
-"dur": 382.2,
+"dur": 399.5,
 "full": {
 "file": "sendung/2026-12-16-t_full.mp3",
-"dur": 382.2,
+"dur": 399.5,
 "marks": [
 [
 0,
@@ -149,47 +149,47 @@
 ],
 [
 2,
-77.9
+86.5
 ],
 [
 3,
-108.7
+119.1
 ],
 [
 4,
-136.2
+158.6
 ],
 [
 5,
-161.9
+199.6
 ],
 [
 6,
-191.9
+234.8
 ],
 [
 7,
-222.9
+269.3
 ],
 [
 8,
-254.5
+296.0
 ],
 [
 9,
-291.7
+324.0
 ],
 [
 10,
-323.7
+341.0
 ],
 [
 11,
-349.4
+366.7
 ],
 [
 12,
-370.7
+388.0
 ]
 ]
 }
@@ -2762,8 +2762,8 @@
 }
 }
 ],
-"generated_at": "2026-12-16T00:37:44Z",
+"generated_at": "2026-12-16T15:33:34Z",
 "voice": "de-CH-LeniNeural",
 "source": "Yahoo Finance, SEC EDGAR, Schlagzeilen (Google News u.a.); Text: Gemini Gratis-Kontingent oder Vorlage",
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@1aa672b94be19f33a20f308dadbb0edd17eefec5/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@c88363fbdc4e314f4d54bed7addf6f9fdd4d6a84/data/audio/"
 }
