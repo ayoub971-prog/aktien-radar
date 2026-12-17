@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T03:23:47Z",
+ "generated_at": "2026-12-17T10:08:13Z",
  "intro": "Willkommen beim Aktien-Radar, deinem Überblick über die neuesten Meldungen. Heute geht es um 39 Aktien aus deiner Liste. Alles stammt aus den gesammelten Meldungen und Analystendaten, nichts ist erfunden. Keine Anlageberatung.",
  "outro": "Das war der Aktien-Radar-Überblick. Die Quellen und Details findest du in der App bei jeder Aktie. Keine Anlageberatung.",
  "segments": [
@@ -370,14 +370,14 @@
   {
    "symbol": "013A.F",
    "name": "JD.com",
-   "text": "JD.com: Im Zentrum des Geschehens steht das jüngste Vorhaben des chinesischen E-Commerce-Riesen JD.com, den deutschen Einzelhändler und MediaMarkt-Eigentümer Ceconomy durch ein öffentliches Delisting-Übernahmeangebot von der Börse zu nehmen. Das Unternehmen bietet rund vier Komma neun zwei Dollar beziehungsweise umgerechnet rund vier Komma neun zwei Dollar je Aktie an. Die Annahmefrist für diese Offerte läuft bis zum zwölften Januar 2027. Zudem meldet Binance, dass neue Futures-Kontrakte gelistet werden, die unter anderem an JD.com gebunden sind. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Zurück zu JD.com: Zu den Analysten-Bewertungen: Barclays bestätigt die Einstufung als Übergewichten, hat das Kursziel jedoch auf achtunddreissig Dollar gesenkt. Ebenfalls bestätigt B of A Securities die Anlageempfehlung Kaufen und senkt das Kursziel auf siebenunddreissig Dollar. Operativ treibt das Unternehmen aktuell die Übernahme von Ceconomy voran, um den MediaMarkt-Eigentümer vollständig von der Börse zu nehmen. Bei den Insider-Aktionen zeigt ein Blick auf die Daten, dass Verwaltungsrat Louis Hsieh dreissigtausend Aktien im Wert von rund siebenhundertsiebenundneunzigtausendsiebzig Dollar verkauft hat. Solche Insider-Verkäufe können verschiedene private Gründe haben und müssen nicht zwangsläufig auf mangelndes Vertrauen in die zukünftige Entwicklung hindeuten.",
-   "id": "c8bd8ebeb4",
-   "generated_at": "2026-12-16T18:23:59Z",
+   "text": "JD.com steht aktuell im Fokus verschiedener Marktentwicklungen. Das Unternehmen hat ein öffentliches Delisting-Uebernahmeangebot für die Ceconomy AG gestartet. Die Annahmefrist für dieses Angebot läuft bis zum zwölften Januar 2027, und das Angebot beläuft sich auf vier Komma neun zwei Dollar je Aktie. Zudem hat Binance angekündigt, fünf unbefristete Futures-Kontrakte zu listen, die unter anderem an JD.com gebunden sind. Auf der Chartseite notiert die JD.com-Aktie laut Berichten unter der zweihundert-Tage-Linie. Bei den Analystenbewertungen hat Barclays die Einstufung als Uebergewichten bestätigt und das Kursziel auf achtunddreissig Dollar gesenkt, während B of A Securities die Kaufen-Einstufung bestätigte und das Kursziel auf siebenunddreissig Dollar senkte. Aus dem Bereich der Insider-Transaktionen gibt es die Meldung, dass der Verwaltungsrat Louis Hsieh dreissigtausend Aktien im Wert von rund siebenhundertsiebenundneunzigtausendsiebzig Dollar verkauft hat.",
+   "id": "f683823933",
+   "generated_at": "2026-12-17T10:04:11Z",
    "audio": {
     "file": "013A.F.mp3",
-    "hash": "8d60535871f12e1f",
-    "dur": 97.1,
-    "engine": "edge"
+    "hash": "efc797883b426d84",
+    "dur": 61.9,
+    "engine": "gemini"
    }
   },
   {
@@ -524,5 +524,5 @@
   "dur": 10.2,
   "engine": "edge"
  },
- "audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@01c810a7c6ddb11a4973cdb6233bd988d37438e9/data/audio/"
+ "audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@7bd854f9a5109f51082e64369ea87295c989610e/data/audio/"
 }
