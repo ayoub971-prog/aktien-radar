@@ -519,10 +519,10 @@
    "at": "2026-12-17T21:34:58Z"
   }
  },
- "status": "quota: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h",
- "checked_at": "2026-12-18T00:59:44Z",
- "quota_until": 1797559076.909183,
- "base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@3eb256557ecdc1b2c16b7954a7589b6b5880da98/data/audio/",
+ "status": "ok",
+ "checked_at": "2026-12-17T21:34:58Z",
+ "quota_until": 1797481256.8231478,
+ "base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@90cb0772f28d0f59ba252dd086f597f365208814/data/audio/",
  "extra": {
   "intro": {
    "file": "_intro.mp3",
