@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:21:06Z",
+ "generated_at": "2026-12-18T17:02:14Z",
  "intro": "Willkommen beim Aktien-Radar, deinem Überblick über die neuesten Meldungen. Heute geht es um 39 Aktien aus deiner Liste. Alles stammt aus den gesammelten Meldungen und Analystendaten, nichts ist erfunden. Keine Anlageberatung.",
  "outro": "Das war der Aktien-Radar-Überblick. Die Quellen und Details findest du in der App bei jeder Aktie. Keine Anlageberatung.",
  "segments": [
@@ -84,14 +84,14 @@
   {
    "symbol": "INTC",
    "name": "Intel",
-   "text": "Intel: Die Aktie der Intel Corporation stand kürzlich im Fokus verschiedener Medienberichte und Analystenkommentare. Laut The Globe and Mail, einer kanadischen Tageszeitung, konnte die Aktie um sechs Prozent zulegen, gestützt durch einen Bericht über einen potenziellen Chip-Verpackungsdeal mit Toray, obwohl Wells Fargo das Kursziel auf fünfzig Dollar gesenkt hat. The Globe and Mail meldet zudem einen weiteren Kursanstieg von drei Prozent im Rahmen einer generellen Chip-Rallye und Gesprächen über die US-China-Politik, trotz einer Kurszielsenkung durch Cantor Fitzgerald auf sechzig Dollar. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Zu den Analysten-Bewertungen mit Begründung: Wells Fargo stuft die Aktie neutral ein mit einem Kursziel von fünfzig Dollar, während Cantor Fitzgerald die Einstufung auf Halten bei einem Kursziel von sechzig Dollar ansetzt. Weitere Anpassungen gab es von B of A Securities und der UBS, die ihre Kursziele jeweils auf achtzig Dollar senkten und ihre neutralen Einstufungen bestätigten. Freedom Broker stufte die Aktie von Kaufen auf Halten ab und setzte das Kursziel auf neunzig Dollar. JP Morgan bestätigte die neutrale Haltung und senkte das Kursziel auf achtzig Dollar. Die Citigroup behält die Kaufempfehlung bei, reduzierte jedoch das Kursziel von einhundertdreissig auf einhundert Dollar. TD Cowen bestätigte die Halten-Einstufung bei einem Kursziel von fünfundsiebzig Dollar. Was die Firma gerade macht: Aufwertend wirkt laut GlobeNewswire und The Globe and Mail ein geplanter Deal mit Toray zur Entwicklung von Chip-Verpackungsmaschinen. Zudem meldet Yahoo Finance, dass Intel India gemeinsam mit CGC Landran ein Labor für Künstliche Intelligenz eröffnet hat und für ein Halbleiterfabrikprojekt in Arizona im Wert von zwanzig Milliarden Dollar das Unternehmen Bechtel als Partner ausgewählt hat. Abwertend berichtet Livemint, dass Intel-Aktien im Zuge der Quartalsergebnisse von Micron vorübergehend um bis zu drei Prozent nachgegeben haben. Zu den wichtigen Kennzahlen: Das von Analysten berechnete durchschnittliche Kursziel liegt bei rund siebenundachtzig Komma fünf zwei Dollar, wobei die Spanne von sechzig Dollar bis einhundertsechzig Dollar reicht. Zurück zu Intel: Bei den Insider-Aktivitäten wird ein Zukauf von Lip Bu Tan genannt, der als Chef und Verwaltungsrat einhundertfünfzigtausend Aktien im ungefähren Wert von neun Komma sieben Millionen Dollar erwarb. Generell ist zu beachten, dass Insider-Verkäufe oft weniger aussagekräftig sind als Käufe, da Verkäufe häufig durch steuerliche Gründe oder im Voraus festgelegte Handelspläne motiviert sein können. Aussagen von Chefs liegen in den aktuellen Meldungen nicht vor. Bezüglich Widersprüchen berichten verschiedene Quellen über teils kräftige Kursgewinne der Aktie, während gleichzeitig namhafte Analysehäuser wie Wells Fargo und Cantor Fitzgerald ihre Kursziele deutlich nach unten angepasst haben. Keine Anlageberatung.",
+   "text": "Intel: Die Aktie der Intel Corporation stand kürzlich im Fokus verschiedener Medienberichte und Analystenkommentare. Laut der kanadischen Tageszeitung The Globe and Mail konnte die Aktie um sechs Prozent zulegen, gestützt durch einen Bericht über einen potenziellen Chip-Verpackungsdeal mit Toray, obwohl Wells Fargo das Kursziel auf fünfzig Dollar gesenkt hat. The Globe and Mail meldet zudem einen weiteren Kursanstieg von drei Prozent im Rahmen einer generellen Chip-Rallye und Gesprächen über die US-China-Politik, trotz einer Kurszielsenkung durch Cantor Fitzgerald auf sechzig Dollar. Zu den Analysten-Bewertungen gibt es verschiedene Einschätzungen: Wells Fargo stuft die Aktie neutral mit einem Kursziel von fünfzig Dollar ein, während Cantor Fitzgerald die Einstufung auf Halten bei einem Kursziel von sechzig Dollar ansetzt. Weitere Anpassungen gab es von B of A Securities und der UBS, die ihre Kursziele jeweils auf achtzig Dollar senkten. Freedom Broker stufte die Aktie von Kaufen auf Halten ab und setzte das Kursziel auf neunzig Dollar. Zurück zu Intel: JP Morgan senkte das Kursziel auf achtzig Dollar, und die Citigroup reduzierte ihr Kursziel von einhundertdreissig auf einhundert Dollar. TD Cowen senkte das Kursziel auf fünfundsiebzig Dollar. Was das Unternehmen derzeit unternimmt: Intel treibt Projekte voran, darunter die Vergabe einer Rolle an Bechtel für eine Halbleiterfabrik in Arizona im Wert von zwanzig Milliarden Dollar. Zudem wurde mitgeteilt, dass Intel India gemeinsam mit CGC Landran ein Labor für Künstliche Intelligenz eröffnet hat. Zu den wichtigen Kennzahlen liegt das von Analysten berechnete durchschnittliche Kursziel bei rund siebenundachtzig Komma fünf zwei Dollar, wobei die Spanne von sechzig Dollar bis einhundertsechzig Dollar reicht. Bezüglich möglicher Widersprüche berichten verschiedene Quellen über teils kräftige Kursgewinne der Aktie, während gleichzeitig namhafte Analysehäuser ihre Kursziele deutlich nach unten angepasst haben.",
    "id": "2ca9ea8058",
    "generated_at": "2026-12-18T11:09:41Z",
    "audio": {
     "file": "INTC.mp3",
-    "hash": "79cfc9bffccb896a",
-    "dur": 203.7,
-    "engine": "edge"
+    "hash": "c1d6c494bd481c96",
+    "dur": 112.0,
+    "engine": "gemini"
    }
   },
   {
@@ -357,14 +357,14 @@
   {
    "symbol": "GE",
    "name": "GE Aerospace",
-   "text": "GE Aerospace verzeichnet aktuell wichtige Entwicklungen in der Produktion und bei Grossaufträgen. Die Mitteilung von GE Aerospace selbst zeigt, dass das Unternehmen dreihundertfünfzig Millionen Dollar in eine neue Anlage in Ohio investiert, um die Fertigung von Militärtriebwerken auszubauen. Ausserdem investiert die GE Aerospace Foundation eins Million Dollar in die Ausbildung von Arbeitskräften in Malaysia, wie ebenfalls aus einer Mitteilung von GE Aerospace hervorgeht. Auf der anderen Seite meldet Yahoo Finance, dass ein Test der Dichtungsreparatur beim GE9X-Triebwerk fehlgeschlagen ist, was zu neuen Verzögerungen im Boeing 777X-Programm und zu Kursrückgängen bei der GE Aerospace Aktie geführt hat. Die Analysten-Bewertungen zeigen ein überwiegend positives Bild: Die UBS bestätigt die Einstufung Kaufen mit einem Kursziel von dreihundertachtzig Dollar. BNP Paribas stuft die Aktie mit Schlechter als Markt ein und nennt ein Kursziel von zweihundertachtzig Dollar. JP Morgan belässt das Rating auf Übergewichten bei einem Kursziel von dreihundertfünfundsiebzig Dollar. Zurück zu GE Aerospace: Susquehanna bewertet die Aktie positiv mit einem Kursziel von vierhundert Dollar. RBC Capital bestätigt die Einstufung Besser als Markt und setzt das Kursziel auf dreihundertfünfundsiebzig Dollar, während Morgan Stanley ebenfalls mit Übergewichten und einem Kursziel von dreihundertfünfundsiebzig Dollar bewertet. Aufwertend wirken die geplante dreihundertfünfzig-Millionen-Dollar-Fabrik in Ohio für Militärtriebwerke der nächsten Generation, wie Seeking Alpha berichtet, sowie ein Vierjahresvertrag mit Godrej Enterprises zur Herstellung von Triebwerkskomponenten, den CNBC TV18 meldet. Abwertend wirkt der genannte Fehlschlag bei den Tests für das Triebwerk. Als wichtige Kennzahl ist das durchschnittliche Kursziel der Analysten von rund dreihundertsiebenundsiebzig Dollar zu nennen, was den von Experten im Schnitt erwarteten Aktienkurs widerspiegelt. Bei den Insider-Geschäften gab es mehrere Verkäufe: Unter anderem verkaufte Präsident und Chef H Lawrence Jr Culp in zwei Schritten Aktien im Wert von rund drei Komma fünf Millionen und rund zwei Komma sieben Millionen Dollar. Zudem veräusserten Senior Vice President Riccardo Procacci Aktien im Wert von rund sechshundertsiebenundfünfzigtausend Dollar. Aussagen von Chefs wurden in den Meldungen nicht direkt zitiert, und Widersprüche zwischen den Quellen liegen keine vor.",
-   "id": "5d37b99672",
-   "generated_at": "2026-12-17T03:15:59Z",
+   "text": "GE Aerospace: GE Aerospace plant Investitionen von rund dreihundertfünfzig Millionen Dollar in den Bau einer neuen Anlage und eines Triebwerkswerks in Ohio, wie das Unternehmen selbst mitteilt. Ausserdem investiert die GE Aerospace Foundation rund eins Million Dollar in die Ausbildung von Arbeitskräften in Malaysia. Laut MarketWatch übertraf die Aktie von GE Aerospace zeitweise die Konkurrenz, während The Globe and Mail berichtet, dass Analysten bei Industriegüternamen uneins sind. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Zu den Analysten-Bewertungen: Die UBS bestätigt ihr Rating Kaufen mit einem Kursziel von dreihundertachtzig Dollar. BNP Paribas bestätigt das Rating Schlechter als Markt mit einem Kursziel von zweihundertachtzig Dollar. JP Morgan bestätigt Übergewichten mit einem Kursziel von dreihundertfünfundsiebzig Dollar. Susquehanna bestätigt Positiv mit einem Kursziel von vierhundert Dollar. RBC Capital bestätigt Besser als Markt mit einem Kursziel von dreihundertfünfundsiebzig Dollar und Morgan Stanley bestätigt Übergewichten mit einem Kursziel von dreihundertfünfundsiebzig Dollar. Zurück zu GE Aerospace: Was macht die Firma gerade? Aufwertend wirkt, dass GE Aerospace dreihundertfünfzig Millionen Dollar in Ohio investiert, eins Million Dollar in Malaysia für die Ausbildung ausgibt und laut MarketWatch an einem Handelstag besser als die Konkurrenz abgeschnitten hat. Abwertend wirkte dagegen, dass die Aktie laut Yahoo Finance zeitweise gesunken ist. Wichtige Kennzahlen sind das durchschnittliche Kursziel der Analysten von rund dreihundertsiebenundsiebzig Dollar sowie das geschätzte Aufwärtspotenzial von rund elf Komma acht Prozent. Zu Insider-Käufen und -Verkäufen: H Lawrence Jr Culp als Chef und Verwaltungsrat verkaufte im Dezember 2026 geplante Aktien im Wert von rund drei Komma fünf Millionen Dollar und im November weitere geplante Aktien im Wert von rund zwei Komma sieben Millionen Dollar. Riccardo Procacci verkaufte im November Aktien im Wert von rund sechshundertsiebenundfünfzigtausend Dollar, und Robert M. Giglietti veräusserte im November Aktien im Wert von rund vier Komma neun Millionen Dollar. Solche Insider-Verkäufe können verschiedene private Gründe haben und sagen oft weniger aus als Insider-Käufe. Aussagen von Chefs liegen in den aktuellen Meldungen nicht vor. Bei den Widersprüchen stehen sich laut The Globe and Mail streitende Analysten und laut Yahoo Finance positive Erwähnungen im Zacks Analyst Blog gegenüber. Keine Anlageberatung.",
+   "id": "d087990f52",
+   "generated_at": "2026-12-18T16:51:20Z",
    "audio": {
     "file": "GE.mp3",
-    "hash": "d856237f93a439f6",
-    "dur": 170.6,
-    "engine": "edge"
+    "hash": "557ebdd731977d8b",
+    "dur": 143.1,
+    "engine": "gemini"
    }
   },
   {
@@ -414,21 +414,21 @@
    "generated_at": "2026-12-18T11:09:41Z",
    "audio": {
     "file": "BKW.SW.mp3",
-    "hash": "affec60e64bddd58",
-    "dur": 145.0,
-    "engine": "edge"
+    "hash": "bf31a7e1878851f7",
+    "dur": 118.4,
+    "engine": "gemini"
    }
   },
   {
    "symbol": "UBSG.SW",
    "name": "UBS Group",
-   "text": "UBS Group zeigt sich in den aktuellen Meldungen mit verschiedenen strategischen Schritten und veränderten Analysteneinschätzungen. Laut TradingView und weiteren Portalen hat UBS Asset Management einen Stablecoin Reserve Fund lanciert und plant tokenisierte Aktien für das Jahr 2027. Ausserdem berichtet marketscreener.com, dass UBS Asset Management von Scottish Widows als strategischer Investmentpartner ausgewählt wurde und ein Mandat im Wert von rund neunundachtzig Milliarden Dollar erhalten hat. Laut finanzen.ch zeigte sich die Aktie von UBS in den vergangenen Handelstagen mehrfach fester und gestärkt. Als Risiken meldet MarketScreener Schweiz, dass die UBS die Aktie von Euronext nicht mehr mit Kaufen einstuft und diese daraufhin nachgibt. Bei den Analysten-Bewertungen gibt es unterschiedliche Ansichten: Laut TradingView erhöht BMO das Kursziel und setzt ein Ziel von dreihundertfünfzig Dollar, während die UBS bei UnitedHealth Group das Kursziel von vierhundertneunzig Dollar auf fünfhundert Dollar anhebt und die Einstufung auf Kaufen belässt. Zurück zu UBS Group: MarketScreener Schweiz meldet dagegen, dass die UBS bei UnitedHealth Group neutral bleibt. Laut Yahoo Finance liegt das durchschnittliche Kursziel der Aktie bei rund zweiundfünfzig Dollar, wobei insgesamt siebzehn Analysten erfasst sind. Wichtige Kennzahlen umfassen neben dem mittleren Kursziel auch ein von Analysten genanntes Höchstziel von rund neunundsechzig Dollar und ein Tiefstziel von rund fünfundvierzig Dollar, was die unterschiedlichen Markterwartungen widerspiegelt. In den vorliegenden Meldungen wurden keine Insider-Käufe oder -Verkäufe gefunden. Es wurden keine direkten Aussagen von Chefs oder dem Management in den aktuellen Meldungen veröffentlicht. Widersprüche zeigen sich vor allem bei der Einstufung von UnitedHealth Group, wo verschiedene Quellen teils unterschiedliche Einschätzungen der UBS nennen.",
-   "id": "77c43a6885",
-   "generated_at": "2026-12-18T09:38:36Z",
+   "text": "UBS Group: Die vorliegenden Berichte zeigen verschiedene Entwicklungen rund um das Finanzinstitut. Laut UBS, einer Mitteilung der Firma selbst, wurde die Bank als strategischer Vermoegensverwaltungspartner fuer Scottish Widows ausgewaehlt und hat zudem den erfolgreichen Abschluss einer Kapitalerhoehung gemeldet. Schweizer Finanzportale wie finanzen.ch berichteten zudem ueber Kursgewinne der Aktie im Wochenverlauf. Zu den Risiken und rechtlichen Themen: In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Allerdings senkte die Bank laut Investing.com das Kursziel fuer Nextpower auf einhundertzwanzig Dollar aufgrund von Leistungsreduzierungen bei Mitbewerbern und passte laut MarketScreener Schweiz auch das Ziel fuer den S&P fünfhundert an. Kommen wir zu den Analysten-Bewertungen: Laut Yahoo Finance liegt das durchschnittliche Kursziel bei rund zweiundfünfzig Komma drei sieben Dollar, wobei das Spektrum von rund fünfundvierzig Komma drei Dollar bis knapp neunundsechzig Komma null neun Dollar reicht. Zurück zu UBS Group: Fuer Spotify sieht die UBS beispielsweise ein Aufwaertspotenzial von fünfundzwanzig Prozent wegen verbesserter Margenaussichten und setzt ein entsprechendes Kursziel von dreihundertfünfzig Dollar. Zurueck zu UBS Group: Die Bank war aktiv bei Partnerschaften und schloss eine Kapitalerhoehung ab, waehrend sie auf globaler Ebene Kursziele fuer Indizes und einzelne Titel wie Nextpower nach unten anpasste. Bei den Kennzahlen liegt der durchschnittliche Zielwert der Analysten bei rund zweiundfünfzig Komma drei sieben Dollar, was die Markterwartungen widerspiegelt. Insider-Kaeufe oder -Verkaeufe wurden in den offiziellen Meldungen dieses Berichtszeitraums nicht verzeichnet. Aussagen von Chefs oder dem Management direkt wurden in den aktuellen Meldungen nicht kommuniziert. Es liegen keine nennenswerten Widersprueche vor.",
+   "id": "1adba63e08",
+   "generated_at": "2026-12-18T16:51:20Z",
    "audio": {
     "file": "UBSG.SW.mp3",
-    "hash": "8156c133febb46aa",
-    "dur": 131.2,
+    "hash": "4fda41716057b53e",
+    "dur": 130.3,
     "engine": "edge"
    }
   },
@@ -500,13 +500,13 @@
   {
    "symbol": "DRO.AX",
    "name": "DroneShield Limited",
-   "text": "DroneShield Limited: Kommen wir zu DroneShield Limited und fassen die aktuellen Meldungen sowie die Analystendaten zur Aktie zusammen. Laut FinanzNachrichten.de stürzt die Aktie im Jahr 2026 um achtundfünfzig Prozent ab, waehrend thebull.com.au berichtet, dass die Aktien zum Jahresende nach einer klaren Richtung suchen. Zudem meldet Yahoo Finance, dass DroneShield-Aktien und Verteidigungs-KI durch die steigende Nachfrage nach militärischer Software gestuetzt werden. Im Bereich Risiken ist anzumerken, dass die Aktie laut FinanzNachrichten.de im Jahr 2026 stark eingebrochen ist. Zu den Analysten-Bewertungen mit Begruendung: Laut Yahoo Finance liegt das durchschnittliche Kursziel bei eins Komma zwei fünf Dollar, wobei das hoechste Ziel bei eins Komma sechs sieben Dollar und das tiefste Ziel bei null Komma acht eins Dollar liegt. Der Analystenkonsens teilt sich in zwei Kaufempfehlungen und zwei Halteempfehlungen auf, gestuetzt durch die steigende Nachfrage nach militärischer Software. Zurück zu DroneShield Limited: Was macht die Firma gerade? Aufwertend wirkt laut Yahoo Finance die steigende Nachfrage nach militärischer Software und Verteidigungs-KI, waehrend der Kurssturz um achtundfünfzig Prozent laut FinanzNachrichten.de eine abwertende Entwicklung darstellt. Zu den wichtigen Kennzahlen gehoert der Kursrueckgang von achtundfünfzig Prozent im Jahr 2026 sowie das durchschnittliche Kursziel von eins Komma zwei fünf Dollar. In den vorliegenden Meldungen wurden keine Insider-Kaeufe oder -Verkaeufe erwaehnt. Auch Aussagen von Fuehrungspersonen liegen in den Berichten nicht vor. Es wurden keine widerspruechlichen Aussagen in den Quellen gefunden.",
-   "id": "7d4abfea5b",
-   "generated_at": "2026-12-17T21:23:22Z",
+   "text": "DroneShield Limited steht aktuell im Fokus verschiedener Marktbeobachter. Laut FinanzNachrichten.de, einem deutschen Finanznachrichtenportal, wird die Aktie im Kontext von Ruestung und Drohnen fuer das Jahr 2027 diskutiert. Das Portal meldet zudem, dass die Aktie im Jahr 2026 einen starken Kursrueckgang von achtundfünfzig Prozent verzeichnete. thebull.com.au berichtet, dass die Aktien von DroneShield Limited zum Jahresende nach einer klaren Richtung suchen. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden, abgesehen von dem genannten Kursrueckgang. Analysten zeigen sich gemischt: Laut Yahoo Finance bewerten zwei Analysten den Titel mit Kaufen, waehrend zwei weitere Analysten zum Halten raten. Zurück zu DroneShield Limited: Das durchschnittliche Kursziel liegt bei rund null Komma acht Dollar, wobei das maximale Kursziel bei rund eins Komma null acht Dollar angesiedelt wird und ein potenzielles Aufwaertspotenzial von siebenunddreissig Komma neun Prozent errechnet wird. Zurueck zu DroneShield Limited: Das Unternehmen agiert im Bereich Ruestung und Drohnentechnologie, wobei Berichte auf moegliche Entwicklungen im kommenden Jahr hinweisen. Wichtige Kennzahlen umfassen das genannte Kurspotenzial von siebenunddreissig Komma neun Prozent, welches die Erwartungen der Analysten widerspiegelt und fuer die Einschaetzung der Marktlage wichtig ist. Insider-Kaeufe oder Insider-Verkaeufe wurden in den vorliegenden Daten nicht verzeichnet. Aussagen von Chefs oder dem Management liegen in den aktuellen Meldungen ebenfalls nicht vor. Widersprueche zwischen den verschiedenen Berichten sind nicht ersichtlich.",
+   "id": "c830dc0dd1",
+   "generated_at": "2026-12-18T16:51:20Z",
    "audio": {
     "file": "DRO.AX.mp3",
-    "hash": "522adf3c5b194006",
-    "dur": 117.0,
+    "hash": "09dd826c84efcd43",
+    "dur": 115.2,
     "engine": "edge"
    }
   }
@@ -524,5 +524,5 @@
   "dur": 10.2,
   "engine": "edge"
  },
- "audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@c28749e3a6caf36cb21e93a6ac198fb3af032d88/data/audio/"
+ "audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@03769d727a9483cb1f414025876b5bfed26548da/data/audio/"
 }
