@@ -3,42 +3,41 @@
  "stocks": {
   "TSM": {
    "file": "TSM.mp3",
-   "hash": "702b17b46c9476c2",
-   "th": "6fe175e08240e653",
-   "engine": "gemini",
-   "id": "7ab140030f",
-   "voice": "Kore",
-   "model": "gemini-2.5-flash-preview-tts",
+   "hash": "6d79afc7a4245b6c",
+   "th": "ac012a2e0aed3be0",
+   "id": "d95855fe6c",
+   "voice": "de-CH-LeniNeural",
+   "engine": "edge",
    "br": 24,
-   "text": "Bei Taiwan Semiconductor gibt es spannende Neuigkeiten. Laut der Firma selbst baut das Unternehmen einen modernen Halbleiter-Campus in Texas. MarketScreener Deutschland meldet dazu ein neues Werk im Wert von zweiundzwanzig Komma sechs Milliarden Dollar, und Yahoo Finance berichtet über staatliche Zuschüsse in Höhe von zweihunderteinundsechzig Millionen Dollar. Demgegenüber steht laut der kanadischen Tageszeitung The Globe and Mail ein Kursrückgang von einundzwanzig Prozent in sechs Monaten, und die Aktie liegt fünfunddreissig Prozent unter ihrem Höchststand, obwohl ein Preiserhöhungsplan von zehn Prozent gemeldet wurde. In den vorliegenden Meldungen wurden keine rechtlichen Probleme gefunden, abgesehen von den erwähnten Kursrückgängen. Hinsichtlich möglicher Widersprüche berichtet The Globe and Mail über Bedenken bezüglich der Zyklen von Speicherchips im Vergleich zu Mitbewerbern wie SK Hynix, während Goldman Sachs laut Yahoo Finance die Aktie nach einem Ausverkauf als stärkeren Kauf einstuft. Bei den Analysten gibt es gemäss Yahoo Finance zwanzig Kaufempfehlungen, sechs starke Kaufempfehlungen, eins Halteempfehlung und keine Verkaufsempfehlungen. Konkrete Anpassungen zeigen sich bei verschiedenen Instituten: Bernstein erhöht das Kursziel von fünfhundertvierundfünfzig Dollar auf sechshundert Dollar bei der Einstufung Besser als Markt. Barclays erhöht das Kursziel von sechshundertfünfundsechzig Dollar auf sechshundertsiebzig Dollar bei der Einstufung Übergewichten, nachdem zuvor schon ein Kursziel von sechshundertfünfzig Dollar auf sechshundertfünfundsechzig Dollar angepasst wurde. DA Davidson bestätigt die Einstufung Kaufen mit einem Kursziel von fünfhundert Dollar. Needham erhöht das Kursziel von fünfhundertdreissig Dollar auf fünfhundertsechzig Dollar bei der Einstufung Kaufen. Stifel nimmt die Aktie neu mit dem Rating Kaufen und einem Kursziel von fünfhundertfünfzehn Dollar auf. Ausserdem hat Cathie Wood laut Yahoo Finance Aktien im Wert von elf Millionen Dollar zugekauft.",
-   "dur": 106.3,
-   "at": "2026-12-17T00:32:08Z"
+   "text": "Taiwan Semiconductor rückt durch grosse Investitionspläne in den Fokus der Anleger. Laut TSMC, der Firma selbst, plant das Unternehmen den Bau und Betrieb einer modernen Halbleiterfabrik für zwei-Nanometer-Chips in Texas im Wert von rund zweiundzwanzig Komma sechs Milliarden Dollar. Yahoo Finance, ein Finanzportal, das Meldungen und Analystenbewertungen bündelt, meldet, dass die Aktie in diesem Zusammenhang zulegte. Zudem bietet der Bundesstaat Texas laut Yahoo Finance Zuschüsse in Höhe von rund zweihunderteinundsechzig Millionen Dollar für das Projekt an. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Bei den Analystenbewertungen zeigt sich ein überwiegend positives Bild. Das durchschnittliche Kursziel liegt bei rund fünfhundertzweiundneunzig Dollar, während das höchste Kursziel bei rund eintausend Dollar und das tiefste bei rund vierhundertvierzig Dollar liegt. Die Bank Bernstein bestätigte ihr Rating mit einem auf rund sechshundert Dollar erhöhten Kursziel, und Barclays erhöhte das Kursziel ebenfalls auf rund sechshundertsiebzig Dollar. Zurück zu Taiwan Semiconductor: Die Firma treibt ihre Expansion voran, indem sie in Brazos County in Texas einen Chip-Campus errichtet, der mehr als zweitausend Arbeitsplätze schaffen soll. Zu den wichtigen Kennzahlen gehört neben dem durchschnittlichen Kursziel auch das Aufwärtspotenzial, welches von Analysten auf rund sechsundsechzig Prozent beziffert wird. Bei den Insider-Transaktionen gab es mehrere Käufe von Führungskräften wie Lipen Yuan, Chue-San Yoo, Choh Fei Yeap, Yuh-Jier Mii, Bor-Zen Tien, Ying-Lang Wang, Shien-Yang Wu und Yi-Huang Wu im Wert zwischen rund zweitausendneunhundert Dollar und rund fünftausendzweihundert Dollar. Es ist zu beachten, dass Insider-Käufe oft ein Zeichen des Vertrauens sein können. Bei Taiwan Semiconductor sagt Chef Wei, dass eine enorme Marktnachfrage nach fortschrittlichem Silizium bestehe, was laut TradingView die massiven Investitionen untermauert. Widersprüche zwischen den verschiedenen Quellen wurden nicht festgestellt. Keine Anlageberatung.",
+   "dur": 145.0,
+   "at": "2026-12-18T02:34:01Z"
   },
   "005930.KS": {
    "file": "005930.KS.mp3",
-   "hash": "6c151583557e9bf5",
-   "th": "6821a9d134e8875a",
+   "hash": "5b44a18ce5cade23",
+   "th": "8d7ec5fd4a044e2f",
    "engine": "gemini",
    "id": "c8e617798a",
    "voice": "Kore",
    "model": "gemini-2.5-flash-preview-tts",
    "br": 24,
-   "text": "Bei Samsung Electronics gibt es aktuelle Berichte uber massive Investitionen und politische Diskussionen. Laut dem Finanzportal Yahoo Finance erhoeht das Unternehmen seine Investitionen in die Chipherstellung in Texas auf einhundertdreiunddreissig Milliarden Dollar. Dies treibt die Aktie gemaess der Chart- und Boersenplattform TradingView um zwei Komma neun Prozent nach oben. Gleichzeitig sorgt ein Bericht ueber eine angebliche US-Forderung nach fünfzehn Prozent der Unternehmensanteile fuer Aufsehen. Sowohl Washington als auch die Regierung in Suedkorea dementieren dies jedoch, wie unter anderem die Nachrichtenagentur Yonhap News Agency meldet. Als Belastung fuer die Aktie koennten sich Berichte erweisen, wonach chinesische Grosskunden wie Alibaba, ByteDance und Tencent versuchen, ihre Bestellungen von Speicherchips zu kuerzen. Zudem meldet das Finanzportal Investing.com Australia, dass die Bank Citi das Kursziel gesenkt hat, was sie mit der Staerke der Waehrung und einem schwaecheren Marktausblick fuer Speicherchips begruendet. Im Konsens sehen Analysten laut Yahoo Finance ein durchschnittliches Kursziel von dreihundertvierzehn Dollar. Operativ weitet das Unternehmen seine Partnerschaften aus und bringt laut eigenen Angaben Grand Theft Auto VI ueber Xbox Cloud Gaming auf Smart-TVs und arbeitet mit NVIDIA zusammen.",
-   "dur": 81.1,
-   "at": "2026-12-18T00:56:19Z"
+   "text": "Bei Samsung gibt es aktuelle Berichte uber massive Investitionen und politische Diskussionen. Das Unternehmen erhoht seine Halbleiterinvestitionen in Texas auf einhundertdreiunddreissig Milliarden Dollar, was die Aktie um zwei Komma neun Prozent nach oben treibt. Gleichzeitig sorgte eine Berichterstattung uber eine angebliche US-Forderung nach fünfzehn Prozent der Unternehmensanteile fur Aufsehen, wobei beide Regierungen dies dementieren. Als Risiken werden Berichte genannt, wonach Grosskunden wie Alibaba, ByteDance und Tencent versuchen, ihre Speicherchip-Bestellungen zu kuerzen. Zudem hat Citi das Kursziel fur die Samsung Electronics-Aktie gesenkt, was mit der Starke des suedkoreanischen Won und schwaecheren Marktaussichten fuer Speicherchips begruendet wird. Laut Yahoo Finance liegt das durchschnittliche Kursziel bei dreihundertvierzehn Dollar. Operativ weitet das Unternehmen seine Aktivitaeten aus, bringt Grand Theft Auto VI ueber Xbox Cloud Gaming auf Smart-TVs und arbeitet mit NVIDIA zusammen.",
+   "dur": 59.7,
+   "at": "2026-12-18T02:32:18Z"
   },
   "HY9H.MU": {
    "file": "HY9H.MU.mp3",
-   "hash": "dedd3b9b4989cfd1",
-   "th": "bd8b4dcfe89a7e60",
+   "hash": "acbdebe05ab3c250",
+   "th": "23a87a8cb0064e7b",
    "engine": "gemini",
    "id": "26f151e381",
    "voice": "Kore",
    "model": "gemini-2.5-flash-preview-tts",
    "br": 24,
-   "text": "SK Hynix steht aktuell im Fokus verschiedener Marktentwicklungen rund um den Bereich der Speicherchips und Künstlichen Intelligenz. Laut SK hynix selbst hat das Unternehmen auf der Konferenz IEDM 2026 eine neue HBM STCO-Plattform vorgestellt und dabei betont, dass unterschiedliche KI-Dienste auch optimale Speicherlösungen erfordern. Zudem geht das Unternehmen laut TradingView davon aus, dass HBM4 die bisherige Version HBM3E im vierten Quartal übertreffen wird. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden, ausser dass laut Business Wire die Kanzlei Robbins LLP Anleger mit erheblichen Verlusten auffordert, sich im Hinblick auf mögliche Rechte zu melden. Analysten-Bewertungen mit konkreten Kurszielen wurden in den Berichten nicht genannt. Jim Cramer merkte laut Yahoo Finance an, dass eine starke Kursbewegung bei SK Hynix dem Wettbewerber Micron einen guten Start verschaffen könnte. Was die Firma gerade macht: Aufwertend wirkt, dass SK hynix neue Plattformen für integrierte KI-Speicher präsentiert und ein grosser Aktienrückkauf im Wert von rund vierzehn Komma neun Milliarden Dollar vor dem Abschluss steht. Zudem profitiert das Unternehmen laut Investing.com von Nvidia-Chip-Deals. Abwertend wirken hingegen Berichte über mögliche Bestellkürzungen chinesischer Kunden wie Alibaba, ByteDance und Tencent, die laut Yahoo Finance bekannt wurden, sowie Berichte über HBM-Versandverzögerungen. Zurück zu SK Hynix: Zu den wichtigsten Kennzahlen gehört, dass die Aktie in den vergangenen drei Monaten laut Nasdaq einen Rückgang von rund einunddreissig Komma sechs Prozent verzeichnete. Insider-Käufe oder -Verkäufe wurden in den aktuellen Meldungen nicht genannt. Aussagen von Chefs oder dem Management direkt wurden in den Berichten ebenfalls nicht aufgeführt. Zu beachten ist ein Widerspruch bezüglich der Expansionspläne: Während Yahoo Finance berichtete, dass SK Hynix bis zu drei Komma eins Milliarden Dollar für ein Chip-Verpackungswerk in Japan plant, stellte Quantisnow klar, dass es laut dem Unternehmen dazu noch keine endgültige Entscheidung gibt. Keine Anlageberatung.",
-   "dur": 124.4,
-   "at": "2026-12-18T00:57:31Z"
+   "text": "SK Hynix steht aktuell im Fokus verschiedener Marktentwicklungen rund um den Bereich der Speicherchips und Künstlichen Intelligenz. Laut SK hynix selbst hat das Unternehmen auf der Konferenz IEDM 2026 eine neue HBM STCO-Plattform vorgestellt und dabei betont, dass unterschiedliche KI-Dienste auch optimale Speicherlösungen erfordern. Zudem geht das Unternehmen laut TradingView davon aus, dass HBM4 die bisherige Version HBM3E im vierten Quartal übertreffen wird. Als Risiko fordert laut Business Wire die Kanzlei Robbins LLP Anleger mit erheblichen Verlusten auf, sich im Hinblick auf mögliche Rechte zu melden. Analysten-Bewertungen mit konkreten Kurszielen wurden in den Berichten nicht genannt. Jim Cramer merkte laut Yahoo Finance an, dass eine Rally bei SK Hynix dem Konkurrenten Micron einen starken Start verschafft. Was die Firma gerade macht: Aufwertend wirkt, dass SK hynix neue Plattformen für integrierte KI-Speicher präsentiert und ein grosser Aktienrückkauf im Wert von rund vierzehn Komma neun Milliarden Dollar vor dem Abschluss steht. Zudem profitiert das Unternehmen laut Investing.com von Nvidia-Chip-Deals. Abwertend wirken hingegen Berichte über mögliche Bestellkürzungen chinesischer Kunden wie Alibaba, ByteDance und Tencent, die laut Yahoo Finance bekannt wurden, sowie Berichte über HBM-Versandverzögerungen. Zurück zu SK Hynix: Die Aktie verzeichnete in den vergangenen drei Monaten laut Nasdaq einen Rückgang von einunddreissig Komma sechs Prozent. Zu beachten ist ein Widerspruch bezüglich der Expansionspläne: Während Yahoo Finance berichtete, dass SK Hynix bis zu drei Komma eins Milliarden Dollar für ein Chip-Verpackungswerk in Japan plant, stellte Quantisnow klar, dass es laut SK Hynix dazu noch keine Entscheidung gibt.",
+   "dur": 112.4,
+   "at": "2026-12-18T02:33:29Z"
   },
   "AVGO": {
    "file": "AVGO.mp3",
@@ -92,16 +91,15 @@
   },
   "IBM": {
    "file": "IBM.mp3",
-   "hash": "7994eb764ed33868",
-   "th": "674253bf098ef8d7",
-   "engine": "gemini",
-   "id": "66cc005bf9",
-   "voice": "Kore",
-   "model": "gemini-2.5-flash-preview-tts",
+   "hash": "ddea46b408b72195",
+   "th": "34405870cff6318b",
+   "id": "fac3326220",
+   "voice": "de-CH-LeniNeural",
+   "engine": "edge",
    "br": 24,
-   "text": "IBM präsentiert sich in den aktuellen Meldungen mit starkem Fokus auf Zukunftstechnologien. Das Unternehmen stellte auf einem Investorentag ein jährliches Umsatzpotenzial von dreissig Milliarden Dollar im Quantengeschäft innerhalb eines Jahrzehnts in Aussicht. Zahlreiche Analysten und Investmenthäuser reagierten darauf mit Kurszielanhebungen. Zudem treibt das Unternehmen neue Initiativen in den Bereichen künstliche Intelligenz und IT-Sicherheit voran. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Zu den Analysten-Bewertungen: Das durchschnittliche Kursziel der vierundzwanzig Analysten liegt bei zweihundertsechsundsiebzig Dollar. Der Konsens umfasst dreizehn Kaufempfehlungen, elf Halteempfehlungen und zwei Verkaufsempfehlungen. Unter anderem hat Stifel das Kursziel auf zweihundertfünfundachtzig Dollar angehoben, während Yorkville Ives das Ziel auf dreihundertfünf Dollar erhöhte. Was macht die Firma gerade? Aufwertend wirkt, dass IBM und Red Hat mehr als eintausend unbekannte Schwachstellen zur Sicherung von Open-Source-Software behoben haben. Ausserdem kooperiert das Unternehmen mit der Cybersicherheitsagentur in Singapur und ging eine Partnerschaft mit Boardwalktech zur Automatisierung von Steuerungsüberprüfungen ein. Abwertende Meldungen zum operativen Geschäft liegen nicht vor. Wichtige Kennzahlen umfassen neben dem durchschnittlichen Kursziel von zweihundertsechsundsiebzig Dollar auch weitere Analystenziele. Bei den Widersprüchen berichten Medien wie The Globe and Mail und Yahoo Finance, dass die Meinungen der Analysten zu den Technologieaktien und insbesondere zum Zusammenspiel von Quanten- und Sicherheitssparten gemischt beziehungsweise geteilt sind.",
-   "dur": 102.0,
-   "at": "2026-12-14T22:27:31Z"
+   "text": "IBM steht aktuell im Fokus von Berichten zu Cloud- und KI-Erweiterungen sowie Fortschritten im Quantencomputing. Laut Yahoo Finance fallen die Aktien um zwei Komma neun Prozent, nachdem neue US-Exportkontrollen für Quantentechnologie in Kraft getreten sind. Zudem meldet Barchart.com, dass IBM Hunderte von Arbeitsplätzen streicht. Unter den Analysten gibt es laut Yahoo Finance dreizehn Kaufempfehlungen, drei starke Kaufempfehlungen, elf Halteempfehlungen, zwei Verkaufsempfehlungen und eins starke Verkaufsempfehlung. Im Einzelnen bewertet Jefferies die Aktie mit Kaufen und einem Kursziel von zweihundertachtzig Dollar, die UBS stuft sie neutral mit zweihundertdreiundvierzig Dollar ein, Citigroup nennt Kaufen und zweihundertachtzig Dollar, Morgan Stanley votiert für Marktgewichten mit zweihundertvierzig Dollar, BMO Capital sieht die Aktie wie der Markt bei zweihundertfünfundsechzig Dollar und Barclays stuft mit Übergewichten und zweihundertsiebenundsiebzig Dollar ein. Aufwertend wirkt, dass IBM laut dem Wall Street Journal Investoren einen Business Case für das Quantencomputing bietet, ausserdem arbeiten IBM und Cloudflare an neuen digitalen Schlössern, während XDC fünf Designs testet und Moth quantenbetriebenes Go auf Maschinen von Quantinuum und IBM betreibt. Abwertend wirken der Stellenabbau und die Tatsache, dass die Aktien trotz Fortschritten hinter dem Gesamtmarkt zurückbleiben. Das durchschnittliche Kursziel liegt bei zweihundertsechsundsiebzig Dollar, das höchste bei dreihundertfünfundvierzig Dollar und das tiefste bei einhundertvierundsiebzig Dollar.",
+   "dur": 108.8,
+   "at": "2026-12-18T02:34:12Z"
   },
   "NOW": {
    "file": "NOW.mp3",
@@ -143,28 +141,27 @@
   },
   "MRVL": {
    "file": "MRVL.mp3",
-   "hash": "49ad782466819149",
-   "th": "9526dcebe4671310",
-   "id": "df26efd08f",
+   "hash": "eb90f339f5ac4eba",
+   "th": "0888176933526a18",
+   "id": "859bb4928a",
    "voice": "de-CH-LeniNeural",
    "engine": "edge",
    "br": 24,
-   "text": "Marvell Technology stand im Fokus aktueller Analystenhochstufungen und strategischer Aussagen des Managements. Laut Yahoo Finance, einem Finanzportal, das Meldungen und Analystenbewertungen bündelt, hat die Bank of America die Aktie hochgestuft und das Kursziel auf zweihundert Dollar angehoben, was den Aktienkurs antrieb. Vor der jüngsten Erholung verzeichnete die Aktie über sechs Monate einen Rückgang von vierzig Prozent beziehungsweise von einundvierzig Prozent. Zu den Analysten-Bewertungen gehört unter anderem B. Riley Securities, das die Einstufung auf Kaufen mit einem Kursziel von zweihundertfünfzig Dollar bestätigt hat, während TD Cowen die Aktie auf Halten mit einem Kursziel von einhundertfünfundsiebzig Dollar abgestuft hat. Insgesamt bewerten laut Yahoo Finance achtunddreissig Analysten die Aktie mit einem Konsens von siebenunddreissig Kaufen-, fünf Halten- und sieben Stark Kaufen-Empfehlungen bei einem durchschnittlichen Kursziel von zweihundertfünfundfünfzig Dollar. Die Firma treibt ihr Geschäft voran, wobei Bloomberg Intelligence berichtet, dass sich Hyperscaler aggressiv in Richtung eines Nicht-Nvidia-Stacks bewegen, was für Marvell vorteilhaft ist. Der Vorstandschef sagt, dass er keine Auswirkungen einer Verlangsamung des Rechenzentrums auf das Geschäft von Marvell sehe. Wöchentliche Zusammenfassungen von TradingView erwähnen zudem Diskussionen um Preisziele und Marktentwicklungen im Bereich kunstlicher Intelligenz.",
-   "dur": 97.6,
-   "at": "2026-12-14T22:27:44Z"
+   "text": "Marvell Technology: Die Aktie des Halbleiterunternehmens stand zuletzt im Fokus des Marktes. Nach Angaben von TradingView stiegen die Titel im Zuge einer breiten Chip-Rallye um rund acht Komma fünf Prozent, angetrieben von Herstellern kundenspezifischer KI-Chips. Auch die Bank of America und Goldman Sachs äusserten sich positiv und verwiesen darauf, dass die Ausgaben für die Infrastruktur der Künstlichen Intelligenz bis in das Jahr 2028 anhalten könnten. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Zu den Analysten-Bewertungen: Das durchschnittliche Kursziel der Experten liegt bei rund zweihundertfünfundfünfzig Dollar, wobei das Spektrum von tiefsten einhundertfünfundvierzig Dollar bis zu höchsten dreihundertsiebzig Dollar reicht. Das Stimmungsbild unter Analysten zeigt sieben starke Käufe, siebenunddreissig Käufe und fünf Halten-Einstufungen. Institute wie B. Riley Securities, Wells Fargo, RBC Capital und Susquehanna bewerten die Aktie positiv oder als kaufen und übergewichten, während TD Cowen die Aktie auf Halten abgestuft hat. Zurück zu Marvell Technology: Was macht die Firma gerade? Aufwertend wirkt, dass Marvell von der hohen Nachfrage im Bereich der Künstlichen Intelligenz profitiert. Abwertend schlägt hingegen zu Buche, dass Analysten den fairen Wert im Rahmen einer Anpassung von Sektormultiplikatoren reduziert haben. Wichtige Kennzahlen sind das von Yahoo Finance genannte durchschnittliche Kursziel von rund zweihundertfünfundfünfzig Dollar, das als Orientierung für den zukünftigen Mittelwert der Aktie dient. Bei den Insider-Aktivitäten zeigen offizielle Pflichtmeldungen der Börsenaufsicht SEC, dass unter anderem der Vorstandsvorsitzende Matthew J. Murphy Aktien im Wert von rund eins Komma eins Millionen Dollar verkauft hat im Rahmen eines geplanten Verkaufsprogramms. Solche Verkäufe sagen nicht zwingend etwas Negatives über die Geschäftsaussichten aus. Aussagen des Managements lagen für diesen Zeitraum nicht vor. Widersprüche zwischen den berücksichtigten Meldungen wurden keine verzeichnet.",
+   "dur": 145.6,
+   "at": "2026-12-18T02:34:41Z"
   },
   "SFTBY": {
    "file": "SFTBY.mp3",
-   "hash": "f57fba7d6dee0dc8",
-   "th": "959bcf6a37bfcf0f",
-   "engine": "gemini",
-   "id": "18c7bb10b9",
-   "voice": "Kore",
-   "model": "gemini-2.5-flash-preview-tts",
+   "hash": "6df9ab892e57f9d5",
+   "th": "9369aefc0927f4b6",
+   "id": "d91e933832",
+   "voice": "de-CH-LeniNeural",
+   "engine": "edge",
    "br": 24,
-   "text": "Bei der SoftBank Group gibt es Neuigkeiten aus den Beteiligungen. Laut dem Finanzportal MarketScreener Schweiz verkauft SoftBank die Beteiligung an dem Rechenzentrums-Start-up SkyVault wegen möglicher Verbindungen zur ehemaligen Megaspeed-Führungskraft Alice Huang. Zudem berichtet das Finanzportal Investing.com, dass SoftBank Symbotic-Aktien im Wert von zweihundertvierundachtzig Millionen Dollar verkauft hat, was den Kurs belastet. Marktbeobachter verweisen zudem auf Risiken durch Gegenwind bei Arm Holdings und OpenAI, während die Financial Times laut FourWeekMBA meldet, dass sich SoftBank seiner Schuldengrenze von fünfundzwanzig Prozent nähert. Laut Yahoo Finance liegt das Konsensrating bei einer Bewertung auf Halten mit einem durchschnittlichen Kursziel von dreizehn Dollar und einem Aufwärtspotenzial von zwanzig Komma neun Prozent. Was die Aktivitäten der Firma betrifft, zieht die von SoftBank unterstützte Muttergesellschaft von Oyo laut MarketScreener Schweiz Investoren wie LIC und die Regierung von Singapur für ein Börsengang-Ankerbuch im Wert von einhundertzweiundsechzig Millionen Dollar an, während der Verkauf der SkyVault-Beteiligung als belastend eingestuft wird. Zu den wichtigsten Kennzahlen gehört das durchschnittliche Kursziel von dreizehn Dollar, das ein Aufwärtspotenzial von zwanzig Komma neun Prozent impliziert.",
-   "dur": 77.1,
-   "at": "2026-12-14T14:17:39Z"
+   "text": "SoftBank Group: Die Aktie der SoftBank Group verzeichnete zuletzt Kursgewinne, die laut TradingView unter anderem durch eine Erholung von KI-Holdings und Chip-Aktien gestützt wurden. Zudem zeigt sich das Umfeld durch den erfolgreich ausgebuchten Börsengang der Oyo-Muttergesellschaft PRISM im Wert von dreihundertsechzig Millionen Dollar aktiv. Das von SoftBank unterstützte Unternehmen Provable bietet nun zudem den privaten Handel mit tokenisierten US-Aktien an. Als Risiko berichtet Yahoo Finance, dass Arm in einem Monat um achtzehn Prozent gesunken ist, da KI-Chips nachgeben und Fragen zu SoftBank zunehmen. Zu den Analysten-Bewertungen: Laut Yahoo Finance liegt das durchschnittliche Kursziel bei rund dreizehn Dollar, und die Einstufung lautet Halten. Zurück zu SoftBank Group: Die Firma ist operativ aktiv, so hat SoftBank Corp. ein neues Büro in Fukuoka eröffnet und das von SoftBank unterstützte Unternehmen Provable startet den vertraulichen Handel mit tokenisierten US-Aktien. Auf der abwertenden Seite steht die Verdreifachung der jährlichen Breitband-Universaldienstgebühr durch SoftBank Corp. Wichtige Kennzahlen zeigen einen Aktienkurs von dreizehn Komma fünf Dollar sowie ein mittleres Kursziel von dreizehn Dollar. Insider-Käufe und -Verkäufe wurden in den aktuellen Daten nicht genannt. Bei SoftBank Group sagt ein ungenannter Manager laut The Economic Times, er sei zuversichtlich, dass Oyo gute Renditen erzielen werde, was laut der indischen Wirtschaftszeitung das Vertrauen in Beteiligungen stärken könnte.",
+   "dur": 108.9,
+   "at": "2026-12-18T02:34:52Z"
   },
   "GLW": {
    "file": "GLW.mp3",
@@ -180,41 +177,39 @@
   },
   "AMAT": {
    "file": "AMAT.mp3",
-   "hash": "481133aab6352e9b",
-   "th": "0fc0b066d6b2adb2",
-   "id": "342d45ba20",
+   "hash": "7b17fb2758f6de13",
+   "th": "6faba0eb4135b725",
+   "id": "7ef858de01",
    "voice": "de-CH-LeniNeural",
    "engine": "edge",
    "br": 24,
-   "text": "Applied Materials: Im Folgenden werden die wichtigsten Meldungen und Analystendaten zur Aktie zusammengefasst. Laut TradingView meldete Applied Materials für das Geschäftsjahr 2026 einen Umsatz von vierunddreissig Komma fünf Milliarden Dollar und einen Gewinn je Aktie von zwölf Komma sechs zwei Dollar. Ausserdem kündigte das Unternehmen laut MarketScreener Schweiz eine unveränderte vierteljährliche Bardividende von null Komma fünf drei Dollar je Aktie an. Zu den Risiken und rechtlichen Themen: Laut TradingView fielen die Aktien von Applied Materials um acht Komma neun Prozent, da das Risiko von Exportkontrollen wieder auf die Werkzeughersteller überging. Analysten-Bewertungen mit Begründung: Die HSBC passt das Kursziel laut MarketScreener Schweiz von vierhundertdreiundneunzig Dollar auf vierhundertzweiunddreissig Dollar an und gibt eine Kauf-Bewertung ab. Laut Yahoo Finance raten dreiunddreissig Analysten zum Kaufen, vier zum starken Kaufen und sieben zum Halten, bei einem durchschnittlichen Kursziel von fünfhundertfünfzig Dollar. Was die Firma gerade macht: Laut The Globe and Mail hat Applied Materials seine Dividende im letzten Jahrzehnt um achtzehn Prozent pro Jahr gesteigert. Laut MLQ.ai sank der China-Anteil von Applied Materials auf siebenundzwanzig Prozent, während der Umsatz in Taiwan um neunundzwanzig Prozent stieg. Dagegen steht laut The Globe and Mail, dass der Chip-Ausrüstungshersteller in einem Monat um siebzehn Prozent gesunken ist. Wichtige Kennzahlen kurz erklärt: Der Umsatz betrug im Geschäftsjahr vierunddreissig Komma fünf Milliarden Dollar, was den Gesamterlös des Unternehmens beziffert. Der Gewinn je Aktie lag bei zwölf Komma sechs zwei Dollar und zeigt den anteiligen Gewinn pro Anteilsschein. Die Dividende beläuft sich auf null Komma fünf drei Dollar je Aktie als Ausschüttung an die Aktionäre. Zu Insider-Käufen und -Verkäufen: Laut Investing.com Canada verschenkte Prabu G. Raja als Präsident der Semiconductor Products Group einundvierzig Aktien über einen Treuhandfonds. Zurück zu Applied Materials: Chefs und Management-Aussagen liegen in den vorliegenden Meldungen keine vor. Widersprüche wurden in den Berichten ebenfalls keine festgestellt.",
-   "dur": 156.9,
-   "at": "2026-12-14T22:27:53Z"
+   "text": "Applied Materials: Laut MarketWatch schneidet die Aktie von Applied Materials an einzelnen Handelstagen trotz täglicher Zuwächse schwächer ab als die Konkurrenz, zeigt an anderen Tagen jedoch auch Outperformance. Gleichzeitig berichten Portale wie Yahoo Finance und StreetInsider über eine steigende Nachfrage nach Künstlicher Intelligenz, neue Chipherstellungswerkzeuge für die Angström-Ära sowie expandierende Chipprojekte in Texas, welche die Nachfrage nach Ausrüstungen ankurbeln. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden, allerdings haben mehrere Analysehäuser ihre Kursziele gesenkt. Laut Yahoo Finance liegt das durchschnittliche Kursziel der Analysten bei fünfhundertdreiundvierzig Dollar, wobei Susquehanna das Kursziel auf achthundert Dollar anpasst, während Wells Fargo ein Kursziel von dreihundertachtzig Dollar nennt und Susquehanna die Einstufung auf positiv belässt. Zurück zu Applied Materials: Die Gesellschaft profitiert operativ von neuen Technologien und einer starken Nachfrage im Bereich Künstlicher Intelligenz, während gleichzeitig gesenkte Kursziele von Analysten als abwertender Faktor wirken. Zu den wichtigen Kennzahlen gehört das mittlere Kursziel von fünfhundertdreiundvierzig Dollar, das den durchschnittlichen Erwartungswert der Experten widerspiegelt. Aus den offiziellen Pflichtmeldungen bei der Börsenaufsicht geht hervor, dass Insider Transaktionen vorgenommen haben; so verkaufte Corp. Controller und CAO Adam Sanders Aktien im Wert von rund dreihundertfünfundneunzig null Dollar, Verwaltungsratsmitglied Judy Bruner veräusserte Aktien im Wert von rund vierhundertfünfundsechzig null Dollar, und Finanzchef Brice Hill trennte sich von Aktien im Wert von rund drei Komma sechs Millionen Dollar. Solche Insiderverkäufe sagen oft weniger aus als Käufe, da Verkäufe häufig durch Steuerzahlungen oder persönliche Finanzplanungen motiviert sind. Keine Anlageberatung.",
+   "dur": 131.8,
+   "at": "2026-12-18T02:35:19Z"
   },
   "ARM": {
    "file": "ARM.mp3",
-   "hash": "f44f2e71dd8d0495",
-   "th": "a83f81eca8c1bd3b",
-   "engine": "gemini",
-   "id": "d8c701b67f",
-   "voice": "Kore",
-   "model": "gemini-2.5-flash-preview-tts",
+   "hash": "b383c6a0bf6d001d",
+   "th": "1ecacf6d0db254d5",
+   "id": "fa1ac121a5",
+   "voice": "de-CH-LeniNeural",
+   "engine": "edge",
    "br": 24,
-   "text": "Die Aktie von Arm Holdings verzeichnete kürzlich Kursgewinne und konnte sich von einem vorherigen Kursrutsch erholen, während sich die Stimmung im Bereich der künstlichen Intelligenz verbesserte und Anleger einen jüngsten Rückgang kauften. Zudem unterzeichnete Ecarx Holdings eine unverbindliche Absichtserklärung mit Arm für KI-Computing. Das Finanzportal Yahoo Finance verzeichnet ein Konsensrating, das sich aus mehreren Käufen und Halteempfehlungen zusammensetzt, wobei das mittlere Kursziel bei rund zweihundertachtundsechzig Dollar liegt. William Blair bekräftigte die Einschätzung Outperform nach einem Kursrutsch, während B of A Securities die Aktie auf Neutral beliess und das Kursziel von zweihundertdreissig Dollar auf einhundertfünfundsiebzig Dollar senkte. UBS bestätigte die Kaufempfehlung, JP Morgan bestätigte die Einstufung Übergewichten mit einem Kursziel von zweihundertfünfundvierzig Dollar, TD Cowen bestätigte die Kaufempfehlung bei einem Kursziel von zweihundertfünfzig Dollar, RBC Capital bestätigte die Einschätzung Besser als Markt mit einem Kursziel von dreihundert Dollar, Barclays bestätigte die Einstufung Übergewichten und ein Kursziel von dreihundertfünfundzwanzig Dollar, und Wells Fargo bestätigte die Einstufung Übergewichten mit einem Kursziel von zweihundertfünfundfünfzig Dollar. Aufwertend wirkt, dass Ecarx Holdings eine unverbindliche Absichtserklärung mit Arm für KI-Computing unterzeichnet hat und die Aktie von einer verbesserten KI-Stimmung profitiert. Abwertend wirkt dagegen die Kurszielsenkung durch B of A Securities. Wichtige Kennzahlen umfassen das durchschnittliche Kursziel von rund zweihundertachtundsechzig Dollar, das als Erwartung der Analysten für den zukünftigen Aktienkurs dient, sowie ein maximales Kursziel von fünfhundert Dollar und ein minimales Kursziel von einhundertfünfundzwanzig Dollar. Finanzchef Jason Child verkaufte am neunzehnten November 2026 im Rahmen eines geplanten Plans zehntausendvierhundert Aktien im Wert von rund zwei Millionen Dollar, und Chief Architect Richard Roy Grisenthwaite veräusserte am siebzehnten November 2026 insgesamt fünftausendsiebenhundertzweiundsechzig Aktien.",
-   "dur": 125.2,
-   "at": "2026-12-16T07:46:52Z"
+   "text": "Arm Holdings: Die Aktie des Chip-Designers verzeichnete zuletzt starke Kursgewinne, angetrieben durch eine Vereinbarung mit Anthropic, die es KI-Agenten ermoeglichen soll, Roboter und Fabrikmaschinen zu steuern. Laut Around Prague stiegen die Papiere im Zuge dieser Entwicklung und einer breiteren Halbleiter-Rally kraeftig an. Zudem berichtet Yahoo Finance, dass Arm Holdings einen Open-Source-KI-Hardwarestandard fuer die Robotik unterstuetzt. Als Risiken und Belastungen wurden in den Meldungen genannt, dass die Aktie in einem Monat um achtzehn Prozent sank, was laut Yahoo Finance auf sinkende Kurse bei KI-Chips und Fragen rund um SoftBank zurueckgefuehrt wurde. Zuraeck zu Arm Holdings: Die Analystenbewertungen zeigen ein ueberwiegend positives Bild. Laut Yahoo Finance liegt das durchschnittliche Kursziel bei rund zweihundertachtundsechzig Dollar. Die UBS bestaetigte ihre Einstufung auf Kaufen mit einem Kursziel von zweihundertsiebzig Dollar, waehrend JP Morgan das Kursziel auf zweihundertfünfundvierzig Dollar anpasste. TD Cowen nennt ein Kursziel von zweihundertfünfzig Dollar, RBC Capital sieht das Ziel bei dreihundert Dollar, Barclays bei dreihundertfünfundzwanzig Dollar und Wells Fargo bei zweihundertfünfundfünfzig Dollar. Was die geschaeftliche Aktivitaet betrifft, so treibt das Unternehmen Partnerschaften im Bereich der kuenstlichen Intelligenz voran und profitiert von positiven Impulsen bei den Chip-Exporten aus China. Zu den wichtigen Kennzahlen gehoert neben dem Kursziel der Analysten von rund zweihundertachtundsechzig Dollar das hoechste Kursziel von fünfhundert Dollar und das tiefste Kursziel von einhundertfünfundzwanzig Dollar. Bei den Insider-Transaktionen wurden Verkaeufe verzeichnet: Finanzchef Jason Child veraeusserte am neunzehnten November 2026 im Rahmen eines geplanten Plans zehntausendvierhundert Aktien im Wert von rund zwei Millionen Dollar.",
+   "dur": 129.8,
+   "at": "2026-12-18T02:35:32Z"
   },
   "HOOD": {
    "file": "HOOD.mp3",
-   "hash": "4bf0e50b02ab7a7d",
-   "th": "aab08bfbd581311c",
-   "engine": "gemini",
-   "id": "1999ace4f8",
-   "voice": "Kore",
-   "model": "gemini-2.5-flash-preview-tts",
+   "hash": "ef591dea7f8f40cc",
+   "th": "1115a1031ab3a515",
+   "id": "e1b4a15833",
+   "voice": "de-CH-LeniNeural",
+   "engine": "edge",
    "br": 24,
-   "text": "Robinhood Markets steht derzeit im Fokus von Finanzmärkten und Analysten. Laut dem US-Wirtschaftssender CNBC TV18 ist die Aktie von Robinhood Markets in drei Monaten um vierzig Prozent eingebrochen und notiert nahe dem zweiundfünfzig-Wochen-Tief. Die Chart- und Börsenplattform TradingView meldet, dass die Aktie unter anderem durch einen Rückgang der Kryptowährungen und die Inversion der US-Zinsstrukturkurve belastet wurde. Auf operativer Ebene gab es laut TradingView im November einen Anstieg des Aktienvolumens um dreiundsiebzig Prozent sowie eine Genehmigung für Dubai. Zu den Risiken gehören regulatorische Beobachtungen wie der potentielle Vormarsch von vierundzwanzig US-Staaten auf Prognosemärkte laut Yahoo Finance sowie gesenkte Kursziele. Bei den Analysten-Bewertungen senkte Wells Fargo laut TheStreet die Kursziele für Coinbase und Robinhood im Ausblick für 2027 und vergibt das Rating Marktgewichten. Goldman Sachs senkte laut Investing.com Canada das Kursziel auf siebenundneunzig Dollar aufgrund gemischter Kennzahlen. Das durchschnittliche Kursziel der Analysten liegt bei einhundertneunzehn Dollar, wobei Häuser wie Piper Sandler den Ausverkauf für übertrieben halten. Das Handelsvolumen auf der Plattform zeigt sich bei bestimmten Verträgen stark steigend, während sinkende Kryptokurse und Markttrends abwertend wirken. Als wichtige Kennzahl ist das monatliche Aktienvolumen-Wachstum von dreiundsiebzig Prozent zu nennen, welches die Handelsaktivität auf der Plattform misst. Widersprüche zeigen sich zwischen optimistischen Stimmen wie Piper Sandler, die den Kurssturz als übertrieben ansehen, und Instituten wie Goldman Sachs, die ihre Kursziele wegen gemischter Kennzahlen reduziert haben.",
-   "dur": 116.0,
-   "at": "2026-12-16T10:19:17Z"
+   "text": "Robinhood Markets strebt laut Berichten eine US-Bundesbanklizenz beziehungsweise den Status einer nationalen Treuhandbank an, um die Krypto-Verwahrungsdienste auszubauen. Zudem gab es Kursbewegungen im Zusammenhang mit dem Kryptomarkt sowie Insider-Aktivitäten. Abgesehen von einem Kursrückgang in Richtung des zweiundfünfzig-Wochen-Tiefs zeigen die Berichte vor allem operative Entwicklungen. Das Konsensrating setzt sich aus sechs starken Käufen, sechsundzwanzig Käufen, sieben Halten und keinen Verkäufen zusammen, bei einem mittleren Kursziel von einhundertneunzehn Dollar. Truist Securities stuft mit Kaufen und einem Kursziel von einhundertdreiundzwanzig Dollar ein. Cantor Fitzgerald bewertet mit Übergewichten bei einem Kursziel von einhundertzwanzig Dollar. JP Morgan bleibt bei Neutral mit einem Kursziel von einhundertvierzehn Dollar. Goldman Sachs bestätigt die Einstufung Kaufen mit einem Kursziel von einhundertachtundzwanzig Dollar. Barclays führt das Rating Übergewichten mit einem Kursziel von einhundertfünfzehn Dollar weiter, wahrend Wells Fargo mit Marktgewichten und einem Kursziel von einhundert Dollar bewertet. Jim Cramer erklärt zudem, dass die Aktie auf einem anständigen Niveau zum Einstieg sei. Die Firma bewirbt sich um den Status einer National Trust Bank und treibt damit ihre Vorstösse im Kryptobereich voran, während die Plattform Bitstamp zudem die Top Fünf im Kryptobereich erreicht hat. Als wichtige Kennzahlen sind der aktuelle Aktienkurs von rund zweiundsiebzig Komma vier drei Dollar sowie das mittlere Kursziel von einhundertneunzehn Dollar zu nennen. Bei den Insidern gab es verschiedene Transaktionen: So kaufte ein Direktor Aktien im Wert von rund fünfzehn Millionen Dollar nach einem Kursrückgang, während der Chef Vlad Tenev Aktien im Wert von rund neunundsechzig Millionen Dollar spendete und weitere Insider Transaktionen vornahmen. Widersprüchliche Berichte lagen nicht vor.",
+   "dur": 132.4,
+   "at": "2026-12-18T02:36:02Z"
   },
   "WNRG.SW": {
    "file": "WNRG.SW.mp3",
@@ -230,16 +225,15 @@
   },
   "BE": {
    "file": "BE.mp3",
-   "hash": "1eb9471288b81e62",
-   "th": "be616e43d19dfb2d",
-   "engine": "gemini",
-   "id": "b7cb18ec2c",
-   "voice": "Kore",
-   "model": "gemini-2.5-flash-preview-tts",
+   "hash": "c6032bcf65959b94",
+   "th": "9179694a11f6a7fe",
+   "id": "059d1ac9e1",
+   "voice": "de-CH-LeniNeural",
+   "engine": "edge",
    "br": 24,
-   "text": "Bloom Energy zeigt in den aktuellen Berichten ein gemischtes Bild. Laut der kanadischen Tageszeitung The Globe and Mail verzeichnete die Aktie im laufenden Jahr einen Zuwachs von einhundertsieben Prozent, fiel jedoch in der vergangenen Woche um acht Prozent. Wie die Chart- und Börsenplattform TradingView berichtet, stiegen die Aktien um drei Komma sechs Prozent aufgrund eines geplanten vier Komma drei-Gigawatt-Brennstoffzellenplans von SpaceX. Das Finanzportal Yahoo Finance meldet zudem eine steigende institutionelle Aufmerksamkeit im Zuge des Themas Energie für künstliche Intelligenz. Hinsichtlich der Risiken berichtet die US-Plattform Seeking Alpha, dass langfristige kommerzielle Risiken das Aufwärtspotenzial überwiegen, was zu einer Herabstufung führte. Auch Nasdaq und Ariva weisen auf Kursrückgänge und mögliche Bremsfaktoren hin. Bei den Analysten-Bewertungen zeigt sich ein breites Spektrum. Laut Yahoo Finance liegt das durchschnittliche Kursziel bei zweihundertneunundsiebzig Dollar, wobei Jefferies die Kaufempfehlung mit einem Kursziel von zweihundertdreissig Dollar bekräftigt. Was die Aktivitäten der Firma betrifft, treiben laut TradingView die SpaceX-Pläne das Geschäft voran. Dagegen stehen die erwähnten langfristigen Risiken. Wichtige Kennzahlen umfassen das genannte durchschnittliche Kursziel von zweihundertneunundsiebzig Dollar sowie die starke Jahresperformance von plus einhundertsieben Prozent. Schliesslich gibt es Widersprüche zwischen optimistischen Einschätzungen wie denen von Jefferies und vorsichtigeren Stimmen wie bei Seeking Alpha bezüglich der langfristigen Risiken.",
-   "dur": 85.4,
-   "at": "2026-12-16T18:32:57Z"
+   "text": "Laut der kanadischen Tageszeitung The Globe and Mail ist die Aktie von Bloom Energy in diesem Jahr um einhundertsieben Prozent gestiegen, verzeichnete jedoch in der vergangenen Woche einen Rückgang von acht Prozent. Die Chart- und Börsenplattform TradingView berichtet, dass die Aktien von Bloom Energy um zehn Komma sieben Prozent gestiegen sind, nachdem neue Upgrades den KI-Stromhandel wiederbelebt haben. Das Finanzportal Yahoo Finance, das Meldungen und Analystenbewertungen bündelt, hebt hervor, dass Bloom Energy in einem Monat an der Spitze seiner Branche liegt. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Laut Yahoo Finance gibt es im Analystenkonsens siebzehn Kaufen-Empfehlungen, elf Mal Halten, eins Mal Verkaufen, sechs Mal Stark Kaufen und keine Einstufungen für Stark Verkaufen. Das durchschnittliche Kursziel liegt bei zweihundertneunundsiebzig Dollar. RBC Capital bestätigte das Rating Besser als Markt mit einem Kursziel von dreihundertfünfunddreissig Dollar. Barclays stufte die Aktie auf Übergewichten hoch mit einem Kursziel von zweihundertneunundachtzig Dollar. Citigroup bestätigte das neutrale Rating mit einem Kursziel von zweihundertvierundachtzig Dollar. Barclays bestätigte das Rating Marktgewichten mit einem Kursziel von dreihundertsechzehn Dollar. Wells Fargo bestätigte das Rating Marktgewichten mit einem Kursziel von einhundertzweiundachtzig Dollar. JP Morgan bestätigte das Rating Übergewichten mit einem Kursziel von zweihundertzweiundneunzig Dollar. Die Aktie von Bloom Energy wird durch neue Upgrades im KI-Stromhandel, ein Zacks-Upgrade sowie durch eins Komma zwei Gigawatt basierend auf dem vollstandig finanzierten KI-Ausbau von Oracle gestützt, wie verschiedene Finanzportale berichten. Der aktuelle Aktienkurs liegt bei zweihundertzwölf Dollar und das durchschnittliche Kursziel der Analysten bei zweihundertneunundsiebzig Dollar. Zu den Insider-Aktivitäten wird gemeldet, dass Aman Joshi als Chief Commercial Officer Aktien im Wert von rund neunhundertneunzehntausendzweiundsiebzig Dollar verkaufte. Es gibt keine Widersprüche in den vorliegenden Berichten.",
+   "dur": 146.9,
+   "at": "2026-12-18T02:36:15Z"
   },
   "HYLN": {
    "file": "HYLN.mp3",
@@ -291,16 +285,15 @@
   },
   "GEV": {
    "file": "GEV.mp3",
-   "hash": "97b80b81b3829e97",
-   "th": "291b9a441ccd6285",
-   "engine": "gemini",
-   "id": "7314772d15",
-   "voice": "Kore",
-   "model": "gemini-2.5-flash-preview-tts",
+   "hash": "1094033e09ed0765",
+   "th": "9613b94da917757f",
+   "id": "83d9a4fbdd",
+   "voice": "de-CH-LeniNeural",
+   "engine": "edge",
    "br": 24,
-   "text": "GE Vernova steht aktuell im Fokus von Marktbewegungen, Analysten und Zukunftsprognosen. Laut Yahoo Finance, einem Finanzportal, das Meldungen und Analystenbewertungen bündelt, geriet das Unternehmen zuletzt unter Druck und verzeichnete Kursrückgänge, während JP Morgan vor nachlassenden Aufträgen im Bereich der Spitzenlastenergie warnt. Gleichzeitig profitiert GE Vernova von der rasant wachsenden Nachfrage nach Strom durch Rechenzentren in den Vereinigten Staaten, die bis zum Jahr 2030 voraussichtlich rund einhundertacht Gigawatt an Leistung benötigen werden. In den vorliegenden Meldungen wurden keine rechtlichen Probleme gefunden. Die Analystenbewertungen zeichnen ein überwiegend positives Bild. JP Morgan bestätigte die Einstufung als Uebergewichten und senkte das Kursziel auf eintausend Dollar. GLJ Research hält an der Verkaufsempfehlung mit einem Kursziel von fünfhundertvierzig Dollar fest. Argus Research und Guggenheim bestätigten ihre Kaufempfehlungen, wobei ihre Kursziele auf eintausendeinhundert Dollar beziehungsweise eintausendvierhundert Dollar angepasst wurden. Die HSBC stufte die Aktie von Halten auf Kaufen hoch und setzte das Kursziel auf eintausendeinhundert Dollar. Was die Aktivitäten der Firma angeht, so hält GE Vernova wichtige Turbinen bereit und gehört zu den Schlüsselakteuren in einem sich ausweitenden Markt für Mikronetzsteuerungen, welcher laut Prognosen bis 2032 auf rund siebenundzwanzig Milliarden Dollar anwachsen soll. Belastend wirken hingegen Berichte über mögliche Verzögerungen bei Rechenzentren sowie eine mässige Bewertung durch GuruFocus mit vierundzwanzig von einhundert Punkten. Zu den wichtigsten Kennzahlen gehört ein von Analysten ermitteltes mittleres Kursziel von rund eintausendeinhunderteinundzwanzig Dollar, während der Kurs innerhalb einer Woche um rund achtzehn Prozent nachgab. Insider-Käufe oder -Verkäufe sowie Aussagen von Unternehmenschefs wurden in den aktuellen Meldungen nicht verzeichnet. Keine Anlageempfehlung.",
-   "dur": 114.4,
-   "at": "2026-12-14T10:05:51Z"
+   "text": "GE Vernova stand zuletzt stark im Fokus von Medien und Analysten. GE Vernova hat laut einer offiziellen Mitteilung der Firma seine vierteljährliche Dividende verdoppelt und bekannt gegeben, dass Konzernchef Scott Strazik zusätzlich den Vorsitz des Verwaltungsrats übernimmt. Zudem berichtet Yahoo Finance, dass die Aktienkurse angesichts einer starken Nachfrage nach Strom im Bereich der künstlichen Intelligenz kräftig zulegten. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden, allerdings verzeichnete die Aktie laut TradingView eine Kurszielsenkung durch Morgan Stanley. Laut Yahoo Finance liegt das durchschnittliche Kursziel von dreiunddreissig Analysten bei rund eintausendeinhundertzwölf Dollar, wobei JP Morgan ein Kursziel von eintausend Dollar nennt und das Papier übergewichtet, während GLJ Research mit einem Kursziel von fünfhundertvierzig Dollar zum Verkauf rät. Argus Research sieht das Ziel bei rund eintausendeinhundert Dollar und Guggenheim bei rund eintausendvierhundert Dollar, jeweils mit einer Kaufempfehlung. HSBC stufte die Aktie zuvor auf Kaufen mit einem Ziel von rund eintausendeinhundert Dollar hoch. Zurück zu GE Vernova: Das Unternehmen profitiert laut Seeking Alpha stark von der Monetarisierung der KI-Stromnachfrage, und die Bank of America prognostiziert laut Yahoo Finance, dass Aktienrückkäufe die verdoppelte Dividende noch übertreffen werden. Zu den Insider-Aktivitäten zeigen SEC-Meldungen, dass Verwaltungsrat Stephen F. Angel Aktien im Wert von rund eins Million Dollar kaufte. Bezüglich widersprüchlicher Meldungen gibt es unterschiedliche Signale von Morgan Stanley, die laut MarketScreener Schweiz eine Kaufempfehlung bestätigen, während TradingView gleichzeitig von einer Kurszielsenkung im Zuge eines Sektorausverkaufs berichtet. Keine Anlageberatung.",
+   "dur": 126.9,
+   "at": "2026-12-18T02:36:43Z"
   },
   "GE": {
    "file": "GE.mp3",
@@ -340,27 +333,27 @@
   },
   "BKW.SW": {
    "file": "BKW.SW.mp3",
-   "hash": "bc3e5a21c5459ec1",
-   "th": "a1f6355b63fb43b1",
+   "hash": "d553fc0434cfa550",
+   "th": "3e4365d9357e9f7a",
    "id": "6a310e4f0f",
    "voice": "de-CH-LeniNeural",
    "engine": "edge",
    "br": 24,
-   "text": "BKW AG: In den aktuellen Berichten zeigt sich die Aktie von BKW AG überwiegend freundlich und verzeichnete Kursgewinne. Laut finanzen.ch, einem Schweizer Finanzportal, griffen Anleger wiederholt zu. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Zu den Analysten-Bewertungen liegen Daten von Yahoo Finance vor. Demnach gibt es ein durchschnittliches Kursziel von rund einhundertvierundsechzig Dollar bei insgesamt sechs beobachtenden Analysten. Die Einschätzungen teilen sich auf in eins stark kaufen, zwei kaufen, drei halten, eins verkaufen und eins stark verkaufen. Das prozentuale Potenzial bis zum mittleren Kursziel wird auf plus elf Komma sechs Prozent beziffert. Zurück zu BKW AG: Aktuell sorgt vor allem eine operative Meldung für positive Vorzeichen, denn laut finanzen.ch, einem Schweizer Finanzportal, hat eine Tochtergesellschaft der BKW AG einen Grossauftrag von TransnetBW erhalten. Wichtige Kennzahlen umfassen neben dem durchschnittlichen Kursziel von einhundertvierundsechzig Dollar auch das höchste Kursziel von rund einhundertsechsundneunzig Dollar sowie das tiefste Kursziel von rund einhundertzweiunddreissig Dollar. Insider-Käufe oder -Verkäufe wurden in den aktuellen Daten nicht gemeldet. Aussagen von Chefs oder Widersprüche zwischen den Quellen liegen für BKW AG derzeit nicht vor. Keine Anlageberatung.",
-   "dur": 100.8,
-   "at": "2026-12-18T00:58:15Z"
+   "text": "BKW AG: In den aktuellen Berichten zeigt sich die Aktie von BKW AG überwiegend freundlich und verzeichnete an mehreren Handelstagen Kursgewinne. Laut finanzen.ch, einem Schweizer Finanzportal, griffen Anleger wiederholt zu. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Zu den Analysten-Bewertungen liegen Daten von Yahoo Finance vor. Demnach gibt es ein durchschnittliches Kursziel von rund einhundertvierundsechzig Dollar bei insgesamt sechs beobachtenden Analysten. Die Einschätzungen reichen von stark kaufen bis stark verkaufen. Das Aufwärtspotenzial bis zum mittleren Kursziel wird auf rund elf Komma sechs Prozent beziffert. Zurück zu BKW AG: Aktuell sorgt vor allem eine operative Meldung für positive Vorzeichen, denn laut finanzen.ch, einem Schweizer Finanzportal, hat eine Tochtergesellschaft der BKW AG einen Grossauftrag von TransnetBW erhalten. Wichtige Kennzahlen umfassen neben dem durchschnittlichen Kursziel auch das höchste Kursziel von rund einhundertsechsundneunzig Dollar sowie das tiefste Kursziel von rund einhundertzweiunddreissig Dollar. Insider-Käufe oder -Verkäufe wurden in den aktuellen Daten nicht gemeldet. Aussagen von Chefs oder Widersprüche zwischen den Quellen liegen für BKW AG derzeit nicht vor. Keine Anlageberatung.",
+   "dur": 95.6,
+   "at": "2026-12-18T02:36:55Z"
   },
   "UBSG.SW": {
    "file": "UBSG.SW.mp3",
-   "hash": "6fd5bfc246d1047e",
-   "th": "fc37de199f20b1e8",
-   "id": "3b96b2122c",
+   "hash": "82061847f4663bb2",
+   "th": "f89714c41dfb3cec",
+   "id": "0c59d3fbd6",
    "voice": "de-CH-LeniNeural",
    "engine": "edge",
    "br": 24,
-   "text": "Guten Tag, liebe Hörerinnen und Hörer, zu unserem Podcast über die UBS Group. Laut der Schweizer Finanzzeitung Finanz und Wirtschaft wurden die UBS-Eigenmittelregeln des Ständerats von der Bevölkerung gestützt. Ausserdem meldet das Finanzportal marketscreener.com, dass UBS Asset Management von Scottish Widows als strategischer Investmentpartner ausgewählt wurde und ein Mandat von rund rund neunundachtzig Komma vier Milliarden Dollar erhält, was für die Entwicklung der Aktie von Bedeutung ist. Die Firma selbst hat zudem den erfolgreichen Abschluss einer Kapitalerhöhung bekannt gegeben. Auf der Risikoseite berichtet das deutsche Börsenportal boerse.de über ein neues sechs-Monats-Tief der UBS Group-Aktie, und das Finanzportal MarketScreener Schweiz meldet, dass UBS Euronext nicht mehr mit Kaufen einstuft, woraufhin die Aktie nachgab. Zu den Analysten-Bewertungen: Laut Yahoo Finance gibt es im Konsens zwei starke Kaufempfehlungen, sieben Kaufempfehlungen, acht Halteempfehlungen, zwei Verkaufsempfehlungen und eins starke Verkaufsempfehlung bei insgesamt siebzehn Analysten. Dabei liegt das durchschnittliche Kursziel bei zweiundfünfzig Komma drei sieben Dollar, das Maximum bei neunundsechzig Komma null neun Dollar und das Minimum bei fünfundvierzig Komma drei Dollar, während das Kurspotenzial mit plus zweiundzwanzig Komma sieben Prozent beziffert wird. Insider-Käufe oder -Verkäufe sowie Aussagen von Chefs wurden in den aktuellen Meldungen nicht erwähnt.",
-   "dur": 101.7,
-   "at": "2026-12-17T21:34:10Z"
+   "text": "UBS Group: Laut finan.ch, einem Schweizer Finanzportal, zeigt sich die Aktie der UBS Group gestärkt und macht am Vormittag Boden gut. Dagegen berichtet boerse.de, ein deutsches Börsenportal, dass die UBS Group Aktie ein neues Sechs-Monats-Tief verzeichnet hat. Laut den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Zu den Analysten-Bewertungen: Laut Yahoo Finance liegt das Konsensrating aus sieben Mal Kaufen, acht Mal Halten, zwei Mal Verkaufen, zwei Mal Stark Kaufen und eins Mal Stark Verkaufen vor. Laut TradingView belässt die UBS UnitedHealth Group bei Kaufen und erhöht das Kursziel auf fünfhundert Dollar, da die Bank dies in ihrer Analyse so beurteilt. Laut The Globe and Mail bekräftigt die UBS ihr Hold-Rating für BHP Group Ltd. Was die Firma gerade macht: Laut finan.ch hat der Anfos-Fonds eine Kapitalerhöhung erfolgreich abgeschlossen. Laut marketscreener.com wurde UBS Asset Management von Scottish Widows als strategischer Investmentpartner ausgewählt und erhält ein Mandat über rund neunundachtzig vierhundertzweiundzwanzig fünfhundertfünfundachtzig fünfhundertneunzig Dollar. Dagegen stuft die UBS laut MarketScreener Schweiz Euronext nicht mehr mit Kaufen ein, woraufhin die Aktie nachgibt. Wichtige Kennzahlen im Überblick: Das durchschnittliche Kursziel der Analysten liegt bei rund zweiundfünfzig Komma drei sieben Dollar, was den von Experten erwarteten Mittelwert auf Sicht von zwölf Monaten darstellt. Das höchste Kursziel liegt bei rund neunundsechzig Komma null neun Dollar, während das tiefste Kursziel bei rund fünfundvierzig Komma drei Dollar liegt. Zurück zu UBS Group: In den gemeldeten Daten wurden keine Insider-Käufe oder -Verkäufe verzeichnet. Auch Aussagen von Chefs oder dem Management liegen in den aktuellen Meldungen nicht vor. Zu den Widersprüchen: Während finan.ch meldet, dass sich die Aktie gestärkt zeigt und Boden gutmacht, berichtet boerse.de über ein neues Sechs-Monats-Tief. Zudem zeigt sich eine Abweichung bei UnitedHealth Group, wo TradingView eine Kaufempfehlung mit angehobenem Kursziel meldet, während MarketScreener Schweiz eine neutrale Einstufung nennt.",
+   "dur": 157.1,
+   "at": "2026-12-18T02:37:14Z"
   },
   "MSFT": {
    "file": "MSFT.mp3",
@@ -376,27 +369,27 @@
   },
   "OEF": {
    "file": "OEF.mp3",
-   "hash": "85682606fda8f0df",
-   "th": "eca9045b1071001f",
+   "hash": "e5282b09258b47ef",
+   "th": "ef1f50948a0ba86b",
    "id": "985df01bb6",
    "voice": "de-CH-LeniNeural",
    "engine": "edge",
    "br": 24,
-   "text": "Beim iShares S&P einhundert ETF gibt es Neuigkeiten zur Ausschüttung. Laut der Chart- und Börsenplattform TradingView gibt der Fonds eine vierteljährliche Ausschüttung von null Komma neun neun Dollar bekannt. Ausserdem berichtet die deutsche Tageszeitung WELT über beliebte Fonds der Deutschen und weist auf mögliche Irrtümer hin. Als wichtigste Kennzahl ist hierbei die Ausschüttung von null Komma neun neun Dollar zu nennen, welche die regelmässige Zahlung an Anleger anzeigt und für die Ertragsermittlung wichtig ist.",
-   "dur": 35.9,
-   "at": "2026-12-18T00:58:19Z"
+   "text": "iShares S&P einhundert ETF: Laut TradingView, einer Chart- und Börsenplattform, gibt der iShares S&P einhundert ETF eine vierteljaehrliche Ausschuettung von null Komma neun neun Dollar bekannt. Ausserdem berichtet WELT, eine deutsche Tageszeitung, ueber die beliebten Fonds der Deutschen und weist auf moegliche Irrtuemer hin. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Zu den Analysten-Bewertungen liegen aktuell keine neuen Daten vor. Zurueck zu iShares S&P einhundert ETF: Der Fonds Schuettet laut TradingView regelmaessig quartalsweise aus, wobei aktuell eine Ausschuettung von null Komma neun neun Dollar im Fokus steht. Als wichtigste Kennzahl ist hierbei die Ausschuettung von null Komma neun neun Dollar zu nennen, welche die regelmaessige Zahlung an Anleger anzeigt und fuer die Ertragsermittlung wichtig ist. Insider-Kaeufe oder -Verkaeufe wurden in den Berichten nicht genannt. Auch Aussagen von Chefs oder dem Management liegen in den aktuellen Meldungen nicht vor. Widersprueche zwischen den verschiedenen Quellen lassen sich in den vorliegenden Daten nicht erkennen.",
+   "dur": 79.2,
+   "at": "2026-12-18T02:37:31Z"
   },
   "013A.F": {
    "file": "013A.F.mp3",
-   "hash": "59575fc6ec4cabce",
-   "th": "78c1514e19938f86",
+   "hash": "6691385b11f39a70",
+   "th": "e1f8bc7a26c7d9bb",
    "id": "f0d31f98f9",
    "voice": "de-CH-LeniNeural",
    "engine": "edge",
    "br": 24,
-   "text": "Bei JD.com gibt es Neuigkeiten. Laut der eigenen Unternehmensmitteilung gibt JD.com ein öffentliches Delisting-Übernahmeangebot für die CECONOMY AG bekannt. Netz Trends ergänzt dazu, dass JD.com vier Komma neun drei Dollar je Aktie bietet, um den deutschen Einzelhändler von der Börse zu nehmen. Auf der Risikoseite meldet das deutsche Börsenportal boerse.de, dass die Aktie von JD.com unter der zweihundert-Tage-Linie notiert. Bei den Analysten bestätigt Barclays das Rating Übergewichten und senkt das Kursziel auf achtunddreissig Dollar, während B of A Securities das Rating Kaufen bestätigt und das Kursziel auf siebenunddreissig Dollar senkt. Zudem zeigt eine Pflichtmeldung der US-Börsenaufsicht SEC, dass Verwaltungsrat Louis Hsieh dreissigtausend Aktien im Wert von rund siebenhundertsiebenundneunzigtausendsiebzig Dollar verkauft hat.",
-   "dur": 61.5,
-   "at": "2026-12-18T00:58:31Z"
+   "text": "JD.com steht im Zentrum aktueller Berichte über Expansionspläne in Europa und Analystenstimmen. Laut einer Mitteilung der Firma gibt JD.com ein öffentliches Delisting-Uebernahmeangebot für die CECONOMY AG bekannt. Netz Trends meldet dazu, dass JD.com einen Betrag von vier Komma neun drei Dollar je Aktie bietet, um Ceconomy von der Börse zu nehmen. Zu den Risiken und der charttechnischen Situation meldet das deutsche Börsenportal boerse.de, dass die Aktie von JD.com unter der zweihundert-Tage-Linie notiert. In den vorliegenden Meldungen wurden ansonsten keine weiteren rechtlichen Probleme gefunden. Bei den Analysten-Bewertungen zeigt sich ein Bild. Barclays bestätigt das Rating Uebergewichten und senkt das Kursziel auf achtunddreissig Dollar. B of A Securities bestätigt ebenfalls das Rating Kaufen und setzt das Kursziel auf siebenunddreissig Dollar. Zurueck zu JD.com: Die Firma treibt aktuell ihre internationalen Aktivitaeten voran, wie das Uebernahmeangebot fuer den deutschen Einzelhaendler Ceconomy zeigt, was als aufwertender Schritt gewertet wird. Zu den Kennzahlen ist zu sagen, dass die genannten Kursziele von Barclays bei achtunddreissig Dollar und von B of A Securities bei siebenunddreissig Dollar liegen, was den von Analysten erwarteten Zielpreis der Aktie darstellt. Was Insider-Verkaeufe betrifft, zeigt die Pflichtmeldung der US-Boersenaufsicht SEC, dass Verwaltungsrat Louis Hsieh dreissigtausend Aktien im Wert von rund siebenhundertsiebenundneunzigtausendsiebzig Dollar verkauft hat. Zu eventuellen Widerspruechen gibt es in den aktuellen Berichten keine Abweichungen, da sich die Nachrichten ueber das Ceconomy-Delisting decken. Keine Anlageberatung.",
+   "dur": 120.6,
+   "at": "2026-12-18T02:37:45Z"
   },
   "NVDA": {
    "file": "NVDA.mp3",
@@ -412,15 +405,15 @@
   },
   "1211.HK": {
    "file": "1211.HK.mp3",
-   "hash": "810a8af5a53615f0",
-   "th": "6fa466a21a808ddd",
+   "hash": "b345c75ac9169548",
+   "th": "d37b3c1f4c4baf76",
    "id": "44fc6075c1",
    "voice": "de-CH-LeniNeural",
    "engine": "edge",
    "br": 24,
-   "text": "Zu den aktuellen Entwicklungen rund um den chinesischen Autobahn- und Technologiekonzern BYD gibt es verschiedene Nachrichten aus der Finanzwelt. Laut Yahoo Finance, einem Finanzportal, das Meldungen und Analystenbewertungen bündelt, haben BYD und Kim Long Motor ein einhundertdreissig Millionen Dollar teures Batteriewerk in Vietnam eröffnet. Zudem wird BYD in einer Marktstudie als einer der wichtigsten Akteure auf dem stark wachsenden Markt für Elektrobusse genannt. Auf der anderen Seite stehen jedoch einige erhebliche Risiken und rechtliche Hürden im Raum. Laut Investor's Business Daily, einer US-Börsenzeitung, befürchtet BYD mögliche neue britische Zölle auf chinesische Elektrofahrzeuge. Laut Finanzen.net hat der US-Senat für ein Verbot chinesischer Autos bis mindestens 2042 gestimmt, was auch von FinanzNachrichten.de aufgegriffen wird. Laut Yahoo Finance warnt BYD davor, dass Zollerhöhungen in Grossbritannien einen Markt im Wert von eins Komma neun Milliarden Dollar gefährden könnten. Ausserdem bestreitet BYD die Designrechte des JLR Defender vor einem britischen Gericht, und Der Aktionär berichtet über Ärger in Brasilien. Zurück zu BYD: Hinsichtlich der Analystenbewertungen zeigt sich laut Yahoo Finance ein überwiegend positives Bild. Von vierundzwanzig Analysten sprechen sechs eine starke Kaufempfehlung und einundzwanzig eine Kaufempfehlung aus, während vier Analysten zum Halten raten und keine Verkaufsempfehlung vorliegt. Das durchschnittliche Kursziel liegt bei rund zwölf Komma acht vier Dollar, was ein Aufwärtstrendpotenzial von rund einundachtzig Komma neun Prozent impliziert. Was die aktuellen Aktivitäten betrifft, baut das Unternehmen seine Präsenz durch das neue Batteriewerk in Vietnam aus und profitiert laut Berichten von starken Absatzzahlen, die Tesla in diesem Quartal um das Doppelte übertreffen könnten. Zu den wichtigsten Kennzahlen zählt das genannte durchschnittliche Kursziel von zwölf Komma acht vier Dollar, das die Erwartungen der Experten widerspiegelt. In den vorliegenden Meldungen wurden keine Insider-Käufe oder -Verkäufe genannt. Auch konkrete Aussagen von Chefs oder dem Management liegen in den Berichten nicht vor. Widersprüche zwischen den verschiedenen Quellen wurden nicht festgestellt.",
-   "dur": 163.1,
-   "at": "2026-12-18T00:58:48Z"
+   "text": "Zu den aktuellen Entwicklungen rund um BYD gibt es verschiedene Nachrichten aus der Finanzwelt. Laut Yahoo Finance haben BYD und Kim Long Motor ein einhundertdreissig Millionen Dollar teures Batteriewerk in Vietnam eroeffnet. Zudem wird BYD in einer Marktstudie als einer der wichtigsten Akteure auf dem wachsenden Markt fuer Elektrobusse genannt. Auf der anderen Seite stehen jedoch einige erhebliche Risiken und rechtliche Huerden im Raum. Laut Investor's Business Daily befuerchtet BYD moegliche neue britische Zoelle auf chinesische Elektrofahrzeuge. Laut Finanzen.net hat der US-Senat fuer ein Verbot chinesischer Autos bis mindestens 2042 gestimmt, was auch von FinanzNachrichten.de aufgegriffen wird. Laut Yahoo Finance warnt BYD davor, dass Zollerhoehungen in Grossbritannien einen Markt im Wert von eins Komma neun Milliarden Dollar gefaehrden koennten. Ausserdem bestreitet BYD die Designrechte des JLR Defender vor einem britischen Gericht, und Der Aktionaer berichtet ueber Aerger in Brasilien. Zurueck zu BYD: Hinsichtlich der Analystenbewertungen zeigt sich laut Yahoo Finance ein Bild. Von Analysten sprechen sechs starke Kaufempfehlungen und einundzwanzig Kaufempfehlungen aus, waehrend vier Halteempfehlungen und keine Verkaufsempfehlungen vorliegen. Das durchschnittliche Kursziel liegt bei rund zwölf Komma acht vier Dollar mit einem potenziellen Aufwaertstrend von einundachtzig Komma neun Prozent. Was die aktuellen Aktivitaeten betrifft, baut das Unternehmen seine Praesenz durch das neue Batteriewerk in Vietnam aus und profitiert laut Berichten von starken Absatzzahlen, die Tesla in diesem Quartal im Verhältnis zwei zu eins übertreffen koennten. Zu den wichtigsten Kennzahlen zählt das genannte durchschnittliche Kursziel von zwölf Komma acht vier Dollar, das die Erwartungen der Experten widerspiegelt. Widersprueche zwischen den verschiedenen Quellen wurden nicht festgestellt. Keine Anlageberatung.",
+   "dur": 140.1,
+   "at": "2026-12-18T02:38:00Z"
   },
   "SHL.DE": {
    "file": "SHL.DE.mp3",
@@ -472,39 +465,39 @@
   },
   "ABBN.SW": {
    "file": "ABBN.SW.mp3",
-   "hash": "70e38d2fbc803435",
-   "th": "427b37d1c60da125",
+   "hash": "9831f66e55d78a08",
+   "th": "5e7428a28e2e2011",
    "id": "a2434fbace",
    "voice": "de-CH-LeniNeural",
    "engine": "edge",
    "br": 24,
-   "text": "ABB LTD zeigt sich in den aktuellen Berichten an den Finanzmärkten mit verschiedenen Entwicklungen. Laut www.marketscreener.com, einem Finanzportal, bestätigen Bernstein und die Deutsche Bank ihre neutrale beziehungsweise Halte-Einstufung für das Unternehmen. Zu den gemeldeten Aktivitäten gehört laut marketscreener.com, dass ABB LTD das kanadische Unternehmen Comaintel kauft und zudem eigene Aktien zurückkauft, wie TradingView, eine Chart- und Börsenplattform, meldet. In den vorliegenden Meldungen wurden keine rechtlichen Probleme gefunden, jedoch berichtet MarketScreener Schweiz, ein Finanzportal, dass Schweizer Aktien schwächer schlossen und die Aktien von ABB LTD unter Druck geraten sind. Zudem verweist Traders Union, ein Trading-Ratgeberportal, auf ein bärisches Bild mit schwachen Momentum-Signalen in der technischen Analyse. Die Analysten-Bewertungen zeigen ein durchschnittliches Kursziel von rund fünfundneunzig Komma null neun Dollar bei einem erwarteten Aufwärtspotenzial von zwanzig Komma fünf Prozent, wobei das Analystenhaus Bernstein ein Ziel von rund zweiundneunzig Komma eins eins Dollar nennt, DNB Carnegie ein Ziel von rund fünfundneunzig Komma neun eins Dollar anpeilt und die Deutsche Bank ein Kursziel von rund fünfundachtzig Komma zwei Dollar ansetzt. Zurück zu ABB LTD: Die Firma treibt Übernahmen wie die von Comaintel voran. Wichtige Kennzahlen umfassen das von Yahoo Finance genannte durchschnittliche Kursziel von rund fünfundneunzig Komma null neun Dollar sowie ein geschätztes Aufwärtspotenzial von zwanzig Komma fünf Prozent, was das durchschnittliche Vertrauen der Analysten in den kommenden Kursverlauf widerspiegelt. Insider-Käufe oder -Verkäufe wurden in den offiziellen Daten und Meldungen für diesen Zeitraum nicht verzeichnet.",
-   "dur": 123.1,
-   "at": "2026-12-18T00:59:10Z"
+   "text": "ABB LTD zeigt sich in den aktuellen Berichten an den Finanzmärkten mit verschiedenen Entwicklungen. Bernstein und die Deutsche Bank bestätigen ihre neutrale beziehungsweise Halte-Einstufung für das Unternehmen. Zu den gemeldeten Aktivitäten gehört, dass ABB LTD das kanadische Unternehmen Comaintel kauft und zudem eigene Aktien zurückkauft. In den vorliegenden Meldungen wurden keine rechtlichen Probleme gefunden, jedoch schlossen Schweizer Aktien schwächer und die Aktien von ABB LTD geraten unter Druck. Zudem verweist die technische Analyse auf ein bärisches Bild mit schwachen Momentum-Signalen. Die Analysten-Bewertungen zeigen ein durchschnittliches Kursziel von fünfundneunzig Komma null neun Dollar bei einem erwarteten Aufwärtspotenzial von zwanzig Komma fünf Prozent, wobei das Analystenhaus Bernstein ein Ziel von zweiundneunzig Komma eins eins Dollar nennt, DNB Carnegie ein Ziel von fünfundneunzig Komma neun eins Dollar anpeilt und die Deutsche Bank ein Kursziel von fünfundachtzig Komma zwei Dollar ansetzt. Wichtige Kennzahlen umfassen das durchschnittliche Kursziel von fünfundneunzig Komma null neun Dollar sowie ein geschätztes Aufwärtspotenzial von zwanzig Komma fünf Prozent. Keine Anlageberatung.",
+   "dur": 83.2,
+   "at": "2026-12-18T02:38:16Z"
   },
   "STX": {
    "file": "STX.mp3",
-   "hash": "e9c47449ce128ca1",
-   "th": "bbd2a93b3679e4db",
+   "hash": "d36ecdd094371ecc",
+   "th": "164ce7549e80cbcd",
    "id": "530c96614b",
    "voice": "de-CH-LeniNeural",
    "engine": "edge",
    "br": 24,
-   "text": "Bei Seagate Technology Holdings PLC zeigt ein Blick auf die aktuellen Entwicklungen ein gemischtes Bild. Laut dem Finanzportal Yahoo Finance verzeichnet die Aktie im Zuge steigender Technologie- und Speicheraktien sowie einer wachsenden Nachfrage nach KI-Datenspeicherung Kursgewinne. Das Unternehmen gilt dabei als kostengunstigste Losung fur KI-Daten. Auf der Risikoseite meldet Yahoo Finance Australia jedoch einen Kursruckgang der Aktie von zweiundfünfzig Prozent innerhalb von sechs Monaten. Zudem wirft eine Aussage des Konkurrenten Western Digital Fragen zur Marktposition von Seagate auf, da dort von hohen Auslieferungen auf UltraSMR gesprochen wird. Zu den Bewertungen der Analysten gibt es verschiedene Einschatzungen: Die UBS bewertet die Aktie neutral mit einem Kursziel von siebenhundertfünfzig Dollar, wahrend die Citigroup zum Kauf rat und ein Kursziel von eintausendfünfzig Dollar nennt. Wells Fargo stuft die Aktie mit ubergewichten und einem Kursziel von achthundertzwanzig Dollar ein, TD Cowen empfiehlt den Kauf bei einem Kursziel von neunhundert Dollar. Wedbush setzt das Kursziel auf eintausend Dollar, und Susquehanna bewertet die Aktie ebenfalls neutral mit einem Kursziel von siebenhundertfünfundsechzig Dollar. Das durchschnittliche Kursziel von vierundzwanzig Analysten liegt bei neunhundertsechsundsiebzig Dollar, was ein Kurspotenzial von +vierundfünfzig Komma sieben Prozent bedeutet. Das Unternehmen profitiert von der starken Nachfrage nach KI-Datenspeicherung und fuhrt Aktienruckkaufe durch, um vom gesunkenen Aktienkurs zu profitieren. Wichtige Kennzahlen umfassen neben dem durchschnittlichen Kursziel auch das hochste Kursziel von eintausendfünfhundertachtundachtzig Dollar sowie das tiefste Kursziel von fünfhundertzwanzig Dollar. Bei den Insidern gab es Verkaufe durch Fuhrungskrafte wie Chef William D Mosley, Finanzchef Gianluca Romano und CTO John Christopher.",
-   "dur": 130.8,
-   "at": "2026-12-18T00:59:22Z"
+   "text": "Seagate Technology Holdings PLC zeigt in den aktuellen Berichten ein gemischtes Bild an den Finanzmärkten. Die Aktie verzeichnet im Zuge steigender Technologie- und Speicheraktien sowie einer wachsenden Nachfrage nach KI-Datenspeicherung Kursgewinne, da das Unternehmen als kostengünstigste Lösung für KI-Daten gilt. Auf der Risikoseite wird ein Kursrückgang der Aktie von zweiundfünfzig Prozent innerhalb von sechs Monaten verzeichnet. Zudem wirft eine Aussage des Konkurrenten Western Digital Fragen zur Marktposition von Seagate auf. Zu den Analysten-Bewertungen: Die UBS bestätigt ein neutrales Rating mit einem Kursziel von siebenhundertfünfzig Dollar. Die Citigroup bestätigt die Kaufempfehlung mit einem Kursziel von eintausendfünfzig Dollar. Wells Fargo bestätigt die Übergewichtung bei einem Kursziel von achthundertzwanzig Dollar. TD Cowen bestätigt die Kaufempfehlung und setzt das Kursziel auf neunhundert Dollar. Wedbush bestätigt das Rating mit einem Kursziel von eintausend Dollar, und Susquehanna bestätigt ein neutrales Rating bei einem Kursziel von siebenhundertfünfundsechzig Dollar. Das durchschnittliche Kursziel aller Analysten liegt bei neunhundertsechsundsiebzig Dollar, was einem Kurspotenzial von vierundfünfzig Komma sieben Prozent entspricht. Das Unternehmen profitiert von der starken Nachfrage nach KI-Datenspeicherung und führt Aktienrückkäufe durch, um vom gesunkenen Aktienkurs zu profitieren. Wichtige Kennzahlen umfassen das durchschnittliche Kursziel von neunhundertsechsundsiebzig Dollar sowie das höchste Kursziel von eintausendfünfhundertachtundachtzig Dollar und das tiefste Kursziel von fünfhundertzwanzig Dollar. Keine Anlageberatung.",
+   "dur": 115.4,
+   "at": "2026-12-18T02:38:25Z"
   },
   "MU": {
    "file": "MU.mp3",
-   "hash": "b91b605a78cdd768",
-   "th": "c3badb087c7279cd",
+   "hash": "3d78a9a67de34f7d",
+   "th": "f7dac154363baffa",
    "id": "2109c49fd1",
    "voice": "de-CH-LeniNeural",
    "engine": "edge",
    "br": 24,
-   "text": "Bei Micron Technology, Inc. verzeichnete das Unternehmen im ersten Quartal einen Umsatzanstieg von dreihundertsechsundsechzig Prozent auf einen Rekordwert von dreiundsechzig Komma sechs Milliarden Dollar, fiel nachbörslich jedoch um fünf Prozent, wie die Chart- und Börsenplattform TradingView berichtet. Laut dem US-Finanznachrichtenportal MarketWatch kündigte das Unternehmen zudem einen Chip-Deal im Wert von acht Komma fünf Milliarden Dollar mit Apple an. Laut dem US-Finanznachrichtendienst Bloomberg.com enttäuschte der Ausblick die Anleger trotz einer zuvor starken, KI-gestützten Aktienrallye. Zu den Risiken und weiteren Aspekten verunsicherten laut TradingView eine Umsatzprognose von achtundsechzig Milliarden Dollar sowie Bedenken hinsichtlich der kurzfristigen Nachfrage die Wall Street. Laut dem Finanzportal Yahoo Finance stand das Unternehmen zudem vor einer Herabstufung durch Wells Fargo vor den Ergebnissen des ersten Quartals. Bei den Analysten-Bewertungen stufte Rosenblatt die Aktie mit Kaufen und einem Kursziel von eintausendneunhundert Dollar ein, während Needham Kaufen mit eintausendsechshundertfünfzig Dollar bestätigte. DA Davidson nannte ein Kursziel von dreitausend Dollar bei einer Einstufung als Kaufen, Mizuho nannte ein Kursziel von eintausendvierhundert Dollar mit Besser als Markt, und Morgan Stanley bestätigte Übergewichten mit eintausendzweihundert Dollar. Aufwertend wirkte, dass das Unternehmen den Chip-Deal mit Apple bekannt gab und laut der US-Plattform mit Anlegerbeiträgen Seeking Alpha ein massives Aktienrückkaufprogramm ankündigte. Abwertend wirkten dagegen Bedenken hinsichtlich der kurzfristigen Nachfrage und ein gedämpfter Ausblick, wie TradingView meldete. Bei den Kennzahlen stieg der Umsatz um dreihundertsechsundsechzig Prozent auf dreiundsechzig Komma sechs Milliarden Dollar, um das Wachstum zu messen, die Marge lag zur Darstellung der Profitabilität bei siebenundachtzig Prozent, und der freie Cashflow betrug sechsunddreissig Milliarden Dollar, was wichtig für Investitionen und Rückkaeufe ist.",
-   "dur": 138.3,
-   "at": "2026-12-18T00:59:44Z"
+   "text": "Micron Technology verzeichnete im ersten Quartal einen Umsatzanstieg von dreihundertsechsundsechzig Prozent auf einen Rekordwert von dreiundsechzig Komma sechs Milliarden Dollar, fiel nachbörslich jedoch um fünf Prozent, wie die Chart- und Bersenplattform TradingView berichtet. Das US-Finanznachrichtenportal MarketWatch meldete zudem einen Chip-Deal im Wert von acht Komma fünf Milliarden Dollar mit Apple. Laut dem US-Finanznachrichtendienst Bloomberg enttäuschte der Ausblick die Anleger trotz einer zuvor starken, KI-gestützten Aktienrallye. Zu den Risiken gehoren laut TradingView eine Umsatzprognose von achtundsechzig Milliarden Dollar sowie Bedenken hinsichtlich der kurzfristigen Nachfrage, welche die Wall Street verunsicherten. Zudem stand das Unternehmen laut dem Finanzportal Yahoo Finance vor den Ergebnissen des ersten Quartals vor einer Herabstufung durch Wells Fargo. Bei den Analystenbewertungen stufte Rosenblatt die Aktie mit Kaufen und einem Kursziel von eintausendneunhundert Dollar ein, wogegen Needham Kaufen mit eintausendsechshundertfünfzig Dollar bestaetigte. DA Davidson nannte ein Kursziel von dreitausend Dollar bei einer Einstufung als Kaufen, Mizuho setzte das Kursziel auf eintausendvierhundert Dollar mit Besser als Markt und Morgan Stanley nannte Übergewichten mit eintausendzweihundert Dollar. Aufwertend wirkt der Chip-Deal mit Apple sowie ein von der US-Plattform Seeking Alpha gemeldetes Aktienrückkaufprogramm. Abwertend belasten hingegen die Sorgen um die kurzfristige Nachfrage und der gedämpfte Ausblick. Bei den Kennzahlen stieg der Umsatz um dreihundertsechsundsechzig Prozent auf dreiundsechzig Komma sechs Milliarden Dollar, die Marge lag bei siebenundachtzig Prozent und der freie Cashflow betrug sechsunddreissig Milliarden Dollar.",
+   "dur": 120.2,
+   "at": "2026-12-18T02:38:39Z"
   },
   "DRO.AX": {
    "file": "DRO.AX.mp3",
@@ -520,9 +513,9 @@
   }
  },
  "status": "ok",
- "checked_at": "2026-12-17T21:34:58Z",
+ "checked_at": "2026-12-18T02:38:39Z",
  "quota_until": 1797481256.8231478,
- "base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@90cb0772f28d0f59ba252dd086f597f365208814/data/audio/",
+ "base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@c6ffb86a1a133a288748a712ba1c858d87900239/data/audio/",
  "extra": {
   "intro": {
    "file": "_intro.mp3",
