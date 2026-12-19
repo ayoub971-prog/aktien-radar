@@ -1,0 +1,690 @@
+{
+"files": {
+"potenzial__intro.mp3": {
+"h": "0e17054a217d790e",
+"dur": 30.5
+},
+"potenzial_OKLO.mp3": {
+"h": "b00242ff372cdc88",
+"dur": 37.6
+},
+"potenzial_005930.KS.mp3": {
+"h": "817a2db3d0f505a2",
+"dur": 44.3
+},
+"potenzial_FLEX.mp3": {
+"h": "28fc2b14a4209e54",
+"dur": 34.3
+},
+"potenzial_ORCL.mp3": {
+"h": "3b116034093d259f",
+"dur": 34.6
+},
+"potenzial_WDC.mp3": {
+"h": "927763ded579c019",
+"dur": 38.2
+},
+"potenzial_MU.mp3": {
+"h": "c409625f6f391d4f",
+"dur": 44.0
+},
+"potenzial_SNDK.mp3": {
+"h": "fe44f608c0a83602",
+"dur": 36.4
+},
+"wachstum__intro.mp3": {
+"h": "c921ef2c435ea029",
+"dur": 24.7
+},
+"wachstum_MRNA.mp3": {
+"h": "eb37f1b615e6bd8f",
+"dur": 31.8
+},
+"wachstum_PTC.mp3": {
+"h": "77327ca6fbb974af",
+"dur": 29.8
+},
+"zahlen__intro.mp3": {
+"h": "65abbcac08891f1c",
+"dur": 25.9
+},
+"gegenteil__intro.mp3": {
+"h": "513444f7fadd3a0a",
+"dur": 24.9
+},
+"dn_latest.mp3": {
+"h": "243154267a9c0931",
+"dur": 287.5
+},
+"dn_TSM.mp3": {
+"h": "3b49c04b4d04cca7",
+"dur": 75.4
+},
+"dn_NVDA.mp3": {
+"h": "1c0f48f8d770e0a4",
+"dur": 83.3
+},
+"dn_005930_KS.mp3": {
+"h": "9bcad702a13fc68c",
+"dur": 86.9
+},
+"dn_HY9H_MU.mp3": {
+"h": "2c06d88c80f1dcf9",
+"dur": 90.9
+},
+"dn_AVGO.mp3": {
+"h": "0b36a585ea9c4887",
+"dur": 84.8
+},
+"dn_ASML.mp3": {
+"h": "f33b92775959722b",
+"dur": 78.4
+},
+"dn_INTC.mp3": {
+"h": "110ed301aa715c79",
+"dur": 64.7
+},
+"dn_MSFT.mp3": {
+"h": "5129ecf73a4eac60",
+"dur": 66.8
+},
+"dn_PLTR.mp3": {
+"h": "7ce2a7c982ef0d48",
+"dur": 76.3
+},
+"dn_IBM.mp3": {
+"h": "0201a20a2a1f39b8",
+"dur": 99.3
+},
+"dn_OEF.mp3": {
+"h": "ff0cbb200d16ed8b",
+"dur": 74.6
+},
+"dn_NOW.mp3": {
+"h": "7a79f49904a45a02",
+"dur": 78.8
+},
+"dn_META.mp3": {
+"h": "3814a71d69afb442",
+"dur": 59.0
+},
+"dn_AMZN.mp3": {
+"h": "c989e4a19331213c",
+"dur": 65.7
+},
+"dn_MRVL.mp3": {
+"h": "9373c8b325201906",
+"dur": 77.4
+},
+"dn_SFTBY.mp3": {
+"h": "4fc5cb2f20631334",
+"dur": 95.8
+},
+"dn_GLW.mp3": {
+"h": "9a0b591b6571b14a",
+"dur": 65.0
+},
+"dn_AMAT.mp3": {
+"h": "7ebcf88396f8ad71",
+"dur": 80.3
+},
+"dn_ARM.mp3": {
+"h": "916aca5257854d50",
+"dur": 64.8
+},
+"dn_HOOD.mp3": {
+"h": "1ef68d4a6b725134",
+"dur": 74.8
+},
+"dn_BE.mp3": {
+"h": "4a59f3eaeee805a8",
+"dur": 79.2
+},
+"dn_SMEGF.mp3": {
+"h": "a070801f5e7741b1",
+"dur": 60.2
+},
+"dn_OKLO.mp3": {
+"h": "e8940e0f74dd4435",
+"dur": 84.4
+},
+"dn_RYCEY.mp3": {
+"h": "e17b26e6277c2348",
+"dur": 77.2
+},
+"dn_GEV.mp3": {
+"h": "8a0698df7144664b",
+"dur": 80.1
+},
+"dn_GE.mp3": {
+"h": "b1df5c95688ff308",
+"dur": 82.6
+},
+"dn_013A_F.mp3": {
+"h": "25e0892262dc4350",
+"dur": 83.4
+},
+"dn_BRK_B.mp3": {
+"h": "a07f199f89b59a4e",
+"dur": 103.7
+},
+"dn_0VR3_L.mp3": {
+"h": "98863715e49cd5b0",
+"dur": 88.8
+},
+"dn_BKW_SW.mp3": {
+"h": "7c789aa38019f0d3",
+"dur": 64.9
+},
+"dn_UBSG_SW.mp3": {
+"h": "68eddf75ab3ee79a",
+"dur": 80.8
+},
+"dn_1211_HK.mp3": {
+"h": "ee9ec40824527ba1",
+"dur": 78.9
+},
+"dn_BNTX.mp3": {
+"h": "33866d3ba39deed1",
+"dur": 45.1
+},
+"dn_ABBN_SW.mp3": {
+"h": "d856e7413d1e1cf9",
+"dur": 107.3
+},
+"dn_STX.mp3": {
+"h": "4c7675073419b7dd",
+"dur": 45.9
+},
+"dn_MU.mp3": {
+"h": "67fd00b5bdf8a4cc",
+"dur": 46.3
+},
+"dm_latest.mp3": {
+"h": "98410f66854eed6a",
+"dur": 155.1
+},
+"dm_Z_lle.mp3": {
+"h": "62cff1ac27be1c8b",
+"dur": 71.2
+},
+"dm_Zinsen.mp3": {
+"h": "b40fe1cbd702fffd",
+"dur": 101.3
+},
+"dm_SNB.mp3": {
+"h": "1d96aaea321b9280",
+"dur": 86.1
+},
+"dm_KI_Chips.mp3": {
+"h": "ba3432eb202e8dd2",
+"dur": 84.1
+},
+"dm_Exportkontrollen.mp3": {
+"h": "63dc054c194fccb3",
+"dur": 83.0
+},
+"dm_Wall_Street.mp3": {
+"h": "1b330bdefcbb5522",
+"dur": 115.4
+},
+"dm_Schweizer_B_rse.mp3": {
+"h": "a3335526fe36cf1e",
+"dur": 97.0
+},
+"potenzial_STX.mp3": {
+"h": "a3d331b00472c8f8",
+"dur": 44.0
+},
+"dn_WNRG_SW.mp3": {
+"h": "ea15cd1b2a1bff6d",
+"dur": 93.1
+},
+"potenzial_LRCX.mp3": {
+"h": "aa3675e6a1324f4c",
+"dur": 36.3
+},
+"potenzial_VRT.mp3": {
+"h": "7d44002e02cf5fa3",
+"dur": 34.5
+},
+"wachstum_VLTO.mp3": {
+"h": "30e13af98a371ef6",
+"dur": 31.2
+},
+"potenzial_HOOD.mp3": {
+"h": "968d0ca8b06ad0ba",
+"dur": 39.5
+},
+"wachstum_APP.mp3": {
+"h": "0430ffec20c63abe",
+"dur": 32.5
+},
+"wachstum_IDXX.mp3": {
+"h": "1839e63aa1ca4e0e",
+"dur": 35.3
+},
+"gegenteil_COIN.mp3": {
+"h": "8461f686ff5ca722",
+"dur": 24.0
+},
+"potenzial_SMCI.mp3": {
+"h": "254cc3601ff06108",
+"dur": 39.2
+},
+"potenzial_COIN.mp3": {
+"h": "7936eef3ce3340eb",
+"dur": 38.6
+},
+"potenzial_FSLR.mp3": {
+"h": "029fa4b1071d14f5",
+"dur": 36.4
+},
+"potenzial_1211.HK.mp3": {
+"h": "6f41bfc8d73de202",
+"dur": 42.8
+},
+"potenzial_ALB.mp3": {
+"h": "be552d6159749c3b",
+"dur": 36.0
+},
+"potenzial_AMAT.mp3": {
+"h": "95abd589da848d16",
+"dur": 44.1
+},
+"dn_DRO_AX.mp3": {
+"h": "98c5d27ffb54121c",
+"dur": 41.1
+},
+"potenzial_TSM.mp3": {
+"h": "de97183661fc5ba0",
+"dur": 53.6
+},
+"potenzial_NOW.mp3": {
+"h": "af3fe90ae3d4d0eb",
+"dur": 40.3
+},
+"wachstum_CBOE.mp3": {
+"h": "3420f26d3d4fa8d6",
+"dur": 35.4
+},
+"wachstum_RCL.mp3": {
+"h": "90149afee0378f69",
+"dur": 36.6
+},
+"wachstum_CCL.mp3": {
+"h": "c01bbb84abe1dce6",
+"dur": 30.6
+},
+"wachstum_HAS.mp3": {
+"h": "6c641dcbcde4891f",
+"dur": 30.8
+},
+"gegenteil_WSM.mp3": {
+"h": "a57675c926a27f94",
+"dur": 22.9
+},
+"zahlen_OKTA.mp3": {
+"h": "4611906494594022",
+"dur": 62.6
+},
+"zahlen_NTAP.mp3": {
+"h": "674bc87f53192893",
+"dur": 58.1
+},
+"zahlen_CPRT.mp3": {
+"h": "d99683389124a38f",
+"dur": 63.7
+},
+"gegenteil_NOW.mp3": {
+"h": "e14f984f425b01f3",
+"dur": 25.8
+},
+"gegenteil_CRM.mp3": {
+"h": "50094f9bd4d65428",
+"dur": 23.5
+},
+"wachstum_BIIB.mp3": {
+"h": "b4e4943f54f50f69",
+"dur": 31.1
+},
+"wachstum_REGN.mp3": {
+"h": "c12acf18f821938d",
+"dur": 36.2
+},
+"zahlen_CRM.mp3": {
+"h": "6b663503a02808e6",
+"dur": 65.0
+},
+"zahlen_HRL.mp3": {
+"h": "dc22a17112318bf8",
+"dur": 64.2
+},
+"gegenteil_HRL.mp3": {
+"h": "2b270cc468d88c31",
+"dur": 42.8
+},
+"potenzial_NVDA.mp3": {
+"h": "fa367510e4bd8fc8",
+"dur": 38.5
+},
+"zahlen_KR.mp3": {
+"h": "536a021ddac9e31e",
+"dur": 59.7
+},
+"zahlen_DG.mp3": {
+"h": "961e7082340391c2",
+"dur": 63.9
+},
+"zahlen_ULTA.mp3": {
+"h": "f156e701b18331fe",
+"dur": 63.0
+},
+"zahlen_BF-B.mp3": {
+"h": "34cae6acd11b043b",
+"dur": 65.2
+},
+"potenzial_GLW.mp3": {
+"h": "a3424d377d0c7eb7",
+"dur": 37.9
+},
+"wachstum_SN.mp3": {
+"h": "ce45d6c023c42258",
+"dur": 31.4
+},
+"wachstum_CLX.mp3": {
+"h": "f867d6101bec942e",
+"dur": 34.0
+},
+"wachstum_CHTR.mp3": {
+"h": "166330647b596d0b",
+"dur": 36.9
+},
+"zahlen_AZO.mp3": {
+"h": "590f0b43886b6f2b",
+"dur": 62.9
+},
+"zahlen_VEEV.mp3": {
+"h": "488749e565d9b4b2",
+"dur": 44.3
+},
+"gegenteil_FISV.mp3": {
+"h": "b31c5c816aeae6a7",
+"dur": 20.6
+},
+"wachstum_NCLH.mp3": {
+"h": "6e5c32d7e6141d6d",
+"dur": 33.0
+},
+"wachstum_DIS.mp3": {
+"h": "e0e66f93e73f426d",
+"dur": 33.0
+},
+"zahlen_LULU.mp3": {
+"h": "750bc1b66cf8e42f",
+"dur": 71.9
+},
+"zahlen_SNPS.mp3": {
+"h": "c379f1c1fe92b25f",
+"dur": 62.6
+},
+"zahlen_CASY.mp3": {
+"h": "4c225a2953c0f165",
+"dur": 45.9
+},
+"potenzial_INTC.mp3": {
+"h": "eea41e2704833da2",
+"dur": 36.9
+},
+"wachstum_DLTR.mp3": {
+"h": "93653d3a327d050a",
+"dur": 31.7
+},
+"zahlen_CIEN.mp3": {
+"h": "bda537c7353e8c1a",
+"dur": 61.2
+},
+"zahlen_COO.mp3": {
+"h": "c001e9f9671a741a",
+"dur": 43.6
+},
+"gegenteil_CIEN.mp3": {
+"h": "2bd82d1cd50a51e9",
+"dur": 39.2
+},
+"gegenteil_LYB.mp3": {
+"h": "579d9ddf9793f795",
+"dur": 26.4
+},
+"zahlen_ADBE.mp3": {
+"h": "722d6fe9e42bba3c",
+"dur": 40.8
+},
+"gegenteil_DOW.mp3": {
+"h": "e0a592758192fb2d",
+"dur": 20.2
+},
+"wachstum_CASY.mp3": {
+"h": "c62724706b678e13",
+"dur": 34.6
+},
+"wachstum_DPZ.mp3": {
+"h": "d0199651216a6975",
+"dur": 33.3
+},
+"wachstum_RKT.mp3": {
+"h": "5fade2424fe3f410",
+"dur": 33.3
+},
+"zahlen_ORCL.mp3": {
+"h": "cb982a856ccf4d53",
+"dur": 62.5
+},
+"zahlen_MRVL.mp3": {
+"h": "7a5418473d1d1d55",
+"dur": 48.3
+},
+"gegenteil_KEY.mp3": {
+"h": "0ab55817ba15b3ef",
+"dur": 21.3
+},
+"gegenteil_RF.mp3": {
+"h": "9c012005c08bcef8",
+"dur": 24.3
+},
+"potenzial_UBER.mp3": {
+"h": "9ba17f8bc4590ef8",
+"dur": 37.3
+},
+"potenzial_APTV.mp3": {
+"h": "1b106ea9b4bce411",
+"dur": 37.2
+},
+"zahlen_NDSN.mp3": {
+"h": "85a9a6ecc39c1895",
+"dur": 42.4
+},
+"potenzial_BG.mp3": {
+"h": "b91d0285c4bcfb3e",
+"dur": 39.0
+},
+"potenzial_CRM.mp3": {
+"h": "8a2c0cebd6c557e6",
+"dur": 37.7
+},
+"zahlen_JBL.mp3": {
+"h": "a8b99c7c430379f1",
+"dur": 63.9
+},
+"gegenteil_ADSK.mp3": {
+"h": "b8826f612619d2ba",
+"dur": 21.9
+},
+"potenzial_BA.mp3": {
+"h": "528ba5654287085a",
+"dur": 35.1
+},
+"wachstum_PANW.mp3": {
+"h": "4cab19c16caab6f8",
+"dur": 37.4
+},
+"wachstum_CRL.mp3": {
+"h": "9272592a6cd7d6cd",
+"dur": 43.3
+},
+"wachstum_CCI.mp3": {
+"h": "6cbf2403b7d5e923",
+"dur": 30.3
+},
+"zahlen_LEN.mp3": {
+"h": "82e5d8ff1d10fdad",
+"dur": 68.8
+},
+"zahlen_FDS.mp3": {
+"h": "37c7d3fcbd76dd0e",
+"dur": 67.6
+},
+"zahlen_CTAS.mp3": {
+"h": "f3ee235135d7d986",
+"dur": 41.5
+},
+"gegenteil_LEN.mp3": {
+"h": "a7217a6f62b41392",
+"dur": 41.3
+},
+"gegenteil_PFG.mp3": {
+"h": "5c75489dc4336400",
+"dur": 26.7
+},
+"zahlen_GIS.mp3": {
+"h": "2b4884894ac40b23",
+"dur": 65.3
+},
+"zahlen_MU.mp3": {
+"h": "b99dd761818fe3b2",
+"dur": 74.7
+},
+"zahlen_NKE.mp3": {
+"h": "d1d71624aebe9f2c",
+"dur": 40.9
+},
+"gegenteil_NKE.mp3": {
+"h": "ce0926004afe4a7d",
+"dur": 40.0
+},
+"dn_HYLN.mp3": {
+"h": "8649926ce3b15e61",
+"dur": 16.8
+},
+"potenzial_TWLO.mp3": {
+"h": "9ae4cc0cb568e7b5",
+"dur": 36.0
+},
+"potenzial_TER.mp3": {
+"h": "68f4da7bc9de3626",
+"dur": 36.3
+},
+"potenzial_LITE.mp3": {
+"h": "d006b7116541753d",
+"dur": 36.6
+},
+"wachstum_CDW.mp3": {
+"h": "6665dd9625ebd916",
+"dur": 31.6
+},
+"wachstum_ROP.mp3": {
+"h": "3220bc77a43d4508",
+"dur": 35.5
+},
+"wachstum_TYL.mp3": {
+"h": "263b7c51643d764b",
+"dur": 34.9
+},
+"wachstum_VRSK.mp3": {
+"h": "f1cde221b842606f",
+"dur": 34.3
+},
+"wachstum_MSI.mp3": {
+"h": "0956eb25b1a1b7db",
+"dur": 35.6
+},
+"zahlen_CCL.mp3": {
+"h": "0b73c53521f5f26a",
+"dur": 59.9
+},
+"gegenteil_LULU.mp3": {
+"h": "753aabf774b79541",
+"dur": 26.7
+},
+"gegenteil_EBAY.mp3": {
+"h": "c51c20c36185d2ff",
+"dur": 20.0
+},
+"gegenteil_CPRT.mp3": {
+"h": "88792b2944012082",
+"dur": 41.6
+},
+"gegenteil_TROW.mp3": {
+"h": "75e1cbd25dfcebc6",
+"dur": 23.6
+},
+"gegenteil_1211.HK.mp3": {
+"h": "71956f3024c137a9",
+"dur": 28.8
+},
+"gegenteil_UBER.mp3": {
+"h": "0e2beb8b784beb94",
+"dur": 23.5
+},
+"gegenteil_JKHY.mp3": {
+"h": "3ad4ed4e3ef32b26",
+"dur": 27.2
+},
+"gegenteil_TWLO.mp3": {
+"h": "f28c7d884dae38a3",
+"dur": 22.0
+},
+"gegenteil_ROST.mp3": {
+"h": "190cea8f7d7fc455",
+"dur": 23.4
+},
+"gegenteil_GIS.mp3": {
+"h": "66f76d8a740d5425",
+"dur": 23.3
+},
+"gegenteil_NVR.mp3": {
+"h": "5b2c8cdd2eb91e0f",
+"dur": 23.7
+},
+"wachstum_AMGN.mp3": {
+"h": "71ad646ea9469d5a",
+"dur": 30.0
+},
+"wachstum_MPWR.mp3": {
+"h": "99a5daab3be12650",
+"dur": 39.3
+},
+"gegenteil_ALGN.mp3": {
+"h": "4370b7108918b810",
+"dur": 24.2
+},
+"gegenteil_CFG.mp3": {
+"h": "0c6947f409adfd02",
+"dur": 25.7
+},
+"gegenteil_MTB.mp3": {
+"h": "00b98f78e7535e92",
+"dur": 40.1
+},
+"zahlen_DRI.mp3": {
+"h": "4d3bacee508671ca",
+"dur": 45.5
+},
+"gegenteil_DRI.mp3": {
+"h": "3889044e1f276bdc",
+"dur": 44.6
+}
+},
+"voice": "de-CH-LeniNeural",
+"checked_at": "2026-12-19T15:45:30Z"
+}
