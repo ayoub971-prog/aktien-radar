@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:38:45Z",
+ "generated_at": "2026-12-19T19:57:58Z",
  "kanaele": [
   {
    "art": "podcast",
@@ -282,7 +282,7 @@
      "first_seen": "2026-12-07T15:53:29Z"
     }
    ],
-   "checked_at": "2026-12-19T14:38:41Z"
+   "checked_at": "2026-12-19T19:57:56Z"
   },
   {
    "art": "youtube",
@@ -302,7 +302,7 @@
      "datum": "2026-12-18T21:15:03Z",
      "link": "https://www.youtube.com/watch?v=C2mgqN2cSlM",
      "sum_link": "https://www.youtube.com/watch?v=C2mgqN2cSlM",
-     "dauer_s": 0,
+     "dauer_s": 1923,
      "first_seen": "2026-12-19T14:38:44Z"
     },
     {
@@ -432,7 +432,7 @@
      "first_seen": "2026-12-13T00:34:00Z"
     }
    ],
-   "checked_at": "2026-12-19T14:38:44Z"
+   "checked_at": "2026-12-19T19:57:57Z"
   }
  ]
 }
