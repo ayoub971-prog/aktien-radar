@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:31:15Z",
+ "generated_at": "2026-12-20T05:39:24Z",
  "kanaele": [
   {
    "art": "podcast",
@@ -11,6 +11,15 @@
    "eingabe": "https://podcasts.apple.com/ch/podcast/we-study-billionaires/id928933489",
    "added_at": "2026-12-07T15:53:29Z",
    "folgen": [
+    {
+     "id": "129e9db4ae",
+     "titel": "TIP870: Trane Technologies (TT): An Elite Industrial Flying Under the Radar w/ Kyle Grieve & Shawn O’Malley",
+     "datum": "2026-12-20T01:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5386945024.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5386945024.mp3",
+     "dauer_s": 5164,
+     "first_seen": "2026-12-20T05:39:22Z"
+    },
     {
      "id": "a3a182e618",
      "titel": "TIP869: Bending Spoons: The Next Great Software Compounder? w/ Daniel Mahncke & Shawn O'Malley",
@@ -271,18 +280,9 @@
      "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4029790556.mp3",
      "dauer_s": 4153,
      "first_seen": "2026-12-07T15:53:29Z"
-    },
-    {
-     "id": "db1b461d7a",
-     "titel": "TIP844: Uber (UBER): The Autonomy Referendum — Is Mr. Market Completely Wrong? w/ Daniel Mahncke & Shawn O’Malley",
-     "datum": "2026-09-06T00:00:00Z",
-     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5483990906.mp3",
-     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5483990906.mp3",
-     "dauer_s": 4011,
-     "first_seen": "2026-12-07T15:53:29Z"
     }
    ],
-   "checked_at": "2026-12-19T23:31:12Z"
+   "checked_at": "2026-12-20T05:39:22Z"
   },
   {
    "art": "youtube",
@@ -432,7 +432,8 @@
      "first_seen": "2026-12-13T00:34:00Z"
     }
    ],
-   "checked_at": "2026-12-19T23:31:14Z"
+   "checked_at": "2026-12-19T23:31:14Z",
+   "fehler": "Neue Folgen konnten zuletzt nicht geladen werden (503)."
   }
  ]
 }
