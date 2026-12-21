@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:19:51Z",
+ "generated_at": "2026-12-21T18:13:14Z",
  "kanaele": [
   {
    "art": "podcast",
@@ -282,7 +282,7 @@
      "first_seen": "2026-12-07T15:53:29Z"
     }
    ],
-   "checked_at": "2026-12-21T06:19:48Z"
+   "checked_at": "2026-12-21T18:13:11Z"
   },
   {
    "art": "youtube",
@@ -296,6 +296,15 @@
    "eingabe": "https://www.youtube.com/@RealEismanPlaybook",
    "added_at": "2026-12-07T16:00:34Z",
    "folgen": [
+    {
+     "id": "a6cdc510f6",
+     "titel": "What's Really Happening Inside Companies Adopting AI | The Real Eisman Playbook Ep 89",
+     "datum": "2026-12-21T17:00:38Z",
+     "link": "https://www.youtube.com/watch?v=16098Ms1WZg",
+     "sum_link": "https://www.youtube.com/watch?v=16098Ms1WZg",
+     "dauer_s": 0,
+     "first_seen": "2026-12-21T18:13:13Z"
+    },
     {
      "id": "8494785e48",
      "titel": "AI Unwind: What Q4 Tells Us About 2027 | The Weekly Wrap",
@@ -421,19 +430,9 @@
      "sum_link": "https://www.youtube.com/watch?v=w1dRDj1QRks",
      "dauer_s": 2415,
      "first_seen": "2026-12-13T00:34:00Z"
-    },
-    {
-     "id": "dacbc84aa2",
-     "titel": "The Midterms Have Changed the AI Narrative: S&P Down 4.4%, Nasdaq Down 5.5% | The Weekly Wrap",
-     "datum": "2026-11-06T21:15:30Z",
-     "link": "https://www.youtube.com/watch?v=1rNv4K_UZqY",
-     "sum_link": "https://www.youtube.com/watch?v=1rNv4K_UZqY",
-     "dauer_s": 1876,
-     "first_seen": "2026-12-13T00:34:00Z"
     }
    ],
-   "checked_at": "2026-12-20T23:50:55Z",
-   "fehler": "Neue Folgen konnten zuletzt nicht geladen werden (503)."
+   "checked_at": "2026-12-21T18:13:13Z"
   }
  ]
 }
