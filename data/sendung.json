@@ -1,6 +1,200 @@
 {
 "episodes": [
 {
+"id": "2026-12-22-t",
+"kind": "tag",
+"date": "2026-12-22",
+"title": "Morgen-Sendung, Dienstag, zweiundzwanzigsten Dezember",
+"generated_at": "2026-12-22T11:57:13Z",
+"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
+"chapters": [
+{
+"name": "Begrüssung",
+"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Dienstag, zweiundzwanzigsten Dezember. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
+"audio": {
+"file": "sendung/2026-12-22-t_00.mp3",
+"hash": "c00ade00541f8b3c",
+"dur": 30.3
+}
+},
+{
+"name": "Markt kurz",
+"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei plus null Komma sieben Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Rolls-Royce mit plus drei Komma acht Prozent, SoftBank mit plus drei Komma zwei Prozent, GE Aerospace mit plus zwei Komma neun Prozent. Am schwächsten: BKW mit minus zehn Komma zwei Prozent, Hyliion mit minus sechs Komma sechs Prozent. Zum Thema KI-Chips meldet Bloomberg.com: Ausverkauf bei Chip-Aktien legt Rallye zum Jahresende auf Eis. Zum Thema Exportkontrollen meldet CNBC: KI-Exportbeschränkungen treffen globale Chip-Aktien und lösen diplomatischen Widerstand aus.",
+"audio": {
+"file": "sendung/2026-12-22-t_01.mp3",
+"hash": "2db1f3f395343edd",
+"dur": 53.3
+}
+},
+{
+"name": "Nvidia",
+"sym": "NVDA",
+"say": "Zur Aktie Nvidia. Nvidia wird in einer neuen Kaufempfehlung als Technologieriese bezeichnet. Die Nvidia Aktie stand letzte Woche im Fokus, da Bernstein seinen Chip-Mietplan ankündigte. Ausserdem nimmt Rivian es mit Nvidia GPUs auf. Meine Einordnung aus diesen Meldungen: Sie könnten Nvidia eher stärken. Das war Nvidia.",
+"audio": {
+"file": "sendung/2026-12-22-t_02.mp3",
+"hash": "6348eec7f16d28e7",
+"dur": 26.8
+}
+},
+{
+"name": "Amazon",
+"sym": "AMZN",
+"say": "Zur Aktie Amazon. Amazon schliesst einen AI-Shopping-Deal mit Instinct ab und führt KI-Einkaufsempfehlungen in den USA ein. Zudem kommt das dritte Amazon-Projekt von X-Energy voran und überwindet eine Hürde. Dieser Atomdeal erhellt die Amazon Aktie und weitere Bestände. Meine Einordnung aus diesen Meldungen: Sie könnten Amazon eher stärken. Das war Amazon.",
+"audio": {
+"file": "sendung/2026-12-22-t_03.mp3",
+"hash": "2ce9473215f1b291",
+"dur": 28.8
+}
+},
+{
+"name": "Palantir",
+"sym": "PLTR",
+"say": "Zur Aktie Palantir. Palantir verzeichnet steigende Umsätze und plant einen Foundry-Deal mit der FAA. Palantir CEO Alex Karp setzt auf kürzere Verträge und globale Expansion. Die Palantir Aktie wird durch diese wachsenden Verträge angetrieben. Meine Einordnung aus diesen Meldungen: Sie könnten Palantir eher stärken. Das war Palantir.",
+"audio": {
+"file": "sendung/2026-12-22-t_04.mp3",
+"hash": "2c4f70f8eb10f1c0",
+"dur": 28.5
+}
+},
+{
+"name": "Micron",
+"sym": "MU",
+"say": "Zur Aktie Micron. Micron bewegt sich über Speicherchips hinaus hin zu kundenspezifischem HBM. Der Aufschwung von Micron hält laut Berichten möglicherweise nicht an. Die Micron Aktie rutschte zudem im Zuge von Chip-Meldungen ab. Ob das Micron stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Micron.",
+"audio": {
+"file": "sendung/2026-12-22-t_05.mp3",
+"hash": "0028f8aa68179a46",
+"dur": 25.8
+}
+},
+{
+"name": "Microsoft",
+"sym": "MSFT",
+"say": "Zur Aktie Microsoft. Microsoft hat eine KI-Cyber-Bedrohungswarnung ausgesprochen. Zudem will Microsoft laut Berichten mehr KI-Sicherheit. Microsoft wird auch im Zusammenhang mit dem wachsenden Markt für künstliche Intelligenz im Gesundheitswesen genannt. Ob das Microsoft stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Microsoft.",
+"audio": {
+"file": "sendung/2026-12-22-t_06.mp3",
+"hash": "662e88fba92a2396",
+"dur": 28.3
+}
+},
+{
+"name": "ASML",
+"sym": "ASML",
+"say": "Zur Aktie ASML. ASML bleibt auf Wachstumskurs und will seine Produktionskapazität um dreissig Prozent erhöhen. Gleichzeitig warnt ASML, dass das MATCH-Gesetz die Chip-Lieferketten stören könnte. Die ASML Aktien fielen nach Berichten und Abstimmungen im Repräsentantenhaus. Ob das ASML stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war ASML.",
+"audio": {
+"file": "sendung/2026-12-22-t_07.mp3",
+"hash": "8bc086fc23d10db5",
+"dur": 30.4
+}
+},
+{
+"name": "Meta",
+"sym": "META",
+"say": "Zur Aktie Meta. Meta bringt Muse India auf den Markt und startet ein sicheres Muse-Netzwerk. Meta steht jedoch auch wegen der Entscheidung vor einer Prufung und Vorladung in Indien, konkurrierende KI-Agenten von WhatsApp auszuschliessen. Die Meta Aktie profitiert zudem von Ausgaben fur Rechenzentren. Ob das Meta starkt oder schwacht, ist aus den Meldungen noch unklar. Das war Meta.",
+"audio": {
+"file": "sendung/2026-12-22-t_08.mp3",
+"hash": "b6d1dd0ca9b143db",
+"dur": 30.4
+}
+},
+{
+"name": "Berkshire Hathaway",
+"sym": "BRK-B",
+"say": "Zur Aktie Berkshire Hathaway. Berkshire Hathaway setzt laut Berichten auf Deltas Premium-Airline-Modell. Berkshire Hathaway hat zudem weitere Anteile von Delta Air Lines erworben. Ein neues Formular 13D und A wurde fur Berkshire Hathaway eingereicht. Meine Einordnung aus diesen Meldungen: Sie koennten Berkshire Hathaway eher staerken. Das war Berkshire Hathaway.",
+"audio": {
+"file": "sendung/2026-12-22-t_09.mp3",
+"hash": "65fdcac70b504b77",
+"dur": 30.1
+}
+},
+{
+"name": "Quartalszahlen diese Woche",
+"say": "Quartalszahlen diese Woche. In diesem Zeitraum sind fur deine Aktien keine Quartalszahlen angekuendigt, soweit die Daten das zeigen.",
+"audio": {
+"file": "sendung/2026-12-22-t_10.mp3",
+"hash": "d15ef5c9e34f65a4",
+"dur": 10.3
+}
+},
+{
+"name": "Begriff: Marktkapitalisierung",
+"say": "Zum Lernen, der Begriff des Tages: Marktkapitalisierung. Die Marktkapitalisierung ist der Börsenwert einer Firma: Aktienkurs mal Zahl der Aktien. Sie zeigt, wie gross eine Firma an der Börse ist, nicht wie viel sie verdient.",
+"audio": {
+"file": "sendung/2026-12-22-t_11.mp3",
+"hash": "fd2d7e9460f7ac4a",
+"dur": 17.6
+}
+},
+{
+"name": "Schluss",
+"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
+"audio": {
+"file": "sendung/2026-12-22-t_12.mp3",
+"hash": "cc4bc23e3e69d9dd",
+"dur": 11.5
+}
+}
+],
+"dur": 352.1,
+"full": {
+"file": "sendung/2026-12-22-t_full.mp3",
+"dur": 352.1,
+"marks": [
+[
+0,
+0.0
+],
+[
+1,
+30.3
+],
+[
+2,
+83.6
+],
+[
+3,
+110.4
+],
+[
+4,
+139.2
+],
+[
+5,
+167.7
+],
+[
+6,
+193.5
+],
+[
+7,
+221.8
+],
+[
+8,
+252.2
+],
+[
+9,
+282.6
+],
+[
+10,
+312.7
+],
+[
+11,
+323.0
+],
+[
+12,
+340.6
+]
+]
+}
+},
+{
 "id": "2026-12-21-t",
 "kind": "tag",
 "date": "2026-12-21",
@@ -2566,204 +2760,10 @@
 ]
 ]
 }
-},
-{
-"id": "2026-12-04-t",
-"kind": "tag",
-"date": "2026-12-04",
-"title": "Morgen-Sendung, Freitag, vierten Dezember",
-"generated_at": "2026-12-04T05:27:36Z",
-"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
-"chapters": [
-{
-"name": "Begrüssung",
-"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Freitag, vierten Dezember. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
-"audio": {
-"file": "sendung/2026-12-04-t_00.mp3",
-"hash": "2ad2fcedded08e78",
-"dur": 29.6
-}
-},
-{
-"name": "Markt kurz",
-"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei plus null Komma eins Prozent gegenüber dem Vortag. In deiner Liste am stärksten: DroneShield Limited mit plus neun Komma acht Prozent, IBM mit plus acht Komma sieben Prozent, SoftBank mit plus sechs Komma acht Prozent. Am schwächsten: Robinhood mit minus zwei Komma neun Prozent, Meta mit minus zwei Komma neun Prozent. Zum Thema Exportkontrollen meldet The New York Times: Wie der Nvidia-Spionageskandal die KI enthüllte Wettrüsten unserer Zeit. Zum Thema Exportkontrollen meldet Reuters: Der Nvidia-Anwalt sagt, der ehemalige Megaspeed-Manager habe einen Job gesucht und widerspreche dem CEO in wichtigen Fragen.",
-"audio": {
-"file": "sendung/2026-12-04-t_01.mp3",
-"hash": "8979515f93266354",
-"dur": 55.6
-}
-},
-{
-"name": "Meta",
-"sym": "META",
-"say": "Zur Aktie Meta gibt es neue Updates für Messenger Kids, die Eltern eine einfachere Erfahrung mit mehr Kontrollen bieten sollen. Meta steht ausserdem vor milliardenschweren Leasingverträgen für KI-Chips und verzeichnet stark beschleunigte Werbeeinnahmen. Gleichzeitig überdenkt Meta das Netto-Null-Ziel für 2030, da der CO2-Fussabdruck der Rechenzentren steigt. Meta konkurriert zudem mit Applovin im Software-Bereich. Meine Einordnung aus diesen Meldungen: Sie könnten Meta eher stärken. Das war Meta.",
-"audio": {
-"file": "sendung/2026-12-04-t_02.mp3",
-"hash": "1466ae4e85b05958",
-"dur": 39.5
-}
-},
-{
-"name": "Nvidia",
-"sym": "NVDA",
-"say": "Zur Aktie Nvidia sieht die Bank of America keinen Rückgang der Chip-Nachfrage. Die UBS hält eine vollständige Tech-Entkopplung zwischen den USA und China angesichts der Nvidia-KI-Chip-Prüfung für unwahrscheinlich. CEO Jensen Huang verpflichtete sich vor dem Senat, den Chipschmuggel zu stoppen, nachdem die nationale Sicherheit angesprochen wurde. Ob das Nvidia stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Nvidia.",
-"audio": {
-"file": "sendung/2026-12-04-t_03.mp3",
-"hash": "872747d614b8c96f",
-"dur": 31.8
-}
-},
-{
-"name": "Amazon",
-"sym": "AMZN",
-"say": "Zur Aktie Amazon hat das Unternehmen zusätzlich einhundertzwanzig Blue Origin-Starts für sein Satellitennetzwerk bestellt und verdoppelt damit seine Raketenflotte. Ausserdem erweitern OpenAI und Amazon ihre KI-Partnerschaft mit Cyber Models und fünfundzwanzig Millionen Dollar an AWS-Guthaben. Greg Brockman lobte dabei das schnellere Wachstum von Bedrock gegenüber anderen Anbietern. Meine Einordnung aus diesen Meldungen: Sie könnten Amazon eher stärken. Das war Amazon.",
-"audio": {
-"file": "sendung/2026-12-04-t_04.mp3",
-"hash": "7fec7b6c86c1354d",
-"dur": 35.3
-}
-},
-{
-"name": "UBS",
-"sym": "UBSG.SW",
-"say": "Zur Aktie UBS zeigt der Billionaire Ambitions Report 2026, dass das Vermögen der Milliardäre ein Rekordhoch erreicht hat. Die UBS hat ausserdem neue Analysen und Bewertungen zu Siemens Energy, Continental und ProPetro veröffentlicht. Letztere hat den Kauf bei UBS initiiert, weil der Markt das Wachstum der Stromerzeugung unterschätzt. Meine Einordnung aus diesen Meldungen: Sie könnten UBS eher stärken. Das war UBS.",
-"audio": {
-"file": "sendung/2026-12-04-t_05.mp3",
-"hash": "ef42cc272cb32c3b",
-"dur": 34.5
-}
-},
-{
-"name": "Microsoft",
-"sym": "MSFT",
-"say": "Zur Aktie Microsoft gerät das Papier durch einen Outlook-Ausfall und hohe KI-Investitionen unter Druck. Snowflake hat seinen Microsoft Azure-Vertrag mit einer milliardenschweren Zusage erweitert. Ausserdem wird die Microsoft AI-Partnerschaft im Zusammenhang mit V2X diskutiert. Ob das Microsoft stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Microsoft.",
-"audio": {
-"file": "sendung/2026-12-04-t_06.mp3",
-"hash": "c28233516efc1b65",
-"dur": 29.6
-}
-},
-{
-"name": "Marvell",
-"sym": "MRVL",
-"say": "Zur Aktie Marvell stieg die Aktie um fünf Prozent, während Analysten den KI-Ausblick und den All-Stock-Deal mit Lumentum abwägen. Marvell hat ein Ziel von achtzig Milliarden Dollar, welches bereits eine deutliche Moderation der Hyperscaler-Investitionen voraussetzt. Eine Wall Street Investment Bank rechnet trotz des monatelangen Abschwungs weiterhin mit grossen Gewinnen. Ob das Marvell stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Marvell.",
-"audio": {
-"file": "sendung/2026-12-04-t_07.mp3",
-"hash": "74dc9f6c90763314",
-"dur": 33.6
-}
-},
-{
-"name": "Micron",
-"sym": "MU",
-"say": "Zur Aktie Micron sieht die Bank of America keinen Rueckgang der Chip-Nachfrage. Micron stieg bei einem Upgrade von Goldman Sachs um fünf Prozent, da der Analyst davon ausgeht, dass die Nachfrage trotz einer Umkehr der Anlegerstimmung anhaelt. Der Memory-Boom soll laut den Berichten weiterrollen. Das war Micron.",
-"audio": {
-"file": "sendung/2026-12-04-t_08.mp3",
-"hash": "8bba0b4b164469a0",
-"dur": 23.3
-}
-},
-{
-"name": "IBM",
-"sym": "IBM",
-"say": "Zur Aktie IBM fordert der Chef sofortige Massnahmen zur Post-Quantum-Sicherheit und verweist auf heute verfügbare Technologie. IBM ist zudem in Maerkten wie der Geschaeftsprozessmodellierung und dem Testen positioniert, die laut Berichten von 2025 bis 2030 stark wachsen sollen. Die Aktien sind zudem aufgrund von Verschluesselungsängsten im Aufwind, und das Unternehmen beweist mit einer Grossbank einen Quantum-Utility-Meilenstein. Das war IBM.",
-"audio": {
-"file": "sendung/2026-12-04-t_09.mp3",
-"hash": "17936783545a9956",
-"dur": 33.9
-}
-},
-{
-"name": "Quartalszahlen diese Woche",
-"say": "Quartalszahlen diese Woche. In diesem Zeitraum sind für deine Aktien keine Quartalszahlen angekündigt.",
-"audio": {
-"file": "sendung/2026-12-04-t_10.mp3",
-"hash": "044a10c2d2879db7",
-"dur": 8.5
-}
-},
-{
-"name": "Begriff: Umsatz",
-"say": "Zum Lernen, der Begriff des Tages: Umsatz. Der Umsatz ist alles Geld, das eine Firma mit ihren Produkten einnimmt, bevor Kosten abgezogen werden. Wächst der Umsatz schnell, verkauft die Firma mehr. Ob sie damit auch Geld verdient, zeigt erst der Gewinn.",
-"audio": {
-"file": "sendung/2026-12-04-t_11.mp3",
-"hash": "0efcf82133716178",
-"dur": 19.9
-}
-},
-{
-"name": "Schluss",
-"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
-"audio": {
-"file": "sendung/2026-12-04-t_12.mp3",
-"hash": "cc4bc23e3e69d9dd",
-"dur": 11.5
-}
 }
 ],
-"dur": 386.6,
-"full": {
-"file": "sendung/2026-12-04-t_full.mp3",
-"dur": 386.7,
-"marks": [
-[
-0,
-0.0
-],
-[
-1,
-29.6
-],
-[
-2,
-85.2
-],
-[
-3,
-124.7
-],
-[
-4,
-156.5
-],
-[
-5,
-191.8
-],
-[
-6,
-226.3
-],
-[
-7,
-255.9
-],
-[
-8,
-289.5
-],
-[
-9,
-312.8
-],
-[
-10,
-346.7
-],
-[
-11,
-355.2
-],
-[
-12,
-375.1
-]
-]
-}
-}
-],
-"generated_at": "2026-12-21T12:10:52Z",
+"generated_at": "2026-12-22T11:57:13Z",
 "voice": "de-CH-LeniNeural",
 "source": "Yahoo Finance, SEC EDGAR, Schlagzeilen (Google News u.a.); Text: Gemini Gratis-Kontingent oder Vorlage",
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@10b6302f3d710cd0d62831471421f523f3d1fe38/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@1ce8bf4b1ded90263042f0c444694d2794710fb2/data/audio/"
 }
