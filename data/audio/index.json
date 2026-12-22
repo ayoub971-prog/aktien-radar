@@ -29,28 +29,29 @@
   },
   "HY9H.MU": {
    "file": "HY9H.MU.mp3",
-   "hash": "e181635eccd8c800",
-   "th": "635bc634d82a4cb6",
-   "id": "6ef9b8f251",
-   "voice": "de-CH-LeniNeural",
-   "engine": "edge",
-   "br": 24,
-   "text": "In den vorliegenden Berichten stehen neben technologischen Fortschritten vor allem rechtliche Hürden und Nachfragesorgen im Fokus. Laut der kanadischen Tageszeitung The Globe and Mail erhielt SK Hynix eine neue Kaufempfehlung. Dagegen berichtet Yahoo Finance über eine fortgesetzte Klage, nachdem ein US-Gericht die Abweisung verweigert hat, sowie über eine Untersuchung, bei der Anleger auf eine Anwaltskanzlei verwiesen werden. Zudem meldet Yahoo Finance, dass Chinas Cloud-Giganten möglicherweise Speicherbestellungen kürzen wollen, was die langfristigen Verträge von SK Hynix belasten könnte, während die Yonhap News Agency prognostiziert, dass Samsung den Konkurrenten 2027 auf dem globalen HBM-Markt überholen könnte. Das Unternehmen selbst stellte auf der IEDM 2026 die HBM STCO-Plattform der nächsten Generation vor. TradingView hebt hervor, dass die Marge achtzig Prozent übersteigt und die Kapazität praktisch bis zum Jahr 2029 ausverkauft ist. Zu den wichtigen Kennzahlen zählt die genannte Marge von über achtzig Prozent, die als Indikator für die hohe Profitabilität des Unternehmens gilt. Aus den vorliegenden Meldungen gehen keine Insider-Käufe oder -Verkäufe sowie keine Aussagen von Vorständen hervor. Bei den Widersprüchen stehen sich Berichte über drohende Auftragskürzungen aus China und Meldungen über einen anhaltenden Speichermangel gegenüber.",
-   "dur": 98.7,
-   "at": "2026-12-21T05:50:56Z"
-  },
-  "AVGO": {
-   "file": "AVGO.mp3",
-   "hash": "61941d3543a96943",
-   "th": "ef92ef09d7d2460a",
+   "hash": "9b10ac510859c2a8",
+   "th": "e0cec523ae049362",
    "engine": "gemini",
-   "id": "eb298e84fe",
+   "id": "3bb73bb4fd",
    "voice": "Kore",
    "model": "gemini-2.5-flash-preview-tts",
    "br": 24,
-   "text": "Broadcom steht derzeit im Fokus von Analysten und Anlegern. Laut der kanadischen Tageszeitung The Globe and Mail sehen einige Beobachter in Broadcom ein starkes KI-Kraftpaket, das bis zum Jahr 2029 einen Marktwert von fünf Billionen Dollar erreichen könnte. Wie die Chart- und Börsenplattform TradingView berichtet, kletterten die Umsätze um siebenundneunzig Prozent, während die Verkäufe von KI-Chips um zweihundertfünfundvierzig Prozent zulegten und kundenspezifische Chips an Marktanteilen gewannen. Das US-Finanznachrichtenportal MarketWatch führt Broadcom zudem als eine der Top-Chip-Aktien von Wells Fargo für das kommende Jahr. Ausserdem wies AOL.ca darauf hin, dass die Aktie achtundzwanzig Prozent unter ihrem Höchststand notiert, und Investor's Business Daily berichtete über ein Dementi von Elon Musk bezüglich eines angeblichen SpaceX-Chip-Deals. Analysten bewerten die Aktie im Yahoo-Finance-Konsens mehrheitlich positiv, wobei Kursziele von Instituten wie Rosenblatt, DA Davidson, Tigress Financial, Piper Sandler und Citigroup vorliegen und das durchschnittliche Kursziel bei rund fünfhundertzwei Dollar liegt. Zurück zu Broadcom: Die Firma stellt laut eigenen Angaben mit TrueSource kontinuierliche Sicherheit für Open-Source-Daten-Engines bereit. Bei den Kennzahlen sticht besonders das Umsatzwachstum von siebenundneunzig Prozent sowie das stark beschleunigte KI-Chip-Wachstum von zweihundertfünfundvierzig Prozent hervor, welche die wirtschaftliche Dynamik unterstreichen.",
-   "dur": 92.5,
-   "at": "2026-12-20T06:35:42Z"
+   "text": "SK Hynix hat auf der IEDM 2026 die HBM STCO-Plattform der nächsten Generation vorgestellt, um Geräte mit KI-Systemen zu verbinden. Zudem sind die Kapazitäten für DRAM und HBM laut Yahoo Finance bis 2029 praktisch ausverkauft. Laut MLQ.ai hat das Unternehmen einen Aktienrückkauf von sechzehn Komma drei Millionen Aktien im Wert von rund fünfzehn Milliarden Dollar abgeschlossen. In den vorliegenden Meldungen wurden keine wesentlichen Risiken oder rechtlichen Probleme gefunden, ausser dass Anleger von der Kanzlei Kessler Topaz Meltzer & Check, LLP zu einer Untersuchung aufgerufen wurden, wie GlobeNewswire berichtet. Ausserdem belasten laut der International Business Times Australia US-Chip-Exportbeschränkungen die Aktie, und Yahoo Finance meldet mögliche Kürzungen von Speicherbestellungen durch Chinas Cloud-Giganten. In den Daten liegen keine direkten Analysten-Bewertungen vor. TradingView berichtet, dass die Marge des Unternehmens achtzig Prozent übersteigt, während Berichte über US-Exportbeschränkungen und chinesische Auftragskürzungen als abwertend eingestuft werden. Zu den wichtigsten Kennzahlen gehört die Marge von über achtzig Prozent, was eine hohe Profitabilität anzeigt, sowie der abgeschlossene Aktienrückkauf im Wert von rund fünfzehn Milliarden Dollar. Bei den Widersprüchen gibt es unterschiedliche Ansichten zur Marktposition: Während die Yonhap News Agency prognostiziert, dass Samsung SK Hynix im Jahr 2027 überholen wird, verweist TradingView auf ausgebuchte Kapazitäten bis 2029 und hohe Margen.",
+   "dur": 118.4,
+   "at": "2026-12-22T04:02:45Z"
+  },
+  "AVGO": {
+   "file": "AVGO.mp3",
+   "hash": "ea52c981baa1fe1a",
+   "th": "d16b7bdbd07f3143",
+   "engine": "gemini",
+   "id": "264ef32240",
+   "voice": "Kore",
+   "model": "gemini-2.5-flash-preview-tts",
+   "br": 24,
+   "text": "Broadcom zeigt sich in den aktuellen Berichten stark im Bereich der künstlichen Intelligenz. Laut TradingView stiegen die Umsätze des Unternehmens um siebenundneunzig Prozent, während der Umsatz mit KI-Chips sogar um zweihundertfünfundvierzig Prozent zulegte. Zudem berichtet TradingView, dass Broadcom den Ausblick für das Geschäftsjahr 2027 im KI-Segment erhöht hat und einen Deal von Anthropic unterstützt. Gemass The Globe and Mail springt Broadcom ausserdem als Absicherung ein, während Kreditgeber OpenAI strengere Bedingungen auferlegen. In den vorliegenden Meldungen wurden keine direkten rechtlichen Probleme gefunden, allerdings merkt AOL.ca an, dass die Aktie achtundzwanzig Prozent unter ihrem Höchststand notiert. Yahoo Finance meldet zudem, dass Eigentümer gegen eine vorgeschlagene Bezahlung gestimmt haben. Analysten blicken überwiegend positiv auf das Unternehmen. So hebt Morningstar laut TradingView hervor, dass Broadcom nach Nvidia die nächste grosse Welle von KI-Chips anführen wird, während Beth Kindig laut Yahoo Finance die KI-Vernetzung als eine schwierigere Wette als Speicher ansieht. Zu den Analystenbewertungen gehört unter anderem Mizuho mit einem Kursziel von vierhundertfünfundsiebzig Dollar und der Einstufung Besser als Markt, Rothschild & Co mit einem Kursziel von dreihundertachtundneunzig Dollar und einer neutralen Einstufung sowie Rosenblatt und Tigress Financial, die die Aktie jeweils mit Kaufen und einem Kursziel von sechshundert Dollar bewerten. DA Davidson führt ein Kursziel von vierhundert Dollar bei einer Kaufempfehlung, und Piper Sandler bewertet das Papier mit Übergewichten und einem Kursziel von vierhundertsechzig Dollar. Wichtige Kennzahlen unterstreichen die Entwicklung: Der Umsatz legte laut TradingView um siebenundneunzig Prozent zu, was das allgemeine Unternehmenswachstum misst, und der KI-Chip-Umsatz stieg um zweihundertfünfundvierzig Prozent.",
+   "dur": 110.3,
+   "at": "2026-12-22T04:03:58Z"
   },
   "ASML": {
    "file": "ASML.mp3",
@@ -190,16 +191,16 @@
   },
   "ARM": {
    "file": "ARM.mp3",
-   "hash": "7cc3f844f2a69ec5",
-   "th": "41d3dd66b160d9b6",
+   "hash": "1a329bc1f057421c",
+   "th": "dbf79adb220b20db",
    "engine": "gemini",
-   "id": "2f807872fa",
+   "id": "c4a0b1399d",
    "voice": "Kore",
    "model": "gemini-2.5-flash-preview-tts",
    "br": 24,
-   "text": "Arm Holdings verzeichnete zuletzt wichtige Entwicklungen an den Finanzmärkten. Laut Yahoo Finance, einem Finanzportal, bündelt Meldungen und Analystenbewertungen, erzielte Arm Holdings im zweiten Quartal des Finanzjahres 2027 einen Umsatz von eins Komma vier Milliarden Dollar, was einem Anstieg von siebenundzwanzig Prozent entspricht und die Schätzungen übertraf. Laut Barron's, einem US-Finanzmagazin, löste Anthropic einen Aufschwung der Arm-Aktie aus. Zudem unterstützt Arm Holdings laut Yahoo Finance einen Open-Source-KI-Hardwarestandard für Robotik. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden, jedoch meldete TradingView, eine Chart- und Börsenplattform, dass die Aktien von Arm Holdings um zwei Komma drei Prozent fielen, da die KI-Chip-Rallye abkühlte, und scanx.trade berichtete über eine Korrektur der Umsatzprognose für das zweite Quartal auf eins Komma drei drei bis eins Komma vier Milliarden Dollar. Die Analystenbewertungen zeigen ein überwiegend positives Bild: Von insgesamt vierzig Analysten empfehlen dreissig die Aktie zum Kaufen, dreizehn zum Halten und eins zum Verkaufen, während acht eine starke Kaufempfehlung aussprechen. Das durchschnittliche Kursziel der Analysten liegt bei zweihundertfünfundsechzig Dollar. Die UBS bestätigt ihre Kaufempfehlung mit einem Kursziel von zweihundertsiebzig Dollar. JP Morgan bestätigt die Übergewichtung bei einem Kursziel von zweihundertfünfundvierzig Dollar. TD Cowen bestätigt die Kaufempfehlung bei einem Kursziel von zweihundertfünfzig Dollar. RBC Capital bestätigt die Einstufung als besser als Markt mit einem Kursziel von dreihundert Dollar. Barclays bestätigt die Übergewichtung bei einem Kursziel von dreihundertfünfundzwanzig Dollar. Wells Fargo bestätigt die Übergewichtung mit einem Kursziel von zweihundertfünfundfünfzig Dollar. Zurück zu Arm Holdings: Das Unternehmen unterstützt einen Open-Source-KI-Hardwarestandard für Robotik. Als wichtige Kennzahl ist der Umsatz zu nennen, der im zweiten Quartal des Finanzjahres 2027 auf eins Komma vier Milliarden Dollar stieg. Der Umsatz zeigt die gesamten Einnahmen eines Unternehmens und ist wichtig, um das wirtschaftliche Wachstum zu messen. Bei den Insider-Aktivitäten gab es mehrere Verkäufe: Finanzchef Jason Child verkaufte am neunzehnten November 2026 im Rahmen eines geplannten Plans zehntausendvierhundert Aktien im Wert von rund zwei Millionen Dollar. Chief Architect Richard Roy Grisenthwaite verkaufte am siebzehnten November 2026 fünftausendsiebenhundertzweiundsechzig Aktien im Wert von rund eins Million Dollar. Widersprüche zwischen den verschiedenen Quellen traten nicht auf.",
-   "dur": 145.9,
-   "at": "2026-12-20T13:36:31Z"
+   "text": "Arm Holdings verzeichnete im zweiten Quartal des Finanzjahres 2027 einen Umsatzanstieg von siebenundzwanzig Prozent auf rund eins Komma vier Milliarden Dollar und übertraf damit die Schätzungen, wie scanx.trade meldet. Laut Yahoo Finance, einem Finanzportal, das Meldungen und Analystenbewertungen bündelt, stieg die Aktie zudem innerhalb einer Woche um vierundzwanzig Prozent aufgrund einer Robotics-Kooperation mit Anthropic und einem Chip-Rebound. Barclays sieht laut The Globe and Mail, einer kanadischen Tageszeitung, eine Rendite von siebzig Prozent in Reichweite. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Das Konsensrating von Yahoo Finance zeigt dreissig Mal Kaufen, dreizehn Mal Halten, eins Mal Verkaufen sowie acht Mal Stark Kaufen und kein Stark Verkaufen. Das durchschnittliche Kursziel der Analysten liegt bei zweihundertfünfundsechzig Dollar, mit einem Höchstwert von fünfhundert Dollar und einem Tiefstwert von einhundertfünfundzwanzig Dollar. Einzelne Banken bestätigten ihre Ratings, wie die UBS mit einem Kursziel von zweihundertsiebzig Dollar, JP Morgan mit zweihundertfünfundvierzig Dollar, TD Cowen mit zweihundertfünfzig Dollar, RBC Capital mit dreihundert Dollar, Barclays mit dreihundertfünfundzwanzig Dollar und Wells Fargo mit zweihundertfünfundfünfzig Dollar. Aufwertend wirkte die Robotics-Kooperation mit Anthropic sowie verdoppelte Lizenzgebühren für das Rechenzentrum. Abwertend fielen die Aktien laut TradingView, einer Chart- und Börsenplattform, um zwei Komma drei Prozent, da sich die KI-Chip-Rallye abkühlte. Zu den wichtigsten Kennzahlen gehört der Umsatzanstieg um siebenundzwanzig Prozent auf rund eins Komma vier Milliarden Dollar, während die Umsatzprognose zwischen eins Komma drei drei und eins Komma vier Milliarden Dollar lag. Bei den Insider-Verkäufen veräusserte Finanzchef Jason Child am neunzehnten November 2026 planmässig zehntausendvierhundert Aktien im Wert von rund zwei Millionen Dollar, Chief Architect Richard Roy Grisenthwaite am siebzehnten November 2026 unplanmässig fünftausendsiebenhundertzweiundsechzig Aktien im Wert von rund eins Million Dollar sowie Jason Child im August und September 2026 weitere Aktien im Wert von rund zwei Komma sechs sechs Millionen beziehungsweise drei Komma eins Millionen Dollar. Widersprüche zeigten sich beim Kursverlauf, da The Globe and Mail berichtet, dass sich die Bestände von Arm im Laufe eines halben Jahres mehr als halbiert haben, während Yahoo Finance einen Anstieg von vierundzwanzig Prozent innerhalb einer Woche meldet.",
+   "dur": 156.3,
+   "at": "2026-12-22T04:05:33Z"
   },
   "HOOD": {
    "file": "HOOD.mp3",
@@ -338,27 +339,27 @@
   },
   "BKW.SW": {
    "file": "BKW.SW.mp3",
-   "hash": "d27139af85928515",
-   "th": "68b219bbfaa504c6",
-   "id": "3cc9a4de55",
+   "hash": "7fb802ad11569ca6",
+   "th": "5ae0adf83e6b0fdf",
+   "id": "b4abc4201f",
    "voice": "de-CH-LeniNeural",
    "engine": "edge",
    "br": 24,
-   "text": "BKW AG: Die Berichte über die Aktie zeigen ein wechselhaftes Bild an den Börsen, wobei sich Phasen des Aufwinds mit Verkäufen durch Anleger abwechseln. Laut dem Schweizer Finanzportal finanzen.ch verteidigte das Papier zeitweise seine Stellung, während andere Meldungen von zeitweiligen Kursrückgängen berichten. Zu den Analysten-Bewertungen lässt sich sagen, dass das Konsens von Yahoo Finance gemischte Ansichten mit insgesamt zwei Kaufempfehlungen, drei Halteempfehlungen sowie je einer starken Kauf-, Verkaufs- und starken Verkaufsempfehlung widerspiegelt. Das durchschnittliche Kursziel liegt bei rund einhundertvierundsechzig Dollar, mit einem Aufwärtspotenzial von rund zehn Komma neun Prozent. Operativ tut sich einiges, denn laut finanzen.ch und MarketScreener baut und vermarktet das Unternehmen erstmals Batteriespeicher in Polen, was als aufwertend zu werten ist. Abwertend wirkten sich hingegen Berichte über zeitweilige Verkäufe von Anlegern aus. Wichtige Kennzahlen umfassen neben dem durchschnittlichen Kursziel von rund einhundertvierundsechzig Dollar auch das tiefste Kursziel von rund einhundertzweiunddreissig Dollar sowie das höchste Kursziel von rund einhundertsechsundneunzig Dollar. Insider-Käufe oder -Verkäufe wurden in den vorliegenden Daten nicht genannt. Aussagen von Chefs oder dem Management liegen ebenfalls nicht vor. Widersprüche zwischen den verschiedenen Quellen wurden nicht festgestellt.",
-   "dur": 99.3,
-   "at": "2026-12-21T12:59:54Z"
+   "text": "Anleger trennten sich am Vormittag vermehrt von BKW, während sich das Unternehmen am Nachmittag fester zeigte und am Mittag seine Stellung verteidigte, wie das Schweizer Finanzportal finanzen.ch berichtet. Ausserdem befand sich BKW am Freitagnachmittag im Aufwind. Als Risiko merkt das deutsche Börsenportal boerse.de an, dass die BKW AG Namenaktie unter der zwanzig-Tage-Linie notiert. Yahoo Finance meldet einen Analystenkonsens von zwei starken Käufen, drei Halten, eins Verkauf sowie je eins starken Verkauf unter sechs Analysten. Zu den Kennzahlen gehört ein durchschnittliches Kursziel von einhundertfünfundsechzig Dollar, das den von Analysten erwarteten mittleren Kurs zeigt, sowie ein höchstes Kursziel von einhundertsechsundneunzig Dollar und ein tiefstes Kursziel von einhundertdreiunddreissig Dollar. Zu Insider-Aktivitäten oder Aussagen des Managements liegen keine Berichte vor.",
+   "dur": 64.4,
+   "at": "2026-12-22T04:05:42Z"
   },
   "UBSG.SW": {
    "file": "UBSG.SW.mp3",
-   "hash": "f2793b678e159b3a",
-   "th": "0a69f3aae804c49d",
-   "id": "2b8af40a37",
+   "hash": "04153682e3db8dd1",
+   "th": "5a806f7330388f77",
+   "id": "d8173f9748",
    "voice": "de-CH-LeniNeural",
    "engine": "edge",
    "br": 24,
-   "text": "Zur UBS Group gibt es verschiedene aktuelle Meldungen aus dem Bankenbereich. Laut einer Mitteilung der Firma selbst wurde die UBS als strategischer Vermögensverwaltungspartner für Scottish Widows ausgewählt. Die kanadische Tageszeitung The Globe and Mail berichtet zudem, dass die UBS Group AG am achten Dezember die Schwelle von drei Prozent bei Azelis überschritten und diese am neunten Dezember wieder unterschritten hat. Das Schweizer Finanzportal finanzen.ch verzeichnete zudem ein Kursplus der Aktie am Freitagnachmittag. Bei den Analystenbewertungen zeigt sich ein gemischtes Bild. So belässt TradingView die Aktie von Lennar bei Neutral und senkt das Kursziel auf dreiundsiebzig Dollar, während für First Tracks das Kaufen-Rating beibehalten und das Kursziel auf siebzig Dollar erhöht wird. Laut Yahoo Finance liegt das durchschnittliche Kursziel der Analysten bei rund zweiundfünfzig Dollar, bei einem potenziellen Aufwärtspotenzial von rund zweiundzwanzig Prozent. Auf der abwertenden Seite wurden ausserdem Aktienverkäufe bei Yinson durch die UBS AG bekannt gegeben.",
-   "dur": 75.8,
-   "at": "2026-12-21T05:52:14Z"
+   "text": "Die UBS Group präsentiert sich in den aktuellen Meldungen mit verschiedenen Entwicklungen in der Vermögensverwaltung und im Analysebereich. Laut einer Mitteilung der Firma selbst wurde die UBS als strategischer Vermögensverwaltungspartner für Scottish Widows ausgewählt. Zudem berichtete Yahoo Finance, dass die UBS-Einheit RiverBay Capital rund eins Milliarde Dollar für einen Debütfonds sucht. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Lediglich Chart- und Börsenplattformen wie TradingView wiesen auf Veränderungen bei Short- und Long-Positionen hin. Bei den Analysten-Bewertungen zeigt sich ein gemischtes Bild: Laut The Globe and Mail bleibt die UBS bei ihrer Kaufempfehlung für Nextpower, während Finanzen.ch über ein Buy-Rating für Zalando und eine neutrale Einschätzung für Ahold Delhaize berichtet. TradingView meldete zudem, dass die UBS die Aktie von Lennar auf Neutral beliess und das Kursziel von vierundneunzig Dollar auf dreiundsiebzig Dollar senkte. Im Konsens von Yahoo Finance wird die Aktie von Analysten bewertet, wobei das durchschnittliche Kursziel bei zweiundfünfzig Komma vier neun Dollar liegt. Was die Firma gerade macht, zeigt sich an aufwertenden Meldungen wie der Partnerschaft mit Scottish Widows und der Kapitalaufnahme für RiverBay Capital, während abwertend Kurszielsenkungen bei anderen Unternehmen wie Lennar zu nennen sind. Wichtige Kennzahlen umfassen das mittlere Kursziel von zweiundfünfzig Komma vier neun Dollar, welches die durchschnittlichen Markterwartungen widerspiegelt. Insider-Käufe oder -Verkäufe wurden in den zugrundeliegenden Daten und Meldungen nicht verzeichnet. Aussagen von Chefs oder dem Management lagen in den Berichten ebenfalls nicht vor. Zu Widersprüchen kam es bezüglich der Short- und Long-Anteile, da TradingView einerseits einen Rückgang des UBS-H-Aktien-Shorts meldete, andererseits aber in einer wöchentlichen Zusammenfassung von einem ansteigenden UBS-Short-Anteil bei CATL sprach.",
+   "dur": 136.2,
+   "at": "2026-12-22T04:06:05Z"
   },
   "MSFT": {
    "file": "MSFT.mp3",
@@ -386,16 +387,15 @@
   },
   "013A.F": {
    "file": "013A.F.mp3",
-   "hash": "3f37c17d3ca5254b",
-   "th": "4242a38c90b1c5f0",
-   "engine": "gemini",
-   "id": "e2e08f0c18",
-   "voice": "Kore",
-   "model": "gemini-2.5-flash-preview-tts",
+   "hash": "ddd3e5966b42981a",
+   "th": "14a447ad223908b1",
+   "id": "af57fe1fbf",
+   "voice": "de-CH-LeniNeural",
+   "engine": "edge",
    "br": 24,
-   "text": "JD.com steht im Fokus der jüngsten Berichterstattung, nachdem das Unternehmen die Ergebnismitteilung für das erste Quartal des Geschäftsjahres 2026 veröffentlicht hat. Zudem meldete Billionaires.Africa, dass das Unternehmen des chinesischen Milliardärs Richard Liu den Verkauf von JD.com-Aktien im Wert von rund vier Millionen Dollar beantragt hat. Laut JournalArta verweist Michael Burry auf zwei China-ETFs, während JD.com seinen Bewertungsfall untermauert. Als negative Punkte fallen verschiedene beantragte Aktienverkäufe auf, darunter auch ein Vorschlag von Fortune Rising zum Verkauf von einhundertfünfzigtausend ADS, sowie gesenkte Kursziele von Analysten im Oktober 2026. Barclays bestätigte die Einstufung auf Übergewichten und senkte das Kursziel von einundvierzig Dollar auf achtunddreissig Dollar, während B of A Securities die Einstufung auf Kaufen bestätigte und das Kursziel von achtunddreissig Dollar auf siebenunddreissig Dollar senkte. Aufwertend wirkt neben der Ergebnismitteilung, dass Investoren wie Michael Burry das Unternehmen zur Begründung ihrer Bewertungen heranziehen. Wichtige Kennzahlen sind die genannten Kursziele von achtunddreissig Dollar von Barclays sowie siebenunddreissig Dollar von B of A Securities. Bei den Insider-Daten wird genannt, dass Louis Hsieh als Verwaltungsrat im November 2026 genau dreissigtausend Aktien im Wert von rund siebenhundertsiebenundneunzigtausendsiebzig Dollar verkaufte. Konkrete Pläne des Managements oder Widersprüche zwischen den Quellen wurden in den aktuellen Meldungen nicht kommuniziert.",
-   "dur": 87.6,
-   "at": "2026-12-21T21:44:45Z"
+   "text": "Bei JD.com berichtet Yahoo Finance über die Veröffentlichung der Ergebnismitteilung für das erste Quartal des Geschäftsjahres 2026. Zudem meldet Billionaires.Africa, dass das Unternehmen des chinesischen Milliardärs Richard Liu den Verkauf von Aktien beantragt hat. JournalArta weist darauf hin, dass Michael Burry auf zwei China-ETFs verweist, während JD.com seinen Bewertungsfall begründet. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Zu den Analysten-Bewertungen: JP Morgan bestätigt das Rating Übergewichten und erhöht das Kursziel auf zweiundvierzig Dollar. Susquehanna bestätigt das Neutral-Rating und senkt das Kursziel auf achtundzwanzig Dollar. Freedom Broker bestätigt die Kaufempfehlung und senkt das Kursziel auf vierzig Dollar. Citigroup bestätigt die Kaufempfehlung und erhöht das Kursziel auf vierundvierzig Dollar. Mizuho bestätigt das Rating Besser als Markt und senkt das Kursziel auf vierunddreissig Dollar. Barclays bestätigt das Rating Übergewichten und senkt das Kursziel auf dreiunddreissig Dollar. Was die Firma gerade macht: Als abwertend gilt laut Billionaires.Africa der Antrag des Unternehmens des chinesischen Milliardärs Richard Liu auf den Verkauf von JD.com-Aktien im Wert von rund vier Millionen Dollar. Als aufwertend nennt JournalArta, dass Michael Burry auf zwei China-ETFs verweist, während JD.com seinen Bewertungsfall begründet. Zu den Insider-Verkäufen: Louis Hsieh als Verwaltungsrat hat Aktien im Wert von rund siebenhundertsiebenundneunzigtausendsiebzig Dollar verkauft. Es gibt aktuell keine gemeldeten Widersprüche zwischen den Quellen.",
+   "dur": 120.2,
+   "at": "2026-12-22T04:06:16Z"
   },
   "NVDA": {
    "file": "NVDA.mp3",
@@ -471,15 +471,15 @@
   },
   "ABBN.SW": {
    "file": "ABBN.SW.mp3",
-   "hash": "d3adce8e68a791b8",
-   "th": "48d6b4bceeb420db",
-   "id": "3d8602c563",
+   "hash": "8adb69c53c4e77df",
+   "th": "f472b1bdef0ca081",
+   "id": "5c6e636f35",
    "voice": "de-CH-LeniNeural",
    "engine": "edge",
    "br": 24,
-   "text": "ABB zeigt sich in den aktuellen Meldungen mit verschiedenen Entwicklungen an den Märkten. Laut TradingView, einer Chart- und Börsenplattform, kündigte das Unternehmen Kapazitätsinvestitionen in Höhe von zweihundert Millionen Dollar an und kaufte zudem fünfhundertsechstausendfünfhundertzwölf Aktien zurück. Ausserdem berichtet The Economic Times, einer indischen Wirtschaftszeitung, dass ABB einen Grossauftrag im Wert von zweihunderteinundsiebzig Crore Rupien zur Ausrüstung von einhundertdreiundfünfzig Elektrolokomotiven für Indian Railways erhalten hat. Zu den Risiken und dem rechtlichen Bereich lässt sich sagen: In den vorliegenden Meldungen wurden keine rechtlichen Probleme gefunden. Bei den Analystenbewertungen gibt es verschiedene Einschätzungen. Laut MarketScreener Deutschland, einem Finanzportal, hat Morgan Stanley die Empfehlung Equal Weight bestätigt und das Kursziel von zweiundachtzig Schweizer Franken auf sechsundsiebzig Schweizer Franken gesenkt. MarketsMojo stuft die Aktie als Halten ein. Das Portal Yahoo Finance nennt im Konsens von insgesamt achtundzwanzig Analysten zwei starke Käufe, sechs Käufe, achtzehn Halteeinstufungen, zwei Verkäufe sowie zwei starke Verkäufe, wobei das durchschnittliche Kursziel bei fünfundneunzig Komma zwei zwei Dollar liegt und ein Aufwärtspotenzial von rund neunzehn Komma eins Prozent errechnet wird. Zurück zu ABB: Aufwertend wirken die erwähnten Kapazitätsinvestitionen von zweihundert Millionen Dollar sowie der Grossauftrag von Indian Railways. Abwertend wird hingegen gewertet, dass der BOTSI-Advisor laut boerse.de, einem deutschen Börsenportal, ABB von Rang zweihundertsechsundachtzig abgestuft hat. Zu den wichtigen Kennzahlen gehört das durchschnittliche Kursziel von fünfundneunzig Komma zwei zwei Dollar sowie das Aufwärtspotenzial von neunzehn Komma eins Prozent, welche die Erwartungen der Analysten widerspiegeln. Insider-Käufe oder -Verkäufe wurden in den vorliegenden Meldungen nicht genannt. Aussagen von Chefs liegen für ABB in den aktuellen Berichten ebenfalls keine vor. Widersprüche zwischen den Quellen sind nicht ersichtlich.",
-   "dur": 146.7,
-   "at": "2026-12-21T21:45:37Z"
+   "text": "Laut TradingView, einer Chart- und Börsenplattform, kündigte ABB Ltd Kapazitätsinvestitionen von zweihundert Millionen Dollar an und kaufte fünfhundertsechstausendfünfhundertzwölf Aktien zurück. Laut The Economic Times, einer indischen Wirtschaftszeitung, konnte sich das Unternehmen zudem einen Grossauftrag zur Ausrüstung von einhundertdreiundfünfzig Elektrolokomotiven für Indian Railways sichern. Laut MarketScreener Deutschland, einem Finanzportal, bestätigte die Bank Morgan Stanley die Einstufung Equal Weight und senkte das Kursziel von zweiundachtzig Schweizer Franken auf sechsundsiebzig Schweizer Franken, was rund achtundachtzig Dollar entspricht. Auf der anderen Seite meldete boerse.de, ein deutsches Börsenportal, eine Abstufung der Aktie durch den BOTSI-Advisor. Laut Yahoo Finance liegt das mittlere Kursziel, basierend auf den Angaben von achtundzwanzig Analysten, bei rund einhundertzehn Dollar. Ausserdem verzeichnete ABB India nach dem Erhalt des Auftrags ein Kursplus von eins Prozent. Die getätigten Kapazitätsinvestitionen von zweihundert Millionen Dollar sind wichtig für künftiges Wachstum und den Ausbau der betrieblichen Kapazitäten. Zudem wurde die Rendite für eine ABB-Anleihe mit Laufzeit bis November 2035 mit eins Komma vier Prozent angegeben.",
+   "dur": 91.3,
+   "at": "2026-12-22T04:06:32Z"
   },
   "STX": {
    "file": "STX.mp3",
@@ -519,9 +519,9 @@
   }
  },
  "status": "ok",
- "checked_at": "2026-12-21T21:45:56Z",
+ "checked_at": "2026-12-22T04:06:32Z",
  "quota_until": 1797835840.667284,
- "base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@10b6302f3d710cd0d62831471421f523f3d1fe38/data/audio/",
+ "base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@42c4388ba6a582c020dc7ccc8f72150a624948d8/data/audio/",
  "extra": {
   "intro": {
    "file": "_intro.mp3",
