@@ -1,6 +1,200 @@
 {
 "episodes": [
 {
+"id": "2026-12-24-t",
+"kind": "tag",
+"date": "2026-12-24",
+"title": "Morgen-Sendung, Donnerstag, vierundzwanzigsten Dezember",
+"generated_at": "2026-12-24T11:50:00Z",
+"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
+"chapters": [
+{
+"name": "Begrüssung",
+"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Donnerstag, vierundzwanzigsten Dezember. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
+"audio": {
+"file": "sendung/2026-12-24-t_00.mp3",
+"hash": "e346c2f0bff76b0f",
+"dur": 30.3
+}
+},
+{
+"name": "Markt kurz",
+"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei plus null Komma vier Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Bloom Energy mit plus fünf Komma eins Prozent, Nvidia mit plus vier Komma vier Prozent, Seagate Technology mit plus drei Prozent. Am schwächsten: DroneShield Limited mit minus zwei Komma zwei Prozent, Siemens Energy mit minus zwei Komma eins Prozent. Zum Thema Zölle meldet Bloomberg.com: China droht mit Vergeltungsmassnahmen gegen die USA wegen der neuesten Tech-Einschränkungen. Zum Thema Zölle meldet Reuters: Die USA und China einigen sich darauf, den Handelswaffenstillstand trotz Chip-Spannungen um sechs Monate zu verlängern.",
+"audio": {
+"file": "sendung/2026-12-24-t_01.mp3",
+"hash": "14994b519779e086",
+"dur": 54.6
+}
+},
+{
+"name": "Nvidia",
+"sym": "NVDA",
+"say": "Zur Aktie Nvidia. Nvidia erhält einen Ausrüstungsauftrag im Wert von vierhundert Millionen Dollar für die KI-Entwicklung in Kasachstan. Zudem steht die Nvidia-Übernahme von Hugging Face laut deren CEO auf Kurs, um mehr Open-Source-KI zu unterstützen. Nvidia schlägt ausserdem eine Investorenherausforderung wegen Chip-Lizenzverträgen ab. Meine Einordnung aus diesen Meldungen: Sie könnten Nvidia eher stärken. Das war Nvidia.",
+"audio": {
+"file": "sendung/2026-12-24-t_02.mp3",
+"hash": "62348ad1eb8d9d11",
+"dur": 33.0
+}
+},
+{
+"name": "Broadcom",
+"sym": "AVGO",
+"say": "Zur Aktie Broadcom. Broadcom erhält eine Heraufstufung auf Kauf basierend auf einer KI-Chip-Prognose von sechsundzwanzig Milliarden Dollar. Die Aktie fiel jedoch aufgrund von Chip-Exportbeschränkungen. Zudem gab es Insiderverkäufe von Unternehmensführungskräften und dem Rechtschef von Broadcom. Meine Einordnung aus diesen Meldungen: Sie könnten Broadcom eher stärken. Das war Broadcom.",
+"audio": {
+"file": "sendung/2026-12-24-t_03.mp3",
+"hash": "185faa40765693ce",
+"dur": 29.9
+}
+},
+{
+"name": "Meta",
+"sym": "META",
+"say": "Zur Aktie Meta. Meta führt neue Schutzmassnahmen für Jugendliche ein und plant ein tägliches Zeitlimit für Facebook und Instagram. Meta-Plattformen stehen zudem im Fokus wegen einer EU-Strafe für TikTok-Design und im Vergleich mit Apple bei KI-Aktien. Meta erregt dadurch neue Aufmerksamkeit am Markt. Ob das Meta stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Meta.",
+"audio": {
+"file": "sendung/2026-12-24-t_04.mp3",
+"hash": "60fbce2bf168ec54",
+"dur": 31.7
+}
+},
+{
+"name": "Amazon",
+"sym": "AMZN",
+"say": "Zur Aktie Amazon. Amazon verzeichnete einen Anstieg des AWS-Umsatzes um neununddreissig Komma drei Prozent und unterzeichnete einen zwanzig-jahres-Stromvertrag. Amazon lehnte zudem die Veröffentlichung eines Films über OpenAI ab und unterstützt einen Vistra-Plan. Ausserdem zeigt Doba ein direktes Amazon-Listing mit KI-gestützter Listing-Optimierung. Meine Einordnung aus diesen Meldungen: Sie könnten Amazon eher stärken. Das war Amazon.",
+"audio": {
+"file": "sendung/2026-12-24-t_05.mp3",
+"hash": "cc2f3f59a2d03433",
+"dur": 34.1
+}
+},
+{
+"name": "Micron",
+"sym": "MU",
+"say": "Zur Aktie Micron. Ein neues China-Chip-Gesetz könnte Micron zu einem Hauptnutzniesser machen. Jim Cramer betont, dass Microns Verträge es weniger zyklisch machen, als Skeptiker denken. Skeptiker warnen jedoch vor sinkenden Einnahmen in den kommenden Jahren. Ob das Micron stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Micron.",
+"audio": {
+"file": "sendung/2026-12-24-t_06.mp3",
+"hash": "c7770be5cbcc6009",
+"dur": 27.6
+}
+},
+{
+"name": "SK Hynix",
+"sym": "HY9H.MU",
+"say": "Zur Aktie SK Hynix. SK Hynix stellt die neue HBM STCO-Plattform auf der IEDM 2026 vor, welche Geräte mit KI-Systemen verbindet. SK Hynix plant ausserdem, im Jahr 2027 insgesamt zehn Milliarden Dollar in KI und Halbleiterfonds zu investieren. SK Hynix setzt damit massiv auf künstliche Intelligenz. Meine Einordnung aus diesen Meldungen: Sie könnten SK Hynix eher stärken. Das war SK Hynix.",
+"audio": {
+"file": "sendung/2026-12-24-t_07.mp3",
+"hash": "24d5718ec48fb57c",
+"dur": 38.4
+}
+},
+{
+"name": "Intel",
+"sym": "INTC",
+"say": "Zur Aktie Intel. Intel treibt die Zusammenarbeit mit Samsung voran, was das Wachstum bei KI-gestuetzten Netzwerken antreiben koennte. Zudem gibt es Berichte ueber Zusagen fuer Intel-KI-Chips, die Tencent-Fans und Prosus-Aktien bewegen. Intel verzeichnete zuvor einen starken Aktienrueckgang von achtundfünfzig Prozent. Das war Intel.",
+"audio": {
+"file": "sendung/2026-12-24-t_08.mp3",
+"hash": "10f193ec6129791b",
+"dur": 26.3
+}
+},
+{
+"name": "Microsoft",
+"sym": "MSFT",
+"say": "Zur Aktie Microsoft. Microsoft wird im nordamerikanischen Markt fuer KI-Modell-Risikomanagement, der bis 2032 voraussichtlich fünf Komma fünf Milliarden Dollar erreichen soll, als wichtiger Akteur profiliert. Der Microsoft-Chef weist auf eine kostspielige neue Bedrohung fuer Unternehmen hin. Zudem gibt es eine wettbewerbsrechtliche Beratung der CMA zur Cloud-Lizenzierung im Microsoft Business Software Ecosystem. Das war Microsoft.",
+"audio": {
+"file": "sendung/2026-12-24-t_09.mp3",
+"hash": "13440cd16ee0cd03",
+"dur": 35.6
+}
+},
+{
+"name": "Quartalszahlen diese Woche",
+"say": "Quartalszahlen diese Woche. In diesem Zeitraum sind fur deine Aktien keine Quartalszahlen angekuendigt, soweit die Daten das zeigen.",
+"audio": {
+"file": "sendung/2026-12-24-t_10.mp3",
+"hash": "d15ef5c9e34f65a4",
+"dur": 10.3
+}
+},
+{
+"name": "Begriff: Dividende",
+"say": "Zum Lernen, der Begriff des Tages: Dividende. Eine Dividende ist ein Teil des Gewinns, den die Firma an ihre Aktionäre auszahlt, meist pro Quartal oder einmal im Jahr. Wachstumsfirmen zahlen oft keine Dividende, weil sie das Geld wieder investieren.",
+"audio": {
+"file": "sendung/2026-12-24-t_11.mp3",
+"hash": "854a0edfb5548d56",
+"dur": 18.9
+}
+},
+{
+"name": "Schluss",
+"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
+"audio": {
+"file": "sendung/2026-12-24-t_12.mp3",
+"hash": "cc4bc23e3e69d9dd",
+"dur": 11.5
+}
+}
+],
+"dur": 382.2,
+"full": {
+"file": "sendung/2026-12-24-t_full.mp3",
+"dur": 382.2,
+"marks": [
+[
+0,
+0.0
+],
+[
+1,
+30.3
+],
+[
+2,
+84.9
+],
+[
+3,
+117.9
+],
+[
+4,
+147.8
+],
+[
+5,
+179.5
+],
+[
+6,
+213.6
+],
+[
+7,
+241.2
+],
+[
+8,
+279.6
+],
+[
+9,
+305.9
+],
+[
+10,
+341.5
+],
+[
+11,
+351.8
+],
+[
+12,
+370.7
+]
+]
+}
+},
+{
 "id": "2026-12-23-t",
 "kind": "tag",
 "date": "2026-12-23",
@@ -2551,204 +2745,10 @@
 ]
 ]
 }
-},
-{
-"id": "2026-12-07-t",
-"kind": "tag",
-"date": "2026-12-07",
-"title": "Morgen-Sendung, Montag, siebten Dezember",
-"generated_at": "2026-12-07T16:05:27Z",
-"writer": "Vorlage aus den Daten",
-"chapters": [
-{
-"name": "Begrüssung",
-"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Montag, siebten Dezember. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
-"audio": {
-"file": "sendung/2026-12-07-t_00.mp3",
-"hash": "4c8f223d2aa3a251",
-"dur": 29.6
-}
-},
-{
-"name": "Markt kurz",
-"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei minus eins Komma fünf Prozent gegenüber dem Vortag. In deiner Liste am stärksten sind BYD mit plus drei Prozent, Berkshire Hathaway mit plus eins Komma drei Prozent und JD.com mit plus eins Komma drei Prozent. Am schwächsten zeigen sich Oklo mit minus dreizehn Prozent und DroneShield Limited mit minus elf Komma drei Prozent. Zum Thema Wall Street meldet Bloomberg.com, dass der neue Handelstag der Wall Street am Montagmorgen in Asien beginnt. Zum Thema SNB meldet investrends.ch, dass entscheidende Tage für die Notenbanken bevorstehen, da Fed und EZB anziehen und die SNB vor der Wahl steht.",
-"audio": {
-"file": "sendung/2026-12-07-t_01.mp3",
-"hash": "3840d65a345afc2e",
-"dur": 56.1
-}
-},
-{
-"name": "Nvidia",
-"sym": "NVDA",
-"say": "Zur Aktie Nvidia. Barron's meldet am fünften Dezember 2026: Die Nvidia-Aktie weitet ihre Verluste aus, da der Gesetzgeber Huangs Aussage vor dem Repräsentantenhaus veröffentlicht. Yahoo Finance meldet am siebten Dezember 2026: Advantest stellt ACS Edge vier.null als Antrieb für die KI-gesteuerte Testzelle vor, die auf NVIDIA Grace Blackwell basiert. Yahoo Finance meldet ebenfalls am siebten Dezember 2026: Nvidias China-Chip-Probleme verschärfen sich, da Taiwan mit den USA zusammenarbeitet, um mutmassliche illegale Lieferungen von KI-Servern zu untersuchen, was als äusserst besorgt eingestuft wird. Ob diese Meldungen Nvidia stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Nvidia.",
-"audio": {
-"file": "sendung/2026-12-07-t_02.mp3",
-"hash": "ab688ea3386a28d9",
-"dur": 58.6
-}
-},
-{
-"name": "Broadcom",
-"sym": "AVGO",
-"say": "Zur Aktie Broadcom. Yahoo Finance meldet am siebten Dezember 2026: Die Anleger hoffen, dass die Gewinne von Broadcom die Märkte in Schwung bringen können. Yahoo Finance meldet am sechsten Dezember 2026: Broadcom Inc. (AVGO): Benutzerdefinierte KI-Chips boomen, die Aktie jedoch nicht. Investing.com Deutsch meldet am fünften Dezember 2026: Aktien im Fokus der Woche mit Fed-Zinsentscheid, Broadcom und Anthropic im Rampenlicht. Ob diese Meldungen Broadcom stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Broadcom.",
-"audio": {
-"file": "sendung/2026-12-07-t_03.mp3",
-"hash": "13327be6ab6cf91d",
-"dur": 46.9
-}
-},
-{
-"name": "Taiwan Semiconductor",
-"sym": "TSM",
-"say": "Zur Aktie Taiwan Semiconductor. marketscreener.com meldet am siebten Dezember 2026: TSMC beginnt mit der Arbeit an der fünften Fabrik in Arizona; Aktien fallen um vier Prozent. Yahoo Finance meldet am siebten Dezember 2026: Taiwan-Aktien fallen um fünf Prozent, da Nvidia Chiplieferungen überprüft. Yahoo Finance meldet am fünften Dezember 2026: Trump sagte dreihundertfünfundsechzig Milliarden Dollar. TSMC gibt an, dass seine Investition in Arizona immer noch zweihundertfünfundsechzig Milliarden Dollar beträgt. Ob diese Meldungen Taiwan Semiconductor stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Taiwan Semiconductor.",
-"audio": {
-"file": "sendung/2026-12-07-t_04.mp3",
-"hash": "a0cbf1d62e80c02a",
-"dur": 57.7
-}
-},
-{
-"name": "Amazon",
-"sym": "AMZN",
-"say": "Zur Aktie Amazon. Yahoo Finance meldet am fünften Dezember 2026: Amazon hat gerade ein Frontier-KI-Modell auf den Markt gebracht, das vollständig auf seinen eigenen Chips läuft, und zeigt, was das für Nvidia-Investoren bedeutet. Yahoo Finance meldet am fünften Dezember 2026: Das von Cathie Wood geführte ARK Invest verkauft PLTR-, AMZN-, SHOP- und NET-Aktien, investiert aber in ein Biotech-Unternehmen, das an CRISPR-Technologie arbeitet. Barchart.com meldet am vierten Dezember 2026: So spielen Sie AMZN-Aktien, während Amazon Projekt C2 einführt. Ob diese Meldungen Amazon stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Amazon.",
-"audio": {
-"file": "sendung/2026-12-07-t_05.mp3",
-"hash": "dec2a63deacdf7cd",
-"dur": 58.7
-}
-},
-{
-"name": "Microsoft",
-"sym": "MSFT",
-"say": "Zur Aktie Microsoft. Investing.com UK meldet am sechsten Dezember 2026: Form vier Microsoft Corporation für den sechsten Dezember von Investing.com. Yahoo Finance meldet am fünften Dezember 2026: Microsoft-Aktien haben in einer Woche gerade dreihundertzwanzig Milliarden Dollar verloren, mehr als Nvidia, und zeigt, was Anleger tun sollten. Investing.com Canada meldet am fünften Dezember 2026: Form vier Microsoft Corporation für den fünften Dezember von Investing.com. Ob diese Meldungen Microsoft stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Microsoft.",
-"audio": {
-"file": "sendung/2026-12-07-t_06.mp3",
-"hash": "fe58a453bdccc347",
-"dur": 54.9
-}
-},
-{
-"name": "Intel",
-"sym": "INTC",
-"say": "Zur Aktie Intel. Investing.com Canada meldet am sechsten Dezember 2026: Form vier Intel Corporation für den fünften Dezember von Investing.com. Yahoo Finance meldet am fünften Dezember 2026: Intel ist in einem Jahr um fünfundvierzig Prozent gestiegen, wobei die Verdoppelung der Serverchipkapazität immer noch nicht genug ist und die Frage nach dem Zeitpunkt zum Kaufen aufwirft. Yahoo Finance meldet am fünften Dezember 2026: Intel verlor in drei Monaten neununddreissig Prozent, während der Umsatz mit Rechenzentren gerade um achtundsiebzig Prozent gestiegen ist. Ob diese Meldungen Intel stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Intel.",
-"audio": {
-"file": "sendung/2026-12-07-t_07.mp3",
-"hash": "811ca60a1acd2c08",
-"dur": 56.6
-}
-},
-{
-"name": "Bloom Energy",
-"sym": "BE",
-"say": "Zur Aktie Bloom Energy. The Globe and Mail meldet am sechsten Dezember: Bloom Energy macht die Kraft. Vertiv schützt es. Welcher Teil des AI Data Center Power Stack hat mehr zu gewinnen?. Yahoo Finance meldet am fünften Dezember: Bloom Energy (BE) wird wegen Offenlegungen in der Lieferkette von Scandium untersucht. Yahoo Finance meldet am fünften Dezember: Der potenzielle fünfzehn-Milliarden-Dollar-Deal von Bloom Energy stellt eine noch grössere Chance dar. Ob diese Meldungen Bloom Energy stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Bloom Energy.",
-"audio": {
-"file": "sendung/2026-12-07-t_08.mp3",
-"hash": "69f8849be5d5ba9c",
-"dur": 46.0
-}
-},
-{
-"name": "Berkshire Hathaway",
-"sym": "BRK-B",
-"say": "Zur Aktie Berkshire Hathaway. The Globe and Mail meldet am sechsten Dezember: Warren Buffett starb im Alter von sechsundneunzig Jahren. Hier sind fünf der besten Investitionen des Orakels von Omaha bei Berkshire Hathaway. MarketWatch meldet am fünften Dezember: Hier ist, was Berkshire Hathaway nach dem Tod von Warren Buffett, dem legendären Investor und MarketWatch-Fan, bevorsteht. Finanzen.net meldet am sechsten Dezember: Berkshire Hathaway: Warren Buffett ist tot – warum die Aktie ohne das Orakel von Omaha ein Basisinvestment bleibt. Ob diese Meldungen Berkshire Hathaway stärken oder schwächen, lässt sich aus den Schlagzeilen allein nicht sicher sagen. Das war Berkshire Hathaway.",
-"audio": {
-"file": "sendung/2026-12-07-t_09.mp3",
-"hash": "9c9c988e450bc872",
-"dur": 53.5
-}
-},
-{
-"name": "Quartalszahlen diese Woche",
-"say": "Quartalszahlen diese Woche. Diese Firmen aus deiner Liste melden ihre Quartalszahlen. Zur Aktie Broadcom: Zahlen Mittwoch, am neunten Dezember. Die Analysten erwarten im Schnitt einen Gewinn je Aktie von drei Dollar und dreiundachtzig Cent. Beim Umsatz erwarten sie rund vierunddreissig Komma neun Milliarden Dollar.",
-"audio": {
-"file": "sendung/2026-12-07-t_10.mp3",
-"hash": "e0c5b66ebec43476",
-"dur": 24.6
-}
-},
-{
-"name": "Begriff: Prognose",
-"say": "Zum Lernen, der Begriff des Tages: Prognose. Viele Firmen geben bei den Quartalszahlen eine Prognose, auf Englisch Guidance, für die nächsten Monate. Oft bewegt die Prognose den Kurs stärker als die Zahlen selbst, weil die Börse in die Zukunft schaut.",
-"audio": {
-"file": "sendung/2026-12-07-t_11.mp3",
-"hash": "ad88ebbb2f3e5ce3",
-"dur": 18.5
-}
-},
-{
-"name": "Schluss",
-"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
-"audio": {
-"file": "sendung/2026-12-07-t_12.mp3",
-"hash": "cc4bc23e3e69d9dd",
-"dur": 11.5
-}
 }
 ],
-"dur": 573.2,
-"full": {
-"file": "sendung/2026-12-07-t_full.mp3",
-"dur": 573.1,
-"marks": [
-[
-0,
-0.0
-],
-[
-1,
-29.6
-],
-[
-2,
-85.7
-],
-[
-3,
-144.3
-],
-[
-4,
-191.2
-],
-[
-5,
-248.9
-],
-[
-6,
-307.6
-],
-[
-7,
-362.5
-],
-[
-8,
-419.1
-],
-[
-9,
-465.1
-],
-[
-10,
-518.6
-],
-[
-11,
-543.2
-],
-[
-12,
-561.7
-]
-]
-}
-}
-],
-"generated_at": "2026-12-23T11:44:20Z",
+"generated_at": "2026-12-24T11:50:00Z",
 "voice": "de-CH-LeniNeural",
 "source": "Yahoo Finance, SEC EDGAR, Schlagzeilen (Google News u.a.); Text: Gemini Gratis-Kontingent oder Vorlage",
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@d8919224bf923730673299ff7cf26f6feae770d7/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@3165fcf6b1cfc97f79acd19cbe2da013447b6da0/data/audio/"
 }
