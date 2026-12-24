@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:18:31Z",
+ "generated_at": "2026-12-24T00:49:16Z",
  "kanaele": [
   {
    "art": "podcast",
@@ -282,7 +282,7 @@
      "first_seen": "2026-12-07T15:53:29Z"
     }
    ],
-   "checked_at": "2026-12-23T19:18:27Z"
+   "checked_at": "2026-12-24T00:49:11Z"
   },
   {
    "art": "youtube",
@@ -296,6 +296,15 @@
    "eingabe": "https://www.youtube.com/@RealEismanPlaybook",
    "added_at": "2026-12-07T16:00:34Z",
    "folgen": [
+    {
+     "id": "a58cad56b9",
+     "titel": "The 7 Key Lessons Investors Must Understand for 2027",
+     "datum": "2026-12-23T22:00:20Z",
+     "link": "https://www.youtube.com/watch?v=XwupghZ8G2E",
+     "sum_link": "https://www.youtube.com/watch?v=XwupghZ8G2E",
+     "dauer_s": 0,
+     "first_seen": "2026-12-24T00:49:15Z"
+    },
     {
      "id": "a6cdc510f6",
      "titel": "What's Really Happening Inside Companies Adopting AI | The Real Eisman Playbook Ep 89",
@@ -421,18 +430,9 @@
      "sum_link": "https://www.youtube.com/watch?v=-X5VHEMgICI",
      "dauer_s": 1626,
      "first_seen": "2026-12-13T00:34:00Z"
-    },
-    {
-     "id": "9eae281609",
-     "titel": "My Brutally Honest Thoughts About the AI Bubble.",
-     "datum": "2026-11-09T17:00:05Z",
-     "link": "https://www.youtube.com/watch?v=w1dRDj1QRks",
-     "sum_link": "https://www.youtube.com/watch?v=w1dRDj1QRks",
-     "dauer_s": 2415,
-     "first_seen": "2026-12-13T00:34:00Z"
     }
    ],
-   "checked_at": "2026-12-23T19:18:30Z"
+   "checked_at": "2026-12-24T00:49:15Z"
   }
  ]
 }
