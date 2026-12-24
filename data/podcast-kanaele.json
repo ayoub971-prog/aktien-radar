@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:49:16Z",
+ "generated_at": "2026-12-24T11:56:48Z",
  "kanaele": [
   {
    "art": "podcast",
@@ -11,6 +11,15 @@
    "eingabe": "https://podcasts.apple.com/ch/podcast/we-study-billionaires/id928933489",
    "added_at": "2026-12-07T15:53:29Z",
    "folgen": [
+    {
+     "id": "b5b101dde7",
+     "titel": "TIP871: Berkshire Hathaway (BRK.B): Built to Outlive Its Founder w/ Kyle Grieve & Shawn O’Malley",
+     "datum": "2026-12-24T01:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC2322221810.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC2322221810.mp3",
+     "dauer_s": 4441,
+     "first_seen": "2026-12-24T11:56:44Z"
+    },
     {
      "id": "129e9db4ae",
      "titel": "TIP870: Trane Technologies (TT): An Elite Industrial Flying Under the Radar w/ Kyle Grieve & Shawn O’Malley",
@@ -271,18 +280,9 @@
      "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6933946523.mp3",
      "dauer_s": 4508,
      "first_seen": "2026-12-07T15:53:29Z"
-    },
-    {
-     "id": "765d8d1c49",
-     "titel": "TIP845: Copart Stock (CPRT): Is Copart Now a Buy? w/ Daniel Mahncke & Shawn O'Malley",
-     "datum": "2026-09-10T00:00:00Z",
-     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4029790556.mp3",
-     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4029790556.mp3",
-     "dauer_s": 4153,
-     "first_seen": "2026-12-07T15:53:29Z"
     }
    ],
-   "checked_at": "2026-12-24T00:49:11Z"
+   "checked_at": "2026-12-24T11:56:44Z"
   },
   {
    "art": "youtube",
@@ -432,7 +432,7 @@
      "first_seen": "2026-12-13T00:34:00Z"
     }
    ],
-   "checked_at": "2026-12-24T00:49:15Z"
+   "checked_at": "2026-12-24T11:56:47Z"
   }
  ]
 }
