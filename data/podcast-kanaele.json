@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T00:03:36Z",
+ "generated_at": "2026-12-27T06:35:04Z",
  "kanaele": [
   {
    "art": "podcast",
@@ -11,6 +11,15 @@
    "eingabe": "https://podcasts.apple.com/ch/podcast/we-study-billionaires/id928933489",
    "added_at": "2026-12-07T15:53:29Z",
    "folgen": [
+    {
+     "id": "cba88f085d",
+     "titel": "TIP872: Zoetis (ZTS): The World's Biggest Pet Drugmaker At 13 Times Earnings: Broken Moat Or Bargain? w/ Daniel Mahncke & Shawn O'Malley",
+     "datum": "2026-12-27T01:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6399746819.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6399746819.mp3",
+     "dauer_s": 4748,
+     "first_seen": "2026-12-27T06:35:01Z"
+    },
     {
      "id": "b5b101dde7",
      "titel": "TIP871: Berkshire Hathaway (BRK.B): Built to Outlive Its Founder w/ Kyle Grieve & Shawn O’Malley",
@@ -271,18 +280,9 @@
      "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5795979126.mp3",
      "dauer_s": 4768,
      "first_seen": "2026-12-07T15:53:29Z"
-    },
-    {
-     "id": "39fc6fdf96",
-     "titel": "TIP846: Stock Picker: How to Live Off Your Portfolio w/ Ian Cassel",
-     "datum": "2026-09-13T00:00:00Z",
-     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6933946523.mp3",
-     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC6933946523.mp3",
-     "dauer_s": 4508,
-     "first_seen": "2026-12-07T15:53:29Z"
     }
    ],
-   "checked_at": "2026-12-27T00:03:31Z"
+   "checked_at": "2026-12-27T06:35:01Z"
   },
   {
    "art": "youtube",
@@ -432,7 +432,8 @@
      "first_seen": "2026-12-13T00:34:00Z"
     }
    ],
-   "checked_at": "2026-12-27T00:03:35Z"
+   "checked_at": "2026-12-27T00:03:35Z",
+   "fehler": "Neue Folgen konnten zuletzt nicht geladen werden (503)."
   }
  ]
 }
