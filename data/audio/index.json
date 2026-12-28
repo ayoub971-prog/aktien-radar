@@ -518,7 +518,7 @@
  "status": "quota: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, h",
  "checked_at": "2026-12-28T06:48:06Z",
  "quota_until": 1798443949.6087787,
- "base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@def092957d08eca623eb36b8fcbcd6d683ac13c7/data/audio/",
+ "base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@04b0463537d7cfc5f5c09766d11f3a14523ebd58/data/audio/",
  "extra": {
   "intro": {
    "file": "_intro.mp3",
