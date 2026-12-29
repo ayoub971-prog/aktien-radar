@@ -181,15 +181,16 @@
   },
   "AMAT": {
    "file": "AMAT.mp3",
-   "hash": "3100c46c4e7a7a8e",
-   "th": "2a3749eca7b79eb3",
-   "id": "95b589b6a2",
-   "voice": "de-CH-LeniNeural",
-   "engine": "edge",
+   "hash": "462267f1b7d75d07",
+   "th": "34882a2fdf474b45",
+   "engine": "gemini",
+   "id": "c7df616714",
+   "voice": "Kore",
+   "model": "gemini-2.5-flash-preview-tts",
    "br": 24,
-   "text": "Applied Materials: Die Aktie geriet zuletzt im Vergleich zur Konkurrenz unter Druck, was laut TradingView vor allem an drohenden US-Restriktionen und neuen Exportkontrollen für China liegt, die bestehende Aufträge gefährden könnten. Zusätzliche Sorgen bereiten laut Yahoo Finance Befürchtungen über eine Verdauungsphase bei den KI-Ausgaben, welche die Hersteller von Chip-Herstellungsgeräten belasten. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden, abgesehen von den erwähnten politischen Exportbeschränkungen. Zu den Analysten-Bewertungen: Die B. Riley Securities bestätigte das Rating Kaufen und senkte das Kursziel auf vierhundertfünfundsiebzig Dollar. Die Morgan Stanley bestätigte das Rating Marktgewichten und passte das Kursziel auf fünfhundertachtunddreissig Dollar an. Needham bestätigte Kaufen mit einem Kursziel von fünfhundertachtzig Dollar. Die Evercore ISI Group bestätigte Besser als Markt bei einem Kursziel von fünfhundertneunzig Dollar, während RBC Capital das Kursziel bei sechshundert Dollar mit der Einstufung Besser als Markt bestätigte. Eine frühere Einschätzung der Morgan Stanley nannte ein Kursziel von fünfhundertdreiundsechzig Dollar. Im Konsens ergibt sich laut Yahoo Finance ein durchschnittliches Kursziel von rund fünfhundertvierzig Dollar. Zurück zu Applied Materials: Die Firma sieht sich aktuell mit abwertenden Faktoren wie den China-Restriktionen und Sorgen um die Nachhaltigkeit der KI-Investitionen konfrontiert. Wichtige Kennzahlen umfassen das genannte durchschnittliche Kursziel von fünfhundertvierzig Dollar sowie eine Spanne der Analystenziele zwischen dreihundertsiebzig und achthundert Dollar. Bei den Insider-Transaktionen gab es Verkäufe: Adam Sanders als Corp. Controller und CAO verkaufte Aktien im Wert von rund dreihundertfünfundneunzig null Dollar, und Verwaltungsrat Judy Bruner veräusserte Aktien im Wert von rund vierhundertfünfundsechzig null Dollar. Solche Insider-Verkäufe können verschiedene persönliche Gründe haben und sagen oft weniger aus als Käufe.",
-   "dur": 140.8,
-   "at": "2026-12-27T02:46:41Z"
+   "text": "Applied Materials: Berichten zufolge erlebt das Unternehmen das schlechteste Quartal seit dem Jahr 2001. Laut Stock Traders Daily durchbrach die Aktie die wichtige Unterstützung von dreihundertsechsundzwanzig Dollar. Demgegenüber meldet MarketWatch, dass die Aktie an einem starken Handelstag ihre Konkurrenz übertreffen konnte, und Yahoo Finance sieht das Unternehmen für ein weiteres Wachstum bis ins Jahr 2027 gerüstet. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Bei den Analystenbewertungen zeigt sich ein überwiegend positives Bild. Von insgesamt vierundvierzig bewertenden Analysten raten dreiunddreissig zum Kauf, vier stufen die Aktie als stark kaufen ein und sieben empfehlen das Halten. Es gibt derzeit keine Verkaufsempfehlungen. Das durchschnittliche Kursziel der Analysten liegt bei rund fünfhundertvierzig Dollar, wobei das höchste Ziel bei achthundert Dollar und das tiefste bei dreihundertsiebzig Dollar angesiedelt ist. Das implizierte Aufwärtspotenzial beträgt rund einundachtzig Komma neun Prozent. Das Analysehaus Needham bleibt bei einer Kaufempfehlung, senkte jedoch das Kursziel von siebenhundertvierzig Dollar auf vierhundertsiebzig Dollar. Zurück zu Applied Materials: Die Aktie zeigt gemischte operative und markttechnische Signale. Während die Aktie laut Stock Traders Daily unter wichtige Unterstützungsmarken gefallen ist und Barchart.com berichtet, dass künstliche Intelligenz sowie neue Regulierungen den Halbleitersektor bremsen, verweist boerse.de auf eine Heraufstufung im BOTSI-Advisor. TradingView meldet zudem eine Geschäftsausrichtung im Bereich der Chip-Ausrüstung im Umfang von rund elf Komma eins Milliarden Dollar. Zu den wichtigen Kennzahlen gehört das durchschnittliche Kursziel von fünfhundertvierzig Dollar, welches das optimistische Mittel der Expertenmeinungen darstellt. Das prognostizierte Aufwärtspotenzial von rund einundachtzig Komma neun Prozent verdeutlicht den Abstand zum aktuellen Kursniveau von zweihundertsechsundneunzig Dollar. Bei den Insideraktivitäten zeigen offizielle Pflichtmeldungen Verkäufe von Führungskräften: So veräusserte Adam Sanders als leitender Buchhalter Aktien im Wert von rund dreihundertvierundneunzig achthundertsieben Dollar, und Verwaltungsrätin Judy Bruner verkaufte Aktien im Wert von rund vierhundertfünfundsechzig null Dollar. Zudem verschenkte der Chief Technology Officer fünfzehn Aktien. Solche Insiderverkäufe sind oft weniger aussagekräftig als Käufe, da sie häufig durch steuerliche Verpflichtungen oder persönliche Finanzplanungen begründet sind. Aussagen von Chefs oder dem Management liegen in den aktuellen Meldungen nicht vor. Widersprüche zwischen den verschiedenen Finanzportalen und Nachrichtenquellen bezüglich der generellen Marktlage bestehen vor allem zwischen den historischen Verlustphasen im Quartal und den optimistischen Analystenprognosen für die kommenden Jahre. Keine Anlageberatung.",
+   "dur": 160.3,
+   "at": "2026-12-29T21:00:16Z"
   },
   "ARM": {
    "file": "ARM.mp3",
@@ -351,15 +352,16 @@
   },
   "UBSG.SW": {
    "file": "UBSG.SW.mp3",
-   "hash": "5f08dfc3280fb566",
-   "th": "427691121676e6da",
-   "id": "f8362a134b",
-   "voice": "de-CH-LeniNeural",
-   "engine": "edge",
+   "hash": "e7aa9721b50186a4",
+   "th": "b37a77df08689931",
+   "engine": "gemini",
+   "id": "6913ffdbb4",
+   "voice": "Kore",
+   "model": "gemini-2.5-flash-preview-tts",
    "br": 24,
-   "text": "UBS Group: Die vorliegenden Meldungen zeigen verschiedene Entwicklungen rund um die Grossbank. Die UBS Group kündigte die vorzeitige Rückzahlung von vorrangigen unbesicherten Anleihen an, darunter Schuldverschreibungen im Wert von rund eins Komma vier Milliarden Dollar, was zu grünen Vorzeichen im Handel der Aktie führte. Zudem erhöhte die Bank ihren Anteil an Indra auf vier Komma fünf Prozent, was einem Wert von rund sechshundertacht Komma sechs Millionen Dollar entspricht. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Laut Yahoo Finance liegt das durchschnittliche Kursziel von siebzehn Analysten bei zweiundfünfzig Komma fünf sieben Dollar, wobei das höchste Ziel bei neunundsechzig Komma drei fünf Dollar und das niedrigste bei fünfundvierzig Komma vier sieben Dollar liegt; das Aufwärtspotenzial wird mit neunzehn Komma drei Prozent angegeben. Die Aktie notiert aktuell bei vierundvierzig Komma null sechs Dollar. Wichtige Kennzahlen umfassen zudem den aktuellen Kurs und das durchschnittliche Kursziel von zweiundfünfzig Komma fünf sieben Dollar. Es wurden in den aktuellen Daten keine Insider-Käufe oder -Verkäufe verzeichnet. Keine Anlageberatung.",
-   "dur": 82.5,
-   "at": "2026-12-29T04:47:31Z"
+   "text": "Zu den aktuellen Entwicklungen bei der Schweizer Grossbank berichtet Marketscreener, dass der Konzern plant, vorrangige unbesicherte Anleihen im Wert von rund eins Komma vier Milliarden Dollar vorzeitig zurückzuzahlen. Zudem meldet finanzen.ch positive Kursbewegungen der Aktie an den Börsen. Laut Demócrata hat die Bank ihre Beteiligung an Indra auf rund vier Komma fünf Prozent erhöht, was einem Wert von rund sechshundertacht Millionen Dollar entspricht. In den vorliegenden Meldungen wurden keine Risiken oder rechtlichen Probleme gefunden. Laut Yahoo Finance liegt das durchschnittliche Kursziel von siebzehn Analysten bei rund zweiundfünfzig Komma vier sieben Dollar, mit einem Konsens aus vier Käufen, acht Halteempfehlungen und drei Verkäufen. Das Aufwärtspotenzial beträgt rund achtzehn Komma sechs Prozent. In den Berichten wurden keine Insiderkäufe oder -verkäufe über die Pflichtmeldungen der Börsenaufsicht verzeichnet. Aussagen von Chefs oder dem Management lagen in den aktuellen Meldungen ebenfalls nicht vor. Widersprüche zwischen den verschiedenen Quellen wurden nicht festgestellt.",
+   "dur": 60.8,
+   "at": "2026-12-29T21:01:05Z"
   },
   "MSFT": {
    "file": "MSFT.mp3",
@@ -471,15 +473,16 @@
   },
   "ABBN.SW": {
    "file": "ABBN.SW.mp3",
-   "hash": "97f869bb33ceebc0",
-   "th": "55ae12039f2ba039",
-   "id": "476f4306ad",
-   "voice": "de-CH-LeniNeural",
-   "engine": "edge",
+   "hash": "10afa69b0f2daffe",
+   "th": "fc46908f7acfc7dd",
+   "engine": "gemini",
+   "id": "82ae89e80e",
+   "voice": "Kore",
+   "model": "gemini-2.5-flash-preview-tts",
    "br": 24,
-   "text": "ABB LTD: Laut Finanzen.ch, einem Schweizer Finanzportal, gewinnt die ABB-Aktie am Dienstagvormittag. Finanzen.ch meldet zudem, dass sich das Papier am Montagnachmittag verteuert hat, und berichtet von einer freundlichen Tendenz am Mittag. In den vorliegenden Meldungen wurden keine Risiken gefunden. Yahoo Finance, ein Finanzportal, das Meldungen und Analystenbewertungen bündelt, verzeichnet im Analystenkonsens insgesamt sechs Kaufempfehlungen, achtzehn Halteempfehlungen, zwei Verkaufsempfehlungen, zwei starke Kaufempfehlungen sowie zwei starke Verkaufsempfehlungen bei insgesamt siebenundzwanzig Analysten. Das durchschnittliche Kursziel liegt bei vierundneunzig Komma drei acht Dollar, während das hohe Kursziel einhundertsiebzehn Dollar und das tiefe Kursziel achtundsechzig Komma zwei vier Dollar betragen. Der BOTSI-Advisor von boerse.de meldet eine Abstufung der Aktie von Rang dreihundertdrei. Was die Firma gerade macht, zeigt sich in den Berichten von Yahoo Finance zu den Bullen der Aktie sowie bei scanx.trade, wo für ABB India im dritten Quartal des Geschäftsjahres 2027 ein Auftragssprung von sechsundfünfzig Prozent auf den Rekordwert von rund einundfünfzig Dollar gemeldet wird. Als wichtige Kennzahlen sind das durchschnittliche Kursziel von vierundneunzig Komma drei acht Dollar und das starke Auftragswachstum von sechsundfünfzig Prozent zu nennen. In den vorliegenden Daten wurden keine Insider-Käufe oder Insider-Verkäufe verzeichnet. Aussagen von Chefs oder dem Management liegen in den aktuellen Meldungen nicht vor. Widersprüche zwischen den verschiedenen Quellen wurden nicht festgestellt.",
-   "dur": 114.1,
-   "at": "2026-12-29T13:36:12Z"
+   "text": "Ein kurzer Ueberblick zu ABB zeigt, dass laut Finanzen.ch, einem Schweizer Finanzportal, die Aktie an mehreren Tagen im Dezember gestärkt und freundlich auftrat. Ausserdem berichtet Traders Union, ein Trading-Ratgeberportal, dass die Aktie Widerstände testet, während Käufer Unterstützung bieten. Zu den Risiken: Laut boerse.de, einem deutschen Börsenportal, wurde ABB im BOTSI-Advisor von Rang dreihundertdrei abgestuft. Zu den Analystenbewertungen: Laut Yahoo Finance, einem Finanzportal, das Meldungen und Analystenbewertungen bündelt, lautet der Konsens von insgesamt siebenundzwanzig Analysten auf sechs Käufe, achtzehn Mal Halten, zwei Verkäufe sowie jeweils zwei starke Käufe und starke Verkäufe. Das durchschnittliche Kursziel liegt bei vierundneunzig Komma vier Dollar, wobei das höchste Kursziel bei einhundertsiebzehn Dollar und das tiefste bei achtundsechzig Komma zwei sechs Dollar liegt. Was die Firma gerade macht, zeigt sich darin, dass laut Finanzen.ch Gewinne verzeichnet wurden und laut scanx.trade bei ABB India die Auftragseingänge im dritten Quartal des Geschäftsjahres 2027 um sechsundfünfzig Prozent gestiegen sind. Als wichtige Kennzahlen sind das durchschnittliche Kursziel von vierundneunzig Komma vier Dollar sowie der Zuwachs der Auftragseingänge um sechsundfünfzig Prozent zu nennen, welche die künftige Erwartung und das Geschäftswachstum widerspiegeln.",
+   "dur": 86.6,
+   "at": "2026-12-29T21:01:55Z"
   },
   "STX": {
    "file": "STX.mp3",
@@ -507,21 +510,21 @@
   },
   "DRO.AX": {
    "file": "DRO.AX.mp3",
-   "hash": "377d2984675471dc",
-   "th": "e52a08bc36123b5a",
-   "id": "bac00f99a4",
+   "hash": "b0e552a024313013",
+   "th": "fb1cf5d04f780b02",
+   "id": "932d9d2d7b",
    "voice": "de-CH-LeniNeural",
    "engine": "edge",
    "br": 24,
-   "text": "DroneShield Limited steht heute im Fokus, nachdem es laut Traders Union aktuelle Kursveraenderungen gibt. JournalArta berichtet zudem, dass die Aktie nach einer fuenftaegigen Rallye einen Kursrueckgang von zwei Komma zwei Prozent verzeichnet hat. Laut Yahoo Finance raten zwei Analysten zum Kaufen und zwei Analysten zum Halten, bei einem durchschnittlichen Kursziel von eins Komma zwei sechs Dollar, was den von Analysten erwarteten Durchschnittspreis der Aktie zeigt. Das hoechste Kursziel liegt bei eins Komma sechs neun Dollar und das tiefste bei null Komma acht eins Dollar.",
-   "dur": 40.1,
-   "at": "2026-12-28T23:53:41Z"
+   "text": "DroneShield steht derzeit im Zentrum von Anlegeranalysen und Kursvorhersagen. Laut wallstreetONLINE, einem Finanzportal, steht die Aktie im Fokus von Anlegerfragen, während Traders Union, ein Trading-Ratgeberportal, über Kursvorhersagen berichtet. Zu den Analystenbewertungen teilt Yahoo Finance mit, dass vier Experten den Durchschnittskurs bei eins Komma zwei sechs Dollar sehen, wobei die Spanne von einem Tiefstwert von null Komma acht eins Dollar bis zu einem Höchstwert von eins Komma sechs neun Dollar reicht. Bei den wichtigen Kennzahlen sticht das durchschnittliche Kursziel von eins Komma zwei sechs Dollar hervor, welches den von Experten erwarteten mittleren Wert darstellt, sowie das höchste Kursziel von eins Komma sechs neun Dollar und das tiefste Kursziel von null Komma acht eins Dollar.",
+   "dur": 54.9,
+   "at": "2026-12-29T21:02:07Z"
   }
  },
  "status": "ok",
- "checked_at": "2026-12-29T13:36:12Z",
+ "checked_at": "2026-12-29T21:02:07Z",
  "quota_until": 1798443949.6087787,
- "base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@81fee66f3a2a8ba8fe13c38ae6a5c5472ae05431/data/audio/",
+ "base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@9ae042af125946ad190e8230f7012c980762f64a/data/audio/",
  "extra": {
   "intro": {
    "file": "_intro.mp3",
