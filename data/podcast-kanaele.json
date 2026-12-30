@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T07:17:35Z",
+ "generated_at": "2026-12-30T16:30:59Z",
  "kanaele": [
   {
    "art": "podcast",
@@ -282,7 +282,7 @@
      "first_seen": "2026-12-07T15:53:29Z"
     }
    ],
-   "checked_at": "2026-12-30T07:17:33Z"
+   "checked_at": "2026-12-30T16:30:54Z"
   },
   {
    "art": "youtube",
@@ -432,8 +432,7 @@
      "first_seen": "2026-12-13T00:34:00Z"
     }
    ],
-   "checked_at": "2026-12-29T22:25:13Z",
-   "fehler": "Neue Folgen konnten zuletzt nicht geladen werden (503)."
+   "checked_at": "2026-12-30T16:30:58Z"
   }
  ]
 }
