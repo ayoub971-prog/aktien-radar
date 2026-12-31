@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:29:19Z",
+ "generated_at": "2026-12-31T07:22:24Z",
  "kanaele": [
   {
    "art": "podcast",
@@ -11,6 +11,15 @@
    "eingabe": "https://podcasts.apple.com/ch/podcast/we-study-billionaires/id928933489",
    "added_at": "2026-12-07T15:53:29Z",
    "folgen": [
+    {
+     "id": "efacd87e7a",
+     "titel": "TIP873: Axon Enterprise (AXON): 50% Drawdown on a Monopoly! w/ Daniel Mahncke & Shawn O’Malley",
+     "datum": "2026-12-31T01:00:00Z",
+     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8748269319.mp3",
+     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC8748269319.mp3",
+     "dauer_s": 4884,
+     "first_seen": "2026-12-31T07:22:22Z"
+    },
     {
      "id": "cba88f085d",
      "titel": "TIP872: Zoetis (ZTS): The World's Biggest Pet Drugmaker At 13 Times Earnings: Broken Moat Or Bargain? w/ Daniel Mahncke & Shawn O'Malley",
@@ -271,18 +280,9 @@
      "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC4291199861.mp3",
      "dauer_s": 6492,
      "first_seen": "2026-12-07T15:53:29Z"
-    },
-    {
-     "id": "46a96e0e8c",
-     "titel": "TIP847: Alphabet (GOOGL): The Megacap That Still Might Be Underrated w/ Kyle Grieve & Shawn O’Malley",
-     "datum": "2026-09-17T00:00:00Z",
-     "link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5795979126.mp3",
-     "sum_link": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/PPLLC5795979126.mp3",
-     "dauer_s": 4768,
-     "first_seen": "2026-12-07T15:53:29Z"
     }
    ],
-   "checked_at": "2026-12-30T22:29:14Z"
+   "checked_at": "2026-12-31T07:22:22Z"
   },
   {
    "art": "youtube",
@@ -432,7 +432,8 @@
      "first_seen": "2026-12-13T00:34:00Z"
     }
    ],
-   "checked_at": "2026-12-30T22:29:18Z"
+   "checked_at": "2026-12-30T22:29:18Z",
+   "fehler": "Neue Folgen konnten zuletzt nicht geladen werden (503)."
   }
  ]
 }
