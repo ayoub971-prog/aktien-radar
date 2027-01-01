@@ -1,6 +1,200 @@
 {
 "episodes": [
 {
+"id": "2027-01-01-t",
+"kind": "tag",
+"date": "2027-01-01",
+"title": "Morgen-Sendung, Freitag, ersten Januar",
+"generated_at": "2027-01-01T13:03:24Z",
+"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
+"chapters": [
+{
+"name": "Begrüssung",
+"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Freitag, ersten Januar. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
+"audio": {
+"file": "sendung/2027-01-01-t_00.mp3",
+"hash": "87dfa0a11e926b14",
+"dur": 29.4
+}
+},
+{
+"name": "Markt kurz",
+"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei minus null Komma neun Prozent gegenüber dem Vortag. In deiner Liste am stärksten: BYD mit plus eins Komma eins Prozent, ServiceNow mit plus null Komma acht Prozent, BKW mit plus null Komma vier Prozent. Am schwächsten: GE Aerospace mit minus drei Prozent, Samsung Electronics mit minus zwei Komma acht Prozent. Zum Thema Zinsen meldet Cash: Quantencomputer, Fed-Zinsen und Bärenmarkt: So stehen die Chancen für Bitcoin im Jahr 2027. Zum Thema KI-Chips meldet The Globe and Mail: Ich wähle die besten Aktien in jedem Sektor für 2027 aus. Hier ist meine Top-Technologieaktie.",
+"audio": {
+"file": "sendung/2027-01-01-t_01.mp3",
+"hash": "3d5e49bfdf57d272",
+"dur": 58.3
+}
+},
+{
+"name": "Nvidia",
+"sym": "NVDA",
+"say": "Zur Aktie Nvidia. Nvidia hat in diesem Jahr laut Berichten fast sechsundzwanzig Prozent verloren. Alphabet könnte im nächsten Jahr so viele KI-Chips herstellen wie Nvidia. Ausserdem willigt Broadcom Berichten zufolge ein, Oracle Geld für OpenAI-Chips zu leihen, womit Nvidia zurückschlägt. Nvidia hat dieses Jahr einen Verlust erlitten. Die kommenden Wochen bleiben spannend für Nvidia. Meine Einordnung aus diesen Meldungen: Sie könnten Nvidia eher schwächen. Das war Nvidia.",
+"audio": {
+"file": "sendung/2027-01-01-t_02.mp3",
+"hash": "6917ac6e9cd3127e",
+"dur": 36.4
+}
+},
+{
+"name": "Microsoft",
+"sym": "MSFT",
+"say": "Zur Aktie Microsoft. Ein Fonds hat Microsoft aufgrund von Bedenken hinsichtlich der aggressiven Rechenzentrums-Investitionsbuchhaltung liquidiert. Microsoft wird am Markt auch als Burganlage bezeichnet. Microsoft gilt für manche Beobachter trotz hoher Bewertung als Anker im Depot. Microsoft bleibt ein viel diskutierter Software-Gigant. Microsoft zeigt sich in den Meldungen mit gemischten Vorzeichen. Ob das Microsoft stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Microsoft.",
+"audio": {
+"file": "sendung/2027-01-01-t_03.mp3",
+"hash": "811d8a5aa12c0899",
+"dur": 40.6
+}
+},
+{
+"name": "Micron",
+"sym": "MU",
+"say": "Zur Aktie Micron. Nvidias RTX fünftausendsiebzig wurde auf den Markt gebracht und der Speicher geht zuerst an AI-Server. Micron hat dabei seine Kunden ausgewählt. Die nächste Wachstumschance von Micron hat möglicherweise nichts mit Rechenzentren zu tun. Ex-Botschafter Nicholas Burns betont, dass China Speicherchips aus den USA braucht, wodurch Micron jetzt ein Verhandlungschip ist. Micron profitiert von der starken Nachfrage nach KI-Servern. Meine Einordnung aus diesen Meldungen: Sie könnten Micron eher stärken. Das war Micron.",
+"audio": {
+"file": "sendung/2027-01-01-t_04.mp3",
+"hash": "2d42bdf48c30f8ca",
+"dur": 42.4
+}
+},
+{
+"name": "Amazon",
+"sym": "AMZN",
+"say": "Zur Aktie Amazon. Amazon startet Versuche mit Lieferrobotern in Austin. Der AWS-Auftrag von Amazon hat im Jahr 2026 etwa fünfhundertachtundsiebzig Milliarden Dollar erreicht. Das Vertrauen in den ROI des Rechenzentrums gleicht bei Amazon Investitionsbedenken aus. Amazon verzeichnete im Jahr 2026 Kursgewinne von etwa neunzehn Prozent. Amazon treibt damit sowohl neue Roboter-Tests als auch das Cloud-Geschäft voran. Meine Einordnung aus diesen Meldungen: Sie könnten Amazon eher stärken. Das war Amazon.",
+"audio": {
+"file": "sendung/2027-01-01-t_05.mp3",
+"hash": "e498d5c05d9bd27e",
+"dur": 44.2
+}
+},
+{
+"name": "Palantir",
+"sym": "PLTR",
+"say": "Zur Aktie Palantir. Die Aktie von Palantir hat ein Rekordhoch erreicht, da ihr grösster Pentagon-Vertrag stark ansteigt. Auch der Maven-Vertrag von Palantir wächst weiter. Investoren sehen zudem neue Einnahmequellen von Forge bei Palantir. Palantir profitiert massiv von diesen Behörden- und Verteidigungsaufträgen. Palantir zeigt sich durch diese Meldungen in einer sehr starken Verfassung. Meine Einordnung aus diesen Meldungen: Sie könnten Palantir eher stärken. Das war Palantir.",
+"audio": {
+"file": "sendung/2027-01-01-t_06.mp3",
+"hash": "85c8167589892954",
+"dur": 38.6
+}
+},
+{
+"name": "Intel",
+"sym": "INTC",
+"say": "Zur Aktie Intel. Intel hat einen neuen Chief Accounting Officer ernannt, welcher Boni und Aktienzuteilungen in Höhe von sechs Millionen Dollar erhält. Intel verzeichnet damit einen wichtigen Wechsel im Management. Ausserdem gibt es laut Berichten kurzfristige Herausforderungen für Intel. Intel kämpft mit diesen internen Anpassungen. Intel zeigt ansonsten wenige konkrete Produkt- oder Auftragsmeldungen. Ob das Intel stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Intel.",
+"audio": {
+"file": "sendung/2027-01-01-t_07.mp3",
+"hash": "02721645aa54475c",
+"dur": 39.4
+}
+},
+{
+"name": "BYD",
+"sym": "1211.HK",
+"say": "Zur Aktie BYD. BYD hat einen fuenfjaehrigen Vertrag verlaengert und die Ueberseeverkäufe von BYD übersteigen erstmals eins Komma acht Millionen. BYD schafft es allerdings nicht, Ende 2026 eine lokale Produktion in Pakistan zu starten. Das war BYD.",
+"audio": {
+"file": "sendung/2027-01-01-t_08.mp3",
+"hash": "b48e8eeff35de096",
+"dur": 24.6
+}
+},
+{
+"name": "Broadcom",
+"sym": "AVGO",
+"say": "Zur Aktie Broadcom. Broadcom hat einen gemeldeten Oracle-Deal im Wert von fünfzehn Komma sieben Milliarden Dollar abgeschlossen und leiht Oracle Geld für OpenAI-Chips. Kunden von Broadcom müssen jedoch bis zu zwei Jahre auf KI-Chips warten. Das war Broadcom.",
+"audio": {
+"file": "sendung/2027-01-01-t_09.mp3",
+"hash": "3cbd9dbcaa1064d0",
+"dur": 20.4
+}
+},
+{
+"name": "Quartalszahlen diese Woche",
+"say": "Quartalszahlen diese Woche. In diesem Zeitraum sind fur deine Aktien keine Quartalszahlen angekuendigt, soweit die Daten das zeigen.",
+"audio": {
+"file": "sendung/2027-01-01-t_10.mp3",
+"hash": "d15ef5c9e34f65a4",
+"dur": 10.3
+}
+},
+{
+"name": "Begriff: Gewinn je Aktie",
+"say": "Zum Lernen, der Begriff des Tages: Gewinn je Aktie. Der Gewinn je Aktie, auf Englisch E P S, ist der Gewinn der Firma geteilt durch die Zahl ihrer Aktien. Bei Quartalszahlen vergleicht man ihn mit der Erwartung der Analysten. Liegt er darüber, ist das eine positive Überraschung.",
+"audio": {
+"file": "sendung/2027-01-01-t_11.mp3",
+"hash": "98360e3703db646f",
+"dur": 20.4
+}
+},
+{
+"name": "Schluss",
+"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
+"audio": {
+"file": "sendung/2027-01-01-t_12.mp3",
+"hash": "cc4bc23e3e69d9dd",
+"dur": 11.5
+}
+}
+],
+"dur": 416.5,
+"full": {
+"file": "sendung/2027-01-01-t_full.mp3",
+"dur": 416.6,
+"marks": [
+[
+0,
+0.0
+],
+[
+1,
+29.4
+],
+[
+2,
+87.7
+],
+[
+3,
+124.1
+],
+[
+4,
+164.7
+],
+[
+5,
+207.1
+],
+[
+6,
+251.3
+],
+[
+7,
+289.9
+],
+[
+8,
+329.3
+],
+[
+9,
+353.9
+],
+[
+10,
+374.3
+],
+[
+11,
+384.6
+],
+[
+12,
+405.0
+]
+]
+}
+},
+{
 "id": "2026-12-31-t",
 "kind": "tag",
 "date": "2026-12-31",
@@ -2551,204 +2745,10 @@
 ]
 ]
 }
-},
-{
-"id": "2026-12-16-t",
-"kind": "tag",
-"date": "2026-12-16",
-"title": "Morgen-Sendung, Mittwoch, sechzehnten Dezember",
-"generated_at": "2026-12-16T15:33:34Z",
-"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
-"chapters": [
-{
-"name": "Begrüssung",
-"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Mittwoch, sechzehnten Dezember. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
-"audio": {
-"file": "sendung/2026-12-16-t_00.mp3",
-"hash": "aa32028d7d435616",
-"dur": 29.8
-}
-},
-{
-"name": "Markt kurz",
-"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei minus eins Komma drei Prozent gegenüber dem Vortag. In deiner Liste am stärksten: Arm mit plus drei Prozent, SoftBank mit plus zwei Komma acht Prozent, Samsung Electronics mit plus eins Komma drei Prozent. Am schwächsten: BioNTech mit minus vier Komma sechs Prozent, Robinhood mit minus vier Komma fünf Prozent. Zum Thema Exportkontrollen meldet Bilanz: Lutnicks Gegner ziehen vor brisanter Kongressanhörung die Daumenschrauben an. Zum Thema Schweizer Börse meldet Cash: Börsen-Ticker: Schweizer Aktienmarkt mit Verlusten – siebzehn von zwanzig SMI-Titeln geben nach – Richemont, Amrize und Sika im Angebot – Roche und ABB stark.",
-"audio": {
-"file": "sendung/2026-12-16-t_01.mp3",
-"hash": "39574b706083e342",
-"dur": 56.7
-}
-},
-{
-"name": "Nvidia",
-"sym": "NVDA",
-"say": "Zur Aktie Nvidia. Nvidia stoppt Berichten zufolge die Lieferung von KI-Chips nach China. Gleichzeitig verliert Nvidia Marktanteile an lokale Rivalen wie Huawei. Zudem steht Nvidia wegen der Übernahme von Run:ai und der Aufsicht des Boards unter Beobachtung. Nvidia sieht sich aktuell mit erheblichem Druck konfrontiert. Meine Einordnung aus diesen Meldungen: Sie könnten Nvidia eher schwächen. Das war Nvidia.",
-"audio": {
-"file": "sendung/2026-12-16-t_02.mp3",
-"hash": "9074666c11d2548b",
-"dur": 32.6
-}
-},
-{
-"name": "Microsoft",
-"sym": "MSFT",
-"say": "Zur Aktie Microsoft. Microsoft Copilot erreicht mittlerweile achtzig Millionen wöchentliche Nutzer, რაც einer Verdoppelung gegenüber dem Vorjahr entspricht. Dennoch steht Microsoft vor der Herausforderung, den Produktivitätsnutzen der hohen KI-Investitionen zu beweisen. Die Aktie von Microsoft leidet zudem unter einer tiefen Korrektur durch den zunehmenden Wettbewerb. Microsoft muss sich in diesem schwierigen Marktumfeld behaupten. Ob das Microsoft stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Microsoft.",
-"audio": {
-"file": "sendung/2026-12-16-t_03.mp3",
-"hash": "b26c49a7cb746d1e",
-"dur": 39.5
-}
-},
-{
-"name": "Amazon",
-"sym": "AMZN",
-"say": "Zur Aktie Amazon. Amazon Web Services hat einen milliardenschweren Deal mit STMicroelectronics zur Lieferung von KI-Laserchips für Rechenzentren abgeschlossen. Im Rahmen dieser Partnerschaft stellt Amazon Optionen für bis zu dreizehn Komma sechs Millionen Aktien aus. Zudem profitiert Amazon von einer möglichen fünfzig-Milliarden-Dollar-Infusion des Pentagons zur Erweiterung der Rechenkapazitäten. Amazon baut seine Infrastruktur damit massiv aus. Meine Einordnung aus diesen Meldungen: Sie könnten Amazon eher stärken. Das war Amazon.",
-"audio": {
-"file": "sendung/2026-12-16-t_04.mp3",
-"hash": "ce5223b540bfc258",
-"dur": 41.0
-}
-},
-{
-"name": "Broadcom",
-"sym": "AVGO",
-"say": "Zur Aktie Broadcom. Analysten sehen Broadcom aktuell als eine der besten Wetten im Bereich der KI-Chips. Broadcom profitiert von den enormen Ausgaben grosser Akteure wie Anthropic und OpenAI. Bernstein hat Broadcom zudem als Top-Halbleiter-Aktie eingestuft. Broadcom wird von Experten als starke Alternative zu anderen Chip-Werten gesehen. Meine Einordnung aus diesen Meldungen: Sie könnten Broadcom eher stärken. Das war Broadcom.",
-"audio": {
-"file": "sendung/2026-12-16-t_05.mp3",
-"hash": "dff2f68b69e16635",
-"dur": 35.2
-}
-},
-{
-"name": "Micron",
-"sym": "MU",
-"say": "Zur Aktie Micron. Micron zeigt eine neue Widerstandsfähigkeit trotz früherer Warnungen zum Speicherbedarf. Die Aktie von Micron konnte sich zuletzt im Vorfeld des anstehenden Gewinnberichts erholen. Dennoch gibt es kritische Stimmen, die zu einer Herabstufung des Ratings führten. Micron befindet sich in einer spannenden Phase vor der Veröffentlichung der Quartalszahlen. Ob das Micron stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Micron.",
-"audio": {
-"file": "sendung/2026-12-16-t_06.mp3",
-"hash": "ca852fd65000244b",
-"dur": 34.5
-}
-},
-{
-"name": "Meta",
-"sym": "META",
-"say": "Zur Aktie Meta. Meta hat den neuen KI-Agenten Muse in Indien eingeführt. Mit der Einführung von Muse baut Meta seine Präsenz im Bereich der künstlichen Intelligenz weiter aus. Meta setzt damit verstärkt auf neue KI-Anwendungen für Nutzer. Meta bleibt damit ein zentraler Akteur in der KI-Entwicklung. Das war Meta.",
-"audio": {
-"file": "sendung/2026-12-16-t_07.mp3",
-"hash": "629d339260979787",
-"dur": 26.7
-}
-},
-{
-"name": "JD.com",
-"sym": "013A.F",
-"say": "Zur Aktie JD.com. JD.com hat ein öffentliches Delisting-Übernahmeangebot für den deutschen Einzelhändler Ceconomy gestartet. Das Angebot von JD.com liegt bei rund vier Komma neun vier Dollar pro Aktie. Zusätzlich wurde JD.com in neue Perpetual Futures-Kontrakte bei Binance aufgenommen. Das war JD.com.",
-"audio": {
-"file": "sendung/2026-12-16-t_08.mp3",
-"hash": "806420561d297b8a",
-"dur": 28.0
-}
-},
-{
-"name": "UBS",
-"sym": "UBSG.SW",
-"say": "Zur Aktie UBS. State Street prüft Gemeinschaftsprojekte für US-Geschäfte der UBS. Eine Partnerschaft mit State Street steht im Zusammenhang mit Kapitalbeschränkungen in der Schweiz. Das war UBS.",
-"audio": {
-"file": "sendung/2026-12-16-t_09.mp3",
-"hash": "d6a485cd1bdcfab5",
-"dur": 17.0
-}
-},
-{
-"name": "Quartalszahlen diese Woche",
-"say": "Quartalszahlen diese Woche. Diese Firmen aus deiner Liste melden ihre Quartalszahlen. Zur Aktie Micron: Zahlen Donnerstag, am siebzehnten Dezember. Die Analysten erwarten im Schnitt einen Gewinn je Aktie von achtunddreissig Dollar und vierundvierzig Cent. Beim Umsatz erwarten sie rund zweiundsechzig Komma zwei Milliarden Dollar.",
-"audio": {
-"file": "sendung/2026-12-16-t_10.mp3",
-"hash": "fc945afac62ced92",
-"dur": 25.7
-}
-},
-{
-"name": "Begriff: Kursziel",
-"say": "Zum Lernen, der Begriff des Tages: Kursziel. Ein Kursziel ist der Preis, den eine Analystin oder ein Analyst einer Bank für eine Aktie in etwa zwölf Monaten erwartet. Es ist eine Meinung, keine Garantie. Spannend wird es, wenn mehrere Banken ihr Kursziel in die gleiche Richtung ändern.",
-"audio": {
-"file": "sendung/2026-12-16-t_11.mp3",
-"hash": "5deec85532a70497",
-"dur": 21.3
-}
-},
-{
-"name": "Schluss",
-"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
-"audio": {
-"file": "sendung/2026-12-16-t_12.mp3",
-"hash": "cc4bc23e3e69d9dd",
-"dur": 11.5
-}
 }
 ],
-"dur": 399.5,
-"full": {
-"file": "sendung/2026-12-16-t_full.mp3",
-"dur": 399.5,
-"marks": [
-[
-0,
-0.0
-],
-[
-1,
-29.8
-],
-[
-2,
-86.5
-],
-[
-3,
-119.1
-],
-[
-4,
-158.6
-],
-[
-5,
-199.6
-],
-[
-6,
-234.8
-],
-[
-7,
-269.3
-],
-[
-8,
-296.0
-],
-[
-9,
-324.0
-],
-[
-10,
-341.0
-],
-[
-11,
-366.7
-],
-[
-12,
-388.0
-]
-]
-}
-}
-],
-"generated_at": "2026-12-31T12:37:52Z",
+"generated_at": "2027-01-01T13:03:24Z",
 "voice": "de-CH-LeniNeural",
 "source": "Yahoo Finance, SEC EDGAR, Schlagzeilen (Google News u.a.); Text: Gemini Gratis-Kontingent oder Vorlage",
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@6d79175f4c5c1aaa11c295ccac2a162120ac94f0/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@091f1bf8144559bbc009851a4c2e786e0c331b08/data/audio/"
 }
