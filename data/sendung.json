@@ -1,6 +1,215 @@
 {
 "episodes": [
 {
+"id": "2027-01-02-w",
+"kind": "woche",
+"date": "2027-01-02",
+"title": "Wochenrückblick, Samstag, zweiten Januar",
+"generated_at": "2027-01-02T14:16:09Z",
+"writer": "Gemini (Gratis-Kontingent) 10 Firmen, Rest Vorlage",
+"chapters": [
+{
+"name": "Begrüssung",
+"say": "Willkommen zum Wochenrückblick vom Aktien-Radar, heute Samstag, zweiten Januar. Wir gehen deine Aktien einzeln durch: Kurs der Woche in Dollar, neue Bewertungen von Banken und die wichtigsten Firmen-Meldungen. Danach der Kalender der Quartalszahlen für nächste Woche und ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
+"audio": {
+"file": "sendung/2027-01-02-w_00.mp3",
+"hash": "27fe7f48a63f33c9",
+"dur": 30.1
+}
+},
+{
+"name": "Nvidia",
+"sym": "NVDA",
+"say": "Zur Aktie Nvidia. Alphabet koennte im naechsten Jahr so viele KI-Chips herstellen wie Nvidia. Jensen Huang moechte, dass Nvidia fuer den gleichen KI-Chip ueber Jahre hinweg bezahlt wird. Analysten haben ihre Umsatzprognosen fuer Nvidia fuer das Jahr 2028 bisher nicht gesenkt. Die Aktie von Nvidia hat in diesem Jahr fast sechsundzwanzig Prozent verloren. Der Kurs von Nvidia betrug einhundertvierunddreissig Dollar und fünfundachtzig Cent.",
+"audio": {
+"file": "sendung/2027-01-02-w_01.mp3",
+"hash": "9072839d8295305a",
+"dur": 34.3
+}
+},
+{
+"name": "Micron",
+"sym": "MU",
+"say": "Zur Aktie Micron. Eine Direktorin von Micron hat Aktien im Wert von fast vier Millionen Dollar verkauft. Die naechste Wachstumschance von Micron koennte ausserhalb von Rechenzentren liegen. Exportbeschraenkungen und die KI-Nachfrage beeinflussen derzeit die Wahrnehmung von Micron. Der Kurs von Micron betrug sechshundertachtzig Dollar und drei Cent.",
+"audio": {
+"file": "sendung/2027-01-02-w_02.mp3",
+"hash": "1a7f41988087c679",
+"dur": 27.6
+}
+},
+{
+"name": "Microsoft",
+"sym": "MSFT",
+"say": "Zur Aktie Microsoft. Microsoft wird als Burganlage betrachtet, die als Anker im Depot bleiben kann. Ein Fonds hat seine Anteile an Microsoft aufgrund von Bedenken hinsichtlich der Rechenzentrumsinvestitionsbuchhaltung aufgeloest. Microsoft gehoert zu den Software-Aktien, die man fuer 2027 auf die Watchlist haben sollte. Der Kurs von Microsoft betrug vierhundertsiebenundfünfzig Dollar und einunddreissig Cent.",
+"audio": {
+"file": "sendung/2027-01-02-w_03.mp3",
+"hash": "13963db3eb5ada64",
+"dur": 32.5
+}
+},
+{
+"name": "Amazon",
+"sym": "AMZN",
+"say": "Zur Aktie Amazon. Amazon startet in Austin Versuche mit Lieferrobotern. Das Vertrauen in den Ertrag der Rechenzentren gleicht bei Amazon Investitionsbedenken aus. Ein Deal von Amazon bietet dem Unternehmen einen grossen strategischen Hebel. Zudem investiert Amazon in Utah. Der Kurs von Amazon betrug zweihundertsiebzig Dollar und zwei Cent.",
+"audio": {
+"file": "sendung/2027-01-02-w_04.mp3",
+"hash": "3f489e10b21b8670",
+"dur": 27.9
+}
+},
+{
+"name": "Meta",
+"sym": "META",
+"say": "Zur Aktie Meta. Der neue KI-Agent Muse von Meta staerkt das Vertrauen der Anleger in seine KI-Strategie. Experten verweisen auf Muse als den Punkt, an dem Anwendungswert entsteht. Kritiker bemängeln bei Meta zu viel Investitionsaufwand und zu wenig Monetarisierung. Der Kurs von Meta betrug siebenhundertdrei Dollar und dreizehn Cent.",
+"audio": {
+"file": "sendung/2027-01-02-w_05.mp3",
+"hash": "341c594381f8e8fb",
+"dur": 27.1
+}
+},
+{
+"name": "Palantir",
+"sym": "PLTR",
+"say": "Zur Aktie Palantir. Die Aktie von Palantir hat ein Rekordhoch erreicht. Dies liegt unter anderem daran, dass der groesste Pentagon-Vertrag von Palantir stark ansteigt. Die Wall Street zeigt sich derzeit optimistisch bezueglich Palantir. Der Kurs von Palantir veränderte sich in den letzten fünf Handelstagen um plus eins Komma drei Prozent auf zweihundertzehn Dollar und vierundfünfzig Cent. Diese Woche gab es zu Palantir keine neuen Bewertungen von Banken in den Daten. Das durchschnittliche Kursziel für Palantir liegt bei zweihundertvierundzwanzig Dollar und vierundachtzig Cent. Meine Einordnung aus diesen Meldungen: Sie könnten Palantir eher stärken. Das war Palantir.",
+"audio": {
+"file": "sendung/2027-01-02-w_06.mp3",
+"hash": "9ca9b63f75e6619a",
+"dur": 50.3
+}
+},
+{
+"name": "SK Hynix",
+"sym": "HY9H.MU",
+"say": "Zur Aktie SK Hynix. SK Hynix hat die Entwicklung abgeschlossen und beginnt mit der Massenproduktion von HBM4E-Speicherchips. Zudem plant SK Hynix Investitionen in ASML-Ausrüstung in Hoehe von sechs Komma neun Milliarden Dollar ueber zwei Jahre. Dies ist fuer SK Hynix wichtig, um seine fuehrende Rolle bei Hochleistungsspeichern fuer KI-Anwendungen auszubauen. Der Kurs von SK Hynix veränderte sich in den letzten fünf Handelstagen um minus vier Komma eins Prozent auf achthundertvierunddreissig Dollar und zehn Cent. Diese Woche gab es zu SK Hynix keine neuen Bewertungen von Banken in den Daten. Meine Einordnung aus diesen Meldungen: Sie könnten SK Hynix eher stärken. Das war SK Hynix.",
+"audio": {
+"file": "sendung/2027-01-02-w_07.mp3",
+"hash": "e660a8b15a71237c",
+"dur": 53.4
+}
+},
+{
+"name": "Broadcom",
+"sym": "AVGO",
+"say": "Zur Aktie Broadcom. Broadcom hat einen Deal mit Oracle im Wert von fünfzehn Komma sieben Milliarden Dollar abgeschlossen, der Nvidia bei OpenAI-Chips ausschliesst. Kunden von Broadcom muessen derzeit bis zu zwei Jahre auf die Lieferung von KI-Chips warten. Das OpenAI-Risiko fuer Broadcom wird durch den Deal erhoeht. Der Kurs von Broadcom veränderte sich in den letzten fünf Handelstagen um minus drei Komma eins Prozent auf dreihundertsechsundachtzig Dollar und fünfundachtzig Cent. Diese Woche gab es zu Broadcom keine neuen Bewertungen von Banken in den Daten. Das durchschnittliche Kursziel für Broadcom liegt bei fünfhundertvier Dollar und achtundzwanzig Cent. Ob das Broadcom stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Broadcom.",
+"audio": {
+"file": "sendung/2027-01-02-w_08.mp3",
+"hash": "a8ed74eb0db6b7a8",
+"dur": 54.7
+}
+},
+{
+"name": "Intel",
+"sym": "INTC",
+"say": "Zur Aktie Intel. Der CEO von Intel gab zu, dass modernste Chips immer teurer werden. Analysten sehen zwar ein theoretisches Plus von dreiundfünfzig Prozent fuer Intel, weisen aber auf kurzfristige Herausforderungen hin. Investoren, die im August bei einem Aktienverkauf von Intel einstiegen, verzeichneten bisher Verluste. Der Kurs von Intel veränderte sich in den letzten fünf Handelstagen um minus drei Komma acht Prozent auf fünfundfünfzig Dollar und zweiundfünfzig Cent. Diese Woche gab es zu Intel keine neuen Bewertungen von Banken in den Daten. Das durchschnittliche Kursziel für Intel liegt bei siebenundachtzig Dollar und zweiundzwanzig Cent. Meine Einordnung aus diesen Meldungen: Sie könnten Intel eher schwächen. Das war Intel.",
+"audio": {
+"file": "sendung/2027-01-02-w_09.mp3",
+"hash": "28d724a8316c0a11",
+"dur": 53.9
+}
+},
+{
+"name": "ASML",
+"sym": "ASML",
+"say": "Zur Aktie ASML. ASML steht nach einem Auftrag in Hoehe von sieben Milliarden Dollar im Fokus der Aufmerksamkeit. Der CEO von Intel betont, dass er aufgrund der steigenden Kosten fuer Chips nicht aufhoeren kann, ASML-Maschinen zu kaufen. Gleichzeitig leidet ASML unter neuen US-Exportbeschraenkungen fuer China. Der Kurs von ASML veränderte sich in den letzten fünf Handelstagen um minus null Komma drei Prozent auf eintausenddreihundertvierundfünfzig Dollar und neunundzwanzig Cent. Diese Woche gab es zu ASML keine neuen Bewertungen von Banken in den Daten. Das durchschnittliche Kursziel für ASML liegt bei eintausendneunhundertsiebenunddreissig Dollar und neunzig Cent. Meine Einordnung aus diesen Meldungen: Sie könnten ASML eher stärken. Das war ASML.",
+"audio": {
+"file": "sendung/2027-01-02-w_10.mp3",
+"hash": "e66ca19be4e0f514",
+"dur": 58.3
+}
+},
+{
+"name": "Quartalszahlen nächste Woche",
+"say": "Quartalszahlen nächste Woche. In diesem Zeitraum sind für deine Aktien keine Quartalszahlen angekündigt, soweit die Daten das zeigen.",
+"audio": {
+"file": "sendung/2027-01-02-w_11.mp3",
+"hash": "9b1aaa83798a2ac2",
+"dur": 10.3
+}
+},
+{
+"name": "Begriff: Volatilität",
+"say": "Zum Lernen, der Begriff des Tages: Volatilität. Volatilität beschreibt, wie stark ein Kurs schwankt. Eine volatile Aktie kann an einem Tag zehn Prozent steigen oder fallen. Mehr Schwankung heisst mehr Chance, aber auch mehr Risiko.",
+"audio": {
+"file": "sendung/2027-01-02-w_12.mp3",
+"hash": "0bd2337a80eb5ce4",
+"dur": 19.2
+}
+},
+{
+"name": "Schluss",
+"say": "Das war der Wochenrückblick vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis nächste Woche.",
+"audio": {
+"file": "sendung/2027-01-02-w_13.mp3",
+"hash": "a47779957ec83468",
+"dur": 12.4
+}
+}
+],
+"dur": 492.0,
+"full": {
+"file": "sendung/2027-01-02-w_full.mp3",
+"dur": 492.2,
+"marks": [
+[
+0,
+0.0
+],
+[
+1,
+30.1
+],
+[
+2,
+64.4
+],
+[
+3,
+92.0
+],
+[
+4,
+124.5
+],
+[
+5,
+152.4
+],
+[
+6,
+179.5
+],
+[
+7,
+229.8
+],
+[
+8,
+283.2
+],
+[
+9,
+337.9
+],
+[
+10,
+391.8
+],
+[
+11,
+450.1
+],
+[
+12,
+460.4
+],
+[
+13,
+479.6
+]
+]
+}
+},
+{
 "id": "2027-01-01-t",
 "kind": "tag",
 "date": "2027-01-01",
@@ -2551,204 +2760,10 @@
 ]
 ]
 }
-},
-{
-"id": "2026-12-17-t",
-"kind": "tag",
-"date": "2026-12-17",
-"title": "Morgen-Sendung, Donnerstag, siebzehnten Dezember",
-"generated_at": "2026-12-17T11:10:40Z",
-"writer": "Gemini (Gratis-Kontingent) 8 Firmen, Rest Vorlage",
-"chapters": [
-{
-"name": "Begrüssung",
-"say": "Guten Morgen und willkommen zur Sendung vom Aktien-Radar, heute Donnerstag, siebzehnten Dezember. Zuerst ein kurzer Blick auf den Markt, dann die Firmen aus deiner Liste mit neuen Meldungen zu Produkten, Partnern und Projekten, danach die Quartalszahlen dieser Woche und zum Schluss ein Begriff zum Lernen. Kurz vorweg: Alles stammt aus gesammelten Daten und Schlagzeilen, Beträge nenne ich in Dollar. Das ist keine Anlageberatung.",
-"audio": {
-"file": "sendung/2026-12-17-t_00.mp3",
-"hash": "1c694208d928a182",
-"dur": 29.9
-}
-},
-{
-"name": "Markt kurz",
-"say": "Der Markt kurz. Der S und P fünfhundert, der Index der fünfhundert grossen US-Firmen, stand zuletzt bei minus null Komma eins Prozent gegenüber dem Vortag. In deiner Liste am stärksten: SoftBank mit plus dreizehn Komma eins Prozent, Seagate Technology mit plus elf Komma eins Prozent, Arm mit plus neun Komma zwei Prozent. Am schwächsten: DroneShield Limited mit minus drei Komma sechs Prozent, GE Aerospace mit minus zwei Komma sieben Prozent. Zum Thema Zinsen meldet Bloomberg Punkt com: Taiwan trotzt Aktienausverkauf mit erster Zinserhöhung seit 2024. Zum Thema Schweizer Börse meldet Cash: Börsen-Ticker: SMI legt etwas höher los.",
-"audio": {
-"file": "sendung/2026-12-17-t_01.mp3",
-"hash": "1ba83f9f08410e3f",
-"dur": 53.0
-}
-},
-{
-"name": "Nvidia",
-"sym": "NVDA",
-"say": "Zur Aktie Nvidia. Es gibt Berichte, dass SpaceX gemeinsam mit Broadcom an eigenen KI-Chips arbeitet, was als Risiko für Nvidia gesehen wird. Zudem wurde ein Rechenzentrumsprojekt von Nscale im Wert von fünfundvierzig Milliarden Dollar pausiert, während nach Finanzierung gesucht wird, was Nvidia direkt betrifft. Gleichzeitig erkunden Apollo und Goldman Sachs neue Strukturen, um den Kauf von Nvidia-Chips zu finanzieren. Nvidia steht somit vor wachsenden Herausforderungen bei der Finanzierung und durch neue Wettbewerber. Meine Einordnung aus diesen Meldungen: Sie könnten Nvidia eher schwächen. Das war Nvidia.",
-"audio": {
-"file": "sendung/2026-12-17-t_02.mp3",
-"hash": "d988e04ff036281d",
-"dur": 45.6
-}
-},
-{
-"name": "Micron",
-"sym": "MU",
-"say": "Zur Aktie Micron. Micron hat einen bedeutenden Chip-Deal mit Apple im Wert von acht Komma fünf Milliarden Dollar bekannt gegeben. Apple hat Micron zudem offiziell für die Herstellung von Speicherchips in Virginia ausgewählt. Analysten von JPMorgan bewerten derzeit verschiedene Szenarien für die Entwicklung von Speicherchips bei Micron bis 2027. Diese neuen Aufträge und die Zusammenarbeit mit Apple unterstreichen die operative Stärke von Micron. Meine Einordnung aus diesen Meldungen: Sie könnten Micron eher stärken. Das war Micron.",
-"audio": {
-"file": "sendung/2026-12-17-t_03.mp3",
-"hash": "1d0845530ecc38a3",
-"dur": 41.9
-}
-},
-{
-"name": "Amazon",
-"sym": "AMZN",
-"say": "Zur Aktie Amazon. STMicroelectronics hat einen milliardenschweren Deal mit Amazon über KI-Laserchips für Rechenzentren abgeschlossen. Amazon hat zudem ein ehrgeiziges Umsatzziel von eins Billion US-Dollar für die Cloud-Sparte AWS festgelegt. Gleichzeitig gibt es Berichte, dass Amazon eine Frist von dreihundertvierundsechzig Tagen hat, um Nvidia-Chips zu bezahlen. Amazon baut seine Infrastruktur durch neue Partnerschaften und klare Wachstumsziele für AWS weiter aus. Meine Einordnung aus diesen Meldungen: Sie könnten Amazon eher stärken. Das war Amazon.",
-"audio": {
-"file": "sendung/2026-12-17-t_04.mp3",
-"hash": "b150dddaa6996d68",
-"dur": 42.8
-}
-},
-{
-"name": "Meta",
-"sym": "META",
-"say": "Zur Aktie Meta. Meta führt neue Sicherheitsstandards für Teenager auf Instagram und Facebook ein und ruft andere Unternehmen dazu auf, sich anzuschliessen. Zudem hat Meta neue Bild- und Videofunktionen unter dem Namen Muse vorgestellt. Intern führt Meta nun KI-Grenzwerte für Mitarbeiter ein, um die Kosten zu senken. Meta konzentriert sich damit auf neue Produktfunktionen und eine strengere Kostenkontrolle. Meine Einordnung aus diesen Meldungen: Sie könnten Meta eher stärken. Das war Meta.",
-"audio": {
-"file": "sendung/2026-12-17-t_05.mp3",
-"hash": "6e204d7a65ed4120",
-"dur": 40.0
-}
-},
-{
-"name": "Broadcom",
-"sym": "AVGO",
-"say": "Zur Aktie Broadcom. Es gab Berichte über eine Zusammenarbeit von Broadcom mit SpaceX bei der Entwicklung von KI-Chips, wobei Elon Musk diese Meldung später dementierte. Unabhängig davon hat Broadcom das Produkt TrueSource eingeführt, das kontinuierliche Sicherheit für Open-Source-Daten-Engines in Unternehmen bietet. Broadcom bleibt damit durch neue Sicherheitslösungen für Unternehmenskunden aktiv am Markt. Ob das Broadcom stärkt oder schwächt, ist aus den Meldungen noch unklar. Das war Broadcom.",
-"audio": {
-"file": "sendung/2026-12-17-t_06.mp3",
-"hash": "eb5d1c5c9fe32f1a",
-"dur": 37.8
-}
-},
-{
-"name": "Microsoft",
-"sym": "MSFT",
-"say": "Zur Aktie Microsoft. Microsoft wurde von Accenture als Partner des Jahres 2026 in Irland ausgezeichnet, was die starke Marktposition von Microsoft unterstreicht. Das Unternehmen arbeitet zudem intensiv an der Zukunft der Arbeit und neuen technologischen Ansätzen. Analysten betonen zudem, dass Microsoft im KI-Zeitalter neue Dividendenstrategien entwickeln sollte. Microsoft festigt seine Stellung durch erfolgreiche Partnerschaften und kontinuierliche Innovation. Meine Einordnung aus diesen Meldungen: Sie könnten Microsoft eher stärken. Das war Microsoft.",
-"audio": {
-"file": "sendung/2026-12-17-t_07.mp3",
-"hash": "f0bed19de8ecf3db",
-"dur": 46.1
-}
-},
-{
-"name": "Taiwan Semiconductor",
-"sym": "TSM",
-"say": "Zur Aktie Taiwan Semiconductor. Taiwan Semiconductor hat offiziell Pläne zum Bau einer modernen Halbleiterfabrik in Texas bestätigt. Das Investitionsvolumen für dieses neue Werk in Texas beläuft sich auf zweiundzwanzig Komma sechs Milliarden Dollar. Zudem erwirbt Taiwan Semiconductor für dieses Projekt bis zu dreitausenddreihundert Acres Land. Diese massive Investition zeigt die Expansionsstrategie von Taiwan Semiconductor. Meine Einordnung aus diesen Meldungen: Sie koennten Taiwan Semiconductor eher staerken. Das war Taiwan Semiconductor.",
-"audio": {
-"file": "sendung/2026-12-17-t_08.mp3",
-"hash": "89acd1d0433d6dd5",
-"dur": 43.9
-}
-},
-{
-"name": "UBS",
-"sym": "UBSG.SW",
-"say": "Zur Aktie UBS. UBS Asset Management wurde von Scottish Widows als strategischer Investmentpartner ausgewählt. Die UBS liefert zudem Analysen zu anderen Unternehmen wie Broadcom, Kinder Morgan oder Nvidia. Die Auswahl als strategischer Partner durch einen Kunden wie Scottish Widows ist ein positives Signal für das Asset Management der UBS. Die UBS agiert hier primär als Dienstleister und Analyst für andere Marktteilnehmer. Meine Einordnung aus diesen Meldungen: Sie koennten UBS eher staerken. Das war UBS.",
-"audio": {
-"file": "sendung/2026-12-17-t_09.mp3",
-"hash": "c2d4dcedc14c693e",
-"dur": 40.7
-}
-},
-{
-"name": "Quartalszahlen diese Woche",
-"say": "Quartalszahlen diese Woche. Diese Firmen aus deiner Liste melden ihre Quartalszahlen. Zur Aktie Micron: Zahlen Donnerstag, am siebzehnten Dezember. Die Analysten erwarten im Schnitt einen Gewinn je Aktie von achtunddreissig Dollar und vierundvierzig Cent. Beim Umsatz erwarten sie rund zweiundsechzig Komma zwei Milliarden Dollar.",
-"audio": {
-"file": "sendung/2026-12-17-t_10.mp3",
-"hash": "fc945afac62ced92",
-"dur": 25.7
-}
-},
-{
-"name": "Begriff: Gewinn je Aktie",
-"say": "Zum Lernen, der Begriff des Tages: Gewinn je Aktie. Der Gewinn je Aktie, auf Englisch E P S, ist der Gewinn der Firma geteilt durch die Zahl ihrer Aktien. Bei Quartalszahlen vergleicht man ihn mit der Erwartung der Analysten. Liegt er darüber, ist das eine positive Überraschung.",
-"audio": {
-"file": "sendung/2026-12-17-t_11.mp3",
-"hash": "98360e3703db646f",
-"dur": 20.4
-}
-},
-{
-"name": "Schluss",
-"say": "Das war die Sendung vom Aktien-Radar. Die Quellen findest du in der App bei jeder Aktie, den ganzen Text über den Knopf Als Text. Bis morgen.",
-"audio": {
-"file": "sendung/2026-12-17-t_12.mp3",
-"hash": "cc4bc23e3e69d9dd",
-"dur": 11.5
-}
 }
 ],
-"dur": 479.3,
-"full": {
-"file": "sendung/2026-12-17-t_full.mp3",
-"dur": 479.2,
-"marks": [
-[
-0,
-0.0
-],
-[
-1,
-29.9
-],
-[
-2,
-82.9
-],
-[
-3,
-128.5
-],
-[
-4,
-170.4
-],
-[
-5,
-213.2
-],
-[
-6,
-253.2
-],
-[
-7,
-291.0
-],
-[
-8,
-337.1
-],
-[
-9,
-381.0
-],
-[
-10,
-421.7
-],
-[
-11,
-447.4
-],
-[
-12,
-467.8
-]
-]
-}
-}
-],
-"generated_at": "2027-01-01T13:03:24Z",
+"generated_at": "2027-01-02T14:16:09Z",
 "voice": "de-CH-LeniNeural",
 "source": "Yahoo Finance, SEC EDGAR, Schlagzeilen (Google News u.a.); Text: Gemini Gratis-Kontingent oder Vorlage",
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@65b25eec3c9060cb3f45f96adb7268e6976ae534/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@c634aa28e86f050f008f83d419b8a0ee4da957c2/data/audio/"
 }
