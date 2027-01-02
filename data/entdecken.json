@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T20:19:39Z",
+"generated_at": "2027-01-02T17:00:07Z",
 "universe": 520,
 "ai_model": "gemini-3.5-flash-lite",
 "sources": [
@@ -1372,12 +1372,12 @@
 }
 },
 "beat": false,
-"ai": "Der Gewinn je Aktie lag im Dezember 2026 bei 0.79 USD und damit unter den Erwartungen. Schlagzeilen erwähnen zudem hohe Aktienrueckkaeufe im Fiskaljahr 2026.",
-"say": "Zur Aktie Lennar. Lennar kostet im Moment sechzig Dollar und vierundfünfzig Cent. Lennar hat am sechzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag unter der Erwartung der Analysten: null Dollar und neunundsiebzig Cent statt erwartet ein Dollar und dreiundvierzig Cent. Das ist eine Abweichung von minus vierundvierzig Komma neun Prozent. Eine KI fasst die Schlagzeilen zu Lennar so zusammen: Der Gewinn je Aktie lag im Dezember 2026 bei null Komma sieben neun Dollar und damit unter den Erwartungen. Schlagzeilen erwähnen zudem hohe Aktienrueckkaeufe im Fiskaljahr 2026. Der Kurs von Lennar veränderte sich im letzten Monat um minus vierundzwanzig Komma sechs Prozent und in drei Monaten um minus achtzehn Komma sieben Prozent. Das war die Aktie Lennar.",
+"ai": "Lennar meldete am 16.12.2026 einen Gewinn je Aktie von 0.79 USD und verfehlte damit die Erwartung von 1.43 USD. Im Fiskaljahr 2026 gab das Unternehmen fast doppelt so viel für Aktienrückkäufe wie für Dividenden aus.",
+"say": "Zur Aktie Lennar Corporation. Lennar Corporation kostet im Moment sechzig Komma fünf vier Dollar. Lennar Corporation hat am sechzehn.zwölf.2026 Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag unter der Erwartung der Analysten: null Komma sieben neun Dollar statt erwartet eins Komma vier drei Dollar. Das ist eine Abweichung von minus vierundvierzig Komma neun Prozent. Eine KI fasst die Schlagzeilen zu Lennar Corporation so zusammen: Lennar meldete am sechzehn.zwölf.2026 einen Gewinn je Aktie von null Komma sieben neun Dollar und verfehlte damit die Erwartung von eins Komma vier drei Dollar. Im Fiskaljahr 2026 gab das Unternehmen fast doppelt so viel für Aktienrückkäufe wie für Dividenden aus. Der Kurs von Lennar Corporation veränderte sich im letzten Monat um minus vierundzwanzig Komma sechs Prozent und in drei Monaten um minus achtzehn Komma sieben Prozent. Das war die Aktie Lennar Corporation.",
 "audio": {
 "file": "ent/zahlen_LEN.mp3",
-"hash": "d25e291d35e00092",
-"dur": 62.2,
+"hash": "cb361eddca586c83",
+"dur": 74.0,
 "engine": "edge"
 }
 },
@@ -1404,12 +1404,12 @@
 }
 },
 "beat": true,
-"ai": "Im Dezember 2026 meldete das Unternehmen einen Gewinn je Aktie von 4.96 USD, was ueber den Analystenerwartungen lag. Die Aktie verzeichnet laut Berichten eine starke historische Kursentwicklung.",
-"say": "Zur Aktie Jabil. Jabil kostet im Moment zweihundertsechsundachtzig Dollar und zweiundneunzig Cent. Jabil hat am sechzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: vier Dollar und sechsundneunzig Cent statt erwartet vier Dollar und fünf Cent. Das ist eine Abweichung von plus zweiundzwanzig Komma vier Prozent. Eine KI fasst die Schlagzeilen zu Jabil so zusammen: Im Dezember 2026 meldete das Unternehmen einen Gewinn je Aktie von vier Komma neun sechs Dollar, was ueber den Analystenerwartungen lag. Die Aktie verzeichnet laut Berichten eine starke historische Kursentwicklung. Der Kurs von Jabil veränderte sich im letzten Monat um plus elf Prozent und in drei Monaten um minus vier Komma sieben Prozent. Das war die Aktie Jabil.",
+"ai": "Jabil erzielte am 16.12.2026 einen Gewinn je Aktie von 4.96 USD und übertraf damit die Erwartung von 4.05 USD.",
+"say": "Zur Aktie Jabil. Jabil kostet im Moment zweihundertsechsundachtzig Dollar und zweiundneunzig Cent. Jabil hat am sechzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: vier Dollar und sechsundneunzig Cent statt erwartet vier Dollar und fünf Cent. Das ist eine Abweichung von plus zweiundzwanzig Komma vier Prozent. Eine KI fasst die Schlagzeilen zu Jabil so zusammen: Jabil erzielte am sechzehn.zwölf.2026 einen Gewinn je Aktie von vier Komma neun sechs Dollar und übertraf damit die Erwartung von vier Komma null fünf Dollar. Der Kurs von Jabil veränderte sich im letzten Monat um plus elf Prozent und in drei Monaten um minus vier Komma sieben Prozent. Das war die Aktie Jabil.",
 "audio": {
 "file": "ent/zahlen_JBL.mp3",
-"hash": "7ca4b1528ac6d6ea",
-"dur": 60.9,
+"hash": "18f6660f00ade1f5",
+"dur": 57.7,
 "engine": "edge"
 }
 },
@@ -1436,12 +1436,12 @@
 }
 },
 "beat": true,
-"ai": "Der Gewinn je Aktie betrug im Dezember 2026 1.06 USD und lag damit ueber der Prognose von 0.94 USD. Laut Schlagzeilen gab der CEO seinen Posten ab und verwies auf hohe Rueckzahlungen an die Aktionaere.",
-"say": "Zur Aktie General Mills. General Mills kostet im Moment dreissig Dollar und vierzehn Cent. General Mills hat am siebzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und sechs Cent statt erwartet null Dollar und vierundneunzig Cent. Das ist eine Abweichung von plus dreizehn Komma vier Prozent. Eine KI fasst die Schlagzeilen zu General Mills so zusammen: Der Gewinn je Aktie betrug im Dezember 2026 eins Komma null sechs Dollar und lag damit ueber der Prognose von null Komma neun vier Dollar. Laut Schlagzeilen gab der CEO seinen Posten ab und verwies auf hohe Rueckzahlungen an die Aktionaere. Der Kurs von General Mills veränderte sich im letzten Monat um minus zehn Komma drei Prozent und in drei Monaten um minus vier Komma neun Prozent. Das war die Aktie General Mills.",
+"ai": "General Mills wies am 17.12.2026 einen Gewinn je Aktie von 1.06 USD aus und übertraf damit die Prognose von 0.94 USD. Der CEO trat in dieser Woche ab und verwies auf insgesamt 17 Milliarden USD, die an die Aktionäre zurückgegeben wurden.",
+"say": "Zur Aktie General Mills, Inc. General Mills, Inc. kostet im Moment dreissig Komma eins vier Dollar. General Mills, Inc. hat am siebzehn.zwölf.2026 Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: eins Komma null sechs Dollar statt erwartet null Komma neun vier Dollar. Das ist eine Abweichung von plus dreizehn Komma vier Prozent. Eine KI fasst die Schlagzeilen zu General Mills, Inc. so zusammen: General Mills wies am siebzehn.zwölf.2026 einen Gewinn je Aktie von eins Komma null sechs Dollar aus und übertraf damit die Prognose von null Komma neun vier Dollar. Der CEO trat in dieser Woche ab und verwies auf insgesamt siebzehn Milliarden Dollar, die an die Aktionäre zurückgegeben wurden. Der Kurs von General Mills, Inc. veränderte sich im letzten Monat um minus zehn Komma drei Prozent und in drei Monaten um minus vier Komma neun Prozent. Das war die Aktie General Mills, Inc.",
 "audio": {
 "file": "ent/zahlen_GIS.mp3",
-"hash": "9fd728813ffb47dc",
-"dur": 64.6,
+"hash": "66fbf75841d41e26",
+"dur": 71.2,
 "engine": "edge"
 }
 },
@@ -1468,12 +1468,12 @@
 }
 },
 "beat": true,
-"ai": "Im Dezember 2026 lag der Gewinn je Aktie mit 0.24 USD ueber der Erwartung von 0.22 USD. Zudem wurde die Dividende um 33 Prozent erhoeht, waehrend geopolitische Schlagzeilen und Treibstoffkosten thematisiert wurden.",
-"say": "Zur Aktie Carnival. Carnival kostet im Moment neunundzwanzig Dollar und zwei Cent. Carnival hat am achtzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: null Dollar und vierundzwanzig Cent statt erwartet null Dollar und zweiundzwanzig Cent. Das ist eine Abweichung von plus acht Komma zwei Prozent. Eine KI fasst die Schlagzeilen zu Carnival so zusammen: Im Dezember 2026 lag der Gewinn je Aktie mit null Komma zwei vier Dollar ueber der Erwartung von null Komma zwei zwei Dollar. Zudem wurde die Dividende um dreiunddreissig Prozent erhoeht, waehrend geopolitische Schlagzeilen und Treibstoffkosten thematisiert wurden. Der Kurs von Carnival veränderte sich im letzten Monat um minus zwei Komma neun Prozent und in drei Monaten um plus dreizehn Komma fünf Prozent. Das war die Aktie Carnival.",
+"ai": "Carnival erzielte am 18.12.2026 einen Gewinn je Aktie von 0.24 USD und lag damit über der Erwartung von 0.22 USD. Zudem wurde die Dividende um 33 Prozent erhöht.",
+"say": "Zur Aktie Carnival Corporation Ltd. Carnival Corporation Ltd. kostet im Moment neunundzwanzig Komma null zwei Dollar. Carnival Corporation Ltd. hat am achtzehn.zwölf.2026 Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: null Komma zwei vier Dollar statt erwartet null Komma zwei zwei Dollar. Das ist eine Abweichung von plus acht Komma zwei Prozent. Eine KI fasst die Schlagzeilen zu Carnival Corporation Ltd. so zusammen: Carnival erzielte am achtzehn.zwölf.2026 einen Gewinn je Aktie von null Komma zwei vier Dollar und lag damit über der Erwartung von null Komma zwei zwei Dollar. Zudem wurde die Dividende um dreiunddreissig Prozent erhöht. Der Kurs von Carnival Corporation Ltd. veränderte sich im letzten Monat um minus zwei Komma neun Prozent und in drei Monaten um plus dreizehn Komma fünf Prozent. Das war die Aktie Carnival Corporation Ltd.",
 "audio": {
 "file": "ent/zahlen_CCL.mp3",
-"hash": "fda3d0c514ce706e",
-"dur": 66.0,
+"hash": "ff429f1320be3943",
+"dur": 72.7,
 "engine": "edge"
 }
 },
@@ -1500,12 +1500,12 @@
 }
 },
 "beat": true,
-"ai": "Der Gewinn je Aktie betrug im Dezember 2026 2.04 USD und uebertraf damit die Erwartungen von 1.89 USD. Schlagzeilen verweisen ausserdem auf eine Beteiligung an einer Finanzierung im KI-Bereich.",
-"say": "Zur Aktie Oracle. Oracle kostet im Moment einhundertelf Dollar und vier Cent. Oracle hat am vierzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: zwei Dollar und vier Cent statt erwartet ein Dollar und neunundachtzig Cent. Das ist eine Abweichung von plus acht Prozent. Eine KI fasst die Schlagzeilen zu Oracle so zusammen: Der Gewinn je Aktie betrug im Dezember 2026 zwei Komma null vier Dollar und uebertraf damit die Erwartungen von eins Komma acht neun Dollar. Schlagzeilen verweisen ausserdem auf eine Beteiligung an einer Finanzierung im KI-Bereich. Der Kurs von Oracle veränderte sich im letzten Monat um plus eins Komma sieben Prozent und in drei Monaten um minus zweiundzwanzig Komma eins Prozent. Das war die Aktie Oracle.",
+"ai": "Oracle meldete am 14.12.2026 einen Gewinn je Aktie von 2.04 USD und übertraf damit die Erwartung von 1.89 USD. Schlagzeilen erwähnen zudem eine Beteiligung an einem gemeinsamen Investment mit Broadcom von 15.7 Milliarden USD im Zusammenhang mit OpenAI.",
+"say": "Zur Aktie Oracle Corporation. Oracle Corporation kostet im Moment einhundertelf Dollar. Oracle Corporation hat am vierzehn.zwölf.2026 Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: zwei Komma null vier Dollar statt erwartet eins Komma acht neun Dollar. Das ist eine Abweichung von plus acht Prozent. Eine KI fasst die Schlagzeilen zu Oracle Corporation so zusammen: Oracle meldete am vierzehn.zwölf.2026 einen Gewinn je Aktie von zwei Komma null vier Dollar und übertraf damit die Erwartung von eins Komma acht neun Dollar. Schlagzeilen erwähnen zudem eine Beteiligung an einem gemeinsamen Investment mit Broadcom von fünfzehn Komma sieben Milliarden Dollar im Zusammenhang mit OpenAI. Der Kurs von Oracle Corporation veränderte sich im letzten Monat um plus eins Komma sieben Prozent und in drei Monaten um minus zweiundzwanzig Komma eins Prozent. Das was die Aktie Oracle Corporation.",
 "audio": {
 "file": "ent/zahlen_ORCL.mp3",
-"hash": "9b341e05bdf16146",
-"dur": 61.2,
+"hash": "6d114527d6154d26",
+"dur": 73.4,
 "engine": "edge"
 }
 },
@@ -1532,12 +1532,12 @@
 }
 },
 "beat": true,
-"ai": "Im Dezember 2026 lag der Gewinn je Aktie bei 5.25 USD und somit ueber der Markterwartung von 5.00 USD. Berichte heben zudem einen Anstieg des annualisierten Wachstums hervor.",
-"say": "Zur Aktie FactSet Research Systems. FactSet Research Systems kostet im Moment dreihundertzehn Dollar. FactSet Research Systems hat am siebzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: fünf Komma zwei fünf Dollar statt erwartet fünf Dollar. Das ist eine Abweichung von plus vier Komma neun Prozent. Eine KI fasst die Schlagzeilen zu FactSet Research Systems so zusammen: Im Dezember 2026 lag der Gewinn je Aktie bei fünf Komma zwei fünf Dollar und somit über der Markterwartung von fünf Dollar. Berichte heben zudem einen Anstieg des annualisierten Wachstums hervor. Der Kurs von FactSet Research Systems veränderte sich im letzten Monat um minus drei Komma neun Prozent und in drei Monaten um plus zwölf Komma zwei Prozent. Das war die Aktie FactSet Research Systems.",
+"ai": "FactSet Research Systems verzeichnete am 17.12.2026 einen Gewinn je Aktie von 5.25 USD und übertraf die Erwartung von 5.00 USD. Zudem stieg der Kennwert ASV im Jahresvergleich um 7 Prozent.",
+"say": "Zur Aktie FactSet Research Systems. FactSet Research Systems kostet im Moment dreihundertzehn Dollar und zwölf Cent. FactSet Research Systems hat am siebzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: fünf Dollar und fünfundzwanzig Cent statt erwartet fünf Dollar. Das ist eine Abweichung von plus vier Komma neun Prozent. Eine KI fasst die Schlagzeilen zu FactSet Research Systems so zusammen: FactSet Research Systems verzeichnete am siebzehn.zwölf.2026 einen Gewinn je Aktie von fünf Komma zwei fünf Dollar und übertraf die Erwartung von fünf Dollar. Zudem stieg der Kennwert ASV im Jahresvergleich um sieben Prozent. Der Kurs von FactSet Research Systems veränderte sich im letzten Monat um minus drei Komma neun Prozent und in drei Monaten um plus zwölf Komma zwei Prozent. Das war die Aktie FactSet Research Systems.",
 "audio": {
 "file": "ent/zahlen_FDS.mp3",
-"hash": "9659ed76d73070e5",
-"dur": 66.2,
+"hash": "0f1e7bc0a5d08785",
+"dur": 71.7,
 "engine": "edge"
 }
 },
@@ -1564,12 +1564,12 @@
 }
 },
 "beat": true,
-"ai": "Der Gewinn je Aktie erreichte im Dezember 2026 39.93 USD und uebertraf die Erwartung von 38.44 USD. Schlagzeilen betonen die starken Gewinne im Speicherchip-Bereich sowie geplante US-Investitionen.",
-"say": "Zur Aktie Micron Technology. Micron Technology kostet im Moment sechshundertachtzig Dollar und drei Cent. Micron Technology hat am siebzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: neununddreissig Dollar und dreiundneunzig Cent statt erwartet achtunddreissig Dollar und vierundvierzig Cent. Das ist eine Abweichung von plus drei Komma neun Prozent. Eine KI fasst die Schlagzeilen zu Micron Technology so zusammen: Der Gewinn je Aktie erreichte im Dezember 2026 neununddreissig Komma neun drei Dollar und uebertraf die Erwartung von achtunddreissig Komma vier vier Dollar. Schlagzeilen betonen die starken Gewinne im Speicherchip-Bereich sowie geplante US-Investitionen. Der Kurs von Micron Technology veränderte sich im letzten Monat um minus sieben Prozent und in drei Monaten um minus sechsunddreissig Komma eins Prozent. Micron Technology ist schon auf deiner Liste. Das war die Aktie Micron Technology.",
+"ai": "Micron Technology meldete am 17.12.2026 einen Gewinn je Aktie von 39.93 USD und lag damit über der Analystenerwartung von 38.44 USD.",
+"say": "Zur Aktie Micron Technology. Micron Technology kostet im Moment sechshundertachtzig Dollar und drei Cent. Micron Technology hat am siebzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: neununddreissig Dollar und dreiundneunzig Cent statt erwartet achtunddreissig Dollar und vierundvierzig Cent. Das ist eine Abweichung von plus drei Komma neun Prozent. Eine KI fasst die Schlagzeilen zu Micron Technology so zusammen: Micron Technology meldete am siebzehn.zwölf.2026 einen Gewinn je Aktie von neununddreissig Komma neun drei Dollar und lag damit über der Analystenerwartung von achtunddreissig Komma vier vier Dollar. Der Kurs von Micron Technology veränderte sich im letzten Monat um minus sieben Prozent und in drei Monaten um minus sechsunddreissig Komma eins Prozent. Micron Technology ist schon auf deiner Liste. Das war die Aktie Micron Technology.",
 "audio": {
 "file": "ent/zahlen_MU.mp3",
-"hash": "e5de0f8070844400",
-"dur": 73.5,
+"hash": "e632ba3bda8ce2f1",
+"dur": 70.2,
 "engine": "edge"
 }
 },
@@ -1596,12 +1596,12 @@
 }
 },
 "beat": true,
-"ai": "Im Dezember 2026 betrug der Gewinn je Aktie 1.41 USD und lag leicht ueber der Erwartung von 1.36 USD. Schlagzeilen erwaehnen zusaetzlich die Expansion durch Cross-Selling und neue Maerkte.",
-"say": "Zur Aktie Cintas. Cintas kostet im Moment zweihundertfünfundzwanzig Dollar und fünfundsechzig Cent. Cintas hat am siebzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und einundvierzig Cent statt erwartet ein Dollar und sechsunddreissig Cent. Das ist eine Abweichung von plus drei Komma drei Prozent. Eine KI fasst die Schlagzeilen zu Cintas so zusammen: Im Dezember 2026 betrug der Gewinn je Aktie eins Komma vier eins Dollar und lag leicht ueber der Erwartung von eins Komma drei sechs Dollar. Schlagzeilen erwaehnen zusaetzlich die Expansion durch Cross-Selling und neue Maerkte. Der Kurs von Cintas veränderte sich im letzten Monat um plus null Komma sieben Prozent und in drei Monaten um plus fünfzehn Komma fünf Prozent. Das war die Aktie Cintas.",
+"ai": "Cintas erzielte am 17.12.2026 einen Gewinn je Aktie von 1.41 USD und übertraf die Erwartung von 1.36 USD. Das Unternehmen baut laut Berichten seine Erlösbasis durch Cross-Selling und neue Branchen aus.",
+"say": "Zur Aktie Cintas. Cintas kostet im Moment zweihundertfünfundzwanzig Dollar und fünfundsechzig Cent. Cintas hat am siebzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und einundvierzig Cent statt erwartet ein Dollar und sechsunddreissig Cent. Das ist eine Abweichung von plus drei Komma drei Prozent. Eine KI fasst die Schlagzeilen zu Cintas so zusammen: Cintas erzielte am siebzehn.zwölf.2026 einen Gewinn je Aktie von eins Komma vier eins Dollar und übertraf die Erwartung von eins Komma drei sechs Dollar. Das Unternehmen baut laut Berichten seine Erlösbasis durch Cross-Selling und neue Branchen aus. Der Kurs von Cintas veränderte sich im letzten Monat um plus null Komma sieben Prozent und in drei Monaten um plus fünfzehn Komma fünf Prozent. Das war die Aktie Cintas.",
 "audio": {
 "file": "ent/zahlen_CTAS.mp3",
-"hash": "bc50ab0f26ba742b",
-"dur": 63.4,
+"hash": "7ffee5ca5a737b1c",
+"dur": 65.6,
 "engine": "edge"
 }
 },
@@ -1628,12 +1628,12 @@
 }
 },
 "beat": false,
-"ai": "Der Gewinn je Aktie lag im Dezember 2026 bei 2.21 USD und damit knapp unter der Erwartung von 2.25 USD. Medienberichte diskutieren die Bewertung im Vergleich zu Cashflow-Daten.",
-"say": "Zur Aktie Darden Restaurants. Darden Restaurants kostet im Moment zweihundertvierundvierzig Dollar und neunundsiebzig Cent. Darden Restaurants hat am achtzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag unter der Erwartung der Analysten: zwei Dollar und einundzwanzig Cent statt erwartet zwei Dollar und fünfundzwanzig Cent. Das ist eine Abweichung von minus zwei Prozent. Eine KI fasst die Schlagzeilen zu Darden Restaurants so zusammen: Der Gewinn je Aktie lag im Dezember 2026 bei zwei Komma zwei eins Dollar und damit knapp unter der Erwartung von zwei Komma zwei fünf Dollar. Medienberichte diskutieren die Bewertung im Vergleich zu Cashflow-Daten. Der Kurs von Darden Restaurants veränderte sich im letzten Monat um plus null Komma sechs Prozent und in drei Monaten um plus zweiundzwanzig Komma sechs Prozent. Das war die Aktie Darden Restaurants.",
+"ai": "Darden Restaurants wies am 18.12.2026 einen Gewinn je Aktie von 2.21 USD aus und verfehlte damit leicht die Erwartung von 2.25 USD.",
+"say": "Zur Aktie Darden Restaurants. Darden Restaurants kostet im Moment zweihundertvierundvierzig Dollar und neunundsiebzig Cent. Darden Restaurants hat am achtzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag unter der Erwartung der Analysten: zwei Dollar und einundzwanzig Cent statt erwartet zwei Dollar und fünfundzwanzig Cent. Das ist eine Abweichung von minus zwei Prozent. Eine KI fasst die Schlagzeilen zu Darden Restaurants so zusammen: Darden Restaurants wies am achtzehn.zwölf.2026 einen Gewinn je Aktie von zwei Komma zwei eins Dollar aus und verfehlte damit leicht die Erwartung von zwei Komma zwei fünf Dollar. Der Kurs von Darden Restaurants veränderte sich im letzten Monat um plus null Komma sechs Prozent und in drei Monaten um plus zweiundzwanzig Komma sechs Prozent. Das war die Aktie Darden Restaurants.",
 "audio": {
 "file": "ent/zahlen_DRI.mp3",
-"hash": "bd885627f1a18a42",
-"dur": 66.2,
+"hash": "9c3a073eb763e0f5",
+"dur": 63.9,
 "engine": "edge"
 }
 },
@@ -1660,12 +1660,12 @@
 }
 },
 "beat": true,
-"ai": "Der Gewinn je Aktie betrug im Dezember 2026 1.30 USD und lag ueber der Prognose von 1.28 USD. Schlagzeilen erwaehnen zudem die Integration von WISE Workforce Intelligence in KI-Werkzeuge.",
-"say": "Zur Aktie Paychex. Paychex kostet im Moment einhundertdreizehn Dollar und achtundachtzig Cent. Paychex hat am zweiundzwanzigsten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und dreissig Cent statt erwartet ein Dollar und achtundzwanzig Cent. Das ist eine Abweichung von plus eins Komma neun Prozent. Eine KI fasst die Schlagzeilen zu Paychex so zusammen: Der Gewinn je Aktie betrug im Dezember 2026 eins Komma drei Dollar und lag ueber der Prognose von eins Komma zwei acht Dollar. Schlagzeilen erwaehnen zudem die Integration von WISE Workforce Intelligence in KI-Werkzeuge. Der Kurs von Paychex veränderte sich im letzten Monat um minus null Komma vier Prozent und in drei Monaten um plus vierzehn Komma eins Prozent. Das war die Aktie Paychex.",
+"ai": "Paychex meldete am 22.12.2026 einen Gewinn je Aktie von 1.30 USD und lag damit über der Erwartung von 1.28 USD. Das Unternehmen integriert ausserdem die Anwendung WISE Workforce Intelligence in weitere Alltagswerkzeuge mit KI.",
+"say": "Zur Aktie Paychex. Paychex kostet im Moment einhundertdreizehn Dollar und achtundachtzig Cent. Paychex hat am zweiundzwanzigsten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: ein Dollar und dreissig Cent statt erwartet ein Dollar und achtundzwanzig Cent. Das ist eine Abweichung von plus eins Komma neun Prozent. Eine KI fasst die Schlagzeilen zu Paychex so zusammen: Paychex meldete am zweiundzwanzig.zwölf.2026 einen Gewinn je Aktie von eins Komma drei Dollar und lag damit über der Erwartung von eins Komma zwei acht Dollar. Das Unternehmen integriert ausserdem die Anwendung WISE Workforce Intelligence in weitere Alltagswerkzeuge mit KI. Der Kurs von Paychex veränderte sich im letzten Monat um minus null Komma vier Prozent und in drei Monaten um plus vierzehn Komma eins Prozent. Das war die Aktie Paychex.",
 "audio": {
 "file": "ent/zahlen_PAYX.mp3",
-"hash": "050e8c40725232ae",
-"dur": 63.2,
+"hash": "a7c5ee53f239abca",
+"dur": 67.0,
 "engine": "edge"
 }
 },
@@ -1692,12 +1692,12 @@
 }
 },
 "beat": true,
-"ai": "Im Dezember 2026 meldete das Unternehmen einen Gewinn je Aktie von 3.52 USD, womit die Erwartungen von 3.46 USD uerotroffen wurden. Berichte verweisen auf die Staerke in Medizin- und Fluidloesungen.",
-"say": "Zur Aktie Nordson. Nordson kostet im Moment dreihundertsiebzehn Dollar und achtzehn Cent. Nordson hat am fünfzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: drei Dollar und zweiundfünfzig Cent statt erwartet drei Dollar und sechsundvierzig Cent. Das ist eine Abweichung von plus eins Komma acht Prozent. Eine KI fasst die Schlagzeilen zu Nordson so zusammen: Im Dezember 2026 meldete das Unternehmen einen Gewinn je Aktie von drei Komma fünf zwei Dollar, womit die Erwartungen von drei Komma vier sechs Dollar getroffen wurden. Berichte verweisen auf die Staerke in Medizin- und Fluidloesungen. Der Kurs von Nordson veränderte sich im letzten Monat um minus fünf Komma drei Prozent und in drei Monaten um minus fünf Komma zwei Prozent. Das war die Aktie Nordson.",
+"ai": "Nordson verzeichnete am 15.12.2026 einen Gewinn je Aktie von 3.52 USD und übertraf die Erwartung von 3.46 USD. Gewinne wurden unter anderem durch die Stärke in den Bereichen Medizintechnik und Fluidiklösungen gestützt.",
+"say": "Zur Aktie Nordson. Nordson kostet im Moment dreihundertsiebzehn Dollar und achtzehn Cent. Nordson hat am fünfzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag über der Erwartung der Analysten: drei Dollar und zweiundfünfzig Cent statt erwartet drei Dollar und sechsundvierzig Cent. Das ist eine Abweichung von plus eins Komma acht Prozent. Eine KI fasst die Schlagzeilen zu Nordson so zusammen: Nordson verzeichnete am fünfzehn.zwölf.2026 einen Gewinn je Aktie von drei Komma fünf zwei Dollar und übertraf die Erwartung von drei Komma vier sechs Dollar. Gewinne wurden unter anderem durch die Stärke in den Bereichen Medizintechnik und Fluidiklösungen gestützt. Der Kurs von Nordson veränderte sich im letzten Monat um minus fünf Komma drei Prozent und in drei Monaten um minus fünf Komma zwei Prozent. Das war die Aktie Nordson.",
 "audio": {
 "file": "ent/zahlen_NDSN.mp3",
-"hash": "c89739a065ddc2eb",
-"dur": 63.3,
+"hash": "04082055708f0727",
+"dur": 66.0,
 "engine": "edge"
 }
 },
@@ -1724,12 +1724,12 @@
 }
 },
 "beat": false,
-"ai": "Der Gewinn je Aktie lag im Dezember 2026 bei 0.37 USD und entsprach damit der Erwartung. Schlagzeilen thematisieren unter anderem die Dividendenlage nach einem herausfordernden Aktienjahr.",
-"say": "Zur Aktie NIKE. NIKE kostet im Moment zweiunddreissig Dollar und vierundvierzig Cent. NIKE hat am siebzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag unter der Erwartung der Analysten: null Dollar und siebenunddreissig Cent statt erwartet null Dollar und siebenunddreissig Cent. Das ist eine Abweichung von minus null Komma neun Prozent. Eine KI fasst die Schlagzeilen zu NIKE so zusammen: Der Gewinn je Aktie lag im Dezember 2026 bei null Komma drei sieben Dollar und entsprach damit der Erwartung. Schlagzeilen thematisieren unter anderem die Dividendenlage nach einem herausfordernden Aktienjahr. Der Kurs von NIKE veränderte sich im letzten Monat um minus acht Komma drei Prozent und in drei Monaten um minus vier Komma fünf Prozent. Das war die Aktie NIKE.",
+"ai": "NIKE meldete am 17.12.2026 einen Gewinn je Aktie von 0.37 USD und entsprach damit der Erwartung von 0.37 USD.",
+"say": "Zur Aktie NIKE. NIKE kostet im Moment zweiunddreissig Dollar und vierundvierzig Cent. NIKE hat am siebzehnten Dezember Quartalszahlen veröffentlicht. Der Gewinn je Aktie lag unter der Erwartung der Analysten: null Dollar und siebenunddreissig Cent statt erwartet null Dollar und siebenunddreissig Cent. Das ist eine Abweichung von minus null Komma neun Prozent. Eine KI fasst die Schlagzeilen zu NIKE so zusammen: NIKE meldete am siebzehn.zwölf.2026 einen Gewinn je Aktie von null Komma drei sieben Dollar und entsprach damit der Erwartung von null Komma drei sieben Dollar. Der Kurs von NIKE veränderte sich im letzten Monat um minus acht Komma drei Prozent und in drei Monaten um minus vier Komma fünf Prozent. Das war die Aktie NIKE.",
 "audio": {
 "file": "ent/zahlen_NKE.mp3",
-"hash": "e6fddb9e0f07bc7b",
-"dur": 60.7,
+"hash": "762ad93266c39bb3",
+"dur": 57.7,
 "engine": "edge"
 }
 }
@@ -2095,11 +2095,11 @@
 "m1": -14.1,
 "m3": -24.1
 },
-"say": "Zur Aktie Cadence Design Systems. Cadence Design Systems kostet im Moment zweihundertachtundsechzig Dollar und neunzehn Cent. Der Kurs von Cadence Design Systems veränderte sich im letzten Monat um minus vierzehn Komma eins Prozent und in drei Monaten um minus vierundzwanzig Komma eins Prozent. Das war die Aktie Cadence Design Systems.",
+"say": "Zur Aktie Cadence Design Systems. Cadence Design Systems kostet im Moment zweihundertachtundsechzig Dollar. Der Kurs von Cadence Design Systems veränderte sich im letzten Monat um minus vierzehn Komma eins Prozent und in drei Monaten um minus vierundzwanzig Komma eins Prozent. Das war die Aktie Cadence Design Systems.",
 "audio": {
 "file": "ent/gegenteil_CDNS.mp3",
-"hash": "bc535f58f01a8f2d",
-"dur": 26.4,
+"hash": "22281b61cbcb050b",
+"dur": 25.1,
 "engine": "edge"
 }
 },
@@ -2139,11 +2139,11 @@
 "m1": -13.9,
 "m3": -43.6
 },
-"say": "Zur Aktie NVIDIA. NVIDIA kostet im Moment einhundertvierunddreissig Dollar und fünfundachtzig Cent. Der Kurs von NVIDIA veränderte sich im letzten Monat um minus dreizehn Komma neun Prozent und in drei Monaten um minus dreiundvierzig Komma sechs Prozent. NVIDIA ist schon auf deiner Liste. Das war die Aktie NVIDIA.",
+"say": "Zur Aktie NVIDIA. NVIDIA kostet im Moment einhundertfünfunddreissig Dollar. Der Kurs von NVIDIA veränderte sich im letzten Monat um minus dreizehn Komma neun Prozent und in drei Monaten um minus dreiundvierzig Komma sechs Prozent. NVIDIA ist schon auf deiner Liste. Das war die Aktie NVIDIA.",
 "audio": {
 "file": "ent/gegenteil_NVDA.mp3",
-"hash": "6745ea2bf735e92a",
-"dur": 25.0,
+"hash": "1c3ad72c7d6777e2",
+"dur": 23.4,
 "engine": "edge"
 }
 },
@@ -2161,11 +2161,11 @@
 "m1": -13.8,
 "m3": -49.8
 },
-"say": "Zur Aktie Coinbase Global. Coinbase Global kostet im Moment vierundneunzig Dollar und sechsundvierzig Cent. Der Kurs von Coinbase Global veränderte sich im letzten Monat um minus dreizehn Komma acht Prozent und in drei Monaten um minus neunundvierzig Komma acht Prozent. Das war die Aktie Coinbase Global.",
+"say": "Zur Aktie Coinbase Global. Coinbase Global kostet im Moment vierundneunzig Komma vier sechs Dollar. Der Kurs von Coinbase Global veränderte sich im letzten Monat um minus dreizehn Komma acht Prozent und in drei Monaten um minus neunundvierzig Komma acht Prozent. Das war die Aktie Coinbase Global.",
 "audio": {
 "file": "ent/gegenteil_COIN.mp3",
-"hash": "7430c6229bb6ceed",
-"dur": 24.0,
+"hash": "da31e00c639f9196",
+"dur": 23.4,
 "engine": "edge"
 }
 },
@@ -2183,11 +2183,11 @@
 "m1": -13.8,
 "m3": -13.1
 },
-"say": "Zur Aktie Fair Isaac. Fair Isaac kostet im Moment fünfhundertneunundneunzig Dollar und zweiunddreissig Cent. Der Kurs von Fair Isaac veränderte sich im letzten Monat um minus dreizehn Komma acht Prozent und in drei Monaten um minus dreizehn Komma eins Prozent. Das war die Aktie Fair Isaac.",
+"say": "Zur Aktie Fair Isaac. Fair Isaac kostet im Moment fünfhundertneunundneunzig Dollar. Der Kurs von Fair Isaac veränderte sich im letzten Monat um minus dreizehn Komma acht Prozent und in drei Monaten um minus dreizehn Komma eins Prozent. Das war die Aktie Fair Isaac.",
 "audio": {
 "file": "ent/gegenteil_FICO.mp3",
-"hash": "1d3cc0c64929887f",
-"dur": 22.7,
+"hash": "889be45d928ea915",
+"dur": 21.0,
 "engine": "edge"
 }
 },
@@ -2205,11 +2205,11 @@
 "m1": -13.6,
 "m3": -7.9
 },
-"say": "Zur Aktie Franklin Templeton. Franklin Templeton kostet im Moment dreissig Dollar und siebenundzwanzig Cent. Der Kurs von Franklin Templeton veränderte sich im letzten Monat um minus dreizehn Komma sechs Prozent und in drei Monaten um minus sieben Komma neun Prozent. Das war die Aktie Franklin Templeton.",
+"say": "Zur Aktie Franklin Templeton. Franklin Templeton kostet im Moment dreissig Komma zwei sieben Dollar. Der Kurs von Franklin Templeton veränderte sich im letzten Monat um minus dreizehn Komma sechs Prozent und in drei Monaten um minus sieben Komma neun Prozent. Das war die Aktie Franklin Templeton.",
 "audio": {
 "file": "ent/gegenteil_BEN.mp3",
-"hash": "e3c5b433773218d3",
-"dur": 24.1,
+"hash": "6c20c8145327fe73",
+"dur": 23.6,
 "engine": "edge"
 }
 },
@@ -2227,11 +2227,11 @@
 "m1": -13.5,
 "m3": 8.0
 },
-"say": "Zur Aktie The Estée Lauder Companies. The Estée Lauder Companies kostet im Moment einhundert Dollar und neunundsiebzig Cent. Der Kurs von The Estée Lauder Companies veränderte sich im letzten Monat um minus dreizehn Komma fünf Prozent und in drei Monaten um plus acht Prozent. Das war die Aktie The Estée Lauder Companies.",
+"say": "Zur Aktie The Estée Lauder Companies. The Estée Lauder Companies kostet im Moment einhunderteins Dollar. Der Kurs von The Estée Lauder Companies veränderte sich im letzten Monat um minus dreizehn Komma fünf Prozent und in drei Monaten um plus acht Prozent. Das war die Aktie The Estée Lauder Companies.",
 "audio": {
 "file": "ent/gegenteil_EL.mp3",
-"hash": "c1a219346602f90a",
-"dur": 25.7,
+"hash": "fef6fc69ad07015a",
+"dur": 24.5,
 "engine": "edge"
 }
 },
@@ -2353,16 +2353,16 @@
 "metric": "-13,0 % in 1 Mt.",
 "reason": "Kurs im letzten Monat -13,0 %.",
 "d": {
-"upside": 34.3,
-"target_usd": 109.75,
+"upside": 34.2,
+"target_usd": 109.66,
 "analysts": 20,
 "m1": -13.0,
 "m3": -16.3
 },
-"say": "Zur Aktie BioNTech. BioNTech kostet im Moment einundachtzig Komma sieben drei Dollar. Der Kurs von BioNTech veranderte sich im letzten Monat um minus dreizehn Prozent und in drei Monaten um minus sechzehn Komma drei Prozent. BioNTech ist schon auf deiner Liste. Das war die Aktie BioNTech.",
+"say": "Zur Aktie BioNTech. BioNTech kostet im Moment einundachtzig Komma sieben drei Dollar. Der Kurs von BioNTech veränderte sich im letzten Monat um minus dreizehn Prozent und in drei Monaten um minus sechzehn Komma drei Prozent. BioNTech ist schon auf deiner Liste. Das war die Aktie BioNTech.",
 "audio": {
 "file": "ent/gegenteil_BNTX.mp3",
-"hash": "0fcb6af169859596",
+"hash": "f5e110ffcb5846bb",
 "dur": 23.7,
 "engine": "edge"
 }
@@ -2454,729 +2454,745 @@
 "news_dig": {
 "latest": {
 "name": "Die neuesten 30 Meldungen",
-"say": "Die neuesten Meldungen zu den Aktien auf deiner Liste. Yahoo Finance berichtete am ersten Januar, dass die Aktie von Oracle trotz neuer KI-Chip-Finanzierung möglicherweise um einundvierzig Prozent unterbewertet ist. Seeking Alpha berichtete am ersten Januar über Microsoft, dass sich die KI-Auszahlung im Rahmen eines Bewertungs-Upgrades abzuzeichnen beginnt. FinanceFeeds berichtete am ersten Januar, dass die MU-Aktie bei sechshundertachtzig Dollar verzeichnete neun Verluste in Folge, was der erste seit 2015 ist. Yahoo Finance berichtete am ersten Januar, dass die Verkäufe von Grand Theft Auto VI nicht über die Take-Two-Aktie entscheiden werden. Yahoo Finance berichtete am ersten Januar, dass Nvidia, Tesla, Anthropic und Krypto fünf Lektionen zum Investieren für das neue Jahr gebracht haben. WEEX berichtete am ersten Januar über den Vanguard ETF, dessen Portfolio zu vierundvierzig Komma acht Prozent in Apple, Nvidia und Microsoft investiert ist. Yahoo Finance berichtete am ersten Januar, dass die Erholung von Nvidia auf Vertrauen statt auf Zinsen beruht. Yahoo Finance berichtete am ersten Januar, dass die Verkäufe von Salesforce stiegen, während die Bestände sanken. AOL.com berichtete am ersten Januar, dass NVIDIA dieses Jahr fast sechsundzwanzig Prozent verloren hat und Investoren den fünfzehnten Januar beachten sollten. Yahoo Finance berichtete am ersten Januar, dass AMDS Kursziel für 2027 bei vierhundertsechsundsechzig Dollar beginnt und das Top-Ziel der Wall Street viel höher liegt. Yahoo Finance stellte am ersten Januar die Frage, ob ein Auto im Wert von fünfzigtausend Dollar bar bezahlt oder geliehen werden sollte. Yahoo Finance berichtete am ersten Januar über ein Investmentbeispiel mit einem Verlust von zweihunderttausend Dollar bei einer Million Dollar. Yahoo Finance berichtete am ersten Januar, dass NexusTek im Bereich der Cloud-KI Anerkennung für sichere KI-Produktivität erhält. Yahoo Finance berichtete am ersten Januar über die Frage, ob sich der JEPQ von JPMorgan bei fallenden Aktienkursen halten wird. Finanzen.net berichtete am ersten Januar über europäische Luxusaktien für 2027, welche Werte die UBS favorisiert und welche Sektoren zurückfallen könnten. Yahoo Finance berichtete am ersten Januar, wie weit die Take-Two-Aktie noch fallen könnte. Yahoo Finance berichtete am ersten Januar, dass Coinbase in zwölf Monaten um fast sechzig Prozent gefallen ist und ein Wainwright-Analyst für die nächsten zwölf Monaten einen Anstieg von einhundertneunzig Prozent prognostiziert. Finanzen.net berichtete am ersten Januar, dass der iShares NASDAQ einhundert ETF auf rotem Terrain tendiert. Yahoo Finance berichtete am ersten Januar, dass die siebzehn Komma eins Millionen Mitglieder von SoFi etwa eins von zwanzig Amerikanern ausmachen. Yahoo Finance berichtete am ersten Januar, dass die T. Rowe Price-Aktie vom Höchststand im Jahr 2021 um mehr als fünfzig Prozent gefallen ist und eine Rendite von fünf Komma fünf Prozent erzielt. Finanzen.ch berichtete am ersten Januar über die Preise von Gold, Öl, Silber und Weizen am Mittag. JournalArta berichtete am ersten Januar, dass die Amazon-Aktie im Jahr 2026 um etwa neunzehn Prozent gestiegen ist, da der AWS-Auftrag fünfhundertachtundsiebzig Milliarden Dollar erreicht hat. The Globe and Mail berichtete am ersten Januar, dass Alphabet im nächsten Jahr so viele KI-Chips wie Nvidia herstellen könnte und was das für die Nvidia-Aktie im Jahr 2027 bedeutet. TheStreet berichtete am ersten Januar, dass ASML ein Polster von sieben Milliarden Dollar erhält, während der Kongress Verkäufe in China anstrebt. Goldesel.de berichtete am ersten Januar, dass Cloudverträge bei NVIDIA bis zu zweiunddreissig Milliarden Dollar umfassen können. Yahoo Finance berichtete am ersten Januar über acht mutige KI-Vorhersagen für 2027. FourWeekMBA berichtete am ersten Januar, dass Softbank sieben Komma drei Milliarden Dollar durch Intel-Aktien erlöste, die für zwei Milliarden Dollar gekauft wurden. Yahoo Finance berichtete am ersten Januar über geopolitische Faktoren, die sich auf KI-Chip-Aktien auswirken. Yahoo Finance berichtete am ersten Januar, dass ein monatliches Investment von dreihundertsiebenundfünfzig Dollar in einen ETF in zehn Jahren ein Portfolio von einhunderttausend Dollar ergeben könnte, verbunden mit einem grossen Risiko. Börse Online berichtete am ersten Januar über Börsennachrichten und Aktienanalysen. Das waren die neuesten Meldungen zu deiner Liste.",
+"say": "Die neuesten Meldungen zu den Aktien auf deiner Liste. FourWeekMBA berichtete am zweiten Januar, dass laut acht Analysten für die Amazon-Aktie im Jahr 2027 Kurse zwischen zweihundertachtundneunzig und dreihundertfünfundsechzig Dollar erwartet werden. International Business Times Australia berichtete am zweiten Januar über SK-Hynix-Aktien, die trotz Rekordgewinnen bei KI-Chips einundsechzig Prozent unter ihrem Höchststand liegen und stellte die Frage nach einem guten Kaufzeitpunkt. International Business Times Australia berichtete am zweiten Januar, dass der Goldpreis nahe bei dreitausendfünfhundertachtzig Dollar liegt, da Angriffe im Iran für eine angespannte Wiedereröffnung der Märkte sorgen. MLQ.ai berichtete am zweiten Januar, dass Berkshire Hathaway den S&P fünfhundert im Jahr 2026 mit dem groessten Vorsprung seit vier Jahren geschlagen hat. FinanceFeeds berichtete am zweiten Januar über die MU-Aktie bei sechshundertachtzig Dollar mit neun Verlusten in Folge, was der erste derartige Rücksetzer seit 2015 ist. Yahoo Finance berichtete am zweiten Januar, dass Privatanleger Chip-Aktien nach neuen US-Exportregeln prüfen. Yahoo Finance berichtete am zweiten Januar über acht Fragen, die vor dem Ausgeben von Ersparnissen gestellt werden sollten. Quiver Quantitative berichtete am zweiten Januar über Meinungen zu Q3-Ergebnissen und Wachstumskatalysatoren der JD.com-Aktie. PrimeXBT berichtete am zweiten Januar, dass Berkshire Hathaway den S&P fünfhundert im Jahr 2026 um neun Komma eins Punkte und damit um den groessten Vorsprung seit vier Jahren übertraf. Traders Union berichtete am zweiten Januar ebenfalls, dass Berkshire Hathaway den S&P fünfhundert mit dem groessten Vorsprung seit vier Jahren schlägt. Yahoo Finance berichtete am zweiten Januar, dass Anthropic Rechnungen im Wert von neunhundert Milliarden Dollar in den Büchern hat. The Globe and Mail berichtete am zweiten Januar, dass Apple Berichten zufolge eine Preiserhöhung für Speicher von Samsung in Höhe von dreissig Prozent geschluckt hat. wallstreetONLINE berichtete am zweiten Januar, dass Samsung an effizienteren Prozessoren arbeitet, wovon First Graphene profitieren könnte. Yahoo Finance berichtete am zweiten Januar, dass CoreWeave im Jahr 2027 fällige Schulden in Höhe von fast elf Milliarden Dollar hat. BeritaJejaring.co.id berichtete am zweiten Januar, dass Palantir die Umsatzprognose auf einundneunzig Prozent erhöht, während sich das Vertragswachstum verlangsamt. Peradaban.id berichtete am zweiten Januar, dass Palantir wegen des sich verlangsamenden Vertragswachstums unter Bewertungsdruck steht. cwibc.co.id berichtete am zweiten Januar über das Umsatzwachstum und sinkende Bewertungskennzahlen bei Palantir-Aktien. Stock Traders Daily berichtete am zweiten Januar, dass die Aktie von NOW das Unterstützungsniveau von zweiundachtzig Komma neun sechs Dollar unterschreitet. Seeking Alpha berichtete am zweiten Januar über PayPay und erklärte, dass der Gewinnrückgang eine Steuergeschichte sei, die Verlangsamung jedoch nicht. Yahoo Finance berichtete am zweiten Januar, dass nur etwa jede achte Familie die kostenlosen SpaceX-Aktien ihrer Kinder beansprucht hat, und zeigte auf, was zwei Aktien in achtzehn Jahren wert sein könnten. Goldesel.de berichtete am zweiten Januar, dass die Berkshire-Hathaway-A-Aktie den S&P fünfhundert um neun Komma eins Prozentpunkte übertrifft. CNBC berichtete am zweiten Januar, dass Berkshire den S&P fünfhundert im Jahr 2026 mit dem groessten Vorsprung seit vier Jahren schlägt. Yahoo Finance berichtete am zweiten Januar, dass Netlist gegenüber dem Oktoberhoch um neun Prozent gesunken ist und analysierte, was für eine Rückkehr zu sieben Dollar nötig ist. The Audubon County Advocate Journal berichtete am zweiten Januar über Berichte von Angehörigen von Lawinenopfern in Kaschmir. Yahoo Finance UK berichtete am zweiten Januar über Anthropic-Aktien versus Tesla als möglichen besseren Kauf für 2027. Admirals berichtete am zweiten Januar, dass die BYD-Verkäufe im Jahr 2026 bei vier Komma sechs Millionen stagnieren, während die Auslandsverkäufe um sechsundsiebzig Komma fünf Prozent gestiegen sind. Yahoo Finance berichtete am zweiten Januar, dass die Geopolitik und nicht die KI der groesste blinde Fleck des Aktienmarktes sein könnte. Yahoo Finance berichtete am zweiten Januar über eine Prognose, wie viel eine jetzt getätigte Investition von zehntausend Dollar in Nvidia bis Ende 2027 im besten Fall wert sein wird. Yahoo Finance berichtete am zweiten Januar über Frühstücksnachrichten zu Themen, die im Jahr 2027 im Auge behalten werden sollten. FourWeekMBA berichtete am zweiten Januar, dass laut sechs Analysten für die Microsoft-Aktie im Jahr 2027 Kurse von sechshundertfünfundzwanzig bis siebenhundertzehn Dollar vorhergesagt werden. Das waren die neuesten Meldungen zu deiner Liste.",
 "ids": [
-"b9ace26eb568",
-"db15dc2b38ab",
+"22d618745563",
+"08b889fcae7a",
+"81491b1fc6bf",
+"8ebdc8c27677",
 "d1a06f0f6104",
-"e856ca016d89",
-"680532405a4c",
-"1a3cabcb6ea3",
-"da8e39c3b251",
-"e73126a867b9",
-"4d12e41299fe",
-"22dcab8310d7",
-"23c61e85b92d",
-"99b040abcbde",
-"ead8698a4db7",
-"76ebb88fe888",
-"9a93f911c597",
-"5aea46805d25",
-"7650a4e16f13",
-"752be59f590e",
-"116ed999ac09",
-"3b22d413cfd4",
-"f3e4d2bf600e",
-"f4a11ef44e3f",
-"a05656dac171",
-"5728fd7702f4",
-"151a541f3717",
-"c421ea18e834",
-"556890892d66",
-"5c5e75785323",
-"897d80f2fa8d",
-"fbc6632e4f01"
+"f96f54cee2c2",
+"5c2546b917cd",
+"13962300ff2b",
+"b0b43037405f",
+"2bf6dba1e2ec",
+"fff70352f397",
+"092e82e79ca1",
+"1eb4cb82724d",
+"0a72a1e75d10",
+"eaf74dfeb73d",
+"efa0bb791c36",
+"2ecabbaedbc1",
+"57f808a4da01",
+"74ba00904271",
+"7754af6e810e",
+"2984570bb94a",
+"e38eda15b94b",
+"10d13a3f5261",
+"0d91831f96d9",
+"2a4f9b717662",
+"bfbf2ff45bc9",
+"a97a0af2ae58",
+"fe656c54b354",
+"5d567e4db52f",
+"86033b489842"
 ],
 "n": 30,
 "audio": {
 "file": "ent/dn_latest.mp3",
-"hash": "2c06ab2d62ff4440",
-"dur": 326.4,
+"hash": "8960254b360ab144",
+"dur": 359.4,
 "engine": "edge"
 }
 },
 "stocks": {
 "TSM": {
 "name": "Taiwan Semiconductor",
-"say": "Neuigkeiten zu Taiwan Semiconductor. Blockchain News berichtete am ersten Januar: TSMC-Aktienkursprognose: TSMC rutscht auf dreihundertneununddreissig Komma sechs drei $ ab, da die Dynamik unter dem Pivotwert von dreihundertvierundvierzig Komma vier fünf $ schwach bleibt. Focus Taiwan berichtete am ersten Januar: TSMC trägt achtundvierzig Prozent zum neuntausendachthunderteinundsiebzig-Punkte-Gewinn von Taiex im Jahr 2026 bei. Seeking Alpha berichtete am ersten Januar: TSMC: Der KI-Boom ist noch lange nicht vorbei, aber die Wachstumsprämie ist weg. Yahoo Finance berichtete am einunddreissigsten Dezember: Kunden von Broadcom (AVGO) müssen bis zu zwei Jahre auf KI-Chips warten. finanzen.ch berichtete am einunddreissigsten Dezember: Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Abend im Minusbereich. Finanzen.net berichtete am einunddreissigsten Dezember: Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Abend mit Kursabschlägen. Das waren die Meldungen zu Taiwan Semiconductor.",
+"say": "Neuigkeiten zu Taiwan Semiconductor. The Globe and Mail berichtete am zweiten Januar: Die taiwanesischen Aktien von TSMC übertrafen ihre US-Aktien im Jahr 2026 um neununddreissig Prozent bis zwölf Prozent. boerse.de berichtete am zweiten Januar: BOTSI-Advisor Abstufung TSMC von Rang einundachtzig auf . FinanzNachrichten.de berichtete am ersten Januar: Drei Software-Aktien für 2027: Warum Microsoft, TSMC und Snowflake jetzt auf die Watchlist gehören. Investor-Verlag berichtete am ersten Januar: SpaceX Aktie: Eklat mit Anthropic belastet einhundertzwanzig-Mrd.-Deal. AOL.co.uk berichtete am ersten Januar: Der CEO von Intel gab zu, dass modernste Chips immer teurer werden, weshalb ich nicht aufhören kann, ASML zu kaufen. Investor-Verlag berichtete am ersten Januar: TSMC Aktie: US-Chipgesetz drückt Bewertung vor Q4-Zahlen. Das waren die Meldungen zu Taiwan Semiconductor.",
 "ids": [
-"770b7739104d",
-"8075d6604992",
-"5884f7de228c",
-"0640a9f3fd09",
-"d870f7fd0eaa",
-"bdab32b3eddd"
+"e3b76f2c6625",
+"6d463e88f045",
+"a1555ad933ee",
+"8e08d240f97e",
+"beb8811a26bc",
+"78e47be189a7"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_TSM.mp3",
-"hash": "79733f6cd664e5bc",
-"dur": 86.1,
+"hash": "46ba18bddc429556",
+"dur": 77.7,
 "engine": "edge"
 }
 },
 "NVDA": {
 "name": "Nvidia",
-"say": "Neuigkeiten zu Nvidia. Yahoo Finance berichtete am ersten Januar: Nvidia, Tesla, Anthropic und Krypto haben mir fünf Lektionen zum Investieren für das neue Jahr beigebracht. WEEX berichtete am ersten Januar: Lernen Sie den Unstoppable Vanguard ETF kennen, dessen Portfolio zu vierundvierzig Komma acht Prozent in Apple, Nvidia und Microsoft investiert ist. Yahoo Finance berichtete am ersten Januar: Eigene Nvidia? Seine Erholung beruht auf Vertrauen, nicht auf Zinsen. AOL.com berichtete am ersten Januar: NVIDIA hat dieses Jahr fast sechsundzwanzig Prozent verloren. Jeder, der in die Aktie investiert, sollte den fünfzehnten Januar einkreisen. Yahoo Finance berichtete am ersten Januar: Die siebzehn Komma eins Millionen Mitglieder von SoFi machen etwa eins von zwanzig Amerikanern aus. Wie viel Platz hat der Bestand zum Wachsen? Yahoo Finance berichtete am ersten Januar: Die T. Rowe Price-Aktie ist gegenüber ihrem Höchststand von 2021 um mehr als fünfzig Prozent gefallen und erzielt eine Rendite von fünf Komma fünf Prozent. Reicht die Dividende als Kaufgrund? Das waren die Meldungen zu Nvidia.",
+"say": "Neuigkeiten zu Nvidia. Yahoo Finance berichtete am zweiten Januar: acht Fragen, die Sie stellen sollten, bevor Sie Ihre Ersparnisse ausgeben. Yahoo Finance berichtete am zweiten Januar: CoreWeave hat Schulden in Höhe von fast elf Milliarden Dollar, die im Jahr 2027 fällig werden. Yahoo Finance berichtete am zweiten Januar: Nur etwa jede achte Familie hat die kostenlosen SpaceX-Aktien ihrer Kinder beansprucht. Hier erfahren Sie, was zwei Aktien in achtzehn Jahren wert sein könnten. Yahoo Finance berichtete am zweiten Januar: Der grösste blinde Fleck des Aktienmarktes könnte die Geopolitik sein, nicht die KI. Yahoo Finance berichtete am zweiten Januar: Prognose: Eine jetzt getätigte Investition von zehntausend Dollar in Nvidia wird sich im besten Fall bis Ende 2027 so viel wert sein. Yahoo Finance berichtete am zweiten Januar: Frühstücksnachrichten: Themen, die man im Jahr 2027 im Auge behalten sollte. Das waren die Meldungen zu Nvidia.",
 "ids": [
-"680532405a4c",
-"1a3cabcb6ea3",
-"da8e39c3b251",
-"4d12e41299fe",
-"116ed999ac09",
-"3b22d413cfd4"
+"5c2546b917cd",
+"0a72a1e75d10",
+"7754af6e810e",
+"a97a0af2ae58",
+"fe656c54b354",
+"5d567e4db52f"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_NVDA.mp3",
-"hash": "9a9c0ff1cfa29941",
-"dur": 85.7,
+"hash": "0773420e3ff6aeb6",
+"dur": 74.5,
 "engine": "edge"
 }
 },
 "005930.KS": {
 "name": "Samsung Electronics",
-"say": "Neuigkeiten zu Samsung Electronics. Börse Online berichtete am ersten Januar: Börsennachrichten und Aktienanalysen. Goldesel.de berichtete am ersten Januar: Apple Aktie: Apple akzeptiert rund dreissig Prozent höhere Samsung-DRAM-Preise. Smartkarma berichtete am ersten Januar: Samsung Electronics Pref Shares (fünftausendneunhundertfünfunddreissig KS): Protokoll des synthetischen Expertengesprächs (ersten Januar 2027). International Business Times Australia berichtete am ersten Januar: zehn KOSPI-Aktien, die man im Jahr 2027 im Auge behalten sollte, nach einer wilden Fahrt auf neuntausend und zurück: Samsung, SK Hynix und Überraschungssieger. Barchart.com berichtete am einunddreissigsten Dezember: SK hynix hat gerade zugestimmt, ASML-Ausrüstung im Wert von sieben Milliarden Dollar zu kaufen, um die KI-Chip-Produktion zu steigern. Warum ich dies als einen grossen Vertrauensbeweis sehe. Yahoo Finance berichtete am einunddreissigsten Dezember: Apple zahlt für Speicherchips. Hier erfahren Sie, warum das Dienstleistungsgeschäft wichtiger denn je ist. Das waren die Meldungen zu Samsung Electronics.",
+"say": "Neuigkeiten zu Samsung Electronics. The Globe and Mail berichtete am zweiten Januar: Berichten zufolge hat Apple eine dreissig-prozentige Preiserhöhung für Speicher von Samsung geschluckt. wallstreetONLINE berichtete am zweiten Januar: Samsung arbeitet an effizienteren Prozessoren – warum First Graphene davon profitieren könnte. Yahoo Finance berichtete am zweiten Januar: Netlist ist gegenüber seinem Oktoberhoch um neun Prozent gesunken. Was ist nötig, um wieder auf sieben $ zu kommen?. ABC News berichtete am zweiten Januar: Die Futures deuten in der durch die Feiertage verkürzten Woche auf einen Rückgang hin, wobei der Reise- und Technologiesektor den Abwärtstrend anführt. Börse Online berichtete am zweiten Januar: Börsennachrichten & Aktienanalysen. bloomingbit berichtete am zweiten Januar: Die wichtigsten ETF-Wetten koreanischer Privatanleger verteilen sich auf Gewinne bei US-Indexfonds und Verluste bei Samsung, SK Hynix Leverage. Das waren die Meldungen zu Samsung Electronics.",
 "ids": [
+"092e82e79ca1",
+"1eb4cb82724d",
+"10d13a3f5261",
+"c4cf636cdfcf",
 "fbc6632e4f01",
-"6418273f5148",
-"6e28958c3479",
-"ee32abee071a",
-"2aa2f8bb5f11",
-"45f12b166b26"
+"99abe8fa9fb1"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_005930_KS.mp3",
-"hash": "ec924026198059f6",
-"dur": 88.7,
+"hash": "f67ec3dba3db06dc",
+"dur": 75.1,
 "engine": "edge"
 }
 },
 "HY9H.MU": {
 "name": "SK Hynix",
-"say": "Neuigkeiten zu SK Hynix. JournalArta berichtete am ersten Januar: ASML-Aktien stiegen in drei Jahren um siebenundneunzig Komma drei Prozent durch Ausgaben von SK Hynix in Höhe von sieben Milliarden Dollar. Yahoo Finance berichtete am ersten Januar: ASML-Aktien (NasdaqGS:ASML) dürften mit einem Aufschlag gehandelt werden, da die Aktien um siebenundneunzig Prozent stiegen. Yahoo Finance berichtete am ersten Januar: Warum steht ASML Holding (NasdaqGS:ASML) nach einem sieben-Milliarden-Dollar-Auftrag im Fokus? bloomingbit berichtete am ersten Januar: Privatanleger trennten sich an einem Tag von SK Hynix im Wert von neunhundertachtzig Millionen Dollar und kehrten dann schnell den Kurs um. Yahoo Finance berichtete am ersten Januar: AI Capex ist jetzt stärker von externer Finanzierung abhängig. Die grössten Käufer von Micron stützen sich auf die Kreditmärkte. International Business Times Australia berichtete am ersten Januar: zehn KOSPI-Aktien, die man im Jahr 2027 im Auge behalten sollte, nach einer wilden Fahrt auf neuntausend und zurück: Samsung, SK Hynix und Überraschungssieger. Das waren die Meldungen zu SK Hynix.",
+"say": "Neuigkeiten zu SK Hynix. International Business Times Australia berichtete am zweiten Januar: Ist jetzt ein guter Zeitpunkt, SK-Hynix-Aktien zu kaufen? Trotz Rekordgewinnen bei KI-Chips liegen die Aktien einundsechzig Prozent unter ihrem Höchststand. JournalArta berichtete am zweiten Januar: Die Schätzung des beizulegenden Zeitwerts von SK hynix sinkt, da die Analysten hinsichtlich der Speicherpreise geteilter Meinung sind. bloomingbit berichtete am zweiten Januar: Die wichtigsten ETF-Wetten koreanischer Privatanleger verteilen sich auf Gewinne bei US-Indexfonds und Verluste bei Samsung, SK Hynix Leverage. Traders Union berichtete am zweiten Januar: Gehebelte Long-Positionen auf S&P oder SK Hynix gelten als Spekulation, sagt der zitierte Sprecher. SK hynix berichtete am ersten Januar: Neujahrsbotschaft des CEO für 2027. Yahoo Finance berichtete am ersten Januar: Die Aktie von SK hynix (KOSE:A000660) erfährt aufgrund unterschiedlicher Analystenmeinungen eine leichte Senkung des beizulegenden Zeitwerts. Das waren die Meldungen zu SK Hynix.",
 "ids": [
-"7d4497197c4f",
-"9c00e471097c",
-"95a7b23a32f4",
-"36ef71961b23",
-"ef8ff30a7766",
-"ee32abee071a"
+"08b889fcae7a",
+"4446f2d737c7",
+"99abe8fa9fb1",
+"d0d4a406b747",
+"9f1691a19da6",
+"9a8cc769da3e"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_HY9H_MU.mp3",
-"hash": "c68f6f8deb9cf78e",
-"dur": 87.9,
+"hash": "b7e29fb4a6744c52",
+"dur": 84.7,
 "engine": "edge"
 }
 },
 "AVGO": {
 "name": "Broadcom",
-"say": "Neuigkeiten zu Broadcom. Yahoo Finance berichtete am ersten Januar: Die Aktie von Oracle (ORCL) ist trotz neuer KI-Chip-Finanzierung möglicherweise um einundvierzig Prozent unterbewertet. Yahoo Finance berichtete am ersten Januar: Eigene Nvidia? Seine Erholung beruht auf Vertrauen, nicht auf Zinsen. Yahoo Finance berichtete am ersten Januar: Wird sich der JEPQ von JPMorgan halten, wenn die Aktienkurse fallen? Yahoo Finance berichtete am ersten Januar: Neueste Nachrichten zu KI-Chips – Geopolitische Faktoren wirken sich auf KI-Chip-Aktien aus. PrimeXBT berichtete am ersten Januar: Trumps Maklerkonten verkauften im September Broadcom und kauften Nvidia, wie Offenlegungen zeigen. The Globe and Mail berichtete am ersten Januar: Ich wähle die besten Aktien in jedem Sektor für 2027 aus. Hier ist meine Top-Technologieaktie. Das waren die Meldungen zu Broadcom.",
+"say": "Neuigkeiten zu Broadcom. Yahoo Finance berichtete am zweiten Januar: Anthropic hat Rechnungen im Wert von neunhundert Milliarden Dollar in den Büchern. wallstreetONLINE berichtete am zweiten Januar: Broadcom nach Rally - was bedeutet das für den Januar?. wallstreetONLINE berichtete am zweiten Januar: NVIDIA Aktie kaufen oder verkaufen: Analystenbewertungen im Dezember `sechsundzwanzig. boerse.de berichtete am zweiten Januar: BOTSI-Advisor Hochstufung Broadcom von Rang einhundertachtundneunzig auf . WEEX berichtete am zweiten Januar: Das KI-Geschäft von Broadcom wächst mit einer Geschwindigkeit von zweihundertfünfundvierzig Prozent. Ist die Aktie für 2027 immer noch ein Kauf?. PrimeXBT berichtete am zweiten Januar: Broadcom erwartet für das Geschäftsjahr 2027 einen KI-Halbleiterumsatz von einhundertfünfundzwanzig Milliarden Dollar. Das waren die Meldungen zu Broadcom.",
 "ids": [
-"b9ace26eb568",
-"da8e39c3b251",
-"76ebb88fe888",
-"5c5e75785323",
-"b8c96a848ead",
-"548b0240d07e"
+"fff70352f397",
+"62150facca6c",
+"dc09bce53ab1",
+"341deafa1be8",
+"49db0e529780",
+"be4cd644aa9d"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_AVGO.mp3",
-"hash": "8e6694907955a52f",
-"dur": 69.2,
+"hash": "e81e84622042e6e1",
+"dur": 70.1,
 "engine": "edge"
 }
 },
 "ASML": {
 "name": "ASML",
-"say": "Neuigkeiten zu ASML. TheStreet berichtete am ersten Januar: «ASML erhalt ein Polster von sieben Milliarden Dollar, da der Kongress Verkäufe in China anstrebt». Börse Online berichtete am ersten Januar: «Börsennachrichten und Aktienanalysen». Nasdaq berichtete am ersten Januar: «Prognose: So wird die ASML-Aktie in fünf Jahren wert sein, jetzt, da ihre Umsatzprognose für 2030 in greifbare Nähe rückt». wallstreetONLINE berichtete am ersten Januar: «ASML Holding-Aktionäre aufgepasst: Das hat sich zuletzt getan». Yahoo Finance berichtete am ersten Januar: «ASML-Aktien (NasdaqGS:ASML) dürften mit einem Aufschlag gehandelt werden, da die Aktien um siebenundneunzig Prozent stiegen». Yahoo Finance berichtete am ersten Januar: «Warum steht ASML Holding (NasdaqGS:ASML) nach einem sieben-Milliarden-Dollar-Auftrag im Fokus?». Das waren die Meldungen zu ASML.",
+"say": "Neuigkeiten zu ASML. Goldesel.de berichtete am zweiten Januar: Berkshire Hathaway A Aktie: Übertrifft den S&P fünfhundert um neun Komma eins Prozentpunkte. Finanzen.ch berichtete am zweiten Januar: Aktien von ASML, Infineon und Co. im Blick: US-Chipgesetz gegen China tritt ohne Trumps Unterschrift in Kraft. Goldesel.de berichtete am zweiten Januar: ASML Holding Aktie: US-Gesetz erschwert Wartung in China. boerse.de berichtete am zweiten Januar: BOTSI-Advisor Abstufung ASML Holding von Rang neunundfünfzig auf. Börse Online berichtete am zweiten Januar: Börsennachrichten und Aktienanalysen. Yahoo Finance berichtete am ersten Januar: drei Seltene Erden-Aktien, da sich die US-Lieferketten von China abwenden. Das waren die Meldungen zu ASML.",
 "ids": [
-"5728fd7702f4",
+"2984570bb94a",
+"7765926165a2",
+"15d57b82eb99",
+"2616a9d8a556",
 "fbc6632e4f01",
-"b86165db78f9",
-"6103a88d0eaa",
-"9c00e471097c",
-"95a7b23a32f4"
+"c26bc2cfd9fd"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_ASML.mp3",
-"hash": "42ac68a3ee8f885d",
-"dur": 71.3,
+"hash": "b7e7f0d3da8314ad",
+"dur": 64.3,
 "engine": "edge"
 }
 },
 "INTC": {
 "name": "Intel",
-"say": "Neuigkeiten zu Intel. AOL.com berichtete am ersten Januar: «NVIDIA hat dieses Jahr fast sechsundzwanzig Prozent verloren. Jeder, der in die Aktie investiert, sollte den fünfzehnten Januar einkreisen». FourWeekMBA berichtete am ersten Januar: «SoftBank sammelte sieben Komma drei Milliarden Dollar durch den Kauf von Intel-Aktien für zwei Milliarden Dollar». CTech by Calcalist berichtete am ersten Januar: «Intel ernennt neuen Chief Accounting Officer und erhält Boni und Aktienzuteilungen in Höhe von sechs Millionen Dollar». Blockchain News berichtete am ersten Januar: «Intel (INTC)-Aktienkursprognose: fünfundfünfzig Komma sechs sechs Dollar testen die Unterstützung, da die Analysten zwischen fünfzig und einhundertsechzig Dollar schwanken». Yahoo Finance berichtete am einunddreissigsten Dezember: «Die Aktie von Intel (INTC) könnte trotz des Cashflow-Risikos in China günstig sein». OregonLive.com berichtete am einunddreissigsten Dezember: «Der Wert des Chipunternehmens aus Oregon verdoppelte sich im Jahr 2026 und lag damit an der Spitze aller regionalen Aktien». Das waren die Meldungen zu Intel.",
+"say": "Neuigkeiten zu Intel. Investing.com berichtete am zweiten Januar: Der Fair Value von InvestingPro hat Intel im Mai 2026 von Investing.com als überbewertet gekennzeichnet. Investing.com Deutsch berichtete am zweiten Januar: Fair-Value-Modell von InvestingPro warnte im Mai 2026 vor Intel-Überbewertung: Aktie brach um fünfundfünfzig Prozent ein. boerse.de berichtete am zweiten Januar: BOTSI-Advisor Abstufung Intel von Rang zweihunderteins auf. Toledo Blade berichtete am ersten Januar: Die Aktien an der Wall Street schliessen tiefer, da ein weiterer Rückgang der grossen Technologieaktien den Markt belastet. AOL.co.uk berichtete am ersten Januar: Der CEO von Intel gab zu, dass modernste Chips immer teurer werden, weshalb ich nicht aufhören kann, ASML zu kaufen. AOL.com berichtete am ersten Januar: Der CEO von Taiwan Semiconductor lehnte konkurrierende Fabs mit Es gibt keine Abkürzungen ab – Warum ich nicht aufhören kann zu kaufen. Das waren die Meldungen zu Intel.",
 "ids": [
-"4d12e41299fe",
-"556890892d66",
-"a2274b167b1a",
-"94fcdb83acc6",
-"b6b125902ce1",
-"e271b05c2614"
+"92682604a6ba",
+"338aba424fd9",
+"302c44ee8bf7",
+"03464ab8eaee",
+"beb8811a26bc",
+"d4395e36659d"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_INTC.mp3",
-"hash": "92fd044a66acbbe1",
-"dur": 84.1,
+"hash": "4a6d08a5c5457333",
+"dur": 79.7,
 "engine": "edge"
 }
 },
 "MSFT": {
 "name": "Microsoft",
-"say": "Neuigkeiten zu Microsoft. Seeking Alpha berichtete am ersten Januar: «Microsoft: Die KI-Auszahlung beginnt sich abzuzeichnen (Bewertungs-Upgrade)». WEEX berichtete am ersten Januar: «Lernen Sie den Unstoppable Vanguard ETF kennen, dessen Portfolio zu vierundvierzig Komma acht Prozent in Apple, Nvidia und Microsoft investiert ist». Yahoo Finance berichtete am ersten Januar: «Die Verkäufe von Salesforce stiegen, während die Lagerbestände sanken». Yahoo Finance berichtete am ersten Januar: «AMDs Bullenpreis für 2027 beginnt bei vierhundertsechsundsechzig Dollar – wobei das Top-Ziel der Wall Street viel höher liegt». Yahoo Finance berichtete am ersten Januar: «Cloud AI heute – NexusTek erhält Anerkennung für sichere KI-Produktivität». Yahoo Finance berichtete am ersten Januar: «Wie weit könnte die Take-Two-Aktie noch fallen?». Das waren die Meldungen zu Microsoft.",
+"say": "Neuigkeiten zu Microsoft. Yahoo Finance berichtete am zweiten Januar: acht Fragen, die Sie stellen sollten, bevor Sie Ihre Ersparnisse ausgeben. Yahoo Finance berichtete am zweiten Januar: Anthropic hat Rechnungen im Wert von neunhundert Milliarden Dollar in den Büchern. FourWeekMBA berichtete am zweiten Januar: Microsoft Stock Outlook 2027: sechs Analysten sagen sechshundertfünfundzwanzig bis siebenhundertzehn Dollar. The Globe and Mail berichtete am zweiten Januar: Apple ist mit Abstand das grösste Unternehmen der Welt. Wird das auch 2027 so bleiben?. Yahoo Finance berichtete am zweiten Januar: eins Million Dollar für zehn Jahre: Die Aktien von VOO wurden auf drei Komma neun Millionen Dollar, Gold auf drei Komma eins Millionen Dollar erhöht. wallstreetONLINE berichtete am zweiten Januar: Aktie Coinbase: Das bewegt das Unternehmen gerade. Das waren die Meldungen zu Microsoft.",
 "ids": [
-"db15dc2b38ab",
-"1a3cabcb6ea3",
-"e73126a867b9",
-"22dcab8310d7",
-"ead8698a4db7",
-"5aea46805d25"
+"5c2546b917cd",
+"fff70352f397",
+"86033b489842",
+"288fe2057b56",
+"31f4be16f8cb",
+"cd0a609ce58c"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_MSFT.mp3",
-"hash": "ba18c397f5cc73cc",
-"dur": 67.1,
+"hash": "ef7a6239f4ec7023",
+"dur": 70.2,
 "engine": "edge"
 }
 },
 "PLTR": {
 "name": "Palantir",
-"say": "Neuigkeiten zu Palantir. Yahoo Finance berichtete am ersten Januar: «Die Verkäufe von Salesforce stiegen, während die Lagerbestände sanken». TradingView berichtete am ersten Januar: «Wichtige Fakten: Palantir Q4-Bericht erwartet; Zielverschiebung; Die Run-Rate von Maven liegt voraussichtlich bei eins Komma eins Milliarden Dollar». StockTitan berichtete am ersten Januar: «Die Unternehmensnachrichten, die mit dreissig der grössten eintägigen Aktiensprünge im Jahr 2026 einhergingen». International Business Times Australia berichtete am ersten Januar: «zehn KI-Aktien, die man im Jahr 2027 im Auge behalten sollte, während Nvidia stolpert: Broadcom, Micron, Palantir und Big Tech stehen vor einer grossen Bewährungsprobe». FXLeaders berichtete am ersten Januar: «Solide Prognose für die Palantir-Aktie für 2027 in Bezug auf KI-Bedrohungen, da Investoren neue Einnahmequellen von Forge sehen». Investing.com Canada berichtete am einunddreissigsten Dezember: «Formular vier Palantir Technologies Inc. Für: einunddreissigsten Dezember Von Investing.com». Das waren die Meldungen zu Palantir.",
+"say": "Neuigkeiten zu Palantir. BeritaJejaring.co.id berichtete am zweiten Januar: Palantir erhöht die Umsatzprognose auf einundneunzig Prozent, da sich das Vertragswachstum verlangsamt. Peradaban.id berichtete am zweiten Januar: Palantir steht unter Bewertungsdruck, da sich das Vertragswachstum verlangsamt. cwibc.co.id berichtete am zweiten Januar: Palantir-Aktien verzeichnen Umsatzwachstum bei sinkenden Bewertungskennzahlen. boerse.de berichtete am zweiten Januar: BOTSI-Advisor Hochstufung Palantir Technologies von Rang zweihundertdreizehn auf. FinanceFeeds berichtete am zweiten Januar: Palantir Aktie zweihundertelf Dollar: fünfundzwanzig Prozent Dezember-Gewinn vor Jobs-Woche. InvestmentWeek berichtete am zweiten Januar: US-Aktien 2027: Was drei Indikatoren verraten. Das waren die Meldungen zu Palantir.",
 "ids": [
-"e73126a867b9",
-"3ee047510e10",
-"8cb52c5d1010",
-"78291e2978bb",
-"994b22745dd6",
-"0314e36ba97e"
+"eaf74dfeb73d",
+"efa0bb791c36",
+"2ecabbaedbc1",
+"f4af7ebbbb01",
+"0602c6ec403b",
+"b83e9543eba7"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_PLTR.mp3",
-"hash": "69f7beb3454b0788",
-"dur": 85.6,
+"hash": "53ced283e5a5c05b",
+"dur": 67.0,
 "engine": "edge"
 }
 },
 "IBM": {
 "name": "IBM",
-"say": "Neuigkeiten zu IBM. Börse Social berichtete am ersten Januar: «IBM am einunddreissig.zwölf. -zwei Komma zwei Prozent, Volumen einhundert Prozent normaler Tage eins.eins.2027». Börse Social berichtete am ersten Januar: «Wie IBM, VISA, 3M, Chevron, UnitedHealth und Merck Co. für Gesprächsstoff im Dow Jones sorgten». Yahoo Finance berichtete am einunddreissigsten Dezember: «IBM (IBM) verliert stärker als der Markt: Einige Informationen für Anleger». Yahoo Finance berichtete am einunddreissigsten Dezember: «Was sind die Dogs of the Dow für 2027?». Yahoo Finance berichtete am einunddreissigsten Dezember: «Dow rutscht in der letzten Sitzung des Jahres 2026 um vierhunderteinundvierzig Punkte ab: Börse heute». Yahoo Finance berichtete am einunddreissigsten Dezember: «Ist die Dell-Aktie nach ihrem Rückgang ein echtes Schnäppchen?». Das waren die Meldungen zu IBM.",
+"say": "Neuigkeiten zu IBM. boerse.de berichtete am zweiten Januar: BOTSI-Advisor Hochstufung IBM von Rang zweihundertneunundneunzig auf. scanx.trade berichtete am zweiten Januar: KI-Cyberangriffe könnten Börsengänge im Jahr 2027 verzögern, da IBM durchschnittliche Kosten von sechs Millionen Dollar angibt. JournalArta berichtete am ersten Januar: BWX Technologies fügt Rückkauf in Höhe von dreihundertfünfundsiebzig Millionen Dollar hinzu, da der Ausbau der Kernenergie den Bargeldbedarf erhöht. Börse Social berichtete am ersten Januar: IBM am einunddreissig.zwölf. -zwei Komma zwei Prozent, Volumen einhundert Prozent normaler Tage eins.eins.2027. Börse Social berichtete am ersten Januar: Wie IBM, VISA, 3M, Chevron, UnitedHealth und Merck Co. für Gesprächsstoff im Dow Jones sorgten. Finanzen.net berichtete am einunddreissigsten Dezember: IBM AKTIE Schätzungen, Prognosen und Erwartungen, Kennnummer achthunderteinundfünfzigtausenddreihundertneunundneunzig. Das waren die Meldungen zu IBM.",
 "ids": [
+"d89f87db0ff4",
+"9e2f9c7ce5b2",
+"c6afec37fd0f",
 "bc6b6c6e082d",
 "29a66e68ee30",
-"aab5dea935a6",
-"df7d99488b1d",
-"93b0b14774c7",
-"f43ee91664c1"
+"17b7a365875e"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_IBM.mp3",
-"hash": "f3c4a5edcf010d21",
-"dur": 73.7,
+"hash": "f0bdacded0802061",
+"dur": 83.7,
 "engine": "edge"
 }
 },
 "OEF": {
 "name": "iShares S&P 100 ETF",
-"say": "Neuigkeiten zu iShares S&P einhundert ETF. Finanzen.net berichtete am ersten Januar: «iShares NASDAQ einhundert ETF tendiert auf rotem Terrain». Finanzen.net berichtete am einunddreissigsten Dezember: «Anleger trennen sich vermehrt von iShares Core S&P fünfhundert ETF». Finanzen.net berichtete am einunddreissigsten Dezember: «iShares Core S&P fünfhundert ETF im Minusbereich». Finanzen.net berichtete am einunddreissigsten Dezember: «iShares NASDAQ einhundert ETF mit roten Vorzeichen». T-Online berichtete am einunddreissigsten Dezember: «Die Tops und Flops im Nasdaq einhundert im Jahr 2026». Finanzen.net berichtete am einunddreissigsten Dezember: «eins ETF Ergebnisse». Das waren die Meldungen zu iShares S&P einhundert ETF.",
+"say": "Neuigkeiten zu iShares S&P fünfhundert Information Technology Sector ETF. Finanzen.net berichtete am zweiten Januar: Anleger greifen bei iShares S&P fünfhundert Information Technology Sector ETF zu. Finanzen.net berichtete am ersten Januar: iShares Core S&P fünfhundert ETF tendiert südwärts. Finanzen.net berichtete am ersten Januar: iShares Core S&P fünfhundert ETF mit Einbussen. Finanzen.net berichtete am ersten Januar: iShares NASDAQ einhundert ETF tendiert auf rotem Terrain. Finanzen.net berichtete am einunddreissigsten Dezember: Anleger trennen sich vermehrt von iShares Core S&P fünfhundert ETF. Finanzen.net berichtete am einunddreissigsten Dezember: iShares Core S&P fünfhundert ETF im Minusbereich. Das waren die Meldungen zu iShares S&P fünfhundert Information Technology Sector ETF.",
 "ids": [
+"d327df89fb1e",
+"435026b7fa0e",
+"99149ef798e0",
 "752be59f590e",
 "242d996cc741",
-"fc86ff2412ba",
-"1ffaf8fad2c3",
-"df0648302724",
-"add069c7ef26"
+"fc86ff2412ba"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_OEF.mp3",
-"hash": "43019457e189bd46",
-"dur": 64.4,
+"hash": "b73e80280ba8f757",
+"dur": 71.8,
 "engine": "edge"
 }
 },
 "NOW": {
 "name": "ServiceNow",
-"say": "Neuigkeiten zu ServiceNow. GlobeNewswire berichtete am ersten Januar: NOW Securities Alert: ServiceNow cRPO-Wachstumsprobleme und. Yahoo Finance Singapore berichtete am ersten Januar: drei KI-Aktien, deren Bilanzstaerke nach dem Ausverkauf im Jahr 2026 im Auge behalten werden sollte. Yahoo Finance berichtete am einunddreissigsten Dezember: Was hat die BlackBerry-Aktie am Mittwoch bewegt?. Nasdaq berichtete am einunddreissigsten Dezember: Arista Networks vs. ServiceNow: Welche Technologieaktie ist für 2027 ein besserer Kauf?. MarketWatch berichtete am einunddreissigsten Dezember: ServiceNow sticht auf dieser Liste der angeschlagenen Aktien hervor, von denen erwartet wird, dass sie sich im Jahr 2027 erholen. Yahoo Finance berichtete am einunddreissigsten Dezember: Warum Amazon.com (AMZN) nach wie vor eine Top-Wette im Cloud Computing ist. Das waren die Meldungen zu ServiceNow.",
+"say": "Neuigkeiten zu ServiceNow. Stock Traders Daily berichtete am zweiten Januar über den Kursverlauf, wonach das Papier ein Unterstützungsniveau bei zweiundachtzig Komma neun sechs $ unterschritten hat. boerse.de meldete am zweiten Januar eine Hochstufung durch den BOTSI®-Advisor von Rang zweihundertsechsundvierzig. InvestmentWeek zählte ServiceNow am ersten Januar zu den sechs Favoriten für Software-Aktien im Jahr 2027. The Globe and Mail berichtete am ersten Januar, dass die Wall Street trotz des schwachen Abschneidens im Jahr 2026 ein Potenzial von vierundachtzig Prozent sieht. GlobeNewswire wies am ersten Januar auf Wachstumsprobleme beim cRPO hin, während Yahoo Finance Singapore am ersten Januar die Bilanzstärke nach dem Ausverkauf des Jahres 2026 beleuchtete. Das waren die Meldungen zu ServiceNow.",
 "ids": [
+"57f808a4da01",
+"6e06f0696fa2",
+"18d63177dd2b",
+"43177fa46524",
 "9779f473da6c",
-"e3b69e993b65",
-"de0d5edd40de",
-"64798ed3a148",
-"bca405f011dd",
-"b481cc0b8138"
+"e3b69e993b65"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_NOW.mp3",
-"hash": "22534d40aa09e34e",
-"dur": 73.6,
+"hash": "3d7710caccf58ad5",
+"dur": 65.7,
 "engine": "edge"
 }
 },
 "META": {
 "name": "Meta Platforms",
-"say": "Neuigkeiten zu Meta Platforms. Yahoo Finance berichtete am ersten Januar: AMDs Bullenpreis für 2027 beginnt bei vierhundertsechsundsechzig Dollar – wobei das Top-Ziel der Wall Street viel höher liegt. Yahoo Finance berichtete am ersten Januar: Von AOM leben? Ein Sturz kostete eins Million Dollar um zweihunderttausend Dollar. The Globe and Mail berichtete am ersten Januar: Alphabet könnte nächstes Jahr so viele KI-Chips herstellen wie Nvidia. Hier erfahren Sie, was das für die Nvidia-Aktie im Jahr 2027 bedeuten könnte. Börse Online berichtete am ersten Januar: Börsennachrichten und Aktienanalysen. AOL.com berichtete am ersten Januar: Jim Cramer warnt davor, dass passives Investieren grossartige Unternehmen für Probleme bestrafen kann, die sie nicht haben. Goldesel.de berichtete am ersten Januar: Meta Platforms A Aktie: Griechenland verbietet Social Media für unter fünfzehn-Jährige. Das waren die Meldungen zu Meta Platforms.",
+"say": "Neuigkeiten zu Meta Platforms. Börse Online widmete sich am zweiten Januar dividendenstarken Aktien und unterbewerteten KI-Gewinnern. boerse.de berichtete am zweiten Januar, dass der BOTSI®-Advisor die Einstufung für Meta Platforms unverändert belassen hat. Borsatek meldete am zweiten Januar den Jahresstart mit neuen Regeln für künstliche Intelligenz, und Blockchain News analysierte am selben Tag den Aktienkurs bei sechshundertsechsundachtzig Komma fünf zwei $ im Hinblick auf den zwanzig-Tage-Durchschnitt. Das waren die Meldungen zu Meta Platforms.",
 "ids": [
-"22dcab8310d7",
-"99b040abcbde",
-"a05656dac171",
+"29d80cbe496f",
+"31df68c8c08b",
+"0e510cfd14e5",
 "fbc6632e4f01",
-"e96143bf9b8b",
-"e12d250ff07e"
+"2998f3d871e6",
+"d9da174291d5"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_META.mp3",
-"hash": "92fd1c14ea71cb0e",
-"dur": 75.4,
+"hash": "d841da63c67d9cfa",
+"dur": 44.0,
 "engine": "edge"
 }
 },
 "AMZN": {
 "name": "Amazon",
-"say": "Neuigkeiten zu Amazon. Yahoo Finance berichtete am ersten Januar: Die Verkäufe von Grand Theft Auto VI werden nicht über die Take-Two-Aktie entscheiden. Yahoo Finance berichtete am ersten Januar: Wie weit könnte die Take-Two-Aktie noch fallen?. JournalArta berichtete am ersten Januar: Die Amazon-Aktie steigt im Jahr 2026 um etwa neunzehn Prozent, da der AWS-Auftrag fünfhundertachtundsiebzig Milliarden Dollar erreicht. Börse Online berichtete am ersten Januar: Börsennachrichten und Aktienanalysen. Blockchain News berichtete am ersten Januar: Prognose für den Aktienkurs von Amazon (AMZN): zweihunderteinundsiebzig Dollar bleiben über der wichtigen Unterstützung, da AWS-Wachstum und Investitionen für eine konstruktive Konstellation sorgen. Yahoo Finance berichtete am ersten Januar: AI Capex ist jetzt stärker von externer Finanzierung abhängig. Die grössten Käufer von Micron stützen sich auf die Kreditmärkte. Das waren die Meldungen zu Amazon.",
+"say": "Neuigkeiten zu Amazon. FourWeekMBA berichtete am zweiten Januar über einen Ausblick für 2027, bei dem acht Analysten Kurse zwischen zweihundertachtundneunzig und dreihundertfünfundsechzig Dollar nennen. Yahoo Finance ging am zweiten Januar auf finanzielle Verpflichtungen von Anthropic ein. BörsenNEWS.de berichtete am zweiten Januar über die Aussagen von Konzernchef Jassy zum KI-Wachstum. boerse.de meldete am zweiten Januar eine Hochstufung im BOTSI®-Advisor von Rang einhundertachtundzwanzig, und wallstreetONLINE beleuchtete am zweiten Januar zentrale Themen für die Aktie sowie Vergleiche zu Microsoft. Das waren die Meldungen zu Amazon.",
 "ids": [
-"e856ca016d89",
-"5aea46805d25",
-"f4a11ef44e3f",
-"fbc6632e4f01",
-"96fd10ca98a7",
-"ef8ff30a7766"
+"22d618745563",
+"fff70352f397",
+"72827600e001",
+"c8febf5787b9",
+"fa609fc7d0a7",
+"2921f42717f9"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_AMZN.mp3",
-"hash": "bc50756dd896500b",
-"dur": 73.3,
+"hash": "6069772d09550561",
+"dur": 52.5,
 "engine": "edge"
 }
 },
 "MRVL": {
 "name": "Marvell Technology",
-"say": "Neuigkeiten zu Marvell Technology. FinanceFeeds berichtete am ersten Januar: MU-Aktie sechshundertachtzig $: Neun Verluste in Folge, der erste seit 2015. NTG24 berichtete am ersten Januar: Musterportfolios 2026: +vierzehn Prozent konservativ, +fünfundzwanzig Komma eins Prozent spekulativ. Yahoo Finance berichtete am ersten Januar: Broadcom, Marvell oder Google? Michael Burry wählt einen Gewinner zum Nvidia-Absturz. Nasdaq berichtete am einunddreissigsten Dezember: KeyCorp ist jetzt überverkauft (KEY). Nasdaq berichtete am einunddreissigsten Dezember: Relative Stärke-Alarm für Warby Parker. Nasdaq berichtete am einunddreissigsten Dezember: Brookfield durchbricht den gleitenden zweihundert-Tage-Durchschnitt – bemerkenswert für BN. Das waren die Meldungen zu Marvell Technology.",
+"say": "Neuigkeiten zu Marvell Technology. FinanceFeeds berichtete am zweiten Januar über eine Serie von Kursverlusten bei Micron Technology. Yahoo Finance ordnete am zweiten Januar Marvell Technology gemeinsam mit Cadence und AMD als KI-Infrastrukturaktien ein, die sich einem starken Dollar gegenübersehen. rswebsols verglich Marvell Technology am ersten Januar mit SK Hynix als Tech-Aktie für 2027. NTG24 blickte am ersten Januar auf Musterportfolios zurück, die im Jahr 2026 konservativ um vierzehn Prozent und spekulativ um fünfundzwanzig Komma eins Prozent zulegten. Das waren die Meldungen zu Marvell Technology.",
 "ids": [
 "d1a06f0f6104",
-"60d17b07c994",
-"0a7004610335",
-"d0df1963c05c",
-"982340059297",
-"2abfbfe83ae4"
+"ce7e87d24ace",
+"1398a289e6ca",
+"e6e44f7db3d6",
+"00e5b5cad9ac",
+"60d17b07c994"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_MRVL.mp3",
-"hash": "37afcada5cdc8613",
-"dur": 66.8,
+"hash": "55e6e2dd2399dbe8",
+"dur": 51.3,
 "engine": "edge"
 }
 },
 "SFTBY": {
 "name": "SoftBank Group",
-"say": "Neuigkeiten zu SoftBank Group. FourWeekMBA berichtete am ersten Januar: SoftBank sammelte sieben Komma drei Milliarden Dollar durch den Kauf von Intel-Aktien für zwei Milliarden Dollar. Yahoo Finance berichtete am einunddreissigsten Dezember: Schüsse abgefeuert: Es gibt keinen Satellitenkonkurrenten, sagt der CEO von Verizon. Unterschätzt er Starlink?. Seeking Alpha berichtete am einunddreissigsten Dezember: Arm: Lizenzgebühren für Rechenzentren verdoppeln sich, aber FCF bricht ein – Halten bleibt bestehen (NASDAQ:ARM). EnergyNow.com berichtete am einunddreissigsten Dezember: Nvidia kauft vor dem Börsengang weitere SB Energy-Aktien im Wert von eins Komma fünf Milliarden Dollar. scanx.trade berichtete am einunddreissigsten Dezember: Avudari Engineering bestätigt Srikanth als Geschäftsführer und Avudari als Vorsitzenden. Bloomberg berichtete am einunddreissigsten Dezember: Xcel schliesst zwanzig-Jahres-Vertrag zur Stromversorgung des Rechenzentrums für Hyperscaler ab. Das waren die Meldungen zu SoftBank Group.",
+"say": "Neuigkeiten zu SoftBank Group. Seeking Alpha berichtete am zweiten Januar über die Geschäftsentwicklung bei PayPay. FourWeekMBA meldete am ersten Januar, dass SoftBank durch den Verkauf von Intel-Aktien, die einst für zwei Milliarden Dollar erworben wurden, sieben Komma drei Milliarden Dollar erlösst hat. Bloomberg berichtete am ersten Januar über einen zwanzig-Jahres-Vertrag zur Stromversorgung von Rechenzentren. Yahoo Finance thematisierte am einunddreissigsten Dezember Aussagen zur Satellitenkonkurrenz. Seeking Alpha blickte am einunddreissigsten Dezember auf die Lizenzgebühren von Arm für Rechenzentren, und EnergyNow.com berichtete am einunddreissigsten Dezember über Nvidia-Investitionen in SB Energy-Aktien im Wert von eins Komma fünf Milliarden Dollar vor dem Börsengang. Das waren die Meldungen zu SoftBank Group.",
 "ids": [
+"74ba00904271",
 "556890892d66",
+"c2a776de8bd8",
 "6a0671010d32",
 "7fb0c6d27f41",
-"23eaf05a3552",
-"acdd7a55e32f",
-"c2a776de8bd8"
+"23eaf05a3552"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_SFTBY.mp3",
-"hash": "ff3b722a90a48c09",
-"dur": 78.1,
+"hash": "a3055efca3728995",
+"dur": 59.6,
 "engine": "edge"
 }
 },
 "GLW": {
 "name": "Corning",
-"say": "Neuigkeiten zu Corning. boerse.de berichtete am ersten Januar: Corning-Aktie über zwanzig-Tage-Linie. Sports Illustrated berichtete am ersten Januar: Binghamton gegen Corning-Painted Post Girls Basketball – achten Januar 2027. Sports Illustrated berichtete am ersten Januar: Lenox gegen Corning Girls Basketball – zwölften Januar 2027. Yahoo Finance berichtete am einunddreissigsten Dezember: Wird Corning (GLW) unterbewertet, da Deals mit KI-Rechenzentren seine Wachstumsgeschichte ankurbeln?. Yahoo! Finance Canada berichtete am einunddreissigsten Dezember: Warum Owens Corning (OC) heute mehr als den breiteren Markt einbüsst. finanzen.ch berichtete am einunddreissigsten Dezember: Corning Aktie News: Corning verzeichnet am Donnerstagabend Verluste. Das waren die Meldungen zu Corning.",
+"say": "Neuigkeiten zu Corning. n-tv.de wies am zweiten Januar auf Kurs- und Chartdaten der Corning Inc unter der Kennung US2193501051 hin. finanzen.ch beleuchtete am ersten Januar die historische Wertentwicklung der Corning-Aktie als S&P fünfhundert-Titel über einen Zeitraum von drei Jahren. Das waren die Meldungen zu Corning.",
 "ids": [
-"262674721e33",
-"7f3b07703c37",
-"38c5b0c70a25",
-"bf06a0296ff8",
-"10aaf6e04d27",
-"4ad9c84f7e93"
+"0d91831f96d9",
+"05408276e1d9",
+"5f263b2701b4",
+"c504a66f8382",
+"93af2754fa1c",
+"d3ed5c45287b"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_GLW.mp3",
-"hash": "55961919373925c4",
-"dur": 65.9,
+"hash": "de68000f285faf9c",
+"dur": 29.8,
 "engine": "edge"
 }
 },
 "AMAT": {
 "name": "Applied Materials",
-"say": "Neuigkeiten zu Applied Materials. Börse Online berichtete am ersten Januar: Börsennachrichten und Aktienanalysen. boerse.de berichtete am ersten Januar: Applied Materials-Aktie über zwanzig-Tage-Linie. MarketWatch berichtete am einunddreissigsten Dezember: Die Aktie von Synopsys Inc. übertrifft die Konkurrenz trotz Tagesverlusten. MarketWatch berichtete am einunddreissigsten Dezember: Die Aktie von KLA Corp. schneidet am Donnerstag im Vergleich zur Konkurrenz schlechter ab. MarketWatch berichtete am einunddreissigsten Dezember: Die Aktie von Applied Materials Inc. übertrifft die Konkurrenz trotz Tagesverlusten. AOL.com berichtete am einunddreissigsten Dezember: Applied Optoelectronics fällt um vier Prozent, da das Unternehmen eine Aktionärsabstimmung zur Erhöhung der genehmigten Aktienanzahl durchführt, wodurch der monatliche Rückgang um einunddreissig Prozent verlängert wird. Das waren die Meldungen zu Applied Materials.",
+"say": "Neuigkeiten zu Applied Materials. boerse.de berichtete am zweiten Januar zur BOTSI-Advisor Abstufung von Applied Materials von Rang zweihundertachtundneunzig. Börse Online brachte am zweiten Januar Börsennachrichten und Aktienanalysen. Yahoo Finance UK veröffentlichte am zweiten Januar ein saisonales Renditediagramm für Applied Materials. scanx.trade berichtete am ersten Januar, dass Jefferies bei der Kaufempfehlung für Applied Materials bleibt und das Kursziel auf fünfhundertachtzig Dollar senkt. boerse.de meldete am ersten Januar, dass sich die Aktie von Applied Materials über der zwanzig-Tage-Linie befindet, während Barchart.com am selben Tag berichtete, dass Aktien sinken, da Rohöl aufgrund von Iran-Kriegsängsten steigt. Das waren die Meldungen zu Applied Materials.",
 "ids": [
+"498d9eba2a5e",
 "fbc6632e4f01",
+"d1e0acf2b27f",
+"ce0b3be87dd1",
 "3943dcec1cc1",
-"82aedf8a8b72",
-"2a09954d5c25",
-"bc44a031dc66",
-"a722725242c2"
+"773fe411809a"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_AMAT.mp3",
-"hash": "70262bd47f016414",
-"dur": 71.1,
+"hash": "8ce94680d740c5b8",
+"dur": 59.9,
 "engine": "edge"
 }
 },
 "ARM": {
 "name": "Arm",
-"say": "Neuigkeiten zu Arm. Blockchain News berichtete am ersten Januar: ASML-Aktienkursprognose: Die Aktien liegen mit eintausenddreihundertsechsundfünfzig Dollar knapp unter dem Pivotwert, während Analysten über einen Anstieg auf zweitausendeinhundertfünf bis zweitausenddreihundert Dollar debattieren. Blockchain News berichtete am ersten Januar: Prognose für den Aktienkurs von Arm Holdings (ARM): einhundertzweiundsiebzig Dollar testet die Unterstützung nach einem Rückgang bei geringem Volumen, da die Analysten weiterhin konstruktiv bleiben. KLSE Screener berichtete am ersten Januar: Doppelte Abdeckung: Investitionsthemen für 2027 plus SkyeChip sieht eine grössere Rolle im KI-Computing. Barchart.com berichtete am ersten Januar: Aktien sinken, da Rohöl aufgrund von Iran-Kriegsängsten steigt. Traders Union berichtete am einunddreissigsten Dezember: ARM rutscht um über drei Prozent ab, während die Sitzung nahe dem Tief bei einhundertsiebzig Dollar endet. finanzen.ch berichtete am einunddreissigsten Dezember: Arm Aktie News: Arm am Donnerstagabend mit Kurseinbussen. Das waren die Meldungen zu Arm.",
+"say": "Neuigkeiten zu Arm. Yahoo Finance berichtete am zweiten Januar, dass drei Privatanleger Chip-Aktien nach neuen US-Exportregeln prüfen. ChartMill teilte am zweiten Januar mit, dass Arm Holdings eine wachstumsstarke Qualitätsaktie ist, die Bewertung aber wenig Spielraum für Fehler lässt. shattered.io berichtete am zweiten Januar, dass die Aktie von Arm um sechzehn Prozent auf Meta Muse steigt, wobei der CPU-Link noch unbewiesen ist. Quantisnow nannte Arm am ersten Januar die grundlegende Plattform für KI. Blockchain News berichtete am ersten Januar über die ASML-Aktienkursprognose, wonach die Aktien mit eintausenddreihundertsechsundfünfzig Dollar knapp unter dem Pivotwert liegen und Analysten über einen Anstieg auf zweitausendeinhundertfünf bis zweitausenddreihundert Dollar debattieren. Zudem berichtete Blockchain News am ersten Januar, dass der Aktienkurs von Arm Holdings nach einem Rückgang bei geringem Volumen die Unterstützung bei einhundertzweiundsiebzig Dollar testet, während Analysten weiterhin konstruktiv bleiben. Das waren die Meldungen zu Arm.",
 "ids": [
+"f96f54cee2c2",
+"0101bef796e4",
+"520c1281ce3d",
+"5ac41c423237",
 "b3ad5bc1d494",
-"32047a7fc7e2",
-"29c2907f8e32",
-"773fe411809a",
-"6d332a95b5f6",
-"f9bf47d3eca2"
+"32047a7fc7e2"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_ARM.mp3",
-"hash": "082177708771ff4b",
-"dur": 82.9,
+"hash": "0770196e45338d7d",
+"dur": 75.7,
 "engine": "edge"
 }
 },
 "HOOD": {
 "name": "Robinhood Markets",
-"say": "Neuigkeiten zu Robinhood Markets. Yahoo Finance berichtete am ersten Januar: Coinbase ist in zwölf Monaten um fast sechzig Prozent gefallen: Dieser Wainwright-Analyst prognostiziert einen Anstieg von einhundertneunzig Prozent in den nächsten zwölf Monaten. The Globe and Mail berichtete am ersten Januar: Analysten bieten Einblicke in Finanzunternehmen: Robinhood (HOOD) und Victory Capital Holdings (VCTR). JournalArta berichtete am ersten Januar: Robinhood warnt davor, dass der nachlassende Rückenwind der Gewinne die Märkte im Jahr 2027 umgestalten könnte. Blockchain News berichtete am ersten Januar: Robinhood (HOOD)-Aktienkursprognose: siebzig Komma eins acht Dollar testet den Pivotwert von siebzig Dollar, da die gemischten Aktivitäten im Dezember die Analysten gespalten sind. FourWeekMBA berichtete am einunddreissigsten Dezember: Der CEO von Robinhood (HOOD) erhielt im Rahmen einer Auszeichnung im Jahr 2019 Aktien im Wert von eins Komma eins Milliarden Dollar. FourWeekMBA berichtete am einunddreissigsten Dezember: Die Aktienvergütung von Robinhood (HOOD) beträgt eins Million Dollar pro Tag; Lagerbestand bei etwa zweiundsiebzig Dollar. Das waren die Meldungen zu Robinhood Markets.",
+"say": "Neuigkeiten zu Robinhood Markets. boerse.de berichtete am zweiten Januar über eine BOTSI-Advisor Abstufung für Robinhood A von Rang vierhundertneunundachtzig. Observer berichtete am ersten Januar, dass Robinhood-CEO Vlad Tenev den Wochenendhandel für Januar plant, während Rivalen vorankommen. Yahoo Finance meldete am ersten Januar, dass Coinbase in zwölf Monaten um fast sechzig Prozent gefallen ist, während ein Wainwright-Analyst einen Anstieg von einhundertneunzig Prozent in den nächsten zwölf Monaten prognostiziert. The Globe and Mail bot am ersten Januar Einblicke in Finanzunternehmen wie Robinhood und Victory Capital Holdings. JournalArta warnte am ersten Januar, dass nachlassende Gewinn-Rückenwinde die Märkte im Jahr 2027 umgestalten könnten. Das Krypto-Magazin berichtete am ersten Januar, dass sich die Strategy-Aktie erholt, während Bitcoin über fünfzigtausend Dollar steht. Das waren die Meldungen zu Robinhood Markets.",
 "ids": [
+"133f86b0a5d6",
+"f5c7d7a59f34",
 "7650a4e16f13",
 "1a4f33626cd0",
 "7c0c3c00f381",
-"bd4bf9d1a2e2",
-"419deb77d53e",
-"f10720e1e9a3"
+"6ba8c82d30e6"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_HOOD.mp3",
-"hash": "33850b3746cb484d",
-"dur": 90.6,
+"hash": "013dbb420459b1b6",
+"dur": 69.7,
 "engine": "edge"
 }
 },
 "WNRG.SW": {
 "name": "SPDR MSCI World Energy ETF",
-"say": "Neuigkeiten zu SPDR MSCI World Energy ETF. TradingView berichtete am ersten Januar: ETFs, die in Aktien der Klasse A (GEM) von Rivian Automotive, Inc. investieren. TradingView berichtete am ersten Januar: ETFs, die in Aktien von NRG Energy, Inc. (GEM) investieren. TradingView berichtete am einunddreissigsten Dezember: ETFs, die in Aktien der Atmos Energy Corporation (GEM) investieren. extraETF berichtete am einunddreissigsten Dezember: PG&E Corp-Aktie, Preis, Dividende, Nachrichten achthunderteinundfünfzigtausendneunhundertzweiundsechzig, US69331C1080. Finanzen.net berichtete am dreissigsten Dezember: XTRACKERS MSCI EMERGING MARKETS ETF 1C Kurs, A12GVR, IE00BTJRMP35. Finanzen.net berichtete am dreissigsten Dezember: HSBC MSCI WORLD ETF-Kurs, A1C9KK, IE00B4X9L533. Das waren die Meldungen zu SPDR MSCI World Energy ETF.",
+"say": "Neuigkeiten zu SPDR MSCI World Energy ETF. Yahoo! Finance Canada berichtete am ersten Januar über den Vanguard Funds PLC Vanguard FTSE Global All-Cap UCITS ETF USD Acc. TradingView berichtete am ersten Januar über ETFs, die in Aktien der Klasse A von Rivian Automotive investieren, sowie über ETFs für Repsol SA, OMV Aktiengesellschaft und NRG Energy. Zudem berichtete TradingView am einunddreissigsten Dezember über ETFs, die in Aktien der Neste Corporation investieren. Das waren die Meldungen zu SPDR MSCI World Energy ETF.",
 "ids": [
+"647ca3a49132",
 "15171ad9c9c9",
+"4f6179f09710",
+"d712ffdec882",
 "f3b1ce63f73a",
-"edef7f1459b4",
-"4c65c915370b",
-"217bfad63135",
-"f0b9c15b2472"
+"8d0c25f3e2a1"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_WNRG_SW.mp3",
-"hash": "ba2be2cc8c9a4d88",
-"dur": 84.9,
+"hash": "eff6547d95f83f04",
+"dur": 46.8,
 "engine": "edge"
 }
 },
 "BE": {
 "name": "Bloom Energy",
-"say": "Neuigkeiten zu Bloom Energy. Börse Online berichtete am ersten Januar: Börsennachrichten und Aktienanalysen. AOL.com berichtete am ersten Januar: Öl stürzte 2026 ab. Ist es an der Zeit, Energieaktien für 2027 zu kaufen. Nasdaq berichtete am einunddreissigsten Dezember: Hier erfahren Sie, warum Bloom Energy (BE) stärker einbrach als der Gesamtmarkt. StreetInsider berichtete am einunddreissigsten Dezember: Bloom Energy-Aktien rutschen aufgrund des makroökonomischen Ausverkaufs zum Jahresende ab. FourWeekMBA berichtete am einunddreissigsten Dezember: Wem gehört Bloom (BE)? Kreditgeber erhalten möglicherweise zwölf Komma acht Millionen Aktien für einhundertfünfundneunzig Dollar. Yahoo Finance berichtete am einunddreissigsten Dezember: Der gewählte Gouverneur von Texas verspricht, Genehmigungen für Rechenzentren zu blockieren. Das ist ein Risiko für den vierundzwanzig-Milliarden-Dollar-Starbase-Campus von SpaceX. Das waren die Meldungen zu Bloom Energy.",
+"say": "Neuigkeiten zu Bloom Energy. Börse Online brachte am zweiten Januar Börsennachrichten und Aktienanalysen. bsinews.id und BeritaJejaring.co.id berichteten am zweiten Januar, dass FuelCell Energy-Aktien nach einer Revision beziehungsweise einem Wechsel der CEO-Abfindung um vier Prozent fallen. Yahoo Finance berichtete am ersten Januar, ob Bloom Energy unterbewertet ist, da Pläne für ein SpaceX-Rechenzentrum die Aufmerksamkeit neu lenken, und erwähnte eine Power-Aktie, die Nvidia seit 2021 geschlagen und im acht. Jahr in Folge einen Anstieg verzeichnet hat. Der Investor-Verlag nannte am ersten Januar ein Kursziel von zweihundertfünfzig Dollar für die Bloom Energy Aktie nach einer KI-Rally im Jahr 2027. Das waren die Meldungen zu Bloom Energy.",
 "ids": [
 "fbc6632e4f01",
-"ba105d82717c",
-"d68da2d224bd",
-"5932361e334a",
-"a96cfb7180f4",
-"700eea9889b8"
+"7054e659e96b",
+"47e8c91924c3",
+"a09ec211ebae",
+"d516d0b8ea65",
+"2dfe4f57d22a"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_BE.mp3",
-"hash": "03d7084919491697",
-"dur": 77.2,
+"hash": "13e88d42113ceb57",
+"dur": 58.4,
+"engine": "edge"
+}
+},
+"HYLN": {
+"name": "Hyliion",
+"say": "Neuigkeiten zu Hyliion. Yahoo Finance berichtete am ersten Januar über die Ergebnismitteilungen von Hyliion Holdings Corp. R für das vier. Quartal und das zwei. Quartal des Geschäftsjahres 2025. Yahoo! Finance Canada berichtete am ersten Januar über die Preisleistung. Das waren die Meldungen zu Hyliion.",
+"ids": [
+"bcdffcd832ad",
+"c8e507d33a56",
+"e176beb87532"
+],
+"n": 3,
+"audio": {
+"file": "ent/dn_HYLN.mp3",
+"hash": "40e40a20ea49e801",
+"dur": 27.1,
 "engine": "edge"
 }
 },
 "SMEGF": {
 "name": "Siemens Energy",
-"say": "Neuigkeiten zu Siemens Energy. Börse Online berichtete am ersten Januar zu Börsennachrichten und Aktienanalysen. Yahoo Finance berichtete am ersten Januar, dass drei britische Netzvorräte im Zusammenhang mit der steigenden Nachfrage nach Elektrofahrzeugstrom stehen. scanx.trade berichtete am ersten Januar, dass United Heat Transfer einen Auftrag über Air Trim Coolers im Wert von zwei Komma eins zwei Cr. Rupien erhalten hat. Upstox berichtete am ersten Januar über den KANOHAR ELECTRICALS LTD Aktienkurs. wallstreetONLINE berichtete am ersten Januar, was man zur aktuellen Lage der Siemens Energy-Aktie wissen sollte. sharedeals.de berichtete am ersten Januar, ob sich der Einstieg in die Siemens Energy-Aktie jetzt lohnt. Das waren die Meldungen zu Siemens Energy.",
+"say": "Neuigkeiten zu Siemens Energy. Finanzen.net berichtete am zweiten Januar über ein Up-Signal im Siemens-Chart. Upstox meldete am zweiten Januar den Aktienkurs von Dhoot Transmission. boerse.de berichtete am zweiten Januar über eine BOTSI-Advisor Hochstufung von Omterra, früher bekannt als Siemens Energy, von Rang einhundertsechzig. Börse Online brachte am zweiten Januar Börsennachrichten und Aktienanalysen. MarketsMojo berichtete am zweiten Januar, dass Apar Industries um zwei Komma sechs Prozent gesunken ist, und nannte drei Schlüsselfaktoren für die wöchentliche Bewegung. Upstox berichtete am zweiten Januar zudem über den Aktienkurs von Karamtara Engineering. Das waren die Meldungen zu Siemens Energy.",
 "ids": [
+"2e45c95efcc0",
+"54ad185b54c4",
+"376b6b5d6f3a",
 "fbc6632e4f01",
-"7191fe7a0aa9",
-"ca208ed8f4fb",
-"4fd42c494127",
-"6d3f871d2628",
-"e44aac57769f"
+"14b6d16ee97b",
+"e880929c2f50"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_SMEGF.mp3",
-"hash": "eaa1e3660c9b878c",
-"dur": 58.2,
+"hash": "31abb3b682e014d0",
+"dur": 54.3,
 "engine": "edge"
 }
 },
 "OKLO": {
 "name": "Oklo",
-"say": "Neuigkeiten zu Oklo. FourWeekMBA berichtete am einunddreissigsten Dezember über die Oklo-Aktie im Jahr 2026, bei der aus eintausend Dollar zweihundertachtundsechzig Dollar wurden. FourWeekMBA berichtete am einunddreissigsten Dezember, dass Oklo (OKLO) möglicherweise weitere Aktien im Wert von neunhundertelf Millionen Dollar verkauft, konkret siebenundvierzig Millionen Aktien für neunzehn Dollar. Yahoo Finance berichtete am einunddreissigsten Dezember, dass Trump Media heute um vier Prozent gestiegen ist, aber nach der Kernfusionswende im Jahr 2026 immer noch bei siebenundachtzig Prozent liegt, und stellte die Frage, was nötig ist, um die DJT-Aktie wieder auf zwei Dollar zu bringen. FourWeekMBA berichtete am einunddreissigsten Dezember zur Frage, wem Oklo gehört, und hielt fest, dass die DeWittes elf Komma eins Prozent der Anteile hielten. The Globe and Mail berichtete am einunddreissigsten Dezember, dass die Oklo-Aktie über drei Katalysatoren verfügt, die ihren nächsten grossen Schritt vorantreiben könnten. The Globe and Mail berichtete am einunddreissigsten Dezember, dass die Oklo-Aktie gerade zwei Jahre lang Gewinne abgegeben hat. Das waren die Meldungen zu Oklo.",
+"say": "Neuigkeiten zu Oklo. FourWeekMBA berichtete am ersten Januar über den potenziellen Verkauf von weiteren Aktien im Wert von neunhundertelf Millionen Dollar, konkret siebenundvierzig Millionen Aktien zu einem Preis von neunzehn Dollar. Business Insider berichtete am ersten Januar über den ETF-Preis und die Bestände des Corgi OKLO 2x Daily ETF. FourWeekMBA berichtete am einunddreissigsten Dezember, dass aus eintausend Dollar bei der Oklo-Aktie im Jahr 2026 insgesamt zweihundertachtundsechzig Dollar wurden. FourWeekMBA berichtete am einunddreissigsten Dezember erneut über den möglichen Aktienverkauf von neunhundertelf Millionen Dollar durch Oklo. Yahoo Finance berichtete am einunddreissigsten Dezember, dass Trump Media an diesem Tag um vier Prozent gestiegen ist, nach der Kernfusionswende im Jahr 2026 aber immer noch siebenundachtzig Prozent im Minus liegt, und ging der Frage nach, was nötig ist, um die DJT-Aktie wieder auf zwei Dollar zu bringen. Zudem berichtete Yahoo Finance am einunddreissigsten Dezember, dass NuScale gegenüber seinem Januar-Hoch um siebenundachtzig Prozent gesunken ist, und fragte, was für eine Rückkehr auf zweiundzwanzig Dollar nötig ist. Das waren die Meldungen zu Oklo.",
 "ids": [
+"595e319eedfb",
+"b7408ac9c2ab",
 "e290230749bd",
 "3ac4213a9ec6",
 "864d89ce9559",
-"2cdc5b15bcce",
-"2c340064af92",
-"b7741a4d4c74"
+"d142339f2a8f"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_OKLO.mp3",
-"hash": "3777250fd134838d",
-"dur": 85.2,
+"hash": "d19cb3670b50ecb4",
+"dur": 87.9,
 "engine": "edge"
 }
 },
 "RYCEY": {
 "name": "Rolls-Royce",
-"say": "Neuigkeiten zu Rolls-Royce. Yahoo Finance UK berichtete am ersten Januar, dass diese Top-Dividendenaktie doppelt so viel Rendite bringt wie der beste Cash-ISA-Zinssatz. Yahoo Finance UK berichtete am ersten Januar über die Frage, ob die Rolls-Royce-Aktie im Jahr 2027 um achtundzwanzig Komma fünf Prozent steigen wird. Yahoo Finance UK berichtete am ersten Januar, ob BP endlich wieder zu einer Aktie wird, für die es sich zu begeistern lohnt. MarketWatch berichtete am einunddreissigsten Dezember, dass Rolls-Royce Holdings am Donnerstag gefallen ist und damit hinter dem Markt zurückbleibt. Finanzen.net berichtete am einunddreissigsten Dezember, dass Analysten für die Rolls-Royce-Aktie Luft nach oben sehen. JournalArta berichtete am einunddreissigsten Dezember über das NZ IRD CRS Schema drei.null und CARF 2027 Compliance Playbook. Das waren die Meldungen zu Rolls-Royce.",
+"say": "Neuigkeiten zu Rolls-Royce. Yahoo Finance UK berichtete am zweiten Januar über den Vergleich von Anthropic-Aktien versus Tesla als besseren Kauf für 2027. boerse.de berichtete am zweiten Januar, dass die Daikin Industries-Aktie unter der achtunddreissig-Tage-Linie notiert. boerse.de berichtete am zweiten Januar, dass die Lindsay-Aktie über der zwanzig-Tage-Linie liegt. boerse.de berichtete am zweiten Januar, dass sich die Pentair-Aktie unter der fünfzig-Tage-Linie befindet. Yahoo Finance UK berichtete am zweiten Januar über Dashboards zur Leistung des Wirtschaftssektors. Yahoo Finance UK berichtete am ersten Januar über eine Top-Dividendenaktie, die doppelt so viel Rendite bringt wie der beste Cash-ISA-Zinssatz. Das waren die Meldungen zu Rolls-Royce.",
 "ids": [
-"4f54ab901393",
-"02f8b10d33ec",
-"de829bfdc8ac",
-"070ee32f4092",
-"c31c58e05ba6",
-"1c50037f2544"
+"2a4f9b717662",
+"35e5b41dd5b2",
+"44292db1e545",
+"653aae103bcd",
+"303d431efef0",
+"4f54ab901393"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_RYCEY.mp3",
-"hash": "a80293a976fc22e7",
-"dur": 68.2,
+"hash": "ed58abe2bf019b2b",
+"dur": 58.2,
 "engine": "edge"
 }
 },
 "GEV": {
 "name": "GE Vernova",
-"say": "Neuigkeiten zu GE Vernova. JournalArta berichtete am ersten Januar, dass die GE Vernova-Aktie im Vorfeld der Januar-Ergebnisse um eins Komma zwei acht Prozent fiel. Yahoo! Finance Canada berichtete am einunddreissigsten Dezember, warum GE Vernova (GEV) stärker als der Gesamtmarkt eingebrochen ist. JournalArta berichtete am einunddreissigsten Dezember, dass die GEV-Aktie trotz eines Vorschlags des Energieministeriums um null Komma zwei acht Prozent abrutschte. Yahoo Finance berichtete am einunddreissigsten Dezember, dass Caterpillar-Käufer nun kostenlose Rechenzentren erhalten und der Auftragsbestand von achtundsiebzig Milliarden Dollar dies untermauert. Yahoo Finance berichtete am einunddreissigsten Dezember über Nachrichten zur Energiewende bezüglich des fünfhundertsechsundsechzig Millionen Dollar teuren Cormorant-Energiespeicherprojekts. Finanzen.net berichtete am einunddreissigsten Dezember, wie viel Anleger mit einem Investment in den S&P fünfhundert-Titel Eaton vor fünf Jahren verdient hätten. Das waren die Meldungen zu GE Vernova.",
+"say": "Neuigkeiten zu GE Vernova. Investing.com berichtete am ersten Januar über die Top-Aktienauswahl von Citi für mehrere Branchen sowie den Ingenieur- und Bausektor in den USA. Investing.com Deutsch berichtete am ersten Januar, dass Citi im US-Industrie- und Bausektor Top-Picks benannt und GE Vernova hochgestuft hat. scanx.trade berichtete am ersten Januar, dass Huatai GE Vernova auf Sell on AI Power Order Peak Risk herabgestuft hat. Yahoo Finance berichtete am ersten Januar über sieben Marktprognosen für 2027. Yahoo Finance berichtete am ersten Januar darüber, wohin die Stromrechnung geht. Börse Online berichtete am ersten Januar, dass Star-Investoren der Wall Street bei diesen beliebten Aktien auf einen Kurs-Crash setzen. Das waren die Meldungen zu GE Vernova.",
 "ids": [
-"87d5d40ee681",
-"214b376cd658",
-"5d9ce29b163a",
-"36d59642af76",
-"75db175bec0c",
-"d32b08a82059"
+"f602ee9e2f11",
+"66de7d0884cf",
+"5d5abd33047d",
+"5adb424bde50",
+"002c00b69983",
+"46708df65d2e"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_GEV.mp3",
-"hash": "8c2836a1f34df54d",
-"dur": 76.8,
+"hash": "1b5c96b520bc6786",
+"dur": 62.5,
 "engine": "edge"
 }
 },
 "GE": {
 "name": "GE Aerospace",
-"say": "Neuigkeiten zu GE Aerospace. Börse Online berichtete am ersten Januar zu Börsennachrichten und Aktienanalysen. Borsatek berichtete am ersten Januar, dass die Aktie von GE Aerospace das Jahr 2026 mit einem Aufschlag schloss. Yahoo! Finance Canada berichtete am einunddreissigsten Dezember, warum GE Vernova (GEV) stärker als der Gesamtmarkt eingebrochen ist. MarketWatch berichtete am einunddreissigsten Dezember, dass die Aktie von GE Aerospace am Donnerstag im Vergleich zur Konkurrenz schlechter schnitt. Traders Union berichtete am einunddreissigsten Dezember, dass GE-Aerospace-Aktien um rund drei Komma fünf Prozent fallen, während der Kurs über wichtigen gleitenden Durchschnitten bleibt. Traders Union berichtete am einunddreissigsten Dezember, dass die Aktien von GE Aerospace um rund drei Komma fünf Prozent fallen, da sie über den wichtigsten gleitenden Durchschnitten gehandelt werden. Das waren die Meldungen zu GE Aerospace.",
+"say": "Neuigkeiten zu GE Aerospace. Börse Online berichtete am zweiten Januar über Börsennachrichten und Aktienanalysen. Envanter Medya berichtete am zweiten Januar über MTU Aero Engines versus Avio Aero hinsichtlich Unternehmensgeschichte, Eigentümer und Branchenfokus. finanzen.ch berichtete am ersten Januar über den Gewinn, den ein Investment in den S&P fünfhundert-Wert GE Aerospace von vor einem Jahr eingefahren hätte. Finanzen.net berichtete am ersten Januar ebenfalls über den Gewinn eines Investments in GE Aerospace von vor einem Jahr. Yahoo Finance berichtete am ersten Januar über PepsiCo und dass die Aktie seit Februar um fast neunzehn Prozent gefallen ist. Borsatek berichtete am ersten Januar, dass die Aktie von GE Aerospace das Jahr 2026 mit einem Aufschlag abschloss. Das waren die Meldungen zu GE Aerospace.",
 "ids": [
 "fbc6632e4f01",
-"fff6d1cd836a",
-"214b376cd658",
-"60aec1790184",
-"7a6f173dc8d7",
-"2f40c5ac3b8c"
+"71767624c419",
+"0bde1def199c",
+"c27746c55717",
+"0ef69e7ff6a8",
+"fff6d1cd836a"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_GE.mp3",
-"hash": "37114ebeec133602",
-"dur": 69.3,
+"hash": "4dab1472082641d3",
+"dur": 64.9,
 "engine": "edge"
 }
 },
 "013A.F": {
 "name": "JD.com",
-"say": "Neuigkeiten zu JD.com. Börse Online berichtete am ersten Januar zu Börsennachrichten und Aktienanalysen. InvestmentWeek berichtete am ersten Januar über ein Warnsignal für Investoren bei der Apple Aktie 2027. Digg berichtete am ersten Januar, dass JD.com eine Rettungsleine für Dreame plant, da die Börsennotierungsambitionen in Hongkong auf Eis gelegt wurden. Seeking Alpha berichtete am einunddreissigsten Dezember, dass sich die Verluste bei der Lebensmittellieferung von JD.com verringern und die Aktien günstig aussehen. InvestmentWeek berichtete am einunddreissigsten Dezember über die Sherritt-Aktie als die riskanteste Kuba-Wette der Börse. Smartkarma berichtete am einunddreissigsten Dezember über den Asia Real Estate Tracker, wonach TPG Angelo Gordon ein Hotel und den Einzelhandel in Seoul für dreiundfünfzig Millionen Dollar verkauft hat. Das waren die Meldungen zu JD.com.",
+"say": "Neuigkeiten zu JD.com. Quiver Quantitative berichtete am zweiten Januar über Meinungen zu Q3-Ergebnissen und Wachstumskatalysatoren der JD.com-Aktie. boerse.de berichtete am zweiten Januar über eine BOTSI-Advisor Abstufung von JD.com von Rang dreihunderteinundvierzig. Börse Online berichtete am zweiten Januar über Börsennachrichten und Aktienanalysen. InvestmentWeek berichtete am ersten Januar über ein Warnsignal für Investoren bei der Apple-Aktie. InvestmentWeek berichtete am ersten Januar über die Apple-Bewertung, die Analysten schockt, und das grosste Risiko für Investoren im Jahr 2027. Univest berichtete am ersten Januar über den Aktienkursanstieg von JD CABLES LIMITED mit Fokus auf die Grundlagen. Das waren die Meldungen zu JD.com.",
 "ids": [
+"13962300ff2b",
+"410bac4319ee",
 "fbc6632e4f01",
 "b52e406c54dc",
-"acb286e2bd6c",
-"06a656693f4e",
-"f9693b876aa3",
-"2d3dea1505c6"
+"f0dec2a1927c",
+"5842ee7ed54f"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_013A_F.mp3",
-"hash": "161309cd06cb3119",
-"dur": 67.2,
+"hash": "df500b4a8bef6ce2",
+"dur": 60.9,
 "engine": "edge"
 }
 },
 "BRK-B": {
 "name": "Berkshire Hathaway",
-"say": "Neuigkeiten zu Berkshire Hathaway. Yahoo Finance berichtete am einunddreissigsten Dezember: «Roth-Konvertierungen: Ihre Steuerklasse ist nur ein Anfang». finanzen.ch berichtete am einunddreissigsten Dezember: «Berkshire Hathaway Aktie News: Berkshire Hathaway am Abend mit roter Tendenz». Finanzen.net berichtete am einunddreissigsten Dezember: «Berkshire Hathaway Aktie News: Berkshire Hathaway am Donnerstagabend mit Kursabschlägen». TheStreet berichtete am einunddreissigsten Dezember: «Warren Buffetts letzter Wunsch stellt Berkshire vor ein grosses Risiko». Barron's berichtete am einunddreissigsten Dezember: «Die Aktie von Berkshire Hathaway übertrifft ihre Möchtegern-Aktien im Jahr 2026. Wetten Sie nicht dagegen im Jahr 2027». Value Research berichtete am einunddreissigsten Dezember: «Die zunehmend unmoderne Weisheit von Warren Buffett». Das waren die Meldungen zu Berkshire Hathaway.",
+"say": "Neuigkeiten zu Berkshire Hathaway. MLQ.ai berichtete am zweiten Januar, dass Berkshire Hathaway den S&P fünfhundert im Jahr 2026 mit dem grössten Vorsprung seit vier Jahren geschlagen hat. PrimeXBT berichtete am zweiten Januar, dass Berkshire Hathaway den S&P fünfhundert im Jahr 2026 um neun Komma eins Punkte übertraf, was dem grössten Vorsprung seit vier Jahren entspricht. Traders Union berichtete am zweiten Januar, dass Berkshire Hathaway den S&P fünfhundert mit dem grössten Vorsprung seit vier Jahren schlägt. Goldesel.de berichtete am zweiten Januar, dass die Berkshire Hathaway A Aktie den S&P fünfhundert um neun Komma eins Prozentpunkte übertrifft. CNBC berichtete am zweiten Januar, dass Berkshire den S&P fünfhundert im Jahr 2026 mit dem grössten Vorsprung seit vier Jahren schlägt. WEEX berichtete am zweiten Januar über eine Krypto-Börse mit Top-Futures-Handel für Bitcoin und Altcoins. Das waren die Meldungen zu Berkshire Hathaway.",
 "ids": [
-"23c61e85b92d",
-"fbc6632e4f01",
-"f3757c2d341d",
-"09aad62379e5",
-"fd0975dfee39",
-"ea3cd71c27a9"
+"8ebdc8c27677",
+"b0b43037405f",
+"2bf6dba1e2ec",
+"2984570bb94a",
+"e38eda15b94b",
+"e3e717e722f6"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_BRK_B.mp3",
-"hash": "74dc7e95c44675c3",
-"dur": 71.2,
+"hash": "c7d6539645869dc5",
+"dur": 76.9,
 "engine": "edge"
 }
 },
 "0VR3.L": {
 "name": "ZKB Gold ETF",
-"say": "Neuigkeiten zu ZKB Gold ETF. FinanceFeeds berichtete am einunddreissigsten Dezember über den Goldpreis am letzten Tag des Jahres 2026, der fast achtzehn Prozent gesunken ist. finanzen.ch berichtete am einunddreissigsten Dezember über die Entwicklung von Goldpreis und Co. am Donnerstagmittag. Kotak Neo berichtete am einunddreissigsten Dezember über den Goldpreis in Shahjahanpur am dreissigsten Dezember 2026 mit Live-Goldpreisen von achtzehntausend, zweiundzwanzigtausend und vierundzwanzigtausend. wallstreetONLINE berichtete am einunddreissigsten Dezember, dass ein bestimmter Rohstoff bereits jetzt stärker als Gold und Silber ist und 2027 abheben könnte. USA Today berichtete am einunddreissigsten Dezember zum Goldpreis heute am einunddreissigsten Dezember 2026. Der Goldreporter berichtete am einunddreissigsten Dezember, dass es für den Goldpreis 2027 nach schweren Verlustjahren noch tiefer ging. Das waren die Meldungen zu ZKB Gold ETF.",
+"say": "Neuigkeiten zu ZKB Gold ETF. International Business Times Australia berichtete am zweiten Januar über die Frage, ob jetzt ein guter Zeitpunkt ist, Gold zu kaufen, da der Preis nahe bei dreitausendfünfhundertachtzig Dollar liegt und Angriffe im Iran für eine angespannte Wiedereröffnung der Märkte sorgen. Finanzen.ch veröffentlichte am zweiten Januar einen Marktbericht zum Goldpreis, Ölpreis, Silberpreis und Erdgaspreis. IBTimes India berichtete am zweiten Januar über die Gold- und Silberpreise bei eins Komma zwei vier Lakh Rupien für Gold und eins Komma fünf Lakh Rupien für Silber inmitten des US-Iran-Krieges. Kotak Neo lieferte am zweiten Januar Live-Goldpreise für achtzehntausend, zweiundzwanzigtausend und vierundzwanzigtausend Gold. Goldreporter ging am zweiten Januar der Frage nach, was der US-Angriff auf den Iran für den Goldpreis bedeutet. WallstreetONLINE blickte am zweiten Januar auf die Silberpreis-Prognose für das Jahr 2027. Das waren die Meldungen zu ZKB Gold ETF.",
 "ids": [
-"f3e4d2bf600e",
-"4bdd47c7fd1b",
-"d873c7c25853",
-"26926b058107",
-"31c90ef33dc4",
-"660ae954834c"
+"81491b1fc6bf",
+"ce835551aef2",
+"0b58ef04b343",
+"be605604b7e6",
+"3e151b67b2da",
+"c6784d6f2071"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_0VR3_L.mp3",
-"hash": "e89eccb3de3671e7",
-"dur": 76.4,
+"hash": "1b79ba7a981fbff5",
+"dur": 76.1,
 "engine": "edge"
 }
 },
 "BKW.SW": {
 "name": "BKW",
-"say": "Neuigkeiten zu BKW. finanzen.ch berichtete am ersten Januar, wie viel Gewinn eine Investition in das SPI-Papier BKW-Aktie von vor zehn Jahren eingebracht hätte. Finanzen.net berichtete am ersten Januar über den Gewinn eines Investments in den SPI-Wert BKW von vor zehn Jahren. finanzen.ch berichtete am dreissigsten Dezember, dass die BKW-Aktie am Nachmittag an Fahrt gewinnt. finanzen.ch berichtete am dreissigsten Dezember, dass sich die BKW-Aktie am Mittag im Aufwind befindet. finanzen.ch berichtete am dreissigsten Dezember, dass Anleger bei BKW am Mittwochvormittag zugreifen. Yahoo Finance berichtete am dreissigsten Dezember über die Fortum-Aktie und zwei Utility-Picks mit vorhersehbaren Cashflows. Das waren die Meldungen zu BKW.",
+"say": "Neuigkeiten zu BKW. Finanzen.ch und Finanzen.net berichteten am ersten Januar darüber, wie viel Gewinn eine Investition in die BKW-Aktie vor zehn Jahren eingebracht hätte. Finanzen.net stellte am einunddreissigsten Dezember Aktienkurs und Stammdaten zur Verfügung. Finanzen.ch und Finanzen.net berichteten am dreissigsten Dezember über Kursgewinne am Nachmittag, historische Kurse sowie Schätzungen und Erwartungen zur Aktie. Das waren die Meldungen zu BKW.",
 "ids": [
 "2342891a7249",
 "38a746fdca78",
+"aacef02dc968",
 "d99c79e34bb2",
-"82ebae7121ae",
-"ad8bdd1a8940",
-"ba0ba7b76a1c"
+"940cb412e1d2",
+"4f9262b920d5"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_BKW_SW.mp3",
-"hash": "9897a69344be8cf0",
-"dur": 58.7,
+"hash": "026f8be2b342d4bd",
+"dur": 36.9,
 "engine": "edge"
 }
 },
 "UBSG.SW": {
 "name": "UBS Group",
-"say": "Neuigkeiten zu UBS Group. Finanzen.net berichtete am ersten Januar über Luxusaktien im Jahr 2027, welche europäischen Werte die UBS favorisiert und welche Marken im Sektor zurückfallen könnten. finanzen.at berichtete am ersten Januar, wie viel Anleger mit einem Investment in das TecDAX-Papier freenet von vor zehn Jahren verdient hätten. finanzen.ch berichtete am ersten Januar, wie viel Gewinn ein Investment in den FTSE einhundert-Titel Vodafone Group von vor fünf Jahren eingebracht hätte. TradingView berichtete am einunddreissigsten Dezember über ETFs, die in Aktien von Holcim Ltd investiert sind. TradingView berichtete am einunddreissigsten Dezember über ETFs, die in Aktien von Iberdrola SA investieren. finanzen.ch berichtete am einunddreissigsten Dezember darüber, was Analysten von der Broadcom-Aktie erwarten. Das waren die Meldungen zu UBS Group.",
+"say": "Neuigkeiten zu UBS Group. Finanzen.at berichtete am zweiten Januar, dass die Lufthansa Nahost-Verbindungen wegen des Iran-Krieges storniert hat. Finanzen.net meldete ein Chartsignal für Henkel vz und berichtete am zweiten Januar darüber, welche europäischen Luxusaktien die UBS im Jahr 2027 favorisiert und welche Marken im Sektor zurückfallen könnten. Quiver Quantitative analysierte am ersten Januar Daten zur Aktie von PDYN nach einem Rückgang von acht Prozent, berichtete über den abkühlenden Quantenhandel bei Quantinuum sowie über Margendruck und Zielkürzungen bei Hims & Hers Health. Das waren die Meldungen zu UBS Group.",
 "ids": [
+"eba492e4e91c",
+"fa03060aabc2",
 "9a93f911c597",
-"d56828aff4f5",
-"d13096a8d8d1",
-"ef7f588e5ebb",
-"78e2f7b984f0",
-"2e66187a7c3a"
+"421e00e69991",
+"f06106bdf320",
+"028699a9e5a3"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_UBSG_SW.mp3",
-"hash": "d807920803d83bae",
-"dur": 67.0,
+"hash": "84cac4ddb5ab37cf",
+"dur": 49.0,
 "engine": "edge"
 }
 },
 "1211.HK": {
 "name": "BYD",
-"say": "Neuigkeiten zu BYD. Börse Online brachte am ersten Januar Börsennachrichten und Aktienanalysen. wallstreetONLINE berichtete am ersten Januar über Entwicklungen bei BYD, die Anleger im Blick behalten sollten. Seeking Alpha meldete am ersten Januar, dass die BYD-Überseeverkäufe erstmals eins Komma acht Millionen übersteigen. FinanzNachrichten.de berichtete am ersten Januar über Bloombergs grosse Jahresliste mit fünfzig Aktien, die im Jahr 2027 überraschen könnten. marketscreener.com berichtete am ersten Januar, dass BYD das schwächste Umsatzwachstum seit sechs Jahren verzeichnet, da sich der Wettbewerb verschärft. MLQ.ai berichtete am ersten Januar, dass BYD im Jahr 2026 vier Komma sechs Millionen NEVs verkauft hat, während Leapmotor die Grenze von eins Million Auslieferungen erreicht. Das waren die Meldungen zu BYD.",
+"say": "Neuigkeiten zu BYD. Admirals berichtete am zweiten Januar, dass die BYD-Verkäufe im Jahr 2026 bei vier Komma sechs Millionen stagniert sind und das Auslandswachstum bei sechsundsiebzig Komma fünf Prozent lag. Finanzen.ch hob hervor, dass das Auslandsgeschäft den schwachen Markt in China ausgleicht. Finanzen.net meldete ein Candlestick-Hammer-Signal für die Volkswagen vz-Aktie. Goldesel.de berichtete am zweiten Januar über ein Absatzwachstum der BYD Co. H Aktie im Jahr 2026 von nur null Komma eins Prozent. WallstreetONLINE fasste das Wichtigste für Anleger zusammen, während boerse.de eine Abstufung durch den BOTSI-Advisor meldete. Das waren die Meldungen zu BYD.",
 "ids": [
-"fbc6632e4f01",
-"4a3cca016182",
-"0f0d4e1fd7c3",
-"201260c0d564",
-"9126b966412d",
-"5263be9c3c14"
+"bfbf2ff45bc9",
+"4cfe37a4d22c",
+"c323dd6eb555",
+"06a9bc11d186",
+"e02b9852a7c0",
+"1ec2f294d5ee"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_1211_HK.mp3",
-"hash": "01e9e2043f66d438",
-"dur": 69.8,
+"hash": "b50d5e03871c07dd",
+"dur": 57.7,
 "engine": "edge"
 }
 },
 "BNTX": {
 "name": "BioNTech",
-"say": "Neuigkeiten zu BioNTech. Börse Online brachte am ersten Januar Börsennachrichten und Aktienanalysen. Yahoo! Finanzen Deutschland berichtete am einunddreissigsten Dezember über den Aktienkurs, Nachrichten, Kurs und Verlauf von Moderna. Onvista berichtete am dreissigsten Dezember über den Realtime-Aktienkurs, Chart und News zur BioNTech-Aktie. Finanzen.net berichtete am dreissigsten Dezember über den Realtimekurs und Realtimechart von BioNTech ADRs. Nasdaq berichtete am dreissigsten Dezember über grosse Abflüsse bei ETFs, die unter anderem FNDF, GRMN, BNTX und JBS betreffen. Netz Trends berichtete am dreissigsten Dezember, dass GSK Pfizer und BioNTech erneut wegen vier Patenten verklagt hat. Das waren die Meldungen zu BioNTech.",
+"say": "Neuigkeiten zu BioNTech. WallstreetONLINE berichtete am zweiten Januar, dass BioNTech ADR die Richtung sucht und Anleger über die Krebspipeline zwischen Durchbruchshoffnung und Geduldsprobe streiten. Börse Online lieferte am zweiten Januar allgemeine Börsennachrichten und Aktienanalysen. Business Insider veröffentlichte am einunddreissigsten Dezember Kursdaten und Nachrichten zu BioNTech SE American Depositary Share, während Yahoo! Finanzen Deutschland Nachrichten zu Moderna anbot. Onvista und Finanzen.net boten am dreissigsten Dezember Realtime-Kurse, Charts und News zur BioNTech-Aktie an. Das waren die Meldungen zu BioNTech.",
 "ids": [
+"03892936dc01",
 "fbc6632e4f01",
+"9dce2dff5416",
 "c47e165d0b40",
 "6498a3d917ce",
-"d9e0746b73c2",
-"4b187e7324a1",
-"233e25e6991c"
+"d9e0746b73c2"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_BNTX.mp3",
-"hash": "ec14e6c501edccba",
-"dur": 59.9,
+"hash": "113b5f4acc4fe7da",
+"dur": 48.6,
 "engine": "edge"
 }
 },
 "ABBN.SW": {
 "name": "ABB LTD",
-"say": "Neuigkeiten zu ABB LTD. The Globe and Mail berichtete am ersten Januar, dass ABB im Rückkaufzeitraum vom vierundzwanzig. bis dreissigsten Dezember 2026 zweihundertfünfundachtzigtausendsiebenhundertvier Aktien zurückgekauft hat. Finanzen.at und Finanzen.net berichteten am ersten Januar über die Gewinnentwicklung eines Investments in das SMI-Papier ABB (Asea Brown Boveri) von vor einem Jahr. Scanx.trade berichtete am ersten Januar, dass ABB India TK Sridhar mit Wirkung zum ersten Januar 2027 zum Country Managing Director ernannt hat. Finanzen.net berichtete am einunddreissigsten Dezember, dass Experten bei der ABB (Asea Brown Boveri) Aktie weniger Potenzial sehen. Zudem berichtete Traders Union am einunddreissigsten Dezember über wöchentliche Prognosen und überkaufte technische Signale bei der AbbVie Aktie, die auf ein kurzfristiges Rückzugsrisiko hindeuten. Das waren die Meldungen zu ABB LTD.",
+"say": "Neuigkeiten zu ABB. Small Microcap berichtete am zweiten Januar, dass ABB einen Bahnauftrag über einunddreissig Komma sieben Millionen Dollar erhalten hat und dass Rail Vision seine KI in Indien bereits erprobt hat. MarketScreener Deutschland berichtete am ersten Januar, dass die ABB India Limited TK Sridhar mit Wirkung zum ersten Januar 2027 zum Country Managing Director ernannt hat. Yahoo! Finance Canada berichtete am ersten Januar über das Aktienforum und Diskussionen zur ABB Aktie mit der Nummer dreiundzwanzig Millionen siebenhundertdreiundachtzigtausendfünfhundertzweiundzwanzig.IR. The Globe and Mail berichtete am ersten Januar, dass ABB im Rückkaufzeitraum vom vierundzwanzig. bis dreissigsten Dezember 2026 insgesamt zweihundertfünfundachtzigtausendsiebenhundertvier Aktien zurückgekauft hat. finanzen.at und Finanzen.net berichteten am ersten Januar über den Gewinn, den ein Investment in die SMI-Aktie von ABB vor einem Jahr eingefahren hätte. Das waren die Meldungen zu ABB.",
 "ids": [
+"368ae9a81135",
+"1bf27253e152",
+"da94dad39b2a",
 "15a8c5487ddb",
 "24c5312f7c5d",
-"abafdc35b9c2",
-"d0b86b268233",
-"8d404fa3e963",
-"ee90cc4df24f"
+"abafdc35b9c2"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_ABBN_SW.mp3",
-"hash": "a3e836b88fdec75c",
-"dur": 73.3,
+"hash": "a35c7212fe967a91",
+"dur": 75.8,
 "engine": "edge"
 }
 },
 "STX": {
 "name": "Seagate Technology PLC",
-"say": "Neuigkeiten zu Seagate Technology PLC. Barchart.com berichtete am ersten Januar, dass Aktien sinken, da Rohöl aufgrund von Iran-Kriegsängsten steigt. Quantisnow berichtete am einunddreissigsten Dezember, dass Sandisk am achtundzwanzigsten Januar 2027 die Ergebnisse des zweiten Quartals des Geschäftsjahres 2027 bekannt geben wird. MarketWatch berichtete am einunddreissigsten Dezember, dass die Aktie von Seagate Technology Holdings PLC die Konkurrenz trotz Tagesverlusten übertrifft. MarketWatch berichtete ebenfalls am einunddreissigsten Dezember, dass die Aktie der Western Digital Corp. am Donnerstag im Vergleich zur Konkurrenz schlechter abgeschnitten hat. Seeking Alpha berichtete am einunddreissigsten Dezember über die Seagate Aktie unter dem Titel, dass die Manie vorbei ist und ein Upgrade vorliegt. Barchart.com berichtete am einunddreissigsten Dezember, dass Aktien aufgrund steigender Rohölpreise und Anleiherenditen einbrechen. Das waren die Meldungen zu Seagate Technology PLC.",
+"say": "Neuigkeiten zu Seagate. Seeking Alpha berichtete am zweiten Januar, dass die Korrektur die Party beendete, aber eine Tür offen liess, und am ersten Januar über Seagate als Begünstigten des Storage Super Cycle. Barchart.com berichtete am ersten Januar, dass Aktien sinken, da Rohöl aufgrund von Iran-Kriegsängsten steigt. Quantisnow berichtete am einunddreissigsten Dezember, dass Sandisk am achtundzwanzigsten Januar 2027 die Ergebnisse des zweiten Quartals des Geschäftsjahres 2027 bekannt geben wird. MarketWatch berichtete am einunddreissigsten Dezember, dass die Aktie von Seagate Technology Holdings PLC die Konkurrenz trotz Tagesverlusten übertrifft und dass die Aktie der Western Digital Corp. am Donnerstag im Vergleich zur Konkurrenz schlechter abschneidet. Das waren die Meldungen zu Seagate.",
 "ids": [
+"e043839e2296",
+"182931c5d07e",
 "773fe411809a",
 "63937c879b8d",
 "17a4635ee3f5",
-"dd2f4a3ba25c",
-"a0cf75b1b81a",
-"b8f5b52008e1"
+"dd2f4a3ba25c"
 ],
 "n": 6,
 "audio": {
 "file": "ent/dn_STX.mp3",
-"hash": "240ab9d21cfb5aac",
-"dur": 74.8,
+"hash": "ad938c73931ca90a",
+"dur": 60.1,
 "engine": "edge"
 }
 },
@@ -3184,12 +3200,12 @@
 "name": "Micron Technology",
 "say": "Neuigkeiten zu Micron Technology. Yahoo Finance berichtete am ersten Januar über allgemeine Investitionslektionen aus dem Vorjahr mit Blick auf Nvidia, Tesla, Anthropic und Krypto. Ebenfalls am ersten Januar berichtete Yahoo Finance über geopolitische Faktoren, die sich auf KI-Chip-Aktien auswirken. Zudem wurde ein Vergleich zwischen Micron und Sandisk hinsichtlich des KI-Speicherbooms im Jahr 2027 beleuchtet. Yahoo Finance berichtete am ersten Januar, dass Micron mit dem drei Komma sieben-fachen des erwarteten Gewinns gehandelt wird, während Walmart mit dem vierzig-fachen bewertet wird, was von Ross Gerber als unerklärlich bezeichnet wurde. Ein grosses Forschungsunternehmen berichtete laut Yahoo Finance am ersten Januar über sinkende Speicherpreise. Schliesslich veröffentlichte Yahoo Finance am ersten Januar eine Prognose dazu, was eine Investition von zehntausend Dollar in Micron bis Ende 2027 im besten und schlechtesten Fall wert sein könnte. Das waren die Meldungen zu Micron Technology.",
 "ids": [
-"680532405a4c",
-"5c5e75785323",
-"f11006fb4f70",
-"c21493a11edf",
-"6625cb3676db",
-"11aede07b1ca"
+"092e82e79ca1",
+"10d13a3f5261",
+"d9ee80e0413b",
+"55f7ca710525",
+"b247950841ad",
+"052e6655cf39"
 ],
 "n": 6,
 "audio": {
@@ -3223,186 +3239,186 @@
 "markt_dig": {
 "latest": {
 "name": "Die neuesten 20 Marktmeldungen",
-"say": "Die neuesten Meldungen vom Gesamtmarkt. Börse Online berichtete am ersten Januar über beliebte Aktien, bei denen Star-Investoren der Wall Street auf einen Kurs-Crash setzen. wallstreetONLINE berichtete am ersten Januar über den KI-Boom vor einem Wendepunkt und neue Börsengewinner laut JPMorgan. Firstpost berichtete am ersten Januar über erhöhte US-Zölle auf kanadische Autos im eskalierenden Handelskrieg. The Star berichtete am ersten Januar über Einblicke in das neue US-Chipgesetz, dessen Ziele und mögliche Reaktionen Chinas. Börse Online brachte am ersten Januar Börsennachrichten und Aktienanalysen. Reason Magazine berichtete am ersten Januar, dass das Durchgreifen des Kongresses gegen Chips erst anfängt. Yahoo Finance berichtete am ersten Januar über drei koreanische Chip-Aktien mit niedrigem Kurs-Gewinn-Verhältnis und niedriger Preissetzungsmacht. boerse.de berichtete am ersten Januar über angekündigte fünfunddreissig-Prozent-Zölle der USA auf Autos aus Kanada. TradingView berichtete am ersten Januar, dass der S&P fünfhundert das Jahr 2026 mit einem Plus von sechs Prozent beendete, womit US-Aktien das schwächste Jahr seit 2022 ablieferten. Profit by Pakistan Today berichtete am ersten Januar, dass Trump die Zölle auf kanadische Fahrzeuge und Autoteile auf fünfunddreissig Prozent erhöht hat, was den Handelskrieg eskaliert. Finanzen.net berichtete am ersten Januar, dass Billionen an Börsenwert an der NASDAQ verpufft sind und stellte die Frage, ob die NVIDIA-Aktie 2027 zum Comeback ansetzen kann. Outlook India berichtete am ersten Januar über die Chokepoint-Falle und warum Amerikas neues KI-Chip-Gesetz auf seine eigenen Lieferketten zurückschlagen könnte. Borsatek berichtete am ersten Januar, dass Qualcomm das neue Jahr mit China-Chipbeschränkungen startete. finanzen.ch berichtete am ersten Januar über den Gewinn, den ein Investment in die Swiss Life-Aktie vor einem Jahr abgeworfen hätte. Börse Online berichtete am ersten Januar über einen Goldpreis vor einem phänomenalen Comeback, dessen sich eine Investmentbank sicher ist. Cash berichtete am ersten Januar über Quantencomputer, Fed-Zinsen, den Bärenmarkt und die Chancen für Bitcoin im Jahr 2027. wallstreetONLINE berichtete am ersten Januar, dass die Citi für Immobilienaktien im Jahr 2027 hohe Renditen und ein Comeback erwartet. The Globe and Mail berichtete am ersten Januar über die Auswahl der besten Aktien in jedem Sektor für 2027 und die Top-Technologieaktie. The Journal berichtete am ersten Januar über die Erhöhung der Zölle durch Trump auf kanadische Fahrzeuge und Teile auf fünfunddreissig Prozent im Zuge der Eskalation des Handelskriegs. RTE.ie brachte am ersten Januar ein Markt-Update um vierzehn:vierzig Uhr. Das waren die neuesten Marktmeldungen.",
+"say": "Die neuesten Meldungen vom Gesamtmarkt. Daily Voice Of Asia berichtete am zweiten Januar über chinesische Autos und Chips. UA.NEWS berichtete am zweiten Januar über das US-amerikanische Chip-Exportkontrollgesetz, welches ohne Trumps Unterschrift in Kraft tritt. DW.com berichtete am zweiten Januar, dass Trump ein weitreichendes Chip-Exportgesetz in Kraft lässt und China bereits mit Vergeltung droht. wallstreetONLINE berichtete am zweiten Januar, dass die Wall Street mit fallenden Ölpreisen rechnet, aber ein Risiko bleibt. Seeking Alpha berichtete am zweiten Januar, dass der Arbeitsmarktbericht vom Dezember die Zinserhöhung der Fed im Januar besiegeln soll. The Times of India berichtete am zweiten Januar über Donald Trumps Aussagen zum Exportkontrollgesetz für Chips. sharedeals.de berichtete am zweiten Januar über die Nvidia-Aktie und warum die Wall Street nach dem Absturz auf eine Rallye setzt. wallstreetONLINE berichtete am zweiten Januar über die Silberpreis-Prognose für 2027. Handelsblatt berichtete am zweiten Januar über den Handelsstreit und das in Kraft tretende US-Chipgesetz gegen China. wallstreetONLINE berichtete am zweiten Januar über die Lage bei Anthropic PBC Registered (A). Longbridge berichtete am zweiten Januar, wie US-Gehaltsabrechnungen, VPI und BIP zu lesen sind. wallstreetONLINE berichtete am zweiten Januar über die Deutsche Telekom im Fokus. UA.NEWS berichtete am zweiten Januar, dass die NBU die Wechselkurse für Dollar, Euro und Zloty ab dem zweiten Januar unverändert liess. wallstreetONLINE berichtete am zweiten Januar über erwartetes Börsenchaos durch die erneute Eskalation des Iran-Krieges. Finanzen.net berichtete am zweiten Januar über Wirtschafts- und Börsentermine. ABC News berichtete am zweiten Januar, dass die Federal Reserve zum ersten Mal seit 2023 die Zinsen erhöht. Börse Online berichtete am zweiten Januar über die besten Festgelder für 2027 und Zinsraketen. wallstreetONLINE berichtete am zweiten Januar über Nachrichten für Microsoft-Aktionäre. wallstreetONLINE berichtete am zweiten Januar über Themen im Mittelpunkt der Amazon-Aktie. Nairametrics berichtete am zweiten Januar, dass die USA nach dem Nvidia-Skandal den Zugang Chinas zu fortschrittlichen KI-Chips verschärfen. Das waren die neuesten Marktmeldungen.",
 "ids": [
-"46708df65d2e",
-"a3e32f3e2fce",
-"dd78f7667b2f",
-"048abaf5fd9f",
-"fbc6632e4f01",
-"98aecbb2c4b0",
-"19585c792704",
-"94a9bf061a5d",
-"aa210bb39587",
-"27900f8f2a98",
-"22a208f50454",
-"b2ad49663659",
-"7577d511c31d",
-"1acd51ebc5af",
-"6eb2630f9443",
-"e0cbd5432060",
-"4d55ab7900a6",
-"548b0240d07e",
-"5823554eb9f8",
-"cf55d7767f07"
+"967db6bd042c",
+"9fb1159da3f9",
+"57506f470da8",
+"89b999b225da",
+"117457825280",
+"1d71d44cf3e9",
+"04073168bbda",
+"c6784d6f2071",
+"d6b52b9c0196",
+"f13237d4cdf5",
+"f8919e63806d",
+"131cf06fb53b",
+"f2d87b5a0833",
+"e270ac627fd8",
+"5c798e058a9b",
+"f20bf9f1f3af",
+"e98c015ef8fe",
+"e6c008e5ed51",
+"fa609fc7d0a7",
+"87476df318b5"
 ],
 "n": 20,
 "audio": {
 "file": "ent/dm_latest.mp3",
-"hash": "07a7e9fa573d1078",
-"dur": 209.4,
+"hash": "c2adb9b9202b46db",
+"dur": 179.8,
 "engine": "edge"
 }
 },
 "topics": {
 "Zölle": {
 "name": "Zölle und Handel",
-"say": "Zum Thema Zölle und Handel. Firstpost berichtete am ersten Januar über die Gründe für höhere US-Zölle auf kanadische Autos im eskalierenden Handelskrieg. boerse.de berichtete am ersten Januar über von den USA angekündigte fünfunddreissig-Prozent-Zölle auf Autos aus Kanada. Profit by Pakistan Today berichtete am ersten Januar, dass Trump die Zölle auf kanadische Fahrzeuge und Autoteile auf fünfunddreissig Prozent erhöht, was den Handelskrieg eskaliert. The Journal berichtete am ersten Januar über die Erhöhung der Zölle auf kanadische Fahrzeuge und Teile auf fünfunddreissig Prozent im Zuge der Handelskriegseskalation. finanzen.at berichtete am ersten Januar über den Handelskonflikt mit Kanada und erneute Verschärfungen der Autozölle durch die USA. Yahoo News UK berichtete am ersten Januar, dass Donald Trump den Handelskrieg durch höhere Zölle auf kanadische Autos und Autoteile erneut entfacht hat. The Japan Times berichtete am ersten Januar über erhöhte Zölle auf kanadische Autos durch die USA und die damit verbundene Verschärfung des Handelskriegs. Investing.com berichtete laut Reuters am ersten Januar ebenfalls über diese Erhöhung der Zölle auf kanadische Autos und die Verschärfung des Handelskriegs. Das war das Thema Zölle und Handel.",
+"say": "Zum Thema Zölle und Handel. JournalArta berichtete am zweiten Januar, dass Wyden Zollkürzungen verspricht, während Trump fünfunddreissig Prozent der Autozölle vorschlägt. The New York Times berichtete am ersten Januar, dass Carney Gegenmassnahmen erwägt, da Trump den Handelskrieg mit Kanada eskaliert. CTV News berichtete am ersten Januar über Aussagen von LeBlanc, dass Ottawa widerstandsfähig gegen Trumps Taktik sei. BNN Bloomberg berichtete am ersten Januar ebenfalls über LeBlancs Aussagen zum Handelskrieg. Fox News berichtete am ersten Januar über Kanada im Handelsstreit. International Business Times UK berichtete am ersten Januar, dass US-Aktien den schlechtesten letzten Handelstag seit über einem Jahrzehnt verzeichneten, da Öl und ein fünfzehn-prozentiger Kupferzoll die Wall Street treffen. JournalArta berichtete am ersten Januar, dass Trump die kanadischen Autozölle auf fünfunddreissig Prozent erhöht, wodurch die Kosten steigen. Alaska Native News berichtete am ersten Januar, dass Trump den Handelskrieg eskaliert und die Zölle auf kanadische Autos und Autoteile auf fünfunddreissig Prozent erhöht. Das war das Thema Zölle und Handel.",
 "ids": [
-"dd78f7667b2f",
-"94a9bf061a5d",
-"27900f8f2a98",
-"5823554eb9f8",
-"9f0fd156fc77",
-"10098609cc23",
-"4aa9fa72234d",
-"8716b0a13ca1"
+"3144c92e7c25",
+"a42d63fc6967",
+"cc14d4c381b5",
+"2924b5d0c338",
+"181e0158a9bc",
+"affef5c35f1b",
+"f66d2b0c9b45",
+"eb96b7f378d2"
 ],
 "n": 8,
 "audio": {
 "file": "ent/dm_Z_lle.mp3",
-"hash": "f1c0f1a7d868d78d",
-"dur": 92.8,
+"hash": "dde7766cb7fad264",
+"dur": 85.1,
 "engine": "edge"
 }
 },
 "Zinsen": {
 "name": "Zinsen und Notenbanken",
-"say": "Zum Thema Zinsen und Notenbanken. TradingView berichtete am ersten Januar, dass der S&P fünfhundert das Jahr 2026 mit einem Plus von sechs Prozent beendete, da US-Aktien das schwächste Jahr seit 2022 verzeichneten. Börse Online berichtete am ersten Januar über einen Goldpreis vor einem phänomenalen Comeback, von dem eine Investmentbank überzeugt ist. Cash berichtete am ersten Januar über Quantencomputer, Fed-Zinsen und den Bärenmarkt sowie die Chancen für Bitcoin im Jahr 2027. The Economic Times berichtete am ersten Januar, dass Zinserhöhungen der Fed Anfang 2027 wahrscheinlich sind, da ein Ölanstieg Inflationssorgen schürt. JournalArta berichtete am ersten Januar, dass Protokolle der Federal Reserve zeigen, dass die meisten Beamten weitere Zinserhöhungen erwarten. IOL berichtete am ersten Januar, dass der Bitcoin in Richtung fünfzigtausend Dollar abstürzt, während asiatische Technologieaktien schwere Verluste erleiden. WTVB berichtete am ersten Januar, dass Arbeitsmarktdaten US-Aktien Anfang 2027 Auftrieb verleihen könnten. INDIA New England News berichtete am einunddreissigsten Dezember, dass der Sensex um sechshunderteinundachtzig Punkte gestiegen ist und der Nifty die Marke von fünfundzwanzigtausendneunhundert Punkten überstiegen hat, während sich Technologie- und Pharmaaktien erholten. Das war das Thema Zinsen und Notenbanken.",
+"say": "Zum Thema Zinsen und Notenbanken. Seeking Alpha berichtete am zweiten Januar, dass der Arbeitsmarktbericht vom Dezember die Zinserhöhung der Fed im Januar besiegeln soll. Longbridge berichtete am zweiten Januar über das Lesen von US-Gehaltsabrechnungen, VPI und BIP. Finanzen.net berichtete am zweiten Januar über Wirtschaftstermine. ABC News berichtete am zweiten Januar, dass die Federal Reserve zum ersten Mal seit 2023 die Zinsen erhöht. JournalArta berichtete am zweiten Januar, dass die Zinserhöhung der Fed im Dezember die Aktienrisiken im Januar ungeklärt lässt. JournalArta berichtete am zweiten Januar über die im Dezember erhöhten Zinsen der Fed. FOREX.com berichtete am zweiten Januar über die S&P500-Prognose vor der Zinsentscheidung des FOMC und der Einreichungsfrist für Nvidia. Longbridge berichtete am zweiten Januar über den Fed Dot Plot und die Zinsentscheidung vom Dezember 2026 mit einer Erhöhung um fünfundzwanzig Basispunkte. Das war das Thema Zinsen und Notenbanken.",
 "ids": [
-"aa210bb39587",
-"6eb2630f9443",
-"e0cbd5432060",
-"3eb47ff437a6",
-"4ce101bb665a",
-"5b322d0cb4cc",
-"3002dc7c6853",
-"09b06f7c0aa9"
+"117457825280",
+"f8919e63806d",
+"5c798e058a9b",
+"f20bf9f1f3af",
+"2a726f336012",
+"658d8d792ec7",
+"1a6bbe0ad761",
+"0955b355b7bd"
 ],
 "n": 8,
 "audio": {
 "file": "ent/dm_Zinsen.mp3",
-"hash": "1dafc3be2419b3c8",
-"dur": 104.0,
+"hash": "79773c62d8764189",
+"dur": 79.2,
 "engine": "edge"
 }
 },
 "SNB": {
 "name": "SNB und Schweiz",
-"say": "Zum Thema SNB und Schweiz. DE.COM berichtete am einunddreissigsten Dezember über die USD/CHF-Kursprognose und dass eine technische Konstellation weiterhin Käufer begünstigt. FXStreet berichtete am selben Tag über die USD/CHF-Preisprognose und dass das technische Setup weiterhin Käufer begünstigt. Schweiz heute berichtete am einunddreissigsten Dezember, dass ein Nationalbank-Berater einen neuen Mindestkurs fordert. FXStreet berichtete am einunddreissigsten Dezember, dass sich der Schweizer Franken erholt und die Verluste verringert, das Jahr aber voraussichtlich in der Nähe seines zwanzig-Monats-Tiefs beendet. Finanz und Wirtschaft berichtete am einunddreissigsten Dezember, dass die SNB erstmals seit Ende 2025 wieder Fremdwährungen verkauft. www.stonex.com berichtete am einunddreissigsten Dezember zum technischen Ausblick für den Schweizer Franken, dass die Ausbruchsrallye beim USD/CHF auf grossen Widerstand stösst. finanzen.ch berichtete am einunddreissigsten Dezember zur Schweizerische Nationalbank-Aktie, dass die SNB erstmals seit Ende 2025 wieder Devisen verkauft. Global Banking & Finance Review berichtete am einunddreissigsten Dezember, dass die SNB im dritten Quartal 2026 rund rund vierzehn Komma neun Millionen Dollar in Fremdwährung verkauft hat. Das war das Thema SNB und Schweiz.",
+"say": "Zum Thema SNB und Schweiz. UA.NEWS berichtete am zweiten Januar, dass die NBU die Wechselkurse für Dollar, Euro und Zloty unverändert liess. Blick blickte am zweiten Januar auf Jobs, Wirtschaft und den Franken im Jahr 2027. DE.COM und FXStreet analysierten am einunddreissigsten Dezember den USD/CHF-Kurs und berichteten, dass technische Konstellationen und das Setup weiterhin Käufer begünstigen. Schweiz heute meldete am einunddreissigsten Dezember, dass ein Nationalbank-Berater einen neuen Mindestkurs fordert. FXStreet ergänzte am selben Tag, dass sich der Schweizer Franken erholt und die Verluste verringert hat, das Jahr aber in der Nähe seines zwanzig-Monats-Tiefs beendet. Die Finanz und Wirtschaft berichtete am einunddreissigsten Dezember, dass die SNB erstmals seit Ende 2025 wieder Fremdwährungen verkauft hat. Schliesslich berichtete Stonex am einunddreissigsten Dezember über den technischen Ausblick für den Schweizer Franken und betonte, dass eine Ausbruchsrallye beim USD/CHF auf einen grossen Widerstand stösst. Das war das Thema SNB und Schweiz.",
 "ids": [
+"f2d87b5a0833",
+"b45365a1589d",
 "54b0f89f5609",
 "ae0ef0a5b38c",
 "a81bd72e5102",
 "3b02c4ea2f12",
 "2618eef29968",
-"f6d3456f75cd",
-"af632071c507",
-"bc55c6a47f67"
+"f6d3456f75cd"
 ],
 "n": 8,
 "audio": {
 "file": "ent/dm_SNB.mp3",
-"hash": "868e6fa1a0f4877d",
-"dur": 101.5,
+"hash": "f4d47bf4cf3282e8",
+"dur": 81.2,
 "engine": "edge"
 }
 },
 "KI-Chips": {
 "name": "KI und Chips",
-"say": "Zum Thema KI und Chips. Yahoo Finance berichtete am ersten Januar über drei koreanische Chip-Aktien mit niedrigem Kurs-Gewinn-Verhältnis und niedriger Preissetzungsmacht. Finanzen.net berichtete am ersten Januar, dass Billionen an Börsenwert an der NASDAQ verpufft sind und stellte die Frage, ob die NVIDIA-Aktie 2027 zum Comeback ansetzen kann. The Globe and Mail berichtete am ersten Januar über die Auswahl der besten Aktien in jedem Sektor für 2027 und nannte eine Top-Technologieaktie. Livemint berichtete am ersten Januar über US-Märkte von Nvidia und Broadcom bis Anthropic und welche KI-Aktien das Jahr 2026 mit den grössten Gewinnen und Verlusten beendeten. Börse Online berichtete am einunddreissigsten Dezember über die Aussichten für die Nvidia-Aktie und eine klare Meinung von Michael Burry. Yahoo Finance berichtete am einunddreissigsten Dezember über die Top drei der unter dem Radar stehenden KI-Aktien für 2027. Investor's Business Daily berichtete am einunddreissigsten Dezember über Chip-Aktien, die man im Auge behalten sollte, und Neuigkeiten aus der Halbleiterindustrie. wallstreetONLINE berichtete am einunddreissigsten Dezember über die fünf wichtigsten Charts des Jahres 2026. Das war das Thema KI und Chips.",
+"say": "Zum Thema KI und Chips. index.vn analysierte am ersten Januar die Performance wichtiger Halbleiteraktien im vierten Quartal 2026. WEEX berichtete am ersten Januar über drei KI-Aktien, die zu den grössten Gewinnern des Jahres 2027 gehören könnten, falls die Probleme von Nvidia anhalten. Stuff beleuchtete am ersten Januar, wie Kiwi-Investoren im Jahr 2027 reich werden wollen. Scanx.trade berichtete am ersten Januar, dass China als Vergeltung für US-amerikanische KI-Chip-Einschränkungen Beschränkungen für seltene Erden erwägt. Finanzen.net berichtete am ersten Januar über den verpufften Börsenwert an der NASDAQ und fragte, ob die NVIDIA-Aktie im Jahr 2027 ein Comeback starten kann. Yahoo Finance beleuchtete am ersten Januar koreanische Chip-Aktien mit niedrigem Kurs-Gewinn-Verhältnis und niedriger Preissetzungsmacht. The Globe and Mail wählte am ersten Januar die Top-Technologieaktie für 2027 aus, und Samco listete am ersten Januar sechs Halbleiteraktien in Indien auf, in die man investieren sollte. Das war das Thema KI und Chips.",
 "ids": [
-"19585c792704",
+"ebbaa97f5395",
+"12b331b2172b",
+"a06bd86f857d",
+"e5f3c0cc31c1",
 "22a208f50454",
+"19585c792704",
 "548b0240d07e",
-"139fdd96c4c9",
-"40fc237a84c2",
-"e42a542a6d41",
-"558fccb004a7",
-"cc803703d2e9"
+"84ec99d51e40"
 ],
 "n": 8,
 "audio": {
 "file": "ent/dm_KI_Chips.mp3",
-"hash": "13a048c1ee9670dc",
-"dur": 95.4,
+"hash": "1b01e53622293563",
+"dur": 84.4,
 "engine": "edge"
 }
 },
 "Exportkontrollen": {
 "name": "Exportkontrollen",
-"say": "Zum Thema Exportkontrollen. The Star berichtete am ersten Januar mit Einblicken in das neue US-Chipgesetz über dessen Ziele, mögliche Reaktionen Chinas und die nächsten Schritte. Reason Magazine berichtete am ersten Januar, dass das Durchgreifen des Kongresses gegen Chips gerade erst anfängt. Outlook India berichtete am ersten Januar darüber, warum Amerikas neues KI-Chip-Gesetz auf seine eigenen Lieferketten zurückschlagen könnte. Borsatek berichtete am ersten Januar, dass Qualcomm das neue Jahr mit China-Chipbeschränkungen gestartet hat. The News International berichtete am ersten Januar, dass China Gegenmassnahmen gegen das US-Gesetz verspricht, das chinesische Autos bis 2042 verbietet. The Edge Singapore berichtete am ersten Januar, dass der CEO von Keppel mit begrenzten Auswirkungen der US-Chip-Exportkontrollen rechnet. scanx.trade berichtete am ersten Januar, dass Chinas KI-Träume auf eine ausländische Ausrüstungskrise und Ersatzteilkrise treffen. Fortune berichtete am ersten Januar, dass Trump das Gesetz über KI-Chips nicht unterzeichnet, und zeigte anhand der aktuellen Bilanz Pekings, warum wir es brauchen. Das war das Thema Exportkontrollen.",
+"say": "Zum Thema Exportkontrollen. Daily Voice Of Asia berichtete am zweiten Januar über Handelsfragen. UA.NEWS, DW.com, Handelsblatt und The vierhundertzwanzig.in berichteten am zweiten Januar übereinstimmend, dass das US-amerikanische Chip-Exportkontrollgesetz gegen China ohne Trumps Unterschrift in Kraft tritt. The Times of India meldete am zweiten Januar die Haltung von Donald Trump dazu. Nairametrics berichtete am zweiten Januar, dass die USA nach einem Nvidia-Skandal den Zugang Chinas zu fortschrittlichen KI-Chips verschärfen. NewsCord verglich am zweiten Januar Berichte verschiedener Medien darüber, dass die US-Chip-Exportbeschränkungen für China Gesetz wurden. Das war das Thema Exportkontrollen.",
 "ids": [
-"048abaf5fd9f",
-"98aecbb2c4b0",
-"b2ad49663659",
-"7577d511c31d",
-"b597c3d3f1ae",
-"08f33424cd51",
-"b1be59d159c0",
-"311d77f0bebc"
+"967db6bd042c",
+"9fb1159da3f9",
+"57506f470da8",
+"1d71d44cf3e9",
+"d6b52b9c0196",
+"87476df318b5",
+"c27187c75195",
+"b1b9a59037ff"
 ],
 "n": 8,
 "audio": {
 "file": "ent/dm_Exportkontrollen.mp3",
-"hash": "fd7c46bc629c4a9b",
-"dur": 85.8,
+"hash": "6d2376f9b2007e24",
+"dur": 52.7,
 "engine": "edge"
 }
 },
 "Wall Street": {
 "name": "Wall Street und Märkte",
-"say": "Zum Thema Wall Street und Märkte. Börse Online berichtete am ersten Januar, dass Star-Investoren der Wall Street bei beliebten Aktien auf einen Kurs-Crash setzen. wallstreetONLINE berichtete am ersten Januar über den KI-Boom vor einem Wendepunkt und neue Börsengewinner, die JPMorgan sieht. wallstreetONLINE berichtete am ersten Januar, dass Citi für Immobilienaktien im Jahr 2027 hohe Renditen erwartet. RTE.ie brachten am ersten Januar ein Markt-Update um vierzehn Uhr und vierzig Minuten. wallstreetONLINE berichtete am ersten Januar über volle Auftragsbücher und einen Rüstungskonzern, der gestärkt ins neue Jahr geht. wallstreetONLINE berichtete am ersten Januar über den Start des Altersvorsorgedepots und für wen sich die neue Förderung lohnt. Kotak Neo berichtete am ersten Januar, dass Nasdaq, Dow Jones und S&P fünfhundert in die vierte Sitzung fallen, während die Wall Street das Jahr 2026 mit einem Minus beendet, und nannte drei Faktoren hinter dem Ausverkauf. wallstreetONLINE berichtete am ersten Januar über den Feiertag Neujahr, an dem die Börsen weltweit geschlossen waren. Das war das Thema Wall Street und Märkte.",
+"say": "Zum Thema Wall Street und Märkte. wallstreetONLINE berichtete am zweiten Januar, dass die Wall Street mit fallenden Ölpreisen rechnet, aber ein Risiko bleibt, und thematisierte zudem die Silberpreis-Prognose für 2027, die Lage bei Anthropic PBC Registered (A), Neuigkeiten zur Deutschen Telekom sowie Berichte über den Iran-Krieg und Microsoft. Sharedeals.de berichtete am zweiten Januar, warum die Wall Street bei der Nvidia-Aktie nach dem Absturz auf eine Rallye setzt. Börse Online berichtete am zweiten Januar über die besten Festgelder für das Jahr 2027. Das war das Thema Wall Street und Märkte.",
 "ids": [
-"46708df65d2e",
-"a3e32f3e2fce",
-"4d55ab7900a6",
-"cf55d7767f07",
-"89fc0d4daeb4",
-"840858e0adf4",
-"7d5885fc92d8",
-"5d147ad6459c"
+"89b999b225da",
+"04073168bbda",
+"c6784d6f2071",
+"f13237d4cdf5",
+"131cf06fb53b",
+"e270ac627fd8",
+"e98c015ef8fe",
+"e6c008e5ed51"
 ],
 "n": 8,
 "audio": {
 "file": "ent/dm_Wall_Street.mp3",
-"hash": "dcfbc7dc942cb0c9",
-"dur": 89.6,
+"hash": "cc7c669ca9eac205",
+"dur": 48.1,
 "engine": "edge"
 }
 },
 "Schweizer Börse": {
 "name": "Schweizer Börse",
-"say": "Zum Thema Schweizer Börse berichtete Börse Online am ersten Januar über Börsennachrichten und Aktienanalysen. Finanzen.ch informierte am ersten Januar über die Gewinnentwicklung der Swiss Life-Aktie innerhalb eines Jahres sowie am einunddreissigsten Dezember über schwächere US-Börsen wegen Nahost-Sorgen und Zollängsten. Ausserdem berichtete finanzen.ch am einunddreissigsten Dezember über den Stand des NASDAQ Composite und meldete einen nachmittags im Plus liegenden FTSE einhundert in London. Nau.ch meldete am einunddreissigsten Dezember, dass die Börse das Jahr 2026 mit Gewinnen beendet hat und die Schweiz dabei Deutschland schlug. Die Bilanz blickte am einunddreissigsten Dezember auf Turbulenzen und überraschende Gewinner an der Wall Street 2026 zurück, während investrends.ch über die meistgelesenen Themen des Jahres 2026 berichtete.",
+"say": "Zum Thema Schweizer Börse. Börse Online berichtete am zweiten Januar ueber Börsennachrichten und Aktienanalysen. Watson berichtete am ersten Januar ueber Rekordgewinne, aber kaum neue Jobs, womit Schweizer Banker unter Druck geraten. Blick berichtete am ersten Januar ueber die Gewinner und Verlierer des US-Börsenjahres 2026. finanzen.ch berichtete am ersten Januar, wie viel Gewinn ein Investment in Swiss Life von vor einem Jahr abgeworfen hätte. finanzen.ch berichtete am ersten Januar ueber die Top Performance ETFs im Monat Dezember 2026 an der SIX. Watson berichtete am ersten Januar, dass BMW und Mercedes in China rund siebenhundertzweiundsiebzigtausend Autos zurueckrufen. Substack berichtete am ersten Januar ueber das Swiss Transparent Portfolio. Interactive Investor berichtete am ersten Januar ueber das Kaufen und Handeln von Schweizer Aktien. Das war das Thema Schweizer Börse.",
 "ids": [
 "fbc6632e4f01",
+"c0c86e4e0cf0",
+"f29441a96da7",
 "1acd51ebc5af",
-"575a4f527501",
-"77084c62587d",
-"0a4730446790",
-"b23cf967d197",
-"81a4ef2c15d5",
-"7f618070dc45"
+"1320a0add3b5",
+"51ca111cc191",
+"48734311b311",
+"72e1187f17f9"
 ],
 "n": 8,
 "audio": {
 "file": "ent/dm_Schweizer_B_rse.mp3",
-"hash": "2389b2c2cda77f60",
-"dur": 63.9,
+"hash": "fd6e9349eed45cab",
+"dur": 70.0,
 "engine": "edge"
 }
 }
 }
 },
-"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@d6afaabb1619487b1fcca6b2b5cc3fc0632d9933/data/audio/"
+"audio_base": "https://cdn.jsdelivr.net/gh/ayoub971-prog/aktien-radar@ad21cd5a504c4ed39b7675ef46f0bc6b4256212a/data/audio/"
 }
